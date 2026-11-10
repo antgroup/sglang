@@ -1,0 +1,54 @@
+python/sglang/srt/layers/sampler.py
+  s_d4675a12b1679f::t_775f07149f56d5 374,379,522-524,539-543
+  s_d4675a12b1679f::t_3e7c19f12f51a7 339-341,359,364-369,405-415,450-471
+  s_d4675a12b1679f::t_240a8443e48a7c 360-363
+  s_d4675a12b1679f::t_fd6e3f6c8316e6 472
+python/sglang/srt/managers/io_struct.py
+  s_d4675a12b1679f::t_255f2fd0b171ea 1541-1542,1637-1638
+  s_d4675a12b1679f::t_57a9e1e238ad7c 356-357,524-527,534-537,757-768,782-792,1135
+  s_d4675a12b1679f::t_0209c969cad8ab 957
+python/sglang/srt/layers/logits_processor.py
+  s_d4675a12b1679f::t_57a9e1e238ad7c 130-133
+python/sglang/srt/session/session_controller.py
+  s_d4675a12b1679f::t_0209c969cad8ab 308
+python/sglang/srt/managers/schedule_batch.py
+  s_d4675a12b1679f::t_57a9e1e238ad7c 839,1077,1111,1117
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_d4675a12b1679f::t_255f2fd0b171ea 332-333,368-369,590-612,622-623,635-636,748-749
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_d4675a12b1679f::t_d08e172dd2ba96 1008-1017
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_d4675a12b1679f::t_255f2fd0b171ea 256-261
+  s_d4675a12b1679f::t_c6c5eea7a73e5c 385-390
+test/registered/sampling/test_sampling_mask.py
+  s_d4675a12b1679f::t_f2f3b60e498846 55,62,119-145
+  s_d4675a12b1679f::t_960a5c1d4e4bbd 146
+python/sglang/srt/managers/scheduler.py
+  s_d4675a12b1679f::t_0209c969cad8ab 2451
+  s_d4675a12b1679f::t_b8ab21763d3eeb 2606-2612
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d4675a12b1679f::t_710f35c178310d 308-313,432-443,2511-2520,2536-2544,2571-2574
+  s_d4675a12b1679f::t_0209c969cad8ab 1565
+  s_d4675a12b1679f::t_a13b503fdbfec7 444-446
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_d4675a12b1679f::t_57a9e1e238ad7c 79,153,224,337-340,448-450
+python/sglang/srt/managers/detokenizer_manager.py
+  s_d4675a12b1679f::t_255f2fd0b171ea 484
+  s_d4675a12b1679f::t_bfcc00efdae375 485-487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ec1b96f0329fa4feb657ab6f989c821c4e4b90e4",
+  "prompts": {},
+  "sessions": {
+    "s_d4675a12b1679f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aef4-98d5-7951-9a54-4d0bc1a7bf71",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
