@@ -1,0 +1,29 @@
+test/registered/sampling/test_sampling_mask.py
+  s_0fc3faeb9129d7::t_3126bb7ef28259 63-65
+  s_0fc3faeb9129d7::t_02a0bdda3182f8 106-108,110,146-149,152
+python/sglang/srt/managers/io_struct.py
+  s_0fc3faeb9129d7::t_3126bb7ef28259 358-359,528-529,542-545,768-772,806-816,982-984
+python/sglang/srt/managers/tokenizer_manager.py
+  s_0fc3faeb9129d7::t_02a0bdda3182f8 447-456,2599-2607
+  s_0fc3faeb9129d7::t_3126bb7ef28259 2598
+test/registered/unit/managers/test_compact_sampling_mask.py
+  s_0fc3faeb9129d7::t_02a0bdda3182f8 14,85-92
+  s_0fc3faeb9129d7::t_507d6b282d93a3 37-44
+  s_0fc3faeb9129d7::t_6d395e5f129426 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "60eab5b795c202d148352782f87eae7786e50424",
+  "prompts": {},
+  "sessions": {
+    "s_0fc3faeb9129d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c414-fdb4-7da1-a7e8-bdf414644310",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
