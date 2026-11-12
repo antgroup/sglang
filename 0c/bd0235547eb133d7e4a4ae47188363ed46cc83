@@ -1,0 +1,63 @@
+test/registered/sampling/test_sampling_mask.py
+  s_77a9670f66a7df::t_547f88ceb73985 2,4-5,7-8,10,12-22,47-143,146,154,363-366,368-412
+  s_e249bb2325dd2f::t_5ad8d8eaddb147 1,367
+python/sglang/srt/layers/logits_processor.py
+  s_77a9670f66a7df::t_5ecaf5a66fada8 21
+  s_77a9670f66a7df::t_979239290a630f 121-123
+python/sglang/srt/layers/sampler.py
+  s_77a9670f66a7df::t_5ecaf5a66fada8 5,452,466-467
+  s_77a9670f66a7df::t_547f88ceb73985 427
+  s_77a9670f66a7df::t_979239290a630f 135,250-260,288-289,469
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_77a9670f66a7df::t_5ecaf5a66fada8 1016,1032-1033
+  s_e249bb2325dd2f::t_2e5039414dbcfd 5,46,279-280,884-886,1017-1031
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_77a9670f66a7df::t_6fa0c7c969af3a 510-514,562-564
+python/sglang/srt/managers/schedule_batch.py
+  s_77a9670f66a7df::t_5ecaf5a66fada8 1077
+  s_e249bb2325dd2f::t_3ec2851b4f1b6d 1078
+python/sglang/srt/managers/tokenizer_manager.py
+  s_77a9670f66a7df::t_979239290a630f 419-420,422-423,431-437
+  s_77a9670f66a7df::t_5ecaf5a66fada8 421,424-426,428-430,438,2532
+  s_77a9670f66a7df::t_3b300cfdd54e94 1566
+  s_77a9670f66a7df::t_44cf8844db1f85 2034-2035
+  s_77a9670f66a7df::t_d7e3aeee661a0b 2520-2524,2527-2531,2534-2535,2539
+  s_e249bb2325dd2f::t_f1f79ef507aa87 140,427,439-440,2513-2519,2525-2526
+python/sglang/srt/managers/io_struct.py
+  s_77a9670f66a7df::t_44cf8844db1f85 228
+  s_77a9670f66a7df::t_3b300cfdd54e94 229,945,1042
+  s_e249bb2325dd2f::t_7607ecc6249e8d 1486-1489,1526,1623
+python/sglang/srt/managers/scheduler.py
+  s_77a9670f66a7df::t_979239290a630f 2585-2587
+  s_77a9670f66a7df::t_3b300cfdd54e94 2582,2584,2588,2590
+  s_77a9670f66a7df::t_5ecaf5a66fada8 2583,2589,2591-2598
+  s_77a9670f66a7df::t_de609dcf8210d5 2599
+python/sglang/srt/sampling/mask_transport.py
+  s_e249bb2325dd2f::t_ea9efae652043f 1-10
+test/registered/unit/managers/test_flat_raw_top_logprobs.py
+  s_e249bb2325dd2f::t_d6f4c4c8711dbb 678-690
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0cbd0235547eb133d7e4a4ae47188363ed46cc83",
+  "prompts": {},
+  "sessions": {
+    "s_77a9670f66a7df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdee-f07f-7dc0-9e55-ddbc63d73fb4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    },
+    "s_e249bb2325dd2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdf3-f6bf-7f81-a5ec-e0fd9f3f63b9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
