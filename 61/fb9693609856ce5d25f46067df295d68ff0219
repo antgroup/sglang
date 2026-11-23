@@ -1,0 +1,27 @@
+test/registered/kernels/ops/test_mixed_mxfp8_reload.py
+  s_bff3a807d5000f::t_139bec97eaa77b 1-46
+python/sglang/srt/layers/quantization/fp8.py
+  s_bff3a807d5000f::t_a37575bc8f528d 258-263,377-379,391,436-438
+  s_bff3a807d5000f::t_42345266ccdb45 7,9,249,257,264-265,382-383,389-390,392-403,433-435,439,441
+  s_bff3a807d5000f::t_11f290472bc689 384-388
+  s_bff3a807d5000f::t_fc7412ceb05d05 440
+  s_bff3a807d5000f::t_3b2693b96ac999 442
+test/registered/unit/layers/quantization/test_mixed_mxfp_experts.py
+  s_bff3a807d5000f::t_7c7f6447e212de 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "61fb9693609856ce5d25f46067df295d68ff0219",
+  "prompts": {},
+  "sessions": {
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
