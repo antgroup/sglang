@@ -1,0 +1,23 @@
+python/sglang/srt/layers/moe/cutlass_moe.py
+  s_d7333ced899681::t_94abdc6220bb91 3,29,33-37,42-43,76,140-144
+python/sglang/srt/layers/quantization/fp8.py
+  s_d7333ced899681::t_94abdc6220bb91 3020-3032
+test/registered/kernels/test_cutlass_gemm1_limit.py
+  s_d7333ced899681::t_94abdc6220bb91 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "57931cdd81dbcaaf56648338965086658111c4a8",
+  "prompts": {},
+  "sessions": {
+    "s_d7333ced899681": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ba6-839c-77a2-95c2-5c15d424110b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
