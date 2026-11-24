@@ -1,0 +1,210 @@
+test/registered/unit/models/test_shared_experts_fusion_gates.py
+  s_d7333ced899681::t_17b40595107852 287-384,396-414
+test/registered/kernels/ops/moe/test_router_gate_matvec_cuda.py
+  s_d7333ced899681::t_17b40595107852 1-102
+python/sglang/srt/function_call/function_call_parser.py
+  s_d7333ced899681::t_17b40595107852 17,321-324
+tests/test_bailing_vl_merge_rope.py
+  s_d7333ced899681::t_17b40595107852 1-50
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_6_0/E=513,N=192,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d7333ced899681::t_17b40595107852 1-154
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_d7333ced899681::t_17b40595107852 283,344
+python/sglang/srt/layers/chunked_gemm_ar.py
+  s_d7333ced899681::t_17b40595107852 1-305
+python/sglang/srt/speculative/dflash_info.py
+  s_d7333ced899681::t_17b40595107852 158-163
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  s_d7333ced899681::t_17b40595107852 26-28,30-31
+test/registered/unit/layers/test_chunked_gemm_ar_plan.py
+  s_d7333ced899681::t_17b40595107852 1-87
+python/sglang/srt/layers/communicator.py
+  s_d7333ced899681::t_17b40595107852 449-452,508-510,766-786,793,798-800,807,1106,1108,1121,1129,1144,1147,1162,1193-1200,1238,1240-1241,1278,1308
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  s_d7333ced899681::t_17b40595107852 719-721,723-724
+test/registered/unit/function_call/test_function_call_parser.py
+  s_d7333ced899681::t_17b40595107852 3781-3799,3835,3839-3852,3891-3900,3941-4018
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_d7333ced899681::t_17b40595107852 927
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  s_d7333ced899681::t_17b40595107852 1-198
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_6_0/E=513,N=192,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_d7333ced899681::t_17b40595107852 1-173
+test/registered/attention/test_kda_decode_flashinfer.py
+  s_d7333ced899681::t_17b40595107852 210-287
+python/sglang/srt/layers/quantization/unquant.py
+  s_d7333ced899681::t_17b40595107852 96-97,120,125-128,132-133,160-174,179-182,299-304
+python/sglang/srt/speculative/dflash_utils.py
+  s_d7333ced899681::t_17b40595107852 147-148,151-163
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d7333ced899681::t_17b40595107852 1-138
+python/sglang/srt/layers/linear.py
+  s_d7333ced899681::t_17b40595107852 28-31,615,638,1522,1553,1692-1711
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_6_0/E=513,N=192,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d7333ced899681::t_17b40595107852 1-154
+python/sglang/srt/managers/schedule_policy.py
+  s_d7333ced899681::t_17b40595107852 8-12,845-876,1074-1080,1389-1408,1424-1448
+python/sglang/srt/managers/scheduler.py
+  s_d7333ced899681::t_17b40595107852 3069-3072
+python/sglang/srt/models/dspark.py
+  s_d7333ced899681::t_17b40595107852 507,550-554
+python/sglang/srt/models/ling_v3_dspark.py
+  s_d7333ced899681::t_17b40595107852 1-640
+test/registered/unit/multimodal/test_gpu_feature_transport.py
+  s_d7333ced899681::t_17b40595107852 273,301,336
+python/sglang/kernels/ops/moe/router.py
+  s_d7333ced899681::t_17b40595107852 8-11,400,405,416-421,423,426-428,441-446,456-461,464-466,475-489,524-527,536,540,545
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_d7333ced899681::t_17b40595107852 12,14,97-144,229,269-282,284-287
+python/sglang/kernels/jit/csrc/gemm/hopper_bf16_tiny_gemv.cuh
+  s_d7333ced899681::t_17b40595107852 1-122
+test/manual/test_ling3_native_tool_acceptance.py
+  s_d7333ced899681::t_17b40595107852 1-204
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_d7333ced899681::t_17b40595107852 224-225,241,256-264,305-306,335,344-350,512,518,528,543-555,558-582,585-590,607-648,651-652,663-666,669,711-731,734-738,758-773,775,778
+test/registered/unit/models/test_bailing_moe_v3_tp_requant.py
+  s_d7333ced899681::t_17b40595107852 15,17,22-27,32-57,65-84,221-521,525-539
+  s_d7333ced899681::t_ce03b615c3ae25 522-524
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d7333ced899681::t_17b40595107852 49,78-81,84-88,94-95,165-177,286,288-303,392-506,518,527-528,530,544,555-576,581-729,769-777,857-884,893,898-900,923,926-929,931-938,1082-1086,1096,1114-1119,1832,1844-1846,1904-1909,2117,2204,2206-2211,2218,2220,2227,2229,2238-2241,2244-2247,2249-2250,2708-2716,2725-2734,2737-2738,2740-2748,2870-2908,2969-2973,2997,3004-3005,3285-3311,3367-3369,3415-3430,3433-3434,3868,3873-3878,3881-3883
+  s_d7333ced899681::t_ce03b615c3ae25 519,3467-3474,3478-3502
+python/sglang/srt/models/deepseek_v2.py
+  s_d7333ced899681::t_17b40595107852 2084-2088,2098,2100-2133
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  s_d7333ced899681::t_17b40595107852 1506,1543-1549,1561,1563-1565
+test/registered/unit/layers/quantization/test_fp8_apply_into_chunked.py
+  s_d7333ced899681::t_17b40595107852 1-104
+python/sglang/kernels/ops/gemm/hopper_bf16_tiny_gemv.py
+  s_d7333ced899681::t_17b40595107852 1-59
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_d7333ced899681::t_17b40595107852 3-4,12-38,429-430
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_d7333ced899681::t_17b40595107852 13,18,458-459,461-512,516,519,524,528-529,532,535-590,697-717,736-832
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_d7333ced899681::t_17b40595107852 1-138
+python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+  s_d7333ced899681::t_17b40595107852 1-162
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  s_d7333ced899681::t_17b40595107852 1-119
+test/registered/unit/layers/moe/test_humming_tuning_override.py
+  s_d7333ced899681::t_17b40595107852 1-89
+docker/ant/aci/sglang_fast.aci.yml
+  s_d7333ced899681::t_17b40595107852 27,56,106-107
+test/registered/unit/layers/moe/test_humming_w2_scale_pad.py
+  s_d7333ced899681::t_17b40595107852 1-58
+python/sglang/srt/function_call/ling3_detector.py
+  s_d7333ced899681::t_17b40595107852 2-3,5-34,44-48,65-160
+python/sglang/srt/layers/quantization/fp8.py
+  s_d7333ced899681::t_17b40595107852 905-909,1160-1192
+test/registered/quant/test_fp8_utils.py
+  s_d7333ced899681::t_17b40595107852 18-73
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d7333ced899681::t_17b40595107852 284-286,943,975-977,984-987,1842,1855-1860,1887-1888,2110,2112-2113,2201,2218,2288-2295,2298-2303,2467-2469,4018-4019,4021-4022,4025-4034
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_d7333ced899681::t_17b40595107852 12,43-44,113-114,128,142-144,240,261,269,711,730,817
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=512,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d7333ced899681::t_17b40595107852 1-138
+python/sglang/srt/arg_groups/overrides.py
+  s_d7333ced899681::t_17b40595107852 1379-1397
+test/registered/unit/layers/quantization/test_humming_pad_multiples.py
+  s_d7333ced899681::t_17b40595107852 21,24,118-139
+test/registered/moe/test_triton_moe_block_fp8_tail.py
+  s_d7333ced899681::t_17b40595107852 6-8,14,113-114,128-236,240
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_d7333ced899681::t_17b40595107852 3387-3430
+test/registered/unit/managers/test_generation_auxiliary_output.py
+  s_d7333ced899681::t_17b40595107852 67-112
+python/sglang/kernels/jit/csrc/moe/router_gate_matvec.cuh
+  s_d7333ced899681::t_17b40595107852 1-206
+test/registered/unit/model_executor/model_runner_components/test_quantized_moe_compatibility.py
+  s_d7333ced899681::t_17b40595107852 33-34,104-105
+test/registered/unit/test_model_overrides.py
+  s_d7333ced899681::t_17b40595107852 103,1070-1124
+test/registered/unit/layers/moe/test_clamped_swiglu_semantics.py
+  s_d7333ced899681::t_17b40595107852 104,110-124
+test/registered/gemm/test_hopper_fp8_block_gemv.py
+  s_d7333ced899681::t_17b40595107852 1-98
+python/sglang/srt/environ.py
+  s_d7333ced899681::t_17b40595107852 519-521,952-958,1068-1076,1134-1155
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_d7333ced899681::t_17b40595107852 89-94,243,394-408,428-429,641-672,790,1041,1177,1190,1223
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=512,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_d7333ced899681::t_17b40595107852 1-138
+test/registered/kernels/ops/attention/test_fused_kda_output_quant.py
+  s_d7333ced899681::t_17b40595107852 1-88
+python/sglang/srt/speculative/dspark_components/dspark_config.py
+  s_d7333ced899681::t_17b40595107852 18-19,31-35,39,46-55,173-174,183,215-244,326-329,331,345-352,355-360
+test/registered/unit/managers/test_prefill_adder_mamba_branch_split.py
+  s_d7333ced899681::t_17b40595107852 1-197
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_d7333ced899681::t_17b40595107852 1023-1135,1143,1145,1147-1167,1178-1182,1212,1215-1218,1223-1241,1257-1263
+test/registered/unit/layers/test_communicator_attn_output_reduced.py
+  s_d7333ced899681::t_17b40595107852 1-277
+python/sglang/srt/models/bailing_moe_nextn.py
+  s_d7333ced899681::t_17b40595107852 274-280
+test/registered/spec/dspark/test_ling_dspark_mla_protocol.py
+  s_d7333ced899681::t_17b40595107852 1-1356
+python/sglang/srt/layers/quantization/humming_utils.py
+  s_d7333ced899681::t_17b40595107852 107-114
+python/sglang/srt/managers/utils.py
+  s_d7333ced899681::t_17b40595107852 74-79,132-151
+python/sglang/srt/model_executor/model_runner_components/moe_ep_setup.py
+  s_d7333ced899681::t_17b40595107852 156-160,162-166,168-170
+  s_d7333ced899681::t_ce03b615c3ae25 161
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d7333ced899681::t_17b40595107852 1-58
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_6_0/E=513,N=192,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_d7333ced899681::t_17b40595107852 1-173
+python/sglang/srt/configs/hybrid_arch.py
+  s_d7333ced899681::t_17b40595107852 108-112
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_d7333ced899681::t_17b40595107852 197-219,289-298,310-342,897-902
+python/sglang/kernels/jit/csrc/gemm/hopper_fp8_block_gemv.cuh
+  s_d7333ced899681::t_17b40595107852 1-405
+python/sglang/kernels/ops/moe/router_gate_matvec_cuda.py
+  s_d7333ced899681::t_17b40595107852 1-73
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_d7333ced899681::t_17b40595107852 635,638
+test/registered/unit/managers/test_scheduler_chunked_abort_race.py
+  s_d7333ced899681::t_17b40595107852 1-104
+test/registered/unit/function_call/test_ling3_structural_tag.py
+  s_d7333ced899681::t_17b40595107852 1-536
+python/sglang/srt/function_call/core_types.py
+  s_d7333ced899681::t_17b40595107852 7-10
+python/sglang/srt/models/kimi_linear.py
+  s_d7333ced899681::t_17b40595107852 19,37-38,190-192,236,265,305-314,482-493,499-502,504-516,550-554,580-582,590-629,631-650
+python/sglang/srt/configs/model_config.py
+  s_d7333ced899681::t_17b40595107852 719-733,1108-1115,1724-1730
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_d7333ced899681::t_17b40595107852 457-461
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_d7333ced899681::t_17b40595107852 25-27,675-692,694-701,738-753
+test/registered/spec/dspark/test_dspark_draft_path_default.py
+  s_d7333ced899681::t_17b40595107852 3,12-14,38-49,76-89,112-121,163-204
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_d7333ced899681::t_17b40595107852 1050-1055,1067-1069
+test/registered/unit/model_executor/test_pool_configurator.py
+  s_d7333ced899681::t_17b40595107852 921-924,946-978
+python/sglang/srt/function_call/glm4_moe_detector.py
+  s_d7333ced899681::t_17b40595107852 21-22,34-111,133-134,138,272,367-369,375,381-382,448-452,455-456,477-479,487,489,500-506,737-747
+test/registered/spec/dspark/test_dspark_draft_sampler.py
+  s_d7333ced899681::t_17b40595107852 1-85
+python/sglang/srt/server_args.py
+  s_d7333ced899681::t_17b40595107852 1520-1525,9928-9930
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c9e8bd08a5392eb634970685b288046f8b527e12",
+  "prompts": {},
+  "sessions": {
+    "s_d7333ced899681": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ba6-839c-77a2-95c2-5c15d424110b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
