@@ -1,0 +1,25 @@
+python/sglang/srt/configs/bailing_hybrid.py
+  s_95c30788ab5d0b::t_abbd48799ac3b8 455
+test/registered/unit/configs/test_ling_sparse_config.py
+  s_95c30788ab5d0b::t_abbd48799ac3b8 789-791
+  s_95c30788ab5d0b::t_da696f7189d105 788
+tests/test_bailing_vl_config_compat.py
+  s_95c30788ab5d0b::t_da696f7189d105 1-14,24-30,34-41,58,62-64,74-76,86-90,94-96,126-132
+  s_95c30788ab5d0b::t_abbd48799ac3b8 15-23,31-33,42-57,59-61,65-73,77-85,91-93,97-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fe9a573b75682d169721acf2161c1f589cbae62d",
+  "prompts": {},
+  "sessions": {
+    "s_95c30788ab5d0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c6c-f513-77d3-a52e-ee280ad3eaa8",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
