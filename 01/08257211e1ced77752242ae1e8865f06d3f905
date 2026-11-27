@@ -1,0 +1,51 @@
+python/sglang/srt/arg_groups/overrides.py
+  s_4439f871936e7c::t_ac9ac2c20a14e9 1379
+python/sglang/srt/configs/bailing_hybrid.py
+  s_4439f871936e7c::t_fbf892d8df5111 20-21,351-367,369-370,375-378,380-398,413-417,453,457,488,491,494,499-504
+python/sglang/srt/function_call/base_format_detector.py
+  s_4439f871936e7c::t_4747be0a273dbe 144-145,153-157
+python/sglang/srt/function_call/function_call_parser.py
+  s_4439f871936e7c::t_279bea9c7a58d4 192-193
+python/sglang/srt/function_call/glm4_moe_detector.py
+  s_4439f871936e7c::t_253c49080529b9 96-105,108-109,111-112,401-402,520-521,781-786
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_4439f871936e7c::t_7b6a443753d7bd 445,570,652-653,661-671
+python/sglang/srt/models/bailing_moe_v3.py
+  s_4439f871936e7c::t_e84685ad3fd5fb 931-935
+python/sglang/srt/models/kimi_linear.py
+  s_4439f871936e7c::t_9c41d5732c08bb 491
+python/sglang/srt/server_args.py
+  s_4439f871936e7c::t_1845ddc468bdaf 9937
+python/sglang/srt/speculative/eagle_draft_extend_cuda_graph_runner.py
+  s_4439f871936e7c::t_7427e1d322173e 580
+python/sglang/srt/speculative/multi_layer_eagle_draft_extend_cuda_graph_runner.py
+  s_4439f871936e7c::t_e2f8d2cb140f3c 485
+test/manual/test_ling3_vl_chat_acceptance.py
+  s_4439f871936e7c::t_047687ee2976aa 1-202
+test/registered/gemm/test_hopper_fp8_block_gemv.py
+  s_4439f871936e7c::t_435fa2ed00238e 7,82-102
+test/registered/unit/configs/test_bailing_hybrid_config.py
+  s_4439f871936e7c::t_f910643a8a0210 1-3,6-8,17,24-107,122-124
+test/registered/unit/function_call/test_function_call_parser.py
+  s_4439f871936e7c::t_dfb2d2401e041c 4271,4273-4276,4293-4296,6340-6350
+test/registered/unit/layers/moe/test_bailing_dual_clamp_port.py
+  s_4439f871936e7c::t_f671415becde87 96-110
+test/registered/unit/test_model_overrides.py
+  s_4439f871936e7c::t_0cb6941dd56099 1105,1107-1112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0108257211e1ced77752242ae1e8865f06d3f905",
+  "prompts": {},
+  "sessions": {
+    "s_4439f871936e7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21d5b-b124-7d23-ad09-2e14a6de2570",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
