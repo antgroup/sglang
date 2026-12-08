@@ -1,0 +1,58 @@
+python/sglang/kernels/ops/attention/__init__.py
+  h_0eaad948cda463 517-541
+python/sglang/kernels/ops/attention/dsv4/candidate_blocks.py
+  h_0eaad948cda463 201-203
+python/sglang/kernels/ops/attention/dsv4/sm90_candidate.py
+  h_0eaad948cda463 1-259
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer.py
+  h_0eaad948cda463 1-804
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 1-1237
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_0eaad948cda463 1-784
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  h_0eaad948cda463 1-738
+python/sglang/kernels/ops/attention/dsv4/sparse_prefill_kernels.py
+  h_0eaad948cda463 174,184,232-234
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2358-2367
+python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+  h_0eaad948cda463 9-10,27-28,147,197-198,200-203,214-226,291-296,299-308,312,317-322,338-344
+python/sglang/srt/layers/attention/dsv4/indexer.py
+  h_0eaad948cda463 1070-1074
+python/sglang/srt/layers/attention/dsv4/sparse_prefill_utils.py
+  h_0eaad948cda463 42,49-51,61-74,163-165,211-212,214,222-223,243,294,315,337-338,352-390,392,394-401,456,500,549,567-584,587,595,597-598,613,615-622
+python/sglang/srt/layers/attention/dsv4/v41_indexer/__init__.py
+  h_0eaad948cda463 101-102,115-118,137,142-144,147
+python/sglang/srt/layers/attention/dsv4/v41_indexer/full_topk.py
+  h_0eaad948cda463 213
+python/sglang/srt/layers/attention/dsv4/v41_indexer/scoring.py
+  h_0eaad948cda463 174-185,607
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_0eaad948cda463 1-144
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_0eaad948cda463 1-229
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_0eaad948cda463 1-656
+python/sglang/srt/layers/attention/dsv4/v41_indexer/types.py
+  h_0eaad948cda463 10,91-93,138-211,216-221
+python/sglang/srt/models/deepseek_v4_batched_index_plan.py
+  h_0eaad948cda463 1-432
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp4_indexer.py
+  h_0eaad948cda463 1-1125
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp8_prefill.py
+  h_0eaad948cda463 1-471
+test/registered/unit/layers/attention/test_dsv41_sm90_indexer.py
+  h_0eaad948cda463 1-587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f6d48a6fe56a529877ca1f386e56606d87044f3e",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
