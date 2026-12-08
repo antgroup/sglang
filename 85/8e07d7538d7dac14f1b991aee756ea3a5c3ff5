@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/topk_v2.cuh
+  h_0eaad948cda463 683-685
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  h_0eaad948cda463 143-150
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 797-804
+python/sglang/kernels/ops/speculative/reject_sampling.py
+  h_0eaad948cda463 211-224,238,251-253,263-284,457-458,551-569,575,588,602-630,982-983,991,1004-1011,1081-1082,1089-1100,1105-1129,1133-1134,1140,1142,1152-1155,1158-1184
+python/sglang/srt/layers/attention/dsa/utils.py
+  h_0eaad948cda463 669-670,672-676
+python/sglang/srt/layers/attention/dsv4/sparse_prefill_utils.py
+  h_0eaad948cda463 120-122
+python/sglang/srt/layers/cp/cp_decode_attn_tp.py
+  h_0eaad948cda463 93-99,191-193,213-220,258-261,341
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  h_0eaad948cda463 15,315-322,337-343
+python/sglang/srt/layers/logprob_processor.py
+  h_0eaad948cda463 502,504-505
+test/registered/kernels/ops/speculative/test_block_verification.py
+  h_0eaad948cda463 229-231,560-616
+test/registered/unit/cp/test_cp_decode_attn_tp.py
+  h_0eaad948cda463 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "858e07d7538d7dac14f1b991aee756ea3a5c3ff5",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
