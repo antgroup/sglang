@@ -1,0 +1,80 @@
+docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx
+  h_0eaad948cda463 137-138,139,140
+docs/docs/references/environment_variables.mdx
+  h_0eaad948cda463 780-791,792,793-794,1312-1316,2366-2385
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 58-60,75-229,322-335,345-352,356-360
+test/registered/unit/layers/test_dsv41_sm90.py
+  h_0eaad948cda463 8-9,12,14,128-336
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  h_0eaad948cda463 8-12,291-300
+python/sglang/srt/speculative/dspark_components/dspark_config.py
+  h_0eaad948cda463 363-380
+python/sglang/srt/layers/vocab_parallel_embedding.py
+  h_0eaad948cda463 585-587
+python/sglang/srt/arg_groups/fields/schedule.py
+  h_0eaad948cda463 58
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_0eaad948cda463 476-478,558,561,569
+python/sglang/srt/managers/tp_worker.py
+  h_0eaad948cda463 52,92-98,295,302-303,462,604-605,607,697,700,737-740,750-757
+python/sglang/srt/observability/req_time_stats.py
+  h_0eaad948cda463 420,500-502,581-588,669,720,725-727,758-766,771,810
+test/registered/unit/disaggregation/test_encoder_preload_isolation.py
+  h_0eaad948cda463 48,417,421-424
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 1032
+python/sglang/srt/layers/moe/topk.py
+  h_0eaad948cda463 3240,3245-3249,3251,3403
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 1431-1434,1469-1472
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 243
+python/sglang/srt/distributed/dsv41_shm_ipc.py
+  h_0eaad948cda463 6
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  h_0eaad948cda463 41-42,97-106,108-111,402,558-583
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_0eaad948cda463 189-192,194-197,201-207,567-569,576-580,649-651,658-660,668-670
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 1881-1882,1884
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 1912-1913
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_0eaad948cda463 1106-1107
+python/sglang/srt/multimodal/dsv41/vl_routing.py
+  h_0eaad948cda463 83
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2391
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_0eaad948cda463 452,459-468
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 491
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 2583-2584,2789
+python/sglang/srt/disaggregation/base/conn.py
+  h_0eaad948cda463 303-305
+python/sglang/srt/disaggregation/common/conn.py
+  h_0eaad948cda463 3387,3778-3779
+python/sglang/srt/disaggregation/decode.py
+  h_0eaad948cda463 4495-4508,4511
+python/sglang/srt/managers/io_struct.py
+  h_0eaad948cda463 449-450,2793
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py
+  h_0eaad948cda463 6,11-12,624-625,628,631-637
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_0eaad948cda463 1550,1559,1792-1795,2187,2200,3706-3712
+python/sglang/srt/layers/engram.py
+  h_0eaad948cda463 1905-1906
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fa78e2984676ad57fa70ea139f24fb488e69af72",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
