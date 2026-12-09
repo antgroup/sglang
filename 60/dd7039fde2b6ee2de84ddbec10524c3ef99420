@@ -1,0 +1,30 @@
+test/registered/kernels/ops/gemm/bench_v203_h20_gemms.py
+  s_d0f01a3ac35a30::t_38ed9b672cfc17 21-27,52-55,77,80-84,150,563,569,578,580,586,589-592,671-708,710-717,720-769,803,806,812-813,823-863,866,872-883,887-888,890,905-907,909,922,960,962,980-984,988-993,1021-1026,1028-1032,1036-1045,1107,1113,1191-1194
+  s_d0f01a3ac35a30::t_3815f28b87dddf 1117-1119,1124-1128
+test/registered/kernels/ops/gemm/test_dsv41_v22_sm90_kernels.py
+  s_d0f01a3ac35a30::t_38ed9b672cfc17 112-184,328-378
+test/registered/unit/disaggregation/test_pd_admission_limits.py
+  s_d0f01a3ac35a30::t_3e3b3174aa0465 146-149
+test/registered/unit/speculative/test_dsv41_v221_verify_graph.py
+  s_d0f01a3ac35a30::t_8e99bb8fc192ff 89-90
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  s_d0f01a3ac35a30::t_8e99bb8fc192ff 208-215
+test/registered/core/test_dsv41_v221_decode_verify_graph.py
+  s_d0f01a3ac35a30::t_c82eea778abb56 748
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "60dd7039fde2b6ee2de84ddbec10524c3ef99420",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

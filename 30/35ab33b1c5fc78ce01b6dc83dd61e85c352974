@@ -1,0 +1,46 @@
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_auto_deepseek_v3_2_w8a8.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 1-69
+test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 70-72
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_auto_qwen3_480b.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 1-84
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_low_latency_deepseek_v3_2_w8a8.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 1-70
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_moe_runner_backend.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 23,50-52
+test/registered/npu/accuracy/glm5_top64_pruned/test_npu_glm5_top64_pruned_bf16_8p_gsm8k.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 40-42
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_eplb_min_rebalancing_utilization_threshold.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 45-47,83
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_low_latency_qwen3_480b.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 1-85
+test/registered/npu/performance/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_in8k_out1k_50ms.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 27,75-77
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_low_latency_qwen3_next.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 1-82
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_expert_distribution_recorder_mode.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 37-45,67,78,137-139
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_moe_dense_tp_size.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 48-50
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_ascend_ops_auto_qwen3_next.py
+  s_79aa68980deb8f::t_dcb61ee3a389e8 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3035ab33b1c5fc78ce01b6dc83dd61e85c352974",
+  "prompts": {},
+  "sessions": {
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_dcb61ee3a389e8": 3
+  }
+}

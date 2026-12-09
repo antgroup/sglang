@@ -1,0 +1,61 @@
+bs1_design_figs/make_ling_csa_prefill_row_owner.py
+  s_e4f6b4e83692e9::t_3d45273a8e6de5 1-135
+PR_DESCRIPTION_ling_csa_prefill_row_owner.md
+  s_e4f6b4e83692e9::t_741fc29e42c3b7 25-26
+  s_e4f6b4e83692e9::t_87f7f4d1788c93 48,50-51
+  s_e4f6b4e83692e9::t_6b4fe024159c79 11
+  s_e4f6b4e83692e9::t_3d45273a8e6de5 7-10,12
+  s_e4f6b4e83692e9::t_3716a53b0f06b8 5-6,49,52-53
+  s_e4f6b4e83692e9::t_d3b301941f8c6c 1-4,13-24,27-42,45-47,54,57-60,62
+  s_e4f6b4e83692e9::t_d03f6a9dd93c71 43-44
+  s_e4f6b4e83692e9::t_fc6d6d94c031a0 55-56
+  s_e4f6b4e83692e9::t_4c16d518732b4a 61
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_e4f6b4e83692e9::t_2f3a4887d98ae0 2072,2078-2084,2088-2092,2096-2101,2113,2302,3681-3682,3686
+  s_e4f6b4e83692e9::t_a3201e7156fd68 2085-2087,2093-2095,2102-2105,3669-3680,3683-3685
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_e4f6b4e83692e9::t_2f3a4887d98ae0 111-112
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_e4f6b4e83692e9::t_2f3a4887d98ae0 90-91,104-105
+  s_e4f6b4e83692e9::t_a3201e7156fd68 125-127
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_e4f6b4e83692e9::t_2f3a4887d98ae0 344-347
+  s_e4f6b4e83692e9::t_1cfd6ac6e4693e 182-184,186-188
+  s_e4f6b4e83692e9::t_e44b7cb305b91c 185,189-191
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_e44b7cb305b91c 1652-1663
+test/registered/kernels/ops/attention/test_ling_csa_block_gather.py
+  s_e4f6b4e83692e9::t_c92d9e7fa22181 21-23,26-34,39-41,47-49,51-52,56,59-60,64-65,69,73,78,103
+  s_e4f6b4e83692e9::t_a3201e7156fd68 24-25,35-38,42-46,50,53-55,57-58,61-63,66-68,70-72,74-77
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_e44b7cb305b91c 1536
+  s_e4f6b4e83692e9::t_2f3a4887d98ae0 1535
+python/sglang/srt/layers/attention/ling/csa_row_split.py
+  s_e4f6b4e83692e9::t_a3201e7156fd68 143-145,154-157,160-164,166-169,173-179
+  s_e4f6b4e83692e9::t_2f3a4887d98ae0 139-142,146-153,158-159,165,170-172,180-181
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_e4f6b4e83692e9::t_9c58204e26c158 48-54
+  s_e4f6b4e83692e9::t_a9aab82b8a1fe4 94-95,172,184,201,205,207,214-215
+  s_e4f6b4e83692e9::t_5f08915aade63d 59,75,77,115-116
+  s_e4f6b4e83692e9::t_fa528a7c8601e8 1-47,55-58,60-65,73-74,76,78-79,103-106,111-114,120-122,126-147,151-152,156-157,167,171,176,182-183,185-187,189,191-193,216
+  s_e4f6b4e83692e9::t_1cfd6ac6e4693e 66-72,80-93,96-102,107-110,117-119,123-125,148-150,153-155,158-166,168-170,173-175,177-181,188,190,194-200,202-204,206,208-213
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_e4f6b4e83692e9::t_9c58204e26c158 58-59,62-69,75-83,87
+  s_e4f6b4e83692e9::t_1cfd6ac6e4693e 60-61,70-74,84-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "edda8e2c1836e8f00e46b4d71038f22610e9846a",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

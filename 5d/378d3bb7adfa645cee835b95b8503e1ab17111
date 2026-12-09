@@ -1,0 +1,55 @@
+python/sglang/srt/model_executor/runner/decode_bucket_hist.py
+  s_8226406c51c9ce::t_5c8b925a55ad47 82
+  s_57f4dbf5f629db::t_fcddb228c8a94d 1-2,6-11,13-32,34-81,83-117,119-125,127-137,139-161,163-164,166-191,193-200
+  s_8226406c51c9ce::t_f9d5e9d07438c1 3-5,12,33,118,126,138,162,165,192
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 1203-1204,1254,1257
+  s_57f4dbf5f629db::t_fcddb228c8a94d 1201-1202,1205
+  s_8226406c51c9ce::t_5c8b925a55ad47 1258-1260
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_57f4dbf5f629db::t_f6a85ba59e29da 181-231
+  s_57f4dbf5f629db::t_03ba328203be29 180
+test/registered/unit/layers/quantization/test_dsv41_v23_h20_v4_and_hist.py
+  s_8226406c51c9ce::t_3de2e3a471c764 1-148,157-174
+  s_8226406c51c9ce::t_f9d5e9d07438c1 149-156
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_57f4dbf5f629db::t_9169bd0402041d 106,111-119,162
+python/sglang/srt/environ.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 2379-2380,2408
+  s_57f4dbf5f629db::t_fcddb228c8a94d 2385-2389
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_8226406c51c9ce::t_5c8b925a55ad47 544
+  s_57f4dbf5f629db::t_fcddb228c8a94d 533-541,547-549,567
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 100-103,694-698,2358,2376-2377,2435-2460
+  s_8226406c51c9ce::t_f9d5e9d07438c1 381
+  s_57f4dbf5f629db::t_7f390c6b8c9e46 2461
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v4.json
+  s_57f4dbf5f629db::t_901df86cb5246a 1-26
+python/sglang/srt/disaggregation/prefill.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5d378d3bb7adfa645cee835b95b8503e1ab17111",
+  "prompts": {},
+  "sessions": {
+    "s_57f4dbf5f629db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24706-1470-75b0-8fad-4415c90626cd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_8226406c51c9ce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24768-047a-7ec1-8ba0-932974e1e136",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+python/sglang/srt/distributed/communication_op.py
+  h_1c061c07072f6a 5,10-11,13-14,22-55
+python/sglang/srt/entrypoints/engine.py
+  h_1c061c07072f6a 1668-1671
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1c061c07072f6a 205
+python/sglang/srt/layers/sampler.py
+  h_1c061c07072f6a 376-377,379
+python/sglang/srt/managers/data_parallel_controller.py
+  h_1c061c07072f6a 53-58,211-213
+python/sglang/srt/managers/scheduler.py
+  h_1c061c07072f6a 102,162,266,1967-1971,1973,1979-1990,2705-2719,4416-4418,4435-4436,4776,4778-4783,4785-4786,4788-4790,4963-4973,4977-4981,4985-4986,4988,5004-5023,5041-5050,5205-5208
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_1c061c07072f6a 444-449
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  h_1c061c07072f6a 36-40,339
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_1c061c07072f6a 24-27,56-58,190,205,388-403,476,517-521,577,640-644
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1c061c07072f6a 10,55-56,73-75,77-82,156,189-195,375,377-378,774,776,1123-1125,1137-1139,1141-1142,1144-1159,1215,1293-1295,1311-1316,1395-1397,1413,1463-1465,1470-1477,1486-1492,1599-1614,1624,1645-1667,1670-1672,2076-2077,2080-2081,2108-2110,2113,2130,2134-2175,2186,2371,2374-2394,2597,2689,2749-2750,2753,2758-2759,2761
+python/sglang/srt/managers/tokenizer_control_mixin.py
+  h_1c061c07072f6a 86,241
+python/sglang/srt/managers/utils.py
+  h_1c061c07072f6a 310-316,321,338-373
+python/sglang/srt/model_loader/loader.py
+  h_1c061c07072f6a 1697-1703,1811,1864,3536,3559
+python/sglang/srt/runtime_context.py
+  h_1c061c07072f6a 1650-1660
+python/sglang/srt/server_args.py
+  h_1c061c07072f6a 10448-10454
+python/sglang/srt/speculative/dflash_utils.py
+  h_1c061c07072f6a 908-926,961,976-987,1000-1004
+python/sglang/srt/speculative/eagle_utils.py
+  h_1c061c07072f6a 22,727-749,772,876-882
+python/sglang/srt/utils/common.py
+  h_1c061c07072f6a 2446,2462,2473,2476,2486,2497
+test/registered/kernels/ops/speculative/test_speculative_sampling.py
+  h_1c061c07072f6a 1-67
+test/registered/sampling/test_sampling_mask.py
+  h_1c061c07072f6a 3-4,7-10,36-61
+test/registered/unit/managers/test_tier3_pp2_ports.py
+  h_1c061c07072f6a 1-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "feb15aeaa4211c280957ac1156d6c5b3d0cb069b",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

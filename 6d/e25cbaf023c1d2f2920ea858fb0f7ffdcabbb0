@@ -1,0 +1,27 @@
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_a55859d8904953 349,361-362,365-370,372,375-422
+python/sglang/kernels/ops/attention/rotary_triton.py
+  s_3d09a3e3306d12::t_a55859d8904953 157,164,166,168,183-185,204-205,226-229,232-235,247,250-261,278,280,282
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  s_3d09a3e3306d12::t_a55859d8904953 141-223
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_3d09a3e3306d12::t_a55859d8904953 326,362-376,389-390,583-594,769-770
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  s_3d09a3e3306d12::t_a55859d8904953 58-59,69-95,114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6de25cbaf023c1d2f2920ea858fb0f7ffdcabbb0",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

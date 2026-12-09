@@ -1,0 +1,22 @@
+test/registered/unit/utils/test_jit_manifest.py
+  s_d0f01a3ac35a30::t_549b0bade17192 306-308,311-325,332-337
+  s_d0f01a3ac35a30::t_84843a171b7f26 309-310,326-331
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  s_d0f01a3ac35a30::t_889b611656e235 1709,1719,1755,1821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "29f92326f2a6e05ebee6e3ff531f25f30896b5a2",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+sgl-router/tests/proxy/messages_api.rs
+  s_ceb0b6914ee56e::t_055afd967643e1 304-305,329-331,340-341,344
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_ceb0b6914ee56e::t_055afd967643e1 837-838
+test/registered/kernels/ops/attention/dsv4/test_index_score_reduce.py
+  s_ceb0b6914ee56e::t_055afd967643e1 4,10,12,172-309
+  s_ceb0b6914ee56e::t_7d294f1c78ea63 310-311
+sgl-router/REFERENCE.md
+  s_ceb0b6914ee56e::t_055afd967643e1 695-705
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_decode.cuh
+  s_ceb0b6914ee56e::t_055afd967643e1 3-4,68
+sgl-router/src/protocol/anthropic/request.rs
+  s_ceb0b6914ee56e::t_055afd967643e1 34-36,68-70,87-95,99,301-304,344,356-382,1004,1006-1008,1012-1013,1016,1022-1104
+  s_ceb0b6914ee56e::t_f1f21ba960257e 1105
+test/registered/unit/entrypoints/anthropic/test_serving.py
+  s_ceb0b6914ee56e::t_055afd967643e1 1476,1478-1481,1494-1496,1499-1502,1519-1521,1569,1571-1572,1585-1610,1612-1710
+docs/src/snippets/configs/Qwen/qwen4.jsx
+  s_ceb0b6914ee56e::t_055afd967643e1 91-92
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm_decode.py
+  s_ceb0b6914ee56e::t_055afd967643e1 42-46,56-62
+  s_ceb0b6914ee56e::t_3006a9538e5e65 41
+test/registered/kernels/ops/attention/test_minimax_decode_topk.py
+  s_ceb0b6914ee56e::t_055afd967643e1 121,124,127-128,138-139,143,147,149,155-157
+docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+  s_ceb0b6914ee56e::t_055afd967643e1 42,144,149
+python/sglang/kernels/jit/csrc/minimax/minimax_decode_topk.cuh
+  s_ceb0b6914ee56e::t_055afd967643e1 593-605,626,633-636,793,844-849,875,879-880,883-889,892
+python/sglang/kernels/ops/attention/minimax_decode_topk.py
+  s_ceb0b6914ee56e::t_055afd967643e1 53-64,71,73-75,99-102
+python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+  s_ceb0b6914ee56e::t_055afd967643e1 14-17,29,305-308
+python/sglang/kernels/ops/attention/dsv4/index_score_reduce.py
+  s_ceb0b6914ee56e::t_055afd967643e1 4-5,143-242,245
+  s_ceb0b6914ee56e::t_8162befe1222d9 243-244,246
+test/registered/kernels/ops/layernorm/test_mhc_post_combine_norm_decode.py
+  s_ceb0b6914ee56e::t_055afd967643e1 16-19,23,67,74-78,99,170-200
+  s_ceb0b6914ee56e::t_7778ff61cf86e7 14-15,201-202
+python/sglang/srt/entrypoints/anthropic/serving.py
+  s_ceb0b6914ee56e::t_055afd967643e1 642,646-647,673-687,689,691-692
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6e64b85a58b9ee09d8142a67fa3370d8e8118a8e",
+  "prompts": {},
+  "sessions": {
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_055afd967643e1": 6
+  }
+}

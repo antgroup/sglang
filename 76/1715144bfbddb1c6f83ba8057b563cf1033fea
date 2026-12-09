@@ -1,0 +1,21 @@
+python/sglang/kernels/ops/communication/moe_fused_mul_sum_rs.py
+  s_6c0549dcabc2b3::t_5b1643699e23f6 4,8-13,18-19,22,25-28,33-39,54,85,138
+benchmark/kernels/bench_glm53_moe_fused_rs.py
+  s_6c0549dcabc2b3::t_5b1643699e23f6 160-161,163-164,166,169-170,172-174,277-286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "761715144bfbddb1c6f83ba8057b563cf1033fea",
+  "prompts": {},
+  "sessions": {
+    "s_6c0549dcabc2b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234e0-6f6a-77a0-a98c-b2b857ff0431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

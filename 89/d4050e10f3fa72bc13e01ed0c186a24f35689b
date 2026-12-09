@@ -1,0 +1,40 @@
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_1d635ecd767a49 27,35-40,321-323,351-355,457-501
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_1d635ecd767a49 2439,2471-2476
+python/sglang/srt/layers/dcp/comm.py
+  h_1d635ecd767a49 24,154-156,160-164,293,296-322,327-334,356-358,365,391-395,397-401,408-423,434,439
+python/sglang/srt/layers/dcp/metadata.py
+  h_1d635ecd767a49 22-23,41
+python/sglang/srt/layers/dcp/planner.py
+  h_1d635ecd767a49 63,142-146,155
+python/sglang/srt/layers/dcp/prefill_workspace.py
+  h_1d635ecd767a49 1-35
+python/sglang/srt/mem_cache/memory_pool.py
+  h_1d635ecd767a49 3973-3974,3979-3982,4287-4288,4294-4306
+python/sglang/srt/model_executor/runner/base_runner.py
+  h_1d635ecd767a49 230,257-270
+python/sglang/srt/model_executor/runner/eager_runner.py
+  h_1d635ecd767a49 274-275,306
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 1746
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 3548,3570
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1d635ecd767a49 720,725-727,731-732
+test/registered/dcp/test_bailing_dsa_dcp_kernels.py
+  h_1d635ecd767a49 20-23,34-36,478-539
+test/registered/unit/layers/test_bailing_dsa_dcp.py
+  h_1d635ecd767a49 24,637
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "89d4050e10f3fa72bc13e01ed0c186a24f35689b",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

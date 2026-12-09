@@ -1,0 +1,39 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_3e6238736197e9::t_085bf1d64af275 1824,2050-2052
+  s_3e6238736197e9::t_9001a7c4b10037 58,187,1872-1877,1880-1888,1902-1904,1910-1913,1915-1938,2037,2039-2042,2053-2055
+  s_3e6238736197e9::t_47d6459e27c140 1821-1823,1825-1828,1878-1879,1905-1909,1914,1988-1990
+python/sglang/kernels/ops/moe/w4a8_scatter.py
+  s_3e6238736197e9::t_9001a7c4b10037 1-81
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  s_3e6238736197e9::t_47d6459e27c140 1399-1407
+  s_3e6238736197e9::t_d8c2c150a7badf 399-411,1374-1375,1389-1398,1408-1410,1412,1414-1415,1422,1433,1884-1899
+python/sglang/srt/layers/moe/token_dispatcher/base.py
+  s_3e6238736197e9::t_519981337fa58d 238,250,254
+  s_3e6238736197e9::t_085bf1d64af275 36-38,251-253
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/deepep_ordered.py
+  s_3e6238736197e9::t_d8c2c150a7badf 63-69,84,93,116-119,176-191,241-242,294,303
+  s_3e6238736197e9::t_993d522e135e77 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a1631c7bc7ecdfddb86ebd7bc161ca31ef9ebaf6",
+  "prompts": {},
+  "sessions": {
+    "s_3e6238736197e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20730-687c-7a91-94ab-a1a3a91e780d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lunhengrui.lhr <lunhengrui.lhr@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_085bf1d64af275": 536,
+    "t_47d6459e27c140": 536,
+    "t_519981337fa58d": 536,
+    "t_9001a7c4b10037": 536,
+    "t_d8c2c150a7badf": 536
+  }
+}

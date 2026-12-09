@@ -1,0 +1,71 @@
+python/sglang/srt/observability/req_time_stats.py
+  s_c37cdff1ca50b2::t_685a944fb7dd1a 769,810-812
+  s_c37cdff1ca50b2::t_b212c0aea81462 35,293,389,394-396,676,678,770-787,791-809,813,816
+  s_c37cdff1ca50b2::t_7e992461547e3e 788-790
+python/sglang/srt/entrypoints/openai/serving_base.py
+  s_c37cdff1ca50b2::t_b212c0aea81462 15,17-22,24,52-54,114,133-137,139-152
+  s_c37cdff1ca50b2::t_7e992461547e3e 109-113,138
+  s_c37cdff1ca50b2::t_26cbab8fde5019 48-49
+python/sglang/srt/disaggregation/decode.py
+  s_c37cdff1ca50b2::t_7e992461547e3e 1534-1537,1541-1544
+  s_c37cdff1ca50b2::t_12a33b881d049c 1201-1202,1531-1532,1539-1540
+  s_c37cdff1ca50b2::t_f35b5cb9bc0f0b 1436,1438
+  s_c37cdff1ca50b2::t_26cbab8fde5019 157,452,1200,1435,2404,3496-3498,3501,3558
+  s_c37cdff1ca50b2::t_2ed1f6431db7df 451,453-455,1533,2476,3499-3500,3670
+  s_c37cdff1ca50b2::t_8c330f88b68d39 456
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_c37cdff1ca50b2::t_b212c0aea81462 196-198
+python/sglang/srt/observability/pd_ttft.py
+  s_c37cdff1ca50b2::t_685a944fb7dd1a 15,29-33
+  s_c37cdff1ca50b2::t_2cfe37946c6c1a 56-79
+  s_c37cdff1ca50b2::t_b212c0aea81462 1-2,6-7,10,14,16-21,27-28
+  s_c37cdff1ca50b2::t_7e992461547e3e 52-53
+  s_c37cdff1ca50b2::t_26cbab8fde5019 22-26
+  s_c37cdff1ca50b2::t_f6f47b8c5f994e 5,8-9,11-13,34-40,42-51,54-55
+  s_c37cdff1ca50b2::t_12a33b881d049c 3-4,41
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_c37cdff1ca50b2::t_f6f47b8c5f994e 77,138,290,307-309,3398-3399,3403-3404,3615,3725-3729,3933,3935-3938,3940-3942
+  s_c37cdff1ca50b2::t_cf8e28ae2c22c0 3611-3612,3616,3662,3932,3934,3939,3943,3988-3998,4000-4005
+  s_c37cdff1ca50b2::t_685a944fb7dd1a 76,78,81,137,291
+  s_c37cdff1ca50b2::t_2cfe37946c6c1a 79-80,3660-3661,3663-3664,3999
+  s_c37cdff1ca50b2::t_12a33b881d049c 3400-3402,3982-3987
+python/sglang/srt/managers/tokenizer_manager.py
+  s_c37cdff1ca50b2::t_2ed1f6431db7df 182,1578-1579,1583,3325,4853-4856
+  s_c37cdff1ca50b2::t_4d8ac0bc9cd3b3 143
+  s_c37cdff1ca50b2::t_7e992461547e3e 3321-3324
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_c37cdff1ca50b2::t_ca6f91b3309e49 146,2284,2288,2295,2304,2307,2317,2326-2332,2336,2501,2754-2757,2759-2762,2767-2768,3261-3266
+  s_c37cdff1ca50b2::t_7e992461547e3e 2443-2445
+  s_c37cdff1ca50b2::t_766b7bb70942bb 2763-2766
+  s_c37cdff1ca50b2::t_26cbab8fde5019 2500,2753,2758
+python/sglang/srt/disaggregation/prefill.py
+  s_c37cdff1ca50b2::t_26cbab8fde5019 101,2122
+  s_c37cdff1ca50b2::t_685a944fb7dd1a 2123-2125
+python/sglang/srt/disaggregation/common/conn.py
+  s_c37cdff1ca50b2::t_f6f47b8c5f994e 60,904,914-918,981,1023,2280,2618
+  s_c37cdff1ca50b2::t_12a33b881d049c 2281
+  s_c37cdff1ca50b2::t_7e992461547e3e 2624-2626
+python/sglang/srt/managers/io_struct.py
+  s_c37cdff1ca50b2::t_b212c0aea81462 393,1199-1201
+python/sglang/srt/environ.py
+  s_c37cdff1ca50b2::t_b212c0aea81462 851
+test/registered/unit/disaggregation/test_pd_ttft.py
+  s_c37cdff1ca50b2::t_7e992461547e3e 30-32
+  s_c37cdff1ca50b2::t_f35b5cb9bc0f0b 1-29,33-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "baa30a9b685f5a64260742974c11ab48e5e82edb",
+  "prompts": {},
+  "sessions": {
+    "s_c37cdff1ca50b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bfc-e257-7830-82ae-1ab6557c7228",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

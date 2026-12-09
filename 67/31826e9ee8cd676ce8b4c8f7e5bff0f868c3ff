@@ -1,0 +1,44 @@
+python/sglang/srt/managers/pp_micro_batch.py
+  h_1d635ecd767a49 4-16
+python/sglang/srt/managers/prefill_delayer.py
+  h_1d635ecd767a49 25,31-32,36-54,80-81,115-119,136
+python/sglang/srt/managers/schedule_policy.py
+  h_1d635ecd767a49 41,214,243-244,253-255,319-322,332-351
+python/sglang/srt/managers/scheduler.py
+  h_1d635ecd767a49 197-200,217,3323,3507,3538-3559,3621,3661-3667
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1d635ecd767a49 989-997,1004,1100,1378
+python/sglang/srt/mem_cache/chunk_cache.py
+  h_1d635ecd767a49 67-71
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_1d635ecd767a49 617-643
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core_interface.py
+  h_1d635ecd767a49 308-311
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_1d635ecd767a49 418-422
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 452-456
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 881,4056-4063,10413-10417
+test/manual/test_schedule_policy.py
+  h_1d635ecd767a49 32-52
+test/registered/unit/managers/test_pp_micro_batch.py
+  h_1d635ecd767a49 49,324-342,351-380
+test/registered/unit/managers/test_prefill_delayer_high_watermark.py
+  h_1d635ecd767a49 3,52-82
+test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py
+  h_1d635ecd767a49 5241-5255
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  h_1d635ecd767a49 392,398,414-415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6731826e9ee8cd676ce8b4c8f7e5bff0f868c3ff",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

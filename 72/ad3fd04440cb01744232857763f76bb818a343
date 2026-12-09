@@ -1,0 +1,151 @@
+docs/cookbook/autoregressive/NVIDIA/Nemotron3.5-Decision.mdx
+  h_1f940cd96f2dab 1-213
+docs/cookbook/autoregressive/intro.mdx
+  h_1f940cd96f2dab 131
+docs/docs.json
+  h_1f940cd96f2dab 1517
+docs/docs/hardware-platforms/ascend-npus/reference/environment_variables.mdx
+  h_1f940cd96f2dab 50-54
+docs/docs/supported-models/decision_models.mdx
+  h_1f940cd96f2dab 21-120,232
+docs/src/snippets/configs/nvidia/nemotron-3.5-decision.jsx
+  h_1f940cd96f2dab 1-77
+docs/src/snippets/cookbook/model-index.jsx
+  h_1f940cd96f2dab 95
+python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Decision-8B-BF16.json
+  h_1f940cd96f2dab 1-8
+python/sglang/cli/interactive.py
+  h_1f940cd96f2dab 6,51,287-290,292-294,296-299
+python/sglang/kernels/ops/attention/fla/chunk.py
+  h_1f940cd96f2dab 21,319
+python/sglang/kernels/ops/attention/fla/fused_recurrent.py
+  h_1f940cd96f2dab 12,1185,1281-1295
+python/sglang/kernels/ops/attention/fla/utils.py
+  h_1f940cd96f2dab 205-212
+python/sglang/multimodal_gen/runtime/entrypoints/http_server.py
+  h_1f940cd96f2dab 163,740
+python/sglang/multimodal_gen/runtime/models/dits/minimax_h3.py
+  h_1f940cd96f2dab 2339-2340
+python/sglang/multimodal_gen/runtime/server_warmup.py
+  h_1f940cd96f2dab 266
+python/sglang/multimodal_gen/runtime/warmup_request_builder.py
+  h_1f940cd96f2dab 441
+python/sglang/multimodal_gen/test/unit/test_health_warmup_gate.py
+  h_1f940cd96f2dab 10,136-140,282-335
+python/sglang/srt/arg_groups/fields/schedule.py
+  h_1f940cd96f2dab 93,101,104
+python/sglang/srt/arg_groups/memory_hook.py
+  h_1f940cd96f2dab 10,38-51,108-109,337-344,372-379
+python/sglang/srt/arg_groups/model_hook.py
+  h_1f940cd96f2dab 40,171-174,227-232,236,249-258
+python/sglang/srt/arg_groups/model_overrides/__init__.py
+  h_1f940cd96f2dab 45
+python/sglang/srt/arg_groups/model_overrides/nemotron_decision.py
+  h_1f940cd96f2dab 1-91
+python/sglang/srt/arg_groups/parallel_hook.py
+  h_1f940cd96f2dab 149-168
+python/sglang/srt/arg_groups/pipeline.py
+  h_1f940cd96f2dab 16,53-56
+python/sglang/srt/configs/model_config.py
+  h_1f940cd96f2dab 45-48,797-801
+python/sglang/srt/configs/nemotron_decision.py
+  h_1f940cd96f2dab 1-91
+python/sglang/srt/entrypoints/http_server.py
+  h_1f940cd96f2dab 21,36,77,81,148-152,424-429,2227-2229,2231-2238,2356-2407,2410-2412,2414-2421,2700-2701
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_1f940cd96f2dab 1875-1877
+python/sglang/srt/entrypoints/openai/serving_decisions.py
+  h_1f940cd96f2dab 29,37,56,78,89-102,148-150,166,169,173-181,243-244,260-261,280-284,457,461,465-472,476,485,512
+python/sglang/srt/entrypoints/systemone/nemotron_decision.py
+  h_1f940cd96f2dab 1-306
+python/sglang/srt/entrypoints/systemone/protocol.py
+  h_1f940cd96f2dab 5-6,20,23,25-27,29,109-112,129-218
+python/sglang/srt/entrypoints/systemone/serving.py
+  h_1f940cd96f2dab 38,85-87,90-102,330-344,462-468,471
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 1442
+python/sglang/srt/hardware_backend/npu/attention/ascend_backend.py
+  h_1f940cd96f2dab 2367-2373
+python/sglang/srt/hardware_backend/npu/quantization/moe_methods.py
+  h_1f940cd96f2dab 8-12,663-774,778,884
+python/sglang/srt/hardware_backend/npu/utils.py
+  h_1f940cd96f2dab 5,75-103
+python/sglang/srt/layers/attention/index_topk_share.py
+  h_1f940cd96f2dab 54-63
+python/sglang/srt/layers/moe/moe_runner/ascend.py
+  h_1f940cd96f2dab 167,169-187,201,314-328
+python/sglang/srt/managers/tokenizer_manager.py
+  h_1f940cd96f2dab 70,899-904,2072-2104
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  h_1f940cd96f2dab 218,447,1525,1691,1813,2869
+python/sglang/srt/mem_cache/kv/layout/base.py
+  h_1f940cd96f2dab 114
+python/sglang/srt/mem_cache/kv/layout/mha.py
+  h_1f940cd96f2dab 877
+python/sglang/srt/mem_cache/kv/layout/mla.py
+  h_1f940cd96f2dab 739
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_1f940cd96f2dab 46-48,198,204-207,210,3774-3784,3992-4018,4024,4050-4076,4094-4096,4112,4133,4137-4145,4147,4160-4165,4183-4185,4213-4231,4233
+python/sglang/srt/mem_cache/pool_host/dsa.py
+  h_1f940cd96f2dab 88,91,206-213
+python/sglang/srt/mem_cache/pool_host/mha.py
+  h_1f940cd96f2dab 218,220,331-338,1041,1111-1118
+python/sglang/srt/mem_cache/pool_host/mha_mxfp8.py
+  h_1f940cd96f2dab 57,97
+python/sglang/srt/mem_cache/pool_host/mla.py
+  h_1f940cd96f2dab 128,137,306-313
+python/sglang/srt/models/deepseek_nextn.py
+  h_1f940cd96f2dab 28,330
+python/sglang/srt/models/nemotron_decision.py
+  h_1f940cd96f2dab 1-34
+test/manual/prefill_only/test_nemotron_decision.py
+  h_1f940cd96f2dab 1-254
+test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py
+  h_1f940cd96f2dab 398-546
+test/registered/unit/cli/test_serve_backends.py
+  h_1f940cd96f2dab 564-587
+test/registered/unit/entrypoints/cohere/test_cohere_embedding.py
+  h_1f940cd96f2dab 147
+test/registered/unit/entrypoints/systemone/test_nemotron_decision.py
+  h_1f940cd96f2dab 1-952
+test/registered/unit/layers/moe/paged_experts/test_paged_experts.py
+  h_1f940cd96f2dab 9,641,658-666,697-792
+test/registered/unit/managers/test_nemotron_decision_admission.py
+  h_1f940cd96f2dab 1-90
+test/registered/unit/managers/test_sampling_mask_validation.py
+  h_1f940cd96f2dab 27
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  h_1f940cd96f2dab 100,135
+test/registered/unit/mem_cache/kv/test_host_layout.py
+  h_1f940cd96f2dab 88
+test/registered/unit/mem_cache/test_hicache_direct_io_skips_jit.py
+  h_1f940cd96f2dab 1-230
+test/registered/unit/mem_cache/test_hybrid_pool_assembler.py
+  h_1f940cd96f2dab 701-704,1466,1521
+test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
+  h_1f940cd96f2dab 532,602-604,614-616,630-631,652-655,657-659,696-700,702-703,709-714,716-718,724,737-739,757-760,769-771,779-783,800-858
+test/registered/unit/mem_cache/test_page_unified_staging.py
+  h_1f940cd96f2dab 62,219-221
+test/registered/unit/model_loader/test_modelopt_loader.py
+  h_1f940cd96f2dab 20-25,46,402-464
+test/registered/unit/npu/quantization/test_int8_moe_gmm_swiglu_quant.py
+  h_1f940cd96f2dab 1-292
+test/registered/unit/server_args/test_server_args.py
+  h_1f940cd96f2dab 4338-4351,4364,6125-6174
+test/registered/unit/test_model_overrides.py
+  h_1f940cd96f2dab 18-19,31,66,1905-2431
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "72ad3fd04440cb01744232857763f76bb818a343",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_98b45051a95a5e": 3
+  }
+}

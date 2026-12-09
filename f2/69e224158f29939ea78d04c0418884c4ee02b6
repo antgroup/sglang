@@ -1,0 +1,28 @@
+python/sglang/srt/layers/moe/topk.py
+  s_a133197546919d::t_926cd938eafadb 2890
+python/sglang/srt/eplb/expert_distribution.py
+  s_a133197546919d::t_1ded9f0b4e990a 829-831,1009-1019,1034-1044,1049,1063-1066,1071-1077,1083,1085,1090-1097
+  s_a133197546919d::t_926cd938eafadb 54,828,1067,1080
+test/manual/test_expert_distribution.py
+  s_a133197546919d::t_926cd938eafadb 54-55,58-59
+  s_a133197546919d::t_1ded9f0b4e990a 1-3,28,35-41,79-83,98-121,127-147
+test/registered/unit/eplb/test_expert_distribution_stat.py
+  s_a133197546919d::t_1ded9f0b4e990a 1-8,10-13,16-22,33-50,54-55,57-58,60-88,90-127,129-136,138-153
+  s_a133197546919d::t_db42413befc56d 9,14-15,23-32,51-53,56,59,89,128,137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f269e224158f29939ea78d04c0418884c4ee02b6",
+  "prompts": {},
+  "sessions": {
+    "s_a133197546919d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b35-a004-72c1-bfb4-b2a31e2aa935",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  }
+}

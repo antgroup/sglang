@@ -1,0 +1,24 @@
+python/sglang/srt/layers/dcp/comm.py
+  h_1d635ecd767a49 155-158,163-164,169,172-173,297-298,301-305,326,395-404,431
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 181-182,195-211,236-237,255-256,1088-1089
+python/sglang/srt/layers/prefill_workspace.py
+  h_1d635ecd767a49 18,27,37
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 239-244,401,424,448,451-452,454,468-475,508,520-523,525,545,553,561
+test/registered/dcp/test_bailing_dsa_dcp_kernels.py
+  h_1d635ecd767a49 9,35,480-545
+test/registered/kernels/ops/moe/test_minimax_quant_scatter.py
+  h_1d635ecd767a49 245-260,324,327,330-332,337-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "71a055f7ecffb072299df52c9c97ab0def05c61e",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

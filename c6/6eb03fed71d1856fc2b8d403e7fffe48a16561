@@ -1,0 +1,64 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_840a5a60ba078c::t_df65164d47651a 88,436,869-871,927,932,938-939,942,3722-3726
+test/registered/unit/spec/test_suffix_runtime_config.py
+  s_840a5a60ba078c::t_df65164d47651a 1-138
+python/sglang/srt/managers/schedule_batch.py
+  s_840a5a60ba078c::t_df65164d47651a 2353
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_840a5a60ba078c::t_df65164d47651a 978-979,1115-1117,1144-1178
+  s_840a5a60ba078c::t_13150bdd2a88ba 1179
+test/registered/unit/configs/test_ling_sparse_config.py
+  s_840a5a60ba078c::t_df65164d47651a 467
+test/registered/unit/spec/test_suffix_scheduler.py
+  s_840a5a60ba078c::t_df65164d47651a 1-145
+python/sglang/srt/model_executor/runner/eager_runner.py
+  s_840a5a60ba078c::t_df65164d47651a 61,122-126
+python/sglang/srt/managers/scheduler.py
+  s_840a5a60ba078c::t_df65164d47651a 279,302,454-468,1851-1852,2284-2298,3739-3794,3804-3813,4090-4101,4344-4345
+test/registered/unit/spec/test_decode_bookkeeping_ownership.py
+  s_840a5a60ba078c::t_df65164d47651a 52-55,85-90
+python/sglang/srt/runtime_context.py
+  s_840a5a60ba078c::t_df65164d47651a 1680-1687
+python/sglang/srt/mem_cache/ling_csa_cache.py
+  s_840a5a60ba078c::t_df65164d47651a 95-104
+python/sglang/srt/server_args.py
+  s_840a5a60ba078c::t_df65164d47651a 78,2521-2538,4191,5081-5101
+  s_840a5a60ba078c::t_e6c15874e32d8c 5102
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_840a5a60ba078c::t_df65164d47651a 81,528-533,908,912-914,934,1651-1654,2178-2181
+python/sglang/srt/managers/scheduler_components/metrics_reporter.py
+  s_840a5a60ba078c::t_df65164d47651a 820-840
+python/sglang/srt/speculative/suffix_verify.py
+  s_840a5a60ba078c::t_df65164d47651a 1-137
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_840a5a60ba078c::t_df65164d47651a 4-65
+test/registered/unit/spec/test_suffix_verify.py
+  s_840a5a60ba078c::t_8727ab0c81fc4c 15-18
+  s_840a5a60ba078c::t_df65164d47651a 1-14,19-202
+test/registered/unit/spec/test_suffix_history.py
+  s_840a5a60ba078c::t_df65164d47651a 1-76
+python/sglang/srt/speculative/suffix_history.py
+  s_840a5a60ba078c::t_df65164d47651a 1-105
+python/sglang/srt/model_executor/pool_configurator.py
+  s_840a5a60ba078c::t_df65164d47651a 47,445,459-462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c66eb03fed71d1856fc2b8d403e7fffe48a16561",
+  "prompts": {},
+  "sessions": {
+    "s_840a5a60ba078c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b18-67d3-7790-b1ae-e5ea8e246773",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "清声 <fw222241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8727ab0c81fc4c": 11,
+    "t_df65164d47651a": 11
+  }
+}

@@ -1,0 +1,33 @@
+python/sglang/srt/models/kimi_linear.py
+  s_f5a50be0fc3a60::t_fa6fe61d5baba2 214-215,618-621,623,629-642,644-654
+  s_f5a50be0fc3a60::t_805fc50e48bce6 624-625
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_340548a8c4ffe0 96,988-990
+  s_f5a50be0fc3a60::t_8cd4d46064d01d 991
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_f5a50be0fc3a60::t_935c52685fdd9a 1940-1943,1950-1951,1988-1991
+test/registered/kernels/ops/attention/test_kda_mtp_cutedsl_replayssm_ring.py
+  s_f5a50be0fc3a60::t_8a9cd9bbf65cb5 72,133,173,335-338,341-343,347-348
+  s_f5a50be0fc3a60::t_18d88fdbc121b6 332-334,339-340
+  s_f5a50be0fc3a60::t_29f38e9d468677 139-143,344-346
+  s_f5a50be0fc3a60::t_bc745e2580f4ca 349-350
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  s_f5a50be0fc3a60::t_6e87eaa8da2aeb 828-830,1253,1256-1257
+  s_f5a50be0fc3a60::t_805fc50e48bce6 1254-1255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6bdc7c79f323ec7882f49153fac4539c0d9ba8d6",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

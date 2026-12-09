@@ -1,0 +1,46 @@
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  h_0eaad948cda463 110-113
+python/sglang/srt/multimodal/deepseek_v41_vision_parallel.py
+  h_0eaad948cda463 13-15,22,26,28,65,79,84-130
+test/registered/core/test_dsv41_v221_decode_verify_graph.py
+  h_0eaad948cda463 32,38,41,65-69,71-83,150,234,267,274-277,285-290,312,319,409,413,415,421,426-429,440,524-540,624-661,761-764,788-794,821-833,846,1067,1072-1090,1105-1106,1130-1131,1184,1187,1189,1191,1197-1211,1213
+  h_0eaad948cda463 70,782-787
+python/sglang/srt/speculative/dflash_utils.py
+  h_0eaad948cda463 136,139,146,148-154,169,171,278-283,292-298,302-303,1538-1542
+  h_0eaad948cda463 1354-1356
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 572,575-581,734,756
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 5906-5910,6305-6310,6313,6331,6335
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 528,534
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_0eaad948cda463 106-107,109,116,126
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 141-155,157,161-165,173,175-177,179-185,187-194,197-204,208,211-232,234-250,252-264,277-280,283-284,288,323-326,352,362,403,503,514,518,587-597,687-688,690-707,723,727-733,753,765,769-770,775-776,810,816,895-896,900
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 1470,1475,1548-1549
+python/sglang/kernels/ops/speculative/dspark/blockwise_rejection.py
+  h_0eaad948cda463 919,947-953,1033,1036,1066
+python/sglang/kernels/ops/attention/dsv4/low_ratio_compress.py
+  h_0eaad948cda463 126-149,357
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_0eaad948cda463 149-151,159-163,188,197-199,212-213,284-290,317-318
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 126,136-137,150-152,154,156-158,171-172,177,187,197-200,202,204,206,208,1017,1021-1022,1025,1032-1035,1142-1146,1291,1295,1298,1304,1306-1320,1322,1326,1328,1330,1332,1336-1337,2243
+test/registered/kernels/ops/attention/dsv4/test_dsv41_v221_cp_c2_local_compress.py
+  h_0eaad948cda463 44-53,810-812
+test/registered/unit/models/test_deepseek_v41_multimodal_cp.py
+  h_0eaad948cda463 535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "458b62813fe63818ef4cf96cd76913b2c6ec61b3",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/moe_fused_mul_sum_p2p_scatter.cuh
+  h_0eaad948cda463 59-88,107-110,112-120,159-164,189-191,229,233-235,242-260,277-278,328-342,361-381
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 20,53-60,74-118,980-985,988,1236-2134,2148,2150-2157,2159-2246,2249,2259
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  h_0eaad948cda463 1-2,8,17-22,176-488
+python/sglang/kernels/ops/communication/moe_scatter_mhc_decode.py
+  h_0eaad948cda463 16-17,33,35-36,43-83,85-91,139-141,163-174,185-186
+python/sglang/kernels/ops/embeddings/engram_gather.py
+  h_0eaad948cda463 10-13,20-21,24-26,131-171,174-176,178-187
+python/sglang/kernels/ops/gemm/fp8_lm_head_swapab.py
+  h_0eaad948cda463 47-67,513-537,542-543,584
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_0eaad948cda463 16,60-70,183-260,291-304,311
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 78-142,172,182,200-204,281-282,296-297,309-312,315-318,320-321,341-353,406-407,613,623-624,644,654-655,694,705-706,711-781,794-796
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 18,20,27,77-293,380-395,400-401,404-405,408-409,414-416,419-468,545,552
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 998-1009,1017,1024-1079,1119-1125,1127-1130,1155-1162,1167,1169-1181,1198-1206,1496-1513
+test/registered/kernels/ops/communication/test_wave8_decode_scatter_and_indexer.py
+  h_0eaad948cda463 1-1468
+test/registered/kernels/ops/gemm/test_wave8_h20_lm_head_and_engram.py
+  h_0eaad948cda463 1-1009
+test/registered/unit/models/test_wave8_cp_prefill_moe_pull_and_shared.py
+  h_0eaad948cda463 1-1619
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "446cea869cc44d67fa662bd88e7bc73c2a8f181d",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

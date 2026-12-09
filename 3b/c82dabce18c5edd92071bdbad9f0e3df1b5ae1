@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/csrc/bailing_v3/powlu_and_mul_masked_post_quant.cuh
+  h_1d635ecd767a49 98,152,195,198,200
+python/sglang/kernels/jit/csrc/gemm/per_token_group_quant.cuh
+  h_1d635ecd767a49 221,245,249,258,285-286,442,597,599,622
+python/sglang/kernels/ops/moe/bailing_powlu.py
+  h_1d635ecd767a49 69
+python/sglang/kernels/ops/quantization/per_token_group_quant.py
+  h_1d635ecd767a49 59,113-115
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  h_1d635ecd767a49 448-449
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 390,403-405,1214,1219-1221,1468,1484,1493,1498,1552-1556
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  h_1d635ecd767a49 878,901,956,964,993-1018,1020-1021
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 1162,1184-1187
+test/registered/kernels/ops/moe/test_bailing_powlu_mul_post_quant.py
+  h_1d635ecd767a49 21,45
+test/registered/kernels/ops/moe/test_deepgemm_masked_scale_padding.py
+  h_1d635ecd767a49 21,23,26-28
+test/registered/unit/layers/moe/test_cutedsl_deepep_dispatch_config.py
+  h_1d635ecd767a49 406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3bc82dabce18c5edd92071bdbad9f0e3df1b5ae1",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

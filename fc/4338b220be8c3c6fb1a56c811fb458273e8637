@@ -1,0 +1,31 @@
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  s_8bc7f034952cf5::t_92ccbc1ba85cc7 248-249,255-256
+  s_8bc7f034952cf5::t_b72e15b69e61fc 41-42
+python/sglang/srt/parser/deepseek_recipe_renderer.py
+  s_8bc7f034952cf5::t_92ccbc1ba85cc7 275
+  s_8bc7f034952cf5::t_0023ee623a9053 90-109,260-264,266,276-277,282-284,296-300
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  s_8bc7f034952cf5::t_65349403fa98c7 650-674
+  s_8bc7f034952cf5::t_53ebe2a439f6c6 600,770,782-789,791-803,805
+python/sglang/srt/entrypoints/openai/serving_deepseek_recipe.py
+  s_8bc7f034952cf5::t_92ccbc1ba85cc7 187-188,191-195,198-206
+  s_8bc7f034952cf5::t_01edbe40319a18 207-208,217,242
+test/registered/unit/managers/test_io_struct.py
+  s_8bc7f034952cf5::t_029a4e77ff2c31 12,1446-1484
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fc4338b220be8c3c6fb1a56c811fb458273e8637",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

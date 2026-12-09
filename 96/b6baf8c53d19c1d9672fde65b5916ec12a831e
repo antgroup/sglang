@@ -1,0 +1,31 @@
+python/sglang/srt/layers/quantization/humming.py
+  s_f5a50be0fc3a60::t_9fb189435568af 1138,1141-1143,1148
+python/sglang/kernels/ops/layernorm/__init__.py
+  s_f5a50be0fc3a60::t_9fb189435568af 135-144,146
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_9fb189435568af 1130-1142
+test/registered/kernels/ops/layernorm/test_kda_norm_humming_quant.py
+  s_f5a50be0fc3a60::t_100d3e272a69b4 1-45
+  s_f5a50be0fc3a60::t_2741a7df603a11 46-48
+python/sglang/srt/models/kimi_linear.py
+  s_f5a50be0fc3a60::t_9fb189435568af 14,63,65-67,220,651-664
+python/sglang/kernels/ops/layernorm/fused_kda_output_quant.py
+  s_f5a50be0fc3a60::t_2741a7df603a11 7-10,129-136
+  s_f5a50be0fc3a60::t_9fb189435568af 11,125-128,137-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "96b6baf8c53d19c1d9672fde65b5916ec12a831e",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+python/sglang/srt/utils/host_memory_trace.py
+  s_6b1d161f0b183a::t_a6e83616bd6007 2-19
+  s_6b1d161f0b183a::t_7eb2e4653a97fe 1,20
+python/sglang/srt/model_executor/model_runner.py
+  s_6b1d161f0b183a::t_87898995d310c6 18-19,623,1083
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  s_6b1d161f0b183a::t_eb73883c973e27 3-4,220,415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "36f1ca1dbf0ee972512bfeab7cc371408386e26f",
+  "prompts": {},
+  "sessions": {
+    "s_6b1d161f0b183a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee46-e3fc-73c0-b295-889a711bb1f4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+python/sglang/srt/managers/scheduler.py
+  s_0c9ad28a405ad9::t_ae20d1eb098c26 2591-2595
+  s_0c9ad28a405ad9::t_9141eb0afee0e6 2426-2430,2432
+test/registered/unit/mem_cache/test_session_token_share_unit.py
+  s_0c9ad28a405ad9::t_ccf4699ddf1e95 220-221,223-225,239-242,250-256,268-269,272-274,306-308,311-313,315-317,325-327,338-344,358-359
+  s_0c9ad28a405ad9::t_02a12b4486b0a4 214-219,222,226-238,243-249,257-267,270-271,275-277,280-305,309-310,314,318-324,328-337,345
+  s_0c9ad28a405ad9::t_f0723fe1f6b809 356
+  s_0c9ad28a405ad9::t_ae20d1eb098c26 278-279,346-355,357
+  s_0c9ad28a405ad9::t_9141eb0afee0e6 92-151
+python/sglang/srt/managers/schedule_batch.py
+  s_0c9ad28a405ad9::t_ccf4699ddf1e95 796-799,1315-1317
+  s_0c9ad28a405ad9::t_66cd0a954dc7d0 771,786-791
+  s_0c9ad28a405ad9::t_05998b4c8c987d 792
+python/sglang/srt/session/session_controller.py
+  s_0c9ad28a405ad9::t_0d47dda6d25da4 19,22-23,39-43,45-46,48-55,150-153,367-372,392-396,400-402,586-594
+  s_0c9ad28a405ad9::t_ccf4699ddf1e95 57-59,380,397-399
+  s_0c9ad28a405ad9::t_ae20d1eb098c26 154-155,361,363-366,373-379,381-391,413-415
+  s_0c9ad28a405ad9::t_05998b4c8c987d 44,47,56,60-62
+  s_0c9ad28a405ad9::t_f0723fe1f6b809 582
+  s_0c9ad28a405ad9::t_52f9dcfefc6e3d 63-64
+  s_0c9ad28a405ad9::t_9141eb0afee0e6 167-169,191-192,318-322
+python/sglang/srt/multimodal/vit_cuda_graph_runner.py
+  s_0c9ad28a405ad9::t_bb42b530cc8e88 95-105
+  s_0c9ad28a405ad9::t_0ee5f1eccba674 94
+test/registered/unit/utils/test_encoder_image_memory_release.py
+  s_0c9ad28a405ad9::t_c3e4e569c90da9 892-893,903-910
+  s_0c9ad28a405ad9::t_8ce4d427a05988 856,860,891,894
+  s_0c9ad28a405ad9::t_e38e323f99cc89 758-760,855,857-859,861,871,882-890,895-902
+test/registered/unit/multimodal/test_vit_cuda_graph_runner.py
+  s_0c9ad28a405ad9::t_482d2de94c7da9 7,114-115,128
+  s_0c9ad28a405ad9::t_bb42b530cc8e88 2,94-113,116-127,129-144
+  s_0c9ad28a405ad9::t_1bb9540de1e9fe 145-146
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_0c9ad28a405ad9::t_1ca39fd2c83fba 266-273,302,462
+python/sglang/srt/models/qwen2_5_vl.py
+  s_0c9ad28a405ad9::t_1ca39fd2c83fba 348-351
+test/registered/unit/utils/test_mm_feature_pool_release.py
+  s_0c9ad28a405ad9::t_c3e4e569c90da9 288-289
+python/sglang/srt/models/qwen3_vl.py
+  s_0c9ad28a405ad9::t_1ca39fd2c83fba 442-445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2ad22485e7c8ac30829a90b1063fa1f9905ded36",
+  "prompts": {},
+  "sessions": {
+    "s_0c9ad28a405ad9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c6-9702-7580-b860-1d469d901921",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+test/registered/kernels/ops/mamba/test_causal_conv1d_split_output.py
+  s_f5a50be0fc3a60::t_4b1241e21d456e 39,58
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_f5a50be0fc3a60::t_4b1241e21d456e 144,466
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_f5a50be0fc3a60::t_4b1241e21d456e 1111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "73cf5c5bcc4940758cce93fd6f539545cf316bcd",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

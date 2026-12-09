@@ -1,0 +1,56 @@
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 759-761,768,1365,1728-1735
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2855-2872
+python/sglang/srt/function_call/deepseekv32_detector_v8.py
+  h_0eaad948cda463 114,184,293,298-325,329,332-333,337-352,355,372,392-394,406-407,413-414,416,420,455,496-498,501,504,507-516,519
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 440-548,4328-4392,4416-4426,4429-4443,4445-4448,4450-4464,4466-4480,4482-4503,4507-4518,4687-4696,4700-4703,4728-4736,4744,4751,4762,4783
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 86-88,148-202,206-208
+python/sglang/srt/layers/cp/padding.py
+  h_0eaad948cda463 59-87,92
+python/sglang/srt/layers/sampler.py
+  h_0eaad948cda463 2,4,30,33,91-215,477-708,754-764
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 19,154-155,178-179,225-230,233-251,257
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_0eaad948cda463 5,487,550-575,577-580,611-612
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_0eaad948cda463 26,31-37,110-169,171,173,175-177,531,544-554
+python/sglang/srt/speculative/dflash_utils.py
+  h_0eaad948cda463 4,44-71,1190-1224,1234,1238,1243-1279,1282-1285,1291-1294,1319-1363,1365-1366,1368-1385,1392-1401,1403-1441,1443-1499,1501
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_0eaad948cda463 4,172,214-222,406-412
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 4-5,56,78,85-112,227,243,252-253,256-257,270,318,446,1493-1935,1948,1994-2026
+test/registered/unit/disaggregation/test_prefill_abort_result_cleanup.py
+  h_0eaad948cda463 201-203
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  h_0eaad948cda463 1223-1225,1227-1229
+test/registered/unit/disaggregation/test_prefill_swa_last_chunk.py
+  h_0eaad948cda463 1-281
+test/registered/unit/function_call/test_deepseekv32_detector_v8_unclosed.py
+  h_0eaad948cda463 1-356
+test/registered/unit/layers/test_dsv41_prefill_graph_env.py
+  h_0eaad948cda463 1-216
+test/registered/unit/managers/test_auxiliary_output.py
+  h_0eaad948cda463 476-478
+test/registered/unit/managers/test_dp_decode_running_first.py
+  h_0eaad948cda463 1-278
+test/registered/unit/spec/test_dspark_fast_mixed_verify.py
+  h_0eaad948cda463 1-1068
+test/registered/unit/spec/test_dspark_fp8_int8_markov.py
+  h_0eaad948cda463 1-1305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "46d8f92f72745db77e02058d1b11ee716582c95f",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

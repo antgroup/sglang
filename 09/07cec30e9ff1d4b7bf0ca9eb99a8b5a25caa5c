@@ -1,0 +1,32 @@
+bench/bench_humming_sweep.py
+  s_15f8448037f6d1::t_853a099ea18868 298-302,306-359,361-363
+bench/bench_router.py
+  s_15f8448037f6d1::t_853a099ea18868 40,43-45,53,83-87,95-100,108-112,114,119,138
+python/sglang/srt/models/kimi_linear.py
+  s_15f8448037f6d1::t_853a099ea18868 506-549
+bench/bench_csa_rope_hadamard.py
+  s_15f8448037f6d1::t_7821896ed94981 12-19,52,61,63-65,70-78,88,92,147,150-152,183,185-199,204-207,223,261,279,405-408,592-593
+python/sglang/srt/models/bailing_moe_v3.py
+  s_15f8448037f6d1::t_853a099ea18868 3210-3217,3237-3244
+python/sglang/kernels/ops/attention/ling_csa_rope_hadamard_quant.py
+  s_15f8448037f6d1::t_7821896ed94981 6-7,60,69-71,121,139,181,198,221,250,252,277,299,306-307,335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0907cec30e9ff1d4b7bf0ca9eb99a8b5a25caa5c",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_150bb5695f4457": 493
+  }
+}

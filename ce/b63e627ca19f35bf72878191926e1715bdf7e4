@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_decode.cuh
+  h_0eaad948cda463 9,15,20,46-63,78-81,84-86,157-167,473-740
+python/sglang/kernels/jit/csrc/deepseek_v4/moe_fused_mul_sum_p2p_scatter.cuh
+  h_0eaad948cda463 1-284
+python/sglang/kernels/ops/communication/__init__.py
+  h_0eaad948cda463 137-154
+python/sglang/kernels/ops/communication/moe_scatter_mhc_decode.py
+  h_0eaad948cda463 1-201
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2365-2367
+python/sglang/srt/layers/communication/dp_moe_scatter_mhc.py
+  h_0eaad948cda463 1-292
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 907,909-916,925-926,963-974
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 1262
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 3,9-13,158,352-354,393-409,425-426,597-657,661,663-665,684-695
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 27-36,72-74,1191,1197-1199,1201,1228-1261,1263-1336,1400,1410-1413,1418-1423
+test/registered/kernels/ops/mhc/test_decode_fused_moe_scatter_mhc.py
+  h_0eaad948cda463 1-768
+test/registered/unit/distributed/test_nvlink_multimem_dp.py
+  h_0eaad948cda463 106,110-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ceb63e627ca19f35bf72878191926e1715bdf7e4",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

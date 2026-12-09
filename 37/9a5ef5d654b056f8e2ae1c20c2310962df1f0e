@@ -1,0 +1,29 @@
+python/sglang/srt/layers/attention/linear/utils.py
+  s_e4f6b4e83692e9::t_1a754af76165d6 21,47-48
+  s_e4f6b4e83692e9::t_a53fe9b26564c4 49
+python/sglang/srt/layers/attention/linear/kernels/kda_cudnn.py
+  s_e4f6b4e83692e9::t_1a754af76165d6 1-212
+test/registered/unit/layers/attention/linear/kernels/test_kda_cudnn.py
+  s_e4f6b4e83692e9::t_1a754af76165d6 1-170
+python/sglang/srt/server_args.py
+  s_e4f6b4e83692e9::t_1a754af76165d6 435,7039-7045,7047-7050,7058-7059
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_b00f2cf24793c6 213-215
+  s_e4f6b4e83692e9::t_1a754af76165d6 36,146-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "379a5ef5d654b056f8e2ae1c20c2310962df1f0e",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

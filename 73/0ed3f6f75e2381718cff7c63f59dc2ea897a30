@@ -1,0 +1,23 @@
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_d0f01a3ac35a30::t_c8267c469fae44 110-113,115-126
+python/sglang/srt/models/deepseek_v4.py
+  s_d0f01a3ac35a30::t_cab2ef69b7f7ad 73,92-95,2133-2134,2140-2159,2172-2224,3024-3025,3031-3036
+test/registered/kernels/ops/attention/dsv4/test_dsv41_v22_wave2_attn_prefill.py
+  s_d0f01a3ac35a30::t_c6cdbc4638adc4 29,175-217,232-234,236-238,246-252,321-353,874-957,972,998,1003,1006-1012,1014-1020
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "730ed3f6f75e2381718cff7c63f59dc2ea897a30",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

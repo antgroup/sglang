@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/attention/linear/kda_blackwell/safe_gate.py
+  s_e4f6b4e83692e9::t_a6a35953a3c2a9 187,265
+  s_e4f6b4e83692e9::t_a7f0a72fc49509 40-88,116-123,126,128,141-143
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_e4f6b4e83692e9::t_a6a35953a3c2a9 1118,1213
+  s_e4f6b4e83692e9::t_45ad362c3e1710 785,848-850,852,890-891,919,1211-1212
+test/registered/attention/test_kda_varlen_state_tiles.py
+  s_e4f6b4e83692e9::t_3f375a4a96f570 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2afed6d0ecd34c203d682f26cdb5e7d12496be5c",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}
