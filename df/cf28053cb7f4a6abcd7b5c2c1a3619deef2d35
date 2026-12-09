@@ -1,0 +1,32 @@
+python/sglang/srt/models/kimi_linear.py
+  s_d7d4e54c4dde3d::t_9cf33e4e18afc2 622-624,634-638,730-731
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_d7d4e54c4dde3d::t_9cf33e4e18afc2 530-534,889-892
+python/sglang/srt/model_executor/runner_utils/max_activation_parity.py
+  s_d7d4e54c4dde3d::t_9cf33e4e18afc2 1-85
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_d7d4e54c4dde3d::t_9cf33e4e18afc2 82,1245-1251,1514
+python/sglang/srt/model_executor/runner_utils/max_verify_probe.py
+  s_d7d4e54c4dde3d::t_9cf33e4e18afc2 11-12,93-98,257,262-270
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d7d4e54c4dde3d::t_9cf33e4e18afc2 2288-2290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dfcf28053cb7f4a6abcd7b5c2c1a3619deef2d35",
+  "prompts": {},
+  "sessions": {
+    "s_d7d4e54c4dde3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25039-5485-7260-80df-8c191c084e5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9cf33e4e18afc2": 90
+  }
+}
