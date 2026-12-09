@@ -1,0 +1,41 @@
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_dfad21b326109f::t_84b2a62e8a6962 49-56,312-313,315-316,572-583,659-683,685-702,1038-1052,1070-1074,1098
+  s_dfad21b326109f::t_11ce876e5dc2b0 684
+python/sglang/srt/managers/schedule_batch.py
+  s_dfad21b326109f::t_cdf02679c72f01 150,156,164,971-973,1485,1761-1764,1911-1914
+python/sglang/srt/utils/rollout_hidden.py
+  s_dfad21b326109f::t_bec349df214823 26-36,49-55,59-61,77-79,86-89,95-100,121-123,146-148,165-172
+  s_dfad21b326109f::t_cdf02679c72f01 109-110,116,213-214,216
+  s_dfad21b326109f::t_acbbe6c6e9132b 1-25,37-48,56-58,62-76,80-85,90-94,101-108,111-115,117-120,124-145,149-164,173-212,215,217-220
+python/sglang/srt/server_args.py
+  s_dfad21b326109f::t_cdf02679c72f01 4213-4223,4590-4602
+python/sglang/srt/managers/tokenizer_manager.py
+  s_dfad21b326109f::t_cdf02679c72f01 1400-1408,2762-2770
+test/registered/unit/managers/test_rollout_hidden_spool.py
+  s_dfad21b326109f::t_bec349df214823 11-13,22-24,39-43,47-49
+  s_dfad21b326109f::t_1dae3e1b042449 1-10,14-21,25-38,44-46,50-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f9da846fb7a5a9bf9e5f6950256ac86a0230d17",
+  "prompts": {},
+  "sessions": {
+    "s_dfad21b326109f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2599a-3418-7591-82ab-c14a9230e438",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11ce876e5dc2b0": 2,
+    "t_1dae3e1b042449": 2,
+    "t_84b2a62e8a6962": 2,
+    "t_acbbe6c6e9132b": 2,
+    "t_bec349df214823": 2,
+    "t_cdf02679c72f01": 2
+  }
+}
