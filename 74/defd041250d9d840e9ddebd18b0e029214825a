@@ -1,0 +1,32 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_af66309245b35a 29,94-95,116-117,119,125,135,139,141,154,156,195,197,215-216,218,228,232,238,244,260
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_af66309245b35a 355-366,564-577,675-686
+python/sglang/kernels/ops/attention/dsa/dcp_decode_metadata.py
+  h_af66309245b35a 7,16-18,22,24,32-33,35-46,48-49,52-53,55,59,88
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  h_af66309245b35a 67-68
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  h_af66309245b35a 586,599
+python/sglang/kernels/ops/attention/dsa/qsa_decode_metadata.py
+  h_af66309245b35a 33-40,50-51,58-59,64,69,89,94,236
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  h_af66309245b35a 45,51,102,152,165-167
+python/sglang/kernels/ops/attention/dsa/triton_kernel.py
+  h_af66309245b35a 9
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 57,1839-1841,1843-1846
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  h_af66309245b35a 77-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "74defd041250d9d840e9ddebd18b0e029214825a",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

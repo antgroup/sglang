@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_af66309245b35a 130-280,355-366,564-577,675-686
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  h_af66309245b35a 10,16,21,39,116,118,122,132,136,142,145,201,222-256,261,263,269,273,276,283,286,306-323,389-390,406-414,424-426,428-435,437-438,440,442-460,462,478-479,590,603
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_af66309245b35a 14-15,26,83-92,198-214,219,222-252,265-269,271-280,282-283,285,305-306,337,341-357,367-387,389-406
+python/sglang/srt/layers/attention/dsa/dcp_metadata.py
+  h_af66309245b35a 83
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_af66309245b35a 112-193
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  h_af66309245b35a 156-158,161-167,183-185,197-207,215-220,222-231,240-241
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 282,330,394,434,450,885,978
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_af66309245b35a 28,49,74,86,90-119,143-144,147,149
+test/registered/dcp/test_bailing_dsa_dcp_kernels.py
+  h_af66309245b35a 56-99
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_af66309245b35a 21-22,29-58,77-85,93-95,150,154-158,166,178,181-193,195-247,314
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  h_af66309245b35a 1-501
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  h_af66309245b35a 402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c3400fd89084bdd982ab0ac1c4b3aa7b3758bdcd",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}
