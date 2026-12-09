@@ -1,0 +1,192 @@
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_5c7e839c8ea759::t_f730e4372c06ae 421-426,461-463,465-468,1090-1095
+  s_6800c36c113d6a::t_b416c0d25ca2d8 456
+  s_6800c36c113d6a::t_1d0b8f279e2a68 457
+  s_5c7e839c8ea759::t_a960f99befa382 458-460,464
+python/sglang/srt/environ.py
+  s_5c7e839c8ea759::t_f730e4372c06ae 1105-1106
+test/registered/unit/layers/moe/test_h20_fp8_moe_exact_config.py
+  s_6800c36c113d6a::t_9301edb12d8306 221-228
+  s_6800c36c113d6a::t_b416c0d25ca2d8 275-276,545-546
+  s_6800c36c113d6a::t_26badea55bacf9 125-126
+  s_5c7e839c8ea759::t_1082a8a7428b4b 363,402,412,417-418,488-489,512,514-515,517,523,529,533-535
+  s_5c7e839c8ea759::t_c2ce19e0b9a66a 10,22,42-49,55,67,92-104,128,132-133,137,143-144,171,173-174,180,183-184,187-199,201-216,218,229-232,236-241,244,254-256,259-266,273-274,513,516,541-542
+  s_5c7e839c8ea759::t_b3aa3f8c6a8dc5 233-235,247-249,267-272,315-330,339-341,403-411,420-436,439-450,453-469,477-485,506-508,524-528,530-532,537-539
+  s_5c7e839c8ea759::t_5c4144cfc12a47 242-243,245-246,250-253
+  s_5c7e839c8ea759::t_ad97674065f2df 277-314,331-338,342-362,364-401,413-416,419,437-438,451-452,470-476,486-487,490-505,509-511,518-522,536,540,543-544
+  s_6800c36c113d6a::t_1d0b8f279e2a68 1,51-54,56-60,117,158-159
+  s_6800c36c113d6a::t_9700a74193ec07 2-9,11-21,23-41,50,61-66,68-91,105-116,119-124,127,129-131,134-136,138-142,145-157,160-164,166-170,172,175-179,181-182,185-186,200,217,219-220,257-258
+  s_5c7e839c8ea759::t_a960f99befa382 118,165
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/README.md
+  s_6800c36c113d6a::t_9301edb12d8306 41-43,46-50,54-57
+  s_5c7e839c8ea759::t_f730e4372c06ae 44-45,58-60
+  s_5c7e839c8ea759::t_a960f99befa382 51-53
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe_triton_config.py
+  s_5c7e839c8ea759::t_f730e4372c06ae 12,93-95,293-294,316-317,380-382,393-395
+  s_6800c36c113d6a::t_b416c0d25ca2d8 13,19,276-277,289-292,295,297-298,300-315,318-319,383-392,396-398,402-404
+  s_5c7e839c8ea759::t_a960f99befa382 279,299
+  s_6800c36c113d6a::t_1d0b8f279e2a68 278,296
+  s_6800c36c113d6a::t_66e9de56973271 399-401
+  s_b81e34d04d50db::t_06285f8666bfb3 405-406
+python/sglang/srt/layers/moe/moe_runner/triton.py
+  s_5c7e839c8ea759::t_f730e4372c06ae 304-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3a49b81b4cff5b60b6cb0525453d78c8f9a5219c",
+  "prompts": {},
+  "sessions": {
+    "s_5c7e839c8ea759": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259d6-4595-7ce1-b80b-2dd0dce9f76e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    },
+    "s_6800c36c113d6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259b3-8ef2-7362-b8bd-807509594ad9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    },
+    "s_b81e34d04d50db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-aa96-7ff0-8d96-08881809b0c3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    }
+  },
+  "trace_turns": {
+    "t_000a7790e5b9a7": 1,
+    "t_004f61c9f8f8d0": 1,
+    "t_018c1762766498": 1,
+    "t_030cdb48ad0d55": 1,
+    "t_074767057d4f7a": 1,
+    "t_079d410947ab5f": 1,
+    "t_0ea25076c5515e": 1,
+    "t_1082a8a7428b4b": 1,
+    "t_117d2f21f8f60d": 1,
+    "t_12778eec781324": 1,
+    "t_14dd4a3bb1d425": 1,
+    "t_1590f962e73f81": 1,
+    "t_15ee2d7c14f1e0": 1,
+    "t_160ed031782465": 1,
+    "t_1b85b96c1f6a7e": 1,
+    "t_1c7eb8acef1305": 1,
+    "t_1d0b8f279e2a68": 1,
+    "t_20f421bea24219": 1,
+    "t_22049eb7df1358": 1,
+    "t_227fbe933b6e58": 1,
+    "t_26badea55bacf9": 1,
+    "t_2b9e2241d93d31": 1,
+    "t_2d2dbf34a28d2b": 1,
+    "t_2d53b43a47172e": 1,
+    "t_2d56abff856c04": 1,
+    "t_2f2c626cd0af8e": 1,
+    "t_2f50361850cfe6": 1,
+    "t_3585cb37804129": 1,
+    "t_366241e78201dd": 1,
+    "t_39b1920d00b022": 1,
+    "t_3dd8215f4e377a": 1,
+    "t_3e15e58727d9ca": 1,
+    "t_40ea03a82599e1": 1,
+    "t_424fadc0294c0d": 1,
+    "t_4442f0378abf56": 1,
+    "t_44e22a085548a9": 1,
+    "t_497d40fa6d1ff0": 1,
+    "t_4b71cee6ddf492": 1,
+    "t_4cfa867d6d8d54": 1,
+    "t_4d943af449bd45": 1,
+    "t_4e0c967235b2fd": 1,
+    "t_5180c7c1fa136a": 1,
+    "t_537d4ac9a5d8cf": 1,
+    "t_5c4144cfc12a47": 1,
+    "t_5d463a7e888233": 1,
+    "t_5d52875b5456b9": 1,
+    "t_5dfc85be61f7f4": 1,
+    "t_5eae1fd25a30d2": 1,
+    "t_5eb9417aeb0789": 1,
+    "t_60449da98a9b81": 1,
+    "t_6106729f97c735": 1,
+    "t_667ff84a30523d": 1,
+    "t_66e9de56973271": 1,
+    "t_6fe829b8b34c34": 1,
+    "t_6feabfb8fa8bd3": 1,
+    "t_70bf651b1bdb3d": 1,
+    "t_726d0fd1f1a9b0": 1,
+    "t_7608c7bdb8dda0": 1,
+    "t_76585463ae564a": 1,
+    "t_7c63c85475ea95": 1,
+    "t_7ecdca5af8859a": 1,
+    "t_7ed5384833c703": 1,
+    "t_83b4e3357d6998": 1,
+    "t_8484ba12c66c21": 1,
+    "t_85dbe482b1cb81": 1,
+    "t_86f924fa8a949a": 1,
+    "t_88660f7ef6bb38": 1,
+    "t_88ba3dcd21f52d": 1,
+    "t_8c7a252d992be0": 1,
+    "t_8d6308ab55f6cd": 1,
+    "t_8f280a701efff4": 1,
+    "t_91c818bcb4e937": 1,
+    "t_9301edb12d8306": 1,
+    "t_9700a74193ec07": 1,
+    "t_9afcdbba45c48c": 1,
+    "t_9b9ceb49883c61": 1,
+    "t_9ca13ee1af858e": 1,
+    "t_9d978e296cf79c": 1,
+    "t_a03a68963969bd": 1,
+    "t_a16c229f14e150": 1,
+    "t_a2bea11722f900": 1,
+    "t_a960f99befa382": 1,
+    "t_aaf5818cd30177": 1,
+    "t_ac7523c74b4909": 1,
+    "t_ac785dc2be8595": 1,
+    "t_ad97674065f2df": 1,
+    "t_b031cd7921d9be": 1,
+    "t_b126b504f29e9e": 1,
+    "t_b3aa3f8c6a8dc5": 1,
+    "t_b416c0d25ca2d8": 1,
+    "t_b673e6e980d3e4": 1,
+    "t_b83e2a3bc6dd5b": 1,
+    "t_b87d49681ead7c": 1,
+    "t_c06a3742fcb921": 1,
+    "t_c17ca71156c03e": 1,
+    "t_c2ce19e0b9a66a": 1,
+    "t_c7184b560dbe46": 1,
+    "t_ca6a0195c87120": 1,
+    "t_cb243d9e0a1adf": 1,
+    "t_cb9982842750ae": 1,
+    "t_ce4fe810cc5845": 1,
+    "t_cf009d60e9e26b": 177,
+    "t_d1ad40e6fcd10d": 1,
+    "t_d1c2281cef0a39": 1,
+    "t_d1faf6cde540e6": 1,
+    "t_d74f79b8cd77ff": 1,
+    "t_d8e30492502aec": 1,
+    "t_dabba5e1b0a53b": 1,
+    "t_e09eac6781a0a8": 1,
+    "t_e3e02a85a3a341": 1,
+    "t_e3efeb4dada392": 1,
+    "t_e4b499aea679df": 1,
+    "t_e9920a64d414c5": 1,
+    "t_ea5178a096f68e": 1,
+    "t_ea81c2f6a25cf5": 1,
+    "t_eb713f96cbe161": 1,
+    "t_ebf7322294e6e4": 1,
+    "t_ef0b72bfc69afa": 1,
+    "t_f18029179a4585": 1,
+    "t_f2901a78f15d91": 1,
+    "t_f31d6cca0b69f6": 1,
+    "t_f4b906114afed5": 1,
+    "t_f730e4372c06ae": 1,
+    "t_f74e29884c6917": 1,
+    "t_fa5468261c8514": 1
+  }
+}
