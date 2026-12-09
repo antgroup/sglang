@@ -1,0 +1,30 @@
+test/registered/unit/state_capturer/test_routed_experts_mtp.py
+  s_003090bf967926::t_b4c39c21633e5b 83,97,104-105,128
+  s_003090bf967926::t_057b66e6760694 4,6,11-15,72-82,84-96,98-103,106-127,131-135
+  s_003090bf967926::t_7bbb6db59c214e 129-130
+  s_003090bf967926::t_a3a19b42cf633d 136
+python/sglang/srt/model_executor/model_runner.py
+  s_003090bf967926::t_0e198a41f063ab 1648,1651-1652
+  s_003090bf967926::t_3f70343a90424c 1649-1650,1767
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_003090bf967926::t_3f70343a90424c 1909
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_003090bf967926::t_3f70343a90424c 633
+  s_003090bf967926::t_0e198a41f063ab 632,634
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02d2b6e26f3b0cf53830033df6b368ccf7a02176",
+  "prompts": {},
+  "sessions": {
+    "s_003090bf967926": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216fd-246d-7141-8548-6ddce06ef1af",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "灵应 <weiyipeng.wyp@antgroup.com>"
+    }
+  }
+}

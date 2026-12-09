@@ -1,0 +1,32 @@
+examples/runtime/ling_med_h20_4gpu/launch_ling_med_h20_4gpu.sh
+  h_1f940cd96f2dab 1-115
+examples/runtime/ling_med_h20_4gpu/ling_med_v1_5_ep4_logical_count.json
+  h_1f940cd96f2dab 1
+python/sglang/kernels/jit/csrc/moe/ling_sp_fused.cuh
+  h_1f940cd96f2dab 1-443
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_1f940cd96f2dab 699-711,770-779
+python/sglang/kernels/ops/moe/ling_sp_fused.py
+  h_1f940cd96f2dab 1-86
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  h_1f940cd96f2dab 324-350
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_ep4_h20_ns3_012.json
+  h_1f940cd96f2dab 23,39,44,46,52
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_ep4_h20_ns3_012_e144.json
+  h_1f940cd96f2dab 23,39,44,46,52
+python/sglang/srt/layers/moe/topk.py
+  h_1f940cd96f2dab 1538-1547,1549-1550,1627-1636,1638-1639
+python/sglang/srt/models/bailing_sp_prefill.py
+  h_1f940cd96f2dab 126-136,619-652,763,789-793,884-888,1041-1045,1047-1051,1060-1065,1211,1216,1225-1227,1242-1248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8613649395d2a7c3beb4d18132be298e859479fa",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+test/registered/attention/test_ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_42f589e6bde977 150-189
+  s_f5a50be0fc3a60::t_2acd2de9387a0d 95-97,103-106
+python/sglang/kernels/ops/attention/ling_mqa_query_pack.py
+  s_f5a50be0fc3a60::t_42f589e6bde977 13-23,42-44,48-50,68-77
+  s_f5a50be0fc3a60::t_0b651ae906832c 1-12,24-41,45-47,51-67,78-80
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_0b651ae906832c 104-105,146-161,171-172,199-202
+  s_f5a50be0fc3a60::t_42f589e6bde977 162-164,174-176,203
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_5b4afc841209b8 112-114
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_5b4afc841209b8 102-104
+python/sglang/kernels/ops/attention/__init__.py
+  s_f5a50be0fc3a60::t_ab56b601e48a81 78-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c1503f7f3689b3308769a21e73a85f4c132278f1",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

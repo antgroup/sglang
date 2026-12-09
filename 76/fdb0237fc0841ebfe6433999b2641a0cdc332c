@@ -1,0 +1,57 @@
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  s_c1d647aaeae0e3::t_4d9dbda078d68e 828-830
+  s_c1d647aaeae0e3::t_2b0ba3dbf27ade 754-790,797,799
+python/sglang/srt/layers/dp_fp8_topk_gather.py
+  s_c1d647aaeae0e3::t_8720ebdd00d854 1-206
+  s_c1d647aaeae0e3::t_2afb134640cbbc 207-209
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  s_c1d647aaeae0e3::t_840ead537a5fbd 128-130
+  s_c1d647aaeae0e3::t_bb547af31a5c96 216-231,233-246
+  s_c1d647aaeae0e3::t_0541f31af3f1a4 378
+  s_c1d647aaeae0e3::t_30bd13bc829fed 481
+  s_c1d647aaeae0e3::t_41320405232d5e 31-34
+python/sglang/srt/models/deepseek_v2.py
+  s_c1d647aaeae0e3::t_2393c837163732 1178,1185-1196
+  s_c1d647aaeae0e3::t_5e9028e64defed 1488-1501,1503-1515
+  s_c1d647aaeae0e3::t_6222384989b22f 1502
+python/sglang/srt/environ.py
+  s_c1d647aaeae0e3::t_71764eab9a65df 2358-2361
+python/sglang/srt/layers/dp_attention.py
+  s_c1d647aaeae0e3::t_7d61227c65b3a9 944-945
+  s_c1d647aaeae0e3::t_5d182058184269 946-948
+test/registered/unit/layer_boundary/test_decode_fp8_topk_ag.py
+  s_c1d647aaeae0e3::t_e9af1d771944a4 1-430
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  s_c1d647aaeae0e3::t_9502b39833efb0 3
+  s_c1d647aaeae0e3::t_6ccfad0f728fa8 61-118
+  s_108b5c948ac02c::t_b3d47e9594fd49 60
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm_planes.cuh
+  s_c1d647aaeae0e3::t_3bff44bde9b47b 168-169
+  s_c1d647aaeae0e3::t_953f138d7a7d59 1-167,170-173
+python/sglang/srt/models/deepseek_v4.py
+  s_c1d647aaeae0e3::t_23d5feec80255e 4871
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "76fdb0237fc0841ebfe6433999b2641a0cdc332c",
+  "prompts": {},
+  "sessions": {
+    "s_108b5c948ac02c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23d52-35c1-78c2-9603-a9f48e8648e8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_c1d647aaeae0e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b7367190-2bfa-4f9c-a007-00098b77bbe7",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

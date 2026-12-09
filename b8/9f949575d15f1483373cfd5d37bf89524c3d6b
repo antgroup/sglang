@@ -1,0 +1,30 @@
+test/registered/unit/disaggregation/test_encode_server.py
+  s_3e3f9fe6db01b2::t_0bd60d05b01619 729-747,749-828
+  s_3e3f9fe6db01b2::t_9d6a869a8aa3ac 748
+python/sglang/srt/environ.py
+  s_a88b61a894b6b7::t_62819252bfef6d 2915-2963
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b89f949575d15f1483373cfd5d37bf89524c3d6b",
+  "prompts": {},
+  "sessions": {
+    "s_3e3f9fe6db01b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a248f5-65a6-71e0-b889-4298808fcb72",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_a88b61a894b6b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a248c2-4709-78e2-bb8b-0f39b8a8fac6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

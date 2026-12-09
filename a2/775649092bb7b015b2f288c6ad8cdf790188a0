@@ -1,0 +1,94 @@
+python/sglang/kernels/jit/csrc/distributed/lamport_logits.cuh
+  h_1d635ecd767a49 1-137
+python/sglang/kernels/jit/csrc/distributed/lamport_mailbox.cuh
+  h_1d635ecd767a49 1-36
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_fusion.cuh
+  h_1d635ecd767a49 54,71-74,84-85,87-154,180-201,213-215,231-239,252-356,863-888,998-1004,1012-1031,1036-1072,1091-1111
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 1-195
+python/sglang/kernels/jit/csrc/kimi_k3/comm/gemm_ag.cuh
+  h_1d635ecd767a49 32-133,404-443
+python/sglang/kernels/jit/csrc/kimi_k3/comm/l2_prefetch.cuh
+  h_1d635ecd767a49 1-126
+python/sglang/kernels/jit/csrc/minimax/per_token_quant_ue8m0.cuh
+  h_1d635ecd767a49 14,102,104,112,125-127,130-169,199-200,202-209,247,254,279-291,297,299,307-308
+python/sglang/kernels/jit/csrc/moe/route_radix.cuh
+  h_1d635ecd767a49 16,19,47-50,57-69,95-108,122-123,126-174,193-196,201-203,230-232,243-251,260-261,265-269,272,401-409,411-420,423,425-436,446-447,449-450,772-831
+python/sglang/kernels/ops/communication/lamport_logits.py
+  h_1d635ecd767a49 1-100
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1405,1425-1429,1464,1537-1538,1540-1545
+python/sglang/kernels/ops/kimi_k3/all_reduce.py
+  h_1d635ecd767a49 66,70,169,171,174-176,270-271,280-283,287-325
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 1-100
+python/sglang/kernels/ops/kimi_k3/gemm_ag.py
+  h_1d635ecd767a49 70-105
+python/sglang/kernels/ops/kimi_k3/l2_prefetch.py
+  h_1d635ecd767a49 1-46
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  h_1d635ecd767a49 7,9,1653-1688,1698-1711,1713
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  h_1d635ecd767a49 125,160-161,274,314-315,384-412,462
+python/sglang/kernels/ops/moe/moe_route_radix.py
+  h_1d635ecd767a49 99-139
+python/sglang/kernels/ops/quantization/minimax_quant_ue8m0.py
+  h_1d635ecd767a49 32,34,104,106-124
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1d635ecd767a49 367-377
+python/sglang/srt/distributed/parallel_state.py
+  h_1d635ecd767a49 1825,1828-1829,1857-1864,1882,1910
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1561-1570
+python/sglang/srt/layers/attention_residual.py
+  h_1d635ecd767a49 9-10,12,49-52,58-60,69,74-85,98-104,289-292,321-325,559-596,808-847
+python/sglang/srt/layers/communicator.py
+  h_1d635ecd767a49 456,469,485,891,1260-1267
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1d635ecd767a49 231-233,235-236,246-251,253,331-352
+python/sglang/srt/layers/logits_processor.py
+  h_1d635ecd767a49 55,331,335-375,723-731
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 42-43,45,55,1110-1142,1144-1150,1347-1406
+python/sglang/srt/layers/moe/topk.py
+  h_1d635ecd767a49 38,1458-1467,1506-1511,1527-1528,2231,2250-2251
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1d635ecd767a49 430-438,461-462,489-491,498-499,667-674,829-837,856-859
+python/sglang/srt/model_executor/model_runner.py
+  h_1d635ecd767a49 167,1389,1391-1409
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  h_1d635ecd767a49 474-486
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1d635ecd767a49 89-91,504,510-519,1103-1113
+python/sglang/srt/models/bailing_mm_v3.py
+  h_1d635ecd767a49 251-253
+python/sglang/srt/models/bailing_moe_nextn.py
+  h_1d635ecd767a49 59,412-416
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 18,22,27,70-74,78,89,120-125,142-300,324-332,976-977,1029-1030,1083-1105,1108-1110,1112-1115,1278,1601-1625,1630-1657,1680-1682,1690,1699,1704-1705,1708-1709,1711-1716,1725-1727,1761-1783,1795-1813,1843-1852,1863-1961,2099-2119,2126-2127,2129-2143,2151-2152,2235-2410,2843-2850,2928-2930,2933,2949-2964,3197-3201,3203-3215,3254-3264,3566-3584,3679-3696,3985-4010,4013-4027,4272-4278,4280-4290,4686-4708
+python/sglang/srt/runtime_context.py
+  h_1d635ecd767a49 503-504,519
+test/registered/kernels/ops/kimi_k3/test_ar_fusion.py
+  h_1d635ecd767a49 28,251-297
+test/registered/kernels/ops/moe/test_minimax_quant_scatter.py
+  h_1d635ecd767a49 9,13,16,109-204
+test/registered/kernels/ops/moe/test_moe_fused_gate.py
+  h_1d635ecd767a49 141-165
+test/registered/kernels/test_attention_residual.py
+  h_1d635ecd767a49 5,21,254-366
+test/registered/unit/distributed/test_pp_token_relay.py
+  h_1d635ecd767a49 107-113,116-124,137-139,163-173,175-179,213,225-235,244-326,700-737,769,774,776
+test/registered/unit/model_executor/runner/test_bailing_l2_prefetch_recapture.py
+  h_1d635ecd767a49 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a2775649092bb7b015b2f288c6ad8cdf790188a0",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

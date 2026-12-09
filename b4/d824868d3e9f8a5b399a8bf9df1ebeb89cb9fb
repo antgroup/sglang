@@ -1,0 +1,27 @@
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_cfac332d9d76d0 20,26,344-347
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_3d09a3e3306d12::t_c91c144b4c1868 596,598-599,601-603,1184,1196
+python/sglang/srt/model_executor/runner/shape_key.py
+  s_3d09a3e3306d12::t_0e5ee39549be58 33
+python/sglang/srt/model_executor/runner_utils/capture_mode.py
+  s_3d09a3e3306d12::t_00c658e700aad1 74
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  s_3d09a3e3306d12::t_d8371c4a786ec7 1037-1038
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b4d824868d3e9f8a5b399a8bf9df1ebeb89cb9fb",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

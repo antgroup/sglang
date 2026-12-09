@@ -1,0 +1,98 @@
+python/sglang/srt/environ.py
+  s_aa46e01e828984::t_a670767a6b8df7 2046-2050,2052
+  s_d5b5ff47b07c2a::t_11e226476bb92f 2051
+  s_aa46e01e828984::t_cc3ba6c7ca3c90 2542-2545
+  s_aa46e01e828984::t_8b0add933b7e69 936-942,945-946
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_aa46e01e828984::t_26c7f5d2acbe9d 2734-2752,5529-5533
+test/registered/kernels/ops/attention/test_kda_mtp_cutedsl_replayssm_ring.py
+  s_aa46e01e828984::t_425784c20ece61 19,73,106-107,242,244,269-287,303
+test/registered/unit/test_dsa_multi_step_replay_refresh.py
+  s_aa46e01e828984::t_4422765dd1ef7c 1-43,45-51,54-68,70-107
+  s_aa46e01e828984::t_73814762e04cc9 44,52-53,69
+test/registered/unit/distributed/test_custom_all_reduce_v2_graph_registration.py
+  s_aa46e01e828984::t_bceae3cdb6a166 85-86
+  s_aa46e01e828984::t_aed7a9fcb06670 1-84,87-153
+python/sglang/kernels/jit/csrc/dsa/kpool_topk_transform.cuh
+  s_aa46e01e828984::t_13cee50a1e198e 390
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  s_aa46e01e828984::t_425784c20ece61 299-304,1130-1133
+python/sglang/srt/arg_groups/glm5_next_hook.py
+  s_aa46e01e828984::t_425784c20ece61 16-47
+python/sglang/srt/layers/attention/dsa/dsa_indexer_metadata.py
+  s_aa46e01e828984::t_a14173c2edf72c 153-154,187
+python/sglang/kernels/ops/attention/dsa/kpool_topk_transform.py
+  s_aa46e01e828984::t_a14173c2edf72c 12
+python/sglang/srt/layers/attention/dsa/dsa_topk_backend.py
+  s_aa46e01e828984::t_a14173c2edf72c 106-107,204-237
+test/registered/unit/layers/moe/test_topk_routing_inputs.py
+  s_aa46e01e828984::t_8f759b4e438f57 352
+  s_aa46e01e828984::t_6f20f3aaf4e5b3 254-278
+  s_aa46e01e828984::t_49b88923236adf 279
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  s_aa46e01e828984::t_6863e36ec28998 570-584,586-589,591,593-618,626-643,648-652,656-664
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_aa46e01e828984::t_cc3ba6c7ca3c90 26,28,33,105-128,164-185,1135-1161
+python/sglang/srt/models/glm5_next_nextn.py
+  s_aa46e01e828984::t_d321ea1bd811ae 24-30,43,68-69,92
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_aa46e01e828984::t_5369ab7ae7bd29 1105-1110
+python/sglang/srt/arg_groups/model_hook.py
+  s_aa46e01e828984::t_425784c20ece61 271,275
+test/registered/kernels/ops/attention/test_kda_decode_mtp.py
+  s_aa46e01e828984::t_425784c20ece61 402-430,432-480,482-538,540-583,585-597,599-604
+  s_aa46e01e828984::t_0c2c2a5e6cf0c3 431,481,539,584,598
+  s_aa46e01e828984::t_162e01e231f2e4 605-606
+python/sglang/srt/utils/cuda_vmm_utils.py
+  s_aa46e01e828984::t_2468e2d852da9e 11,102,105-108,120-125,1047-1052,1055-1063,1072-1073,1075,1077-1081,1272-1274,1288
+test/registered/unit/layers/attention/test_kpool_bounded_scratch.py
+  s_aa46e01e828984::t_b7da97bf9454b7 3,151-178
+  s_aa46e01e828984::t_e46894d52c03cc 5,12
+  s_aa46e01e828984::t_3dd0ea6c5f3649 150,179-184
+  s_aa46e01e828984::t_cc3ba6c7ca3c90 1-2,4,6-11,13-149
+test/registered/unit/layers/attention/test_kda_helion_dispatcher.py
+  s_aa46e01e828984::t_425784c20ece61 7-12,160-304
+  s_aa46e01e828984::t_0ddd92df801659 305
+python/sglang/srt/layers/moe/topk.py
+  s_aa46e01e828984::t_e783a376f372ab 824-825,829
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_aa46e01e828984::t_a14173c2edf72c 2053
+  s_aa46e01e828984::t_4df44777ecc0d0 70,1759
+test/registered/kernels/ops/attention/test_fast_topk.py
+  s_aa46e01e828984::t_a14173c2edf72c 46-47,114-115,119-120,137-167
+  s_aa46e01e828984::t_d4ff9a91a848e7 168-169
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  s_aa46e01e828984::t_cc3ba6c7ca3c90 89-182
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  s_aa46e01e828984::t_d321ea1bd811ae 361-371,439
+test/registered/e2e/distributed/test_custom_all_reduce_v2_mixed_graph.py
+  s_aa46e01e828984::t_63e962634783a8 27,49,52
+  s_aa46e01e828984::t_bceae3cdb6a166 18,155-157
+  s_aa46e01e828984::t_8b851aaa9dc70c 1-17,19-26,28-48,50-51,53-154,158-183
+test/registered/unit/models/test_glm5_next_nextn_weight_loading.py
+  s_aa46e01e828984::t_d321ea1bd811ae 1-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8596d37f74c7cf3c2a9ba8979977e5b4449cc80e",
+  "prompts": {},
+  "sessions": {
+    "s_aa46e01e828984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bbd-0d67-71d2-823a-22894980c86d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d5b5ff47b07c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22be7-ae3e-7d03-8f53-fd553874429f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

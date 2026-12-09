@@ -1,0 +1,102 @@
+test/registered/unit/mem_cache/test_write_back_eviction_batching.py
+  s_59989ec1695445::t_e4f6ef7b8f845c 366-373
+  s_59989ec1695445::t_2b6624d7b537a2 361,363-365,374
+  s_59989ec1695445::t_58fb8d69b14386 15-16,66,100-102,332-360,362,375-379
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_59989ec1695445::t_67f7fb9bea1a28 539,5168,5360-5363
+  s_59989ec1695445::t_8959ca3849bedf 5364
+docs/cookbook/diffusion/MAGI/MAGI-2.mdx
+  s_a1894ed33932ac::t_afe045f7d62763 6,450-453,497-499
+docs/cookbook/diffusion/MiniMax/MiniMax-H3-Image.mdx
+  s_a1894ed33932ac::t_3be606381c2474 4
+docs/cookbook/diffusion/intro.mdx
+  s_a1894ed33932ac::t_6769ad9ad281b7 13
+docs/cookbook/intro.mdx
+  s_a1894ed33932ac::t_9a61d0279e66a1 20,36,39-52
+docs/cookbook/use-cases/robotics-physical-ai.mdx
+  s_a1894ed33932ac::t_84f82be1d497cb 1-79
+docs/cookbook/vla/FLUX/FLUX-3-Action.mdx
+  s_a1894ed33932ac::t_82ccd9c25a51cc 5
+docs/cookbook/vla/Runway/Praxis-1.mdx
+  s_a1894ed33932ac::t_650fee16f93e5d 5
+docs/cookbook/vla/intro.mdx
+  s_a1894ed33932ac::t_4471289e7b5660 4,6,9,11-14
+docs/docs.json
+  s_a1894ed33932ac::t_3f891f98909ce5 1669,1738,1762-1767
+docs/docs/sglang-diffusion/api/openai_api.mdx
+  s_a1894ed33932ac::t_6a081770e8f0ed 509
+docs/docs/sglang-diffusion/compatibility_matrix.mdx
+  s_a1894ed33932ac::t_3ded6bed923435 18
+docs/docs/sglang-diffusion/index.mdx
+  s_a1894ed33932ac::t_8b6ac05c088464 46
+docs/docs/sglang-diffusion/installation.mdx
+  s_a1894ed33932ac::t_8e153a450230b3 7
+docs/index.mdx
+  s_a1894ed33932ac::t_eb21a67e5ff16e 84
+docs/src/snippets/configs/popular-models.jsx
+  s_a1894ed33932ac::t_1100c553371926 124
+python/sglang/kernels/ops/diffusion/__init__.py
+  s_a1894ed33932ac::t_4d096d860e29a8 917
+python/sglang/kernels/ops/diffusion/layout/head_group_copy_triton.py
+  s_a1894ed33932ac::t_cd157e82e869e0 90-100
+python/sglang/multimodal_gen/.agents/skills/sglang-diffusion-benchmark-profile/SKILL.md
+  s_a1894ed33932ac::t_d9e10295b57d1a 59,106-110
+python/sglang/multimodal_gen/.agents/skills/sglang-diffusion-benchmark-profile/benchmark-and-profile.md
+  s_a1894ed33932ac::t_9d937932aeb458 145-150,168-169,189-190,831
+python/sglang/multimodal_gen/.agents/skills/sglang-diffusion-benchmark-profile/scripts/bench_diffusion_denoise.py
+  s_a1894ed33932ac::t_4acd50425adfcb 19-21,92-93,1797-1799,2156-2158,2299-2301
+python/sglang/multimodal_gen/README.md
+  s_a1894ed33932ac::t_ebfdf2da44996d 12
+python/sglang/multimodal_gen/configs/models/encoders/magi2.py
+  s_a1894ed33932ac::t_fad9e678308a6a 5-7,12-13,31
+python/sglang/multimodal_gen/configs/pipeline_configs/magi2.py
+  s_a1894ed33932ac::t_48354a863515e0 20-22,96-107,128
+python/sglang/multimodal_gen/runtime/distributed/device_communicators/ipc_a2a_multi.py
+  s_a1894ed33932ac::t_9faa9b6488afd2 31,440-441,1056-1072,1102
+python/sglang/multimodal_gen/runtime/loader/component_loaders/magi2_loader.py
+  s_a1894ed33932ac::t_048bb8723075de 17,30,34-36,41-43,662-673,675-677,679-706,794-795
+python/sglang/multimodal_gen/runtime/models/encoders/qwen3_5.py
+  s_a1894ed33932ac::t_dc5858093e114d 280-288,310,318
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/magi2/encoding.py
+  s_a1894ed33932ac::t_3471d967141fe4 15,167,177,184
+python/sglang/multimodal_gen/test/unit/test_magi2.py
+  s_a1894ed33932ac::t_0a5adfe994fa70 3-4,974-975,1117-1125,1165-1217
+python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py
+  s_a1894ed33932ac::t_239d3a6447f7bf 102-118
+python/sglang/srt/arg_groups/model_overrides/nemotron_h.py
+  s_a1894ed33932ac::t_92db4850832d41 18-23,27,47,135-146
+python/sglang/srt/arg_groups/overrides.py
+  s_a1894ed33932ac::t_a8dae8df39ac3b 401,440,1146
+python/sglang/srt/managers/scheduler.py
+  s_a1894ed33932ac::t_84fd1a374c0701 6462-6464
+scripts/lint/sort_cookbook_sidebar.py
+  s_a1894ed33932ac::t_1a0f361ce42329 5
+test/registered/kernels/ops/diffusion/test_shape_specialization.py
+  s_a1894ed33932ac::t_5152399743fcdf 33-36,224-258
+test/registered/unit/test_model_overrides.py
+  s_a1894ed33932ac::t_c7fde7b1f267d7 1837-1840,1842-1843,1860-1891,1893-1982,1986-2021,2025,2033-2034,3406-3413,3855
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e746cdb79817b0439302c48de3b8a6c40f56400f",
+  "prompts": {},
+  "sessions": {
+    "s_59989ec1695445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c8-0725-7e90-b4b8-e1045a53822a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_a1894ed33932ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21670-302d-7120-b208-fc60381e470d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+python/sglang/kernels/ops/diffusion/norm/native_bf16_rmsnorm_triton.py
+  s_8bc7f034952cf5::t_65f5c11262e9f5 215,270-281,283-284,287-288,291-292,298,302,306-308
+  s_8bc7f034952cf5::t_1b3795c884eff4 11-15,60-61,67,75-77,79-81,86-87,103,105-108,198-214,216-219,221,226-228,238-244,262,311-312
+test/registered/unit/sampling/test_sampling_params_pool.py
+  s_8bc7f034952cf5::t_50f0ee6814e784 304,316,318,321
+  s_8bc7f034952cf5::t_3427c15fcdfd50 211,227,229,239-241,243,259,261,263,275-276,280-281,286,291,294,298,337,341-342,354,358-359
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_8bc7f034952cf5::t_b6015d5d572de2 251
+  s_8bc7f034952cf5::t_5dcceb99ced85f 16,32,76-80,84,217-250,252-272
+test/registered/unit/disaggregation/test_decode_hicache_l2.py
+  s_8bc7f034952cf5::t_8d8e43f2402c3b 89-95
+  s_8bc7f034952cf5::t_b6015d5d572de2 88,96
+  s_8bc7f034952cf5::t_732c03a44e8137 169-170
+test/registered/spec/dflash/test_dflash_ragged_verify.py
+  s_8bc7f034952cf5::t_ecf208e6ee0a12 140-144
+  s_8bc7f034952cf5::t_dcaa9690098644 81-82,92-93,95-96
+test/registered/unit/mem_cache/test_radix_cache_unit.py
+  s_8bc7f034952cf5::t_b6015d5d572de2 566,569,617
+  s_8bc7f034952cf5::t_d863c837df1df9 32,60-68,162-190,350-392,623
+test/registered/unit/spec/test_verify_custom_logit_processor.py
+  s_8bc7f034952cf5::t_50f0ee6814e784 216
+  s_8bc7f034952cf5::t_90d1a4f6e9fc28 17,19,24,99-100,102-103,105,122,126,129-131,133,135,137-144,147,153-165,289,294,297-300,303,308
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_8bc7f034952cf5::t_ecf208e6ee0a12 4251,4255-4262
+  s_8bc7f034952cf5::t_68bdf5deb2cfba 4239,4263-4264
+python/sglang/srt/disaggregation/common/conn.py
+  s_8bc7f034952cf5::t_49ae21b094e21e 1705
+python/sglang/srt/mem_cache/radix_cache.py
+  s_8bc7f034952cf5::t_ecf208e6ee0a12 102-109,121-130
+  s_8bc7f034952cf5::t_ffb98a7329b5da 32,65-72,81,87,89-94,184,190,517,541
+python/sglang/srt/speculative/dfly_worker_v2.py
+  s_8bc7f034952cf5::t_ecf208e6ee0a12 276
+  s_8bc7f034952cf5::t_bbdc3122248106 17-18,25,214,216-225,227-228,234-237,241,245-254,257,259-260,262-263,269-270,273,324-326,336-337,340,343
+python/sglang/srt/disaggregation/decode_kvcache_offload_manager.py
+  s_8bc7f034952cf5::t_49ae21b094e21e 259
+test/registered/kernels/ops/diffusion/test_norm.py
+  s_8bc7f034952cf5::t_88d31642779306 224-231
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_8bc7f034952cf5::t_816e86e9056bd7 2911-2913,3754-3757,3763-3765
+  s_8bc7f034952cf5::t_ecf208e6ee0a12 2872,2880-2889,2892-2893,2908,2914,2922,2932-2935,2941-2944,2954-2958,2961,2963-2967,2969,2971,2976-2977,2979-2980,2984-2986,2993-2996,3007,3009-3013,3638,3733,3739-3753,3758-3762,3766-3769,4012,4019
+  s_8bc7f034952cf5::t_725b0d0c18056d 71,75,93,818-821,967-968,1994,2010-2014,2813-2816,2820,2823,2842,2846-2849,2864,2868,2901-2907,3770,3776,3782,3795-3796,3811,3827,3829-3830,3853,3865,3871-3872,3881,3885,3899,3902,3904,3911-3913,3977,3979-3980,4013,4015
+test/registered/unit/disaggregation/test_pd_receive_lifecycle.py
+  s_8bc7f034952cf5::t_b6015d5d572de2 82,93-94,107
+  s_8bc7f034952cf5::t_a1355887030efc 6-8
+test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
+  s_8bc7f034952cf5::t_b6015d5d572de2 619,649
+test/registered/unit/disaggregation/test_prefill_abort_result_cleanup.py
+  s_8bc7f034952cf5::t_49ae21b094e21e 152,184,202
+test/registered/unit/spec/test_dflash_tp_sync.py
+  s_8bc7f034952cf5::t_816e86e9056bd7 552-553
+  s_8bc7f034952cf5::t_49ae21b094e21e 270,272,377-381,386,388-389,420-422,544-545,549-551,554-560,567
+python/sglang/srt/layers/moe/topk.py
+  s_8bc7f034952cf5::t_bdd1728f08c1a9 824-826
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_8bc7f034952cf5::t_28c32f05d2d4b5 471
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_8bc7f034952cf5::t_0eb813d3a418e3 870,2034,2105,2231,5817,5868,6854
+test/registered/unit/multimodal/test_feature_identity.py
+  s_8bc7f034952cf5::t_4f8772550c0e8d 16-17,26,194,196-200,221,231-237,250-319
+test/registered/unit/parser/test_reasoning_parser.py
+  s_8bc7f034952cf5::t_f20b93658bc2ae 6,26,483-547
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a307f4fa0ee100a438af8a98029c4d1340f8005d",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

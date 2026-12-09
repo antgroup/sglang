@@ -1,0 +1,31 @@
+test/registered/unit/layers/test_ling_latent_up.py
+  s_7a64d91f26e78a::t_f209c8af734cd5 15,25-47
+test/registered/kernels/ops/gemm/test_ling_prefill_latent_up.py
+  s_7a64d91f26e78a::t_6a4e3c5af6084a 1-46,48-58
+  s_7a64d91f26e78a::t_a6d2df1d3c81fd 47
+python/sglang/kernels/ops/gemm/ling_prefill_latent_up.py
+  s_7a64d91f26e78a::t_76e29e90939619 1-62
+python/sglang/srt/layers/communication/ling_latent_up.py
+  s_7a64d91f26e78a::t_3db8a29ec368d3 1,3,68
+  s_7a64d91f26e78a::t_76e29e90939619 59-67,69-96
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_76e29e90939619 1512
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_76e29e90939619 1505-1507,1525-1527
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "87994ba664792202bf67ead2ba7e85ee8b6c2afe",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

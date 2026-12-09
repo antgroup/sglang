@@ -1,0 +1,57 @@
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  s_6eabed64efa26f::t_b616cf0f262c8b 138-141,192
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp4_indexer.py
+  s_6eabed64efa26f::t_a4ef5a1aa573ad 6,1050,1053-1055,1082,1086,1090-1091,1094-1099,1106,1109,1112,1114-1115
+  s_6eabed64efa26f::t_dc7353f672aee9 8,15,590-599,626,634-670,672-677,679-683,692-735,742,754-755,760,763,765,767-769,771-772,774-782,848,852,868,876-877,881-882
+  s_6eabed64efa26f::t_025935c015f702 3,7,737-740,1049,1056-1064,1078-1081,1087-1089,1092-1093,1104-1105,1107-1108,1119-1120,1122
+  s_6eabed64efa26f::t_a174fc5c897c1e 550-553,671,766,783-795,801-807,809-814,816-817,836
+  s_6eabed64efa26f::t_86ec2cae381232 5,684-691,757-759,833,855,863,865-866
+  s_6eabed64efa26f::t_7793f30dbee201 743-753,761-762,764
+  s_6eabed64efa26f::t_88679c7246051d 1051-1052,1083-1085,1118
+  s_6eabed64efa26f::t_d11a9bd6b6dd13 808,819-824
+  s_6eabed64efa26f::t_e6de33a2f3c5d4 770,796-800,815,818,825-826
+  s_6eabed64efa26f::t_99a57b12ecf42f 827-829
+  s_6eabed64efa26f::t_5b11b9bdb0299c 1065-1077,1100-1103,1110-1111,1113
+  s_6eabed64efa26f::t_d98fcc8aabc799 600-607,678,736,741,756,773,834
+  s_6eabed64efa26f::t_edd2b14827f84f 830-832
+  s_6eabed64efa26f::t_c70cb935483522 835
+  s_6eabed64efa26f::t_0c481dc638611e 837-839,845-847
+  s_6eabed64efa26f::t_442c1433eabd3f 849-851
+  s_6eabed64efa26f::t_07fcec9955c352 853-854
+  s_6eabed64efa26f::t_90bffd1490000d 856-858,860-862
+  s_6eabed64efa26f::t_81ddcbf1fd32fb 864
+  s_6eabed64efa26f::t_68cad94c442078 867
+  s_6eabed64efa26f::t_9f34d79d8c1abb 869-871,873-875
+  s_6eabed64efa26f::t_114076544898ef 878-880
+  s_6eabed64efa26f::t_274e8503e063d6 883-885
+  s_6eabed64efa26f::t_00c4afcbb99d82 1116-1117
+  s_6eabed64efa26f::t_00e6c19a03d32e 1123-1125
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  s_6eabed64efa26f::t_42de339ea83e8b 698-699
+  s_6eabed64efa26f::t_c8b91b863c3098 50,65-71,79-81,85-107,115-116
+  s_6eabed64efa26f::t_fb1fe135e5a4e5 968,973-974,982-983,986,988,990-994,998,1013-1014,1032-1033
+  s_6eabed64efa26f::t_fe514dba9fb5e0 46,972
+  s_6eabed64efa26f::t_e91407ab0de487 613,627-640,658,662,664-668,715-716,735,737-738,766-778,781-782,799-803,805,835,858,865,886,888,921
+  s_6eabed64efa26f::t_cebb607798e011 48-49
+  s_6eabed64efa26f::t_b13cc4ffca0bb6 72-78,82-84,108-114,610-612,995-997,1000-1002
+  s_6eabed64efa26f::t_4d1c26c9397ad9 117-118
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer.py
+  s_6eabed64efa26f::t_edf3f0e26c99dd 706
+  s_6eabed64efa26f::t_fba18cbc7fbc92 16-17,580,608-611,631,698-699,703-705,707-712,727,729
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2f3f72ec222407588f6b714158ac6b20a0855d3d",
+  "prompts": {},
+  "sessions": {
+    "s_6eabed64efa26f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23dc2-4342-7b52-9102-3636359ea3fc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

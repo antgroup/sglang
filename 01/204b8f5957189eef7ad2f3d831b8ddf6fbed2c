@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/attention/kda_input_quant_beta.py
+  s_f5a50be0fc3a60::t_fd30ace324e702 13
+  s_f5a50be0fc3a60::t_74d5a2dde2f5a9 1-12,14-69
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_2631b30cecd092 1185-1200
+  s_f5a50be0fc3a60::t_dae64c761fd3b0 1201
+test/registered/kernels/ops/attention/test_kda_input_quant_beta.py
+  s_f5a50be0fc3a60::t_755762f7063a4a 1-5,7-23,28-34
+  s_f5a50be0fc3a60::t_1af032f91a95c0 6,24-27
+python/sglang/srt/layers/quantization/humming.py
+  s_f5a50be0fc3a60::t_2631b30cecd092 1108-1109
+  s_f5a50be0fc3a60::t_cd39320ab4af08 1110-1112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01204b8f5957189eef7ad2f3d831b8ddf6fbed2c",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+python/sglang/srt/entrypoints/http_server.py
+  s_9d88109a3a12d4::t_c74173f23f84d8 2822-2827
+  s_9d88109a3a12d4::t_48a116ba90ce00 2801-2819,2821
+python/sglang/srt/managers/tokenizer_manager.py
+  s_9d88109a3a12d4::t_48a116ba90ce00 179,3744-3747
+python/sglang/srt/utils/cudacore_pyspy_dump_utils.py
+  s_9d88109a3a12d4::t_fea7e48e068134 73-75,78-80,87-89
+  s_9d88109a3a12d4::t_48a116ba90ce00 70-72,76-77,81-86,90-92
+test/registered/unit/entrypoints/test_multi_worker_fatal_exit.py
+  s_9d88109a3a12d4::t_fea7e48e068134 1-16,18-29,32-39,41-43,49-53,55-127,129-136,138-146,150-161
+  s_9d88109a3a12d4::t_9666bab0167994 17,44-48,54,137,147-149
+  s_9d88109a3a12d4::t_e979c53bb68b74 30-31,40,128
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_9d88109a3a12d4::t_48a116ba90ce00 459,526-528
+  s_9d88109a3a12d4::t_ce53813dd60fbe 529
+python/sglang/srt/entrypoints/multi_worker_server.py
+  s_9d88109a3a12d4::t_9666bab0167994 23-33
+  s_9d88109a3a12d4::t_48a116ba90ce00 1-21,35-40,48-57,59-60,62-65,72,89
+  s_9d88109a3a12d4::t_c74173f23f84d8 45,47
+  s_9d88109a3a12d4::t_9cf90bb4b7ea19 22,34,41-44,46,58,61,66-71,73-88,90-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2e2fcc34e25766ca33bcc3f0e47d13bd2f488e0f",
+  "prompts": {},
+  "sessions": {
+    "s_9d88109a3a12d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e303-afea-7081-bf90-99358329dd9e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

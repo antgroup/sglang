@@ -1,0 +1,31 @@
+python/sglang/kernels/ops/attention/linear/kda_blackwell/safe_gate.py
+  s_7a64d91f26e78a::t_68fbd59fb7cfdf 2,154,158,161,171-183,190-191,206
+  s_7a64d91f26e78a::t_6a39d106a80c2c 209-210
+python/sglang/kernels/ops/attention/linear/kda_blackwell/kernel_h.py
+  s_7a64d91f26e78a::t_207be636180fd4 251-257,424-433,591
+test/registered/attention/test_kda_prefill_cutedsl.py
+  s_7a64d91f26e78a::t_377a9267ffda39 375-376
+  s_7a64d91f26e78a::t_3186de1bfee9a5 324-325,337
+  s_7a64d91f26e78a::t_3f6f5a2bbf02f7 242,254-257,347-351,354-356,367-372
+  s_7a64d91f26e78a::t_8102a09ab060c2 24,215-224,226-229,240-241,249,275-278,280,301,303,323,326-336,338-346,352-353,357-366,373-374
+python/sglang/srt/layers/attention/linear/kernels/kda_cutedsl.py
+  s_7a64d91f26e78a::t_6a39d106a80c2c 99-101
+  s_7a64d91f26e78a::t_09e1e6005e099f 17,21,30-32,97-98,106,109-114,116-121
+  s_7a64d91f26e78a::t_bef03a5565573f 39,107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3961e1f0123d7bd4b59f09aa610d38d2cf1df34d",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

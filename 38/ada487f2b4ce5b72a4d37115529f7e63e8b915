@@ -1,0 +1,85 @@
+test/registered/unit/spec/test_dflash_logits.py
+  s_79aa68980deb8f::t_599b02c3384f48 88,588
+test/registered/unit/test_token_scoring.py
+  s_79aa68980deb8f::t_599b02c3384f48 20,118,267-384
+  s_79aa68980deb8f::t_e32630963d60e9 385-386
+python/sglang/kernels/jit/csrc/gemm/lmhead_mma.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 1-312
+python/sglang/srt/environ.py
+  s_79aa68980deb8f::t_599b02c3384f48 2055-2057
+python/sglang/kernels/jit/include/sgl_kernel/distributed/ptx.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 85-101,346-353
+  s_79aa68980deb8f::t_d9620bdcbd9352 354
+python/sglang/kernels/ops/gemm/lmhead.py
+  s_79aa68980deb8f::t_599b02c3384f48 1-177
+python/sglang/kernels/jit/csrc/gemm/lmhead_umma.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 1-250
+python/sglang/srt/managers/tokenizer_manager_score_mixin.py
+  s_79aa68980deb8f::t_599b02c3384f48 105-109,941-943
+python/sglang/srt/speculative/dflash_fused_select.py
+  s_79aa68980deb8f::t_599b02c3384f48 1-264
+docs/docs/hardware-platforms/xpu.mdx
+  s_79aa68980deb8f::t_599b02c3384f48 132
+python/sglang/kernels/jit/csrc/speculative/dflash_local_topk.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 1-444
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_79aa68980deb8f::t_599b02c3384f48 28,92,310,312-317,378,382,425-439,941,1046-1086,1479,2134-2154
+python/sglang/kernels/jit/include/sgl_kernel/ptx/mma.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 1-42
+python/sglang/kernels/jit/include/sgl_kernel/ptx/async.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 1-2,21,23,28-30,32-33,41-43,45-46,55-58,60-67,71-81,87,90-92,96-106,108-116,118-121,124-127,131-145,153-193
+  s_79aa68980deb8f::t_b466834c95ea11 194
+python/sglang/srt/managers/utils.py
+  s_79aa68980deb8f::t_af1923e9e00470 7,23,690-697
+  s_79aa68980deb8f::t_91179dbf11c00f 698-699
+python/sglang/srt/disaggregation/utils.py
+  s_79aa68980deb8f::t_af1923e9e00470 2352,2356
+python/sglang/kernels/ops/speculative/__init__.py
+  s_79aa68980deb8f::t_599b02c3384f48 132-144
+python/sglang/kernels/jit/csrc/speculative/dflash_select_walk.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 1-562
+python/sglang/kernels/ops/speculative/dflash_select.py
+  s_79aa68980deb8f::t_599b02c3384f48 1-226
+python/sglang/srt/managers/scheduler.py
+  s_79aa68980deb8f::t_599b02c3384f48 4895,4908-4910,4914-4915,4918,4926
+  s_79aa68980deb8f::t_af1923e9e00470 366,558-559,4894,4896-4898,4911-4913,4919,7463-7466,7484
+docs/docs/hardware-platforms/cpu_server.mdx
+  s_79aa68980deb8f::t_599b02c3384f48 27
+test/registered/kernels/ops/speculative/test_dflash_select.py
+  s_79aa68980deb8f::t_599b02c3384f48 1-498
+test/registered/unit/managers/test_scheduler_chunked_abort_race.py
+  s_79aa68980deb8f::t_599b02c3384f48 101-116,136-137,156-161,167-176,178-179,182,187-235
+  s_79aa68980deb8f::t_4da01eb6e7edcc 180-181,183-186
+  s_79aa68980deb8f::t_6d7c4070ef4472 122-131,134,138,162-166,177
+  s_79aa68980deb8f::t_806a6c516f1b69 236
+test/registered/unit/managers/scheduler_components/test_request_retirer.py
+  s_79aa68980deb8f::t_c0416fd56cdf7a 18,33,73
+  s_79aa68980deb8f::t_31ea7105a20d8f 38
+python/sglang/kernels/jit/include/sgl_kernel/ptx/tcgen05.cuh
+  s_79aa68980deb8f::t_599b02c3384f48 254-267,406-413,420
+  s_79aa68980deb8f::t_f18e11eedb9ebc 414-419,421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38ada487f2b4ce5b72a4d37115529f7e63e8b915",
+  "prompts": {},
+  "sessions": {
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_31ea7105a20d8f": 3,
+    "t_4da01eb6e7edcc": 3,
+    "t_599b02c3384f48": 3,
+    "t_6d7c4070ef4472": 3,
+    "t_af1923e9e00470": 3,
+    "t_c0416fd56cdf7a": 3
+  }
+}

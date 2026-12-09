@@ -1,0 +1,56 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_decode.cuh
+  h_0eaad948cda463 1,54-56,59,70-73,276-308,351-352,368-377,393-394,402-403,428-430
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 369-373,395,528-532,567
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode.json
+  h_0eaad948cda463 12-13,27-28,33-35,37,39-40,42-43,48,57,59-71
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm_decode.py
+  h_0eaad948cda463 1-2,6-7,94,113,128,131-139,147-150,166-167,170,172-173
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 28,50-52,74-84,101,205-209,315-380,394-395,397-404,406-408,410,412,416-417,430-431,433-435,437-439,441,443,447-449
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 1048
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 156-221,237-256,334-348,1160-1162
+python/sglang/srt/managers/schedule_batch.py
+  h_0eaad948cda463 1094-1101
+python/sglang/srt/mem_cache/radix_cache.py
+  h_0eaad948cda463 60-81,96-101,107-108,113-114
+python/sglang/srt/mem_cache/unified_cache/components/base.py
+  h_0eaad948cda463 275-278
+python/sglang/srt/mem_cache/unified_cache/components/full.py
+  h_0eaad948cda463 269-272
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_0eaad948cda463 579
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_0eaad948cda463 2023-2026
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 1874-1924
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 202-209,242-243,246-250
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 209-210,214-218,298-300,308-311,333-334,344-356,391,410,1061-1070,1178-1179,1182-1184,1230,1238,1240-1241
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 1038-1040,1215-1222,1234-1237
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 126-130,481-483,495,499-504,556,588,591-592
+test/registered/kernels/ops/attention/test_v203_fp4_indexer_early_exit.py
+  h_0eaad948cda463 1-381
+test/registered/kernels/ops/gemm/bench_v203_h20_gemms.py
+  h_0eaad948cda463 1-676
+test/registered/kernels/ops/layernorm/test_v203_mhc_block32_quant.py
+  h_0eaad948cda463 1-159
+test/registered/speculative/test_v203_dp8_skew_and_epilogue.py
+  h_0eaad948cda463 1-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "64e665eb9523d31028ea98786ff9030daee788bf",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

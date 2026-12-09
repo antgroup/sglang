@@ -1,0 +1,42 @@
+python/sglang/srt/environ.py
+  s_be1db62cd409ad::t_d5cdf96b694458 1510-1511
+  s_be1db62cd409ad::t_f758b0365c21f5 1498
+python/sglang/srt/layers/attention/ling/chunked_o_proj.py
+  s_be1db62cd409ad::t_d5cdf96b694458 1-41
+python/sglang/srt/models/bailing_moe_v3.py
+  s_be1db62cd409ad::t_d5cdf96b694458 39-42,2168-2181,2276-2277
+  s_7a64d91f26e78a::t_c3c6e58e8be704 2278
+test/registered/kernels/ops/gemm/test_chunked_o_proj.py
+  s_be1db62cd409ad::t_6a044a0b7f2a15 1-23,28-41,46-48,52-64,70-71,75-86
+  s_be1db62cd409ad::t_3f8d314066ea91 24-27,42-45,49-51,65-69,72-74
+python/sglang/srt/layers/attention_residual.py
+  s_be1db62cd409ad::t_4231aa13030d1f 62-73,353-365
+  s_be1db62cd409ad::t_f758b0365c21f5 9,60-61,74-104,340-352,366-367
+  s_be1db62cd409ad::t_85c75234dc600a 368
+test/registered/kernels/test_attention_residual.py
+  s_be1db62cd409ad::t_2e36d0bed4a05c 13,78-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a027bedc5dde601cae60223568b44bc6560f1fa",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

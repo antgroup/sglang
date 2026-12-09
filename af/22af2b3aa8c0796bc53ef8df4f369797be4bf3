@@ -1,0 +1,25 @@
+test/manual/lora/check_glm53_flash_lora.py
+  s_3513d1b058001c::t_50616828d7aa9a 1-57,61-62
+  s_3513d1b058001c::t_ea0d315a9cd84f 58-60
+python/sglang/srt/lora/mem_pool.py
+  s_3513d1b058001c::t_d14c079701b663 153,248,304-307,612-616,690-691
+  s_3513d1b058001c::t_50616828d7aa9a 692-696
+python/sglang/srt/lora/lora_manager.py
+  s_3513d1b058001c::t_d14c079701b663 1018-1027,1042
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "af22af2b3aa8c0796bc53ef8df4f369797be4bf3",
+  "prompts": {},
+  "sessions": {
+    "s_3513d1b058001c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b02-c013-7220-8718-75f01400930d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  }
+}

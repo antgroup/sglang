@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  h_af66309245b35a 125,128-139,143,149,206,211-222,228,244
+python/sglang/srt/batch_overlap/two_batch_overlap.py
+  h_af66309245b35a 692
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_af66309245b35a 30-31,37-40,45,51-56,496-505,538-539,545,675-684,700-702,705-707,712-714
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 731-735,1537-1549,1601,1627
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_af66309245b35a 2185
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_af66309245b35a 1624-1627,1745-1746,1758-1759,1848
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_af66309245b35a 160,171-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "37e40d6a7063e80de3cce1cf6768891d18c08ff9",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+test/registered/unit/multimodal/test_image_shm.py
+  s_0c9ad28a405ad9::t_a000285fc98dff 10,15,24,84-98,103-133,137-138,151-167,172-208
+  s_0c9ad28a405ad9::t_703fdea4f5e6a7 99-102,134-136,139-150,168-171
+  s_0c9ad28a405ad9::t_28c7b9836502c1 209-210
+python/sglang/srt/multimodal/image_preprocessing_config.py
+  s_0c9ad28a405ad9::t_f26a8b1cce6cb9 19-26,130-133
+  s_0c9ad28a405ad9::t_c631236da9b681 78-88
+test/registered/unit/multimodal/test_image_preprocessing_config.py
+  s_0c9ad28a405ad9::t_023db338096427 68-74
+python/sglang/srt/managers/data_parallel_controller.py
+  s_0c9ad28a405ad9::t_3201f75f639c1c 383,672
+test/registered/unit/managers/test_data_parallel_controller.py
+  s_0c9ad28a405ad9::t_897dda24ad7475 337
+  s_0c9ad28a405ad9::t_3201f75f639c1c 342
+python/sglang/srt/managers/scheduler.py
+  s_0c9ad28a405ad9::t_d723cd646eff26 656-665
+  s_0c9ad28a405ad9::t_2b8b6c65fd57fd 282-284
+test/registered/unit/managers/test_mm_preprocess_abort.py
+  s_0c9ad28a405ad9::t_de0c1b04b337ad 76-77,84,110
+python/sglang/srt/ray/data_parallel_controller.py
+  s_0c9ad28a405ad9::t_3201f75f639c1c 88,181,251
+python/sglang/srt/server_args.py
+  s_0c9ad28a405ad9::t_6adf70872757f7 3417
+  s_0c9ad28a405ad9::t_e7ab40cb6f9795 11049-11051
+  s_0c9ad28a405ad9::t_d723cd646eff26 11048,11052
+python/sglang/srt/managers/mm_data_processor.py
+  s_0c9ad28a405ad9::t_3ee8e9574702de 583-585,590
+python/sglang/srt/multimodal/image_shm.py
+  s_0c9ad28a405ad9::t_d723cd646eff26 23,36-37,46-47,49-58,63-66,84-87,95-101,103-104,108,112-113,115-116,120-125,129-130,133-141
+  s_0c9ad28a405ad9::t_0c534122761638 16,18,48,59-61,67-73,75-83,102,105-107,109-111,114,117-119,126-128,131-132
+  s_0c9ad28a405ad9::t_a2a66414262bf4 35,38-45,62,74,88-94
+python/sglang/srt/entrypoints/engine.py
+  s_0c9ad28a405ad9::t_a2a66414262bf4 1774-1779
+  s_0c9ad28a405ad9::t_e7ab40cb6f9795 1104-1116,1120-1127
+  s_0c9ad28a405ad9::t_d723cd646eff26 1099-1103,1117-1119,1128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b72d0dcb9bd3d3780a8064afc846baffa92e977c",
+  "prompts": {},
+  "sessions": {
+    "s_0c9ad28a405ad9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c6-9702-7580-b860-1d469d901921",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  }
+}

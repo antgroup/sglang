@@ -1,0 +1,32 @@
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_47b2632f3c42cd::t_05a6bf4db5c83f 271,416-417,579-583,585-586,1428-1430,1432,1439-1440
+  s_47b2632f3c42cd::t_359602007e0401 124-126
+  s_47b2632f3c42cd::t_21943a8b1e690d 584,1441
+python/sglang/srt/environ.py
+  s_47b2632f3c42cd::t_05a6bf4db5c83f 467
+python/sglang/srt/model_executor/runner_utils/startup_timings.py
+  s_47b2632f3c42cd::t_05a6bf4db5c83f 1-38
+python/sglang/srt/model_executor/runner_backend/breakable_cuda_graph_backend.py
+  s_47b2632f3c42cd::t_05a6bf4db5c83f 21,61-62,122,124-130,141-150,157
+  s_47b2632f3c42cd::t_359602007e0401 48-50
+python/sglang/srt/model_executor/runner/base_runner.py
+  s_47b2632f3c42cd::t_359602007e0401 58-60
+  s_47b2632f3c42cd::t_77e0e5bc5e7c37 310,315-316,329
+  s_47b2632f3c42cd::t_05a6bf4db5c83f 293-297,299-300,305-308,321-328,330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2fee0fb49b7ed51482a168e950f4b4e74c4d5c7b",
+  "prompts": {},
+  "sessions": {
+    "s_47b2632f3c42cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23af8-648c-7ef2-958d-7f45bc81eeb1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  }
+}

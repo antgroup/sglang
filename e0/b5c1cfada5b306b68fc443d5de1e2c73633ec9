@@ -1,0 +1,52 @@
+python/sglang/srt/disaggregation/decode.py
+  h_0eaad948cda463 103,666-704
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 1139-1144
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 65-68,347,403-408,422-428,478-496,500,503
+python/sglang/srt/managers/load_snapshot.py
+  h_0eaad948cda463 75-83,161-186,284-286,322
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 227-230,502-507,3044-3058,3092-3098,4169-4170,4173-4174,4191
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  h_0eaad948cda463 57-58,199,210-214,279-280
+python/sglang/srt/speculative/dflash_utils.py
+  h_0eaad948cda463 148-153,1294
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 22-23,208-215,597-603,841-849
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 2534-2541,2545-2550,2552-2554,2644,2807
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  h_0eaad948cda463 69-71,78-85,87-88,91-92,94-95,127-128,153-154,160-161,163-164,180-181,192-193,203-207,214-215,217-223,227-233,241-244,248-252,255-256,271-272,285-286,288-289,294-295,298-299,301-302,319-320,342-343,366-369,378-379,384-385,398-399,405-406,433-434,453-458,464-465,467-468,482-483,498-499,523-528,534-536,539-540,554-555,603-604,617-618,628-631,640-643,666-669,694-697,702-705,724-725,740,747-768,882-883,897-972,1523,1527,1571,1644-1646,1687,1692-1693,1695,1698,1700,1708-1709,1719,1721,1724,1728,1746,1749,1755,1812,1819,1821,1835-1850
+test/registered/core/test_dsv41_v221_decode_verify_graph.py
+  h_0eaad948cda463 710-766,1102-1148
+test/registered/kernels/ops/gemm/bench_v203_h20_gemms.py
+  h_0eaad948cda463 22-28,69-72,94,170,583,589,598,600,606,609-612,691-692,694-727,730-789,823,826,832-833,843-883,886,892-903,907-908,910,925-927,929,942,968-970,972-975,980,982,1000-1004,1008-1013,1041-1046,1048-1052,1056-1065,1127,1133,1137-1139,1144-1148,1689-1692
+test/registered/kernels/ops/gemm/test_dsv41_v22_sm90_kernels.py
+  h_0eaad948cda463 76-184,328-378
+test/registered/unit/disaggregation/test_pd_admission_limits.py
+  h_0eaad948cda463 9-14,22,26-29,34,36,113-117,146-149
+test/registered/unit/distributed/test_nvlink_multimem_dp.py
+  h_0eaad948cda463 44-62
+test/registered/unit/managers/test_load_inquirer.py
+  h_0eaad948cda463 343-423
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  h_0eaad948cda463 11,14-19,37-38,48-49,221-353,377-464
+test/registered/unit/spec/test_dspark_fast_mixed_verify.py
+  h_0eaad948cda463 1166,1202,1206-1207
+test/registered/unit/speculative/test_dsv41_v221_verify_graph.py
+  h_0eaad948cda463 5-6,89-90,123,163-168,173,179-180,183,189,216-220,237-238,256-257,261-265
+test/registered/unit/utils/test_jit_manifest.py
+  h_0eaad948cda463 3,13-14,221-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0b5c1cfada5b306b68fc443d5de1e2c73633ec9",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

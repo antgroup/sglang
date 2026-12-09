@@ -1,0 +1,31 @@
+python/sglang/srt/configs/model_config.py
+  s_044f7dce3f3825::t_36b1b79d11cad1 356-357,361-371
+  s_044f7dce3f3825::t_2cd374d4f3a8ab 358-360
+python/sglang/srt/models/bailing_moe_v3.py
+  s_044f7dce3f3825::t_2cd374d4f3a8ab 1334-1336,3755,3757-3774
+  s_044f7dce3f3825::t_36b1b79d11cad1 1305,1324-1333,1337-1339,1353-1371,3756
+  s_044f7dce3f3825::t_04f49d959fe5ea 3775
+test/registered/spec/dspark/test_rc7_ling_mla_draft.py
+  s_044f7dce3f3825::t_2cd374d4f3a8ab 9,121-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "33a2512f7fd0d807a890b9396a82326f3298c670",
+  "prompts": {},
+  "sessions": {
+    "s_044f7dce3f3825": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a9b-8994-7b53-aa71-11ce2e722a4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2cd374d4f3a8ab": 43,
+    "t_36b1b79d11cad1": 43,
+    "t_a4eb50ab723e3b": 43
+  }
+}

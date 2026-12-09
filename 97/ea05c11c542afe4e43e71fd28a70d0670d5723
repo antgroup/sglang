@@ -1,0 +1,40 @@
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_0eaad948cda463 12,1055-1134,1139-1140,1156,1166-1189,1712-1715,1833-1862,1872,1876,1893-1895,1911,1926-1929,1932-1935,1977,1988,2169-2198,2229-2230,2241-2260,2699,2703-2710,2786-2789
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 187-188,190,195-196,1360,1391-1394,1396-1407,2377-2402
+python/sglang/srt/environ.py
+  h_0eaad948cda463 889-895,2286-2294
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 8,920-923,965,995,1043,1045,1047,1067-1068,1075-1076,1080-1082,1387-1388,1390,1392,1394,1400-1572
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 220-223,229-232,239,241-264,266-270,274-276,284,289,297-298,302,304-305,362,365-366,411-421,430-431,436-437,471-485,487-500,502-506,596-599
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 2448-2450,2454-2458,2480-2489,2494-2502,2507-2510,2549-2552
+python/sglang/srt/managers/scheduler_components/pause_state.py
+  h_0eaad948cda463 7-23,54-60,63-64,67-72
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_0eaad948cda463 19,262-272,274-294
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 56,857-882
+test/registered/unit/disaggregation/test_dsv41_wave6_prefill_overlap.py
+  h_0eaad948cda463 1-1112
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  h_0eaad948cda463 294,299-302
+test/registered/unit/managers/test_dp_sparse_transfer_weight.py
+  h_0eaad948cda463 1-859
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  h_0eaad948cda463 66-67
+test/registered/unit/models/test_v24_w6_decode_3plane_nvlink.py
+  h_0eaad948cda463 1-1120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "97ea05c11c542afe4e43e71fd28a70d0670d5723",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

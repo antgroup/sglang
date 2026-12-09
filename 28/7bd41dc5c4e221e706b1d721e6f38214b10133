@@ -1,0 +1,28 @@
+python/sglang/kernels/ops/attention/dsa/dequant_k_cache.py
+  s_e4f6b4e83692e9::t_6bf17cfa967c5f 256
+  s_e4f6b4e83692e9::t_2db2eb9e03062b 170-179,186-188,192-194,199-200,244-255,257,266-267
+  s_e4f6b4e83692e9::t_1baa38a637fa57 180-185,189-191,258-265
+  s_e4f6b4e83692e9::t_9850e0ba9fb646 268
+PR_DESCRIPTION_ling_csa_paged_bf16_gather.md
+  s_e4f6b4e83692e9::t_afd9239a9c630c 1-42
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_e4f6b4e83692e9::t_8a883981ced7ce 2232-2239
+test/registered/kernels/ops/attention/test_ling_csa_paged_bf16.py
+  s_e4f6b4e83692e9::t_c7fafc9020054a 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "287bd41dc5c4e221e706b1d721e6f38214b10133",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

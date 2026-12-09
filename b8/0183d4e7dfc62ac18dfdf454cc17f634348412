@@ -1,0 +1,28 @@
+python/sglang/srt/distributed/bootstrap.py
+  s_2dc65a4c33b519::t_7fb152338697c2 133-134
+python/sglang/srt/model_executor/model_runner.py
+  s_2dc65a4c33b519::t_7fb152338697c2 384-385
+  s_2dc65a4c33b519::t_7e455f9e1df7d0 195
+python/sglang/srt/entrypoints/engine.py
+  s_2dc65a4c33b519::t_7fb152338697c2 111,254
+python/sglang/srt/server_args.py
+  s_2dc65a4c33b519::t_67f34d67da8679 4302
+  s_2dc65a4c33b519::t_7e455f9e1df7d0 4303-4304
+  s_2dc65a4c33b519::t_4ec30ae24ad1b8 4306-4308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b80183d4e7dfc62ac18dfdf454cc17f634348412",
+  "prompts": {},
+  "sessions": {
+    "s_2dc65a4c33b519": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23273-3fa0-7850-a157-e96d0099485f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  }
+}

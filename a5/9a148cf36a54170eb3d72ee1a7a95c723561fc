@@ -1,0 +1,37 @@
+python/sglang/srt/environ.py
+  s_cdd3da25dc5c52::t_db0684f545aab1 2557-2560
+python/sglang/kernels/jit/csrc/dsa/kpool_topk_transform.cuh
+  s_cdd3da25dc5c52::t_bafdc924afbefc 390
+python/sglang/kernels/ops/attention/dsa/kpool_topk_transform.py
+  s_cdd3da25dc5c52::t_10cebd999c2acc 12
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_cdd3da25dc5c52::t_48a7230e81bc7e 70,1759,2053
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_cdd3da25dc5c52::t_5f8e796955513d 26,28,33,105-128,164-185,1135-1161
+python/sglang/srt/layers/attention/dsa/dsa_indexer_metadata.py
+  s_cdd3da25dc5c52::t_28e7a9df59178b 153-154,187
+python/sglang/srt/layers/attention/dsa/dsa_topk_backend.py
+  s_cdd3da25dc5c52::t_5037281259969f 106-107,204-237
+test/registered/kernels/ops/attention/test_fast_topk.py
+  s_cdd3da25dc5c52::t_136c98477f4d45 46-47,114-115,119-120,137-169
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  s_cdd3da25dc5c52::t_5189079d9dbfc4 89-182
+test/registered/unit/layers/attention/test_kpool_bounded_scratch.py
+  s_cdd3da25dc5c52::t_ddc8ea5a50c68e 1-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a59a148cf36a54170eb3d72ee1a7a95c723561fc",
+  "prompts": {},
+  "sessions": {
+    "s_cdd3da25dc5c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d4d-492a-7592-b0a6-945f2167302e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

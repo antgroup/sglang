@@ -1,0 +1,44 @@
+docs/asystem/eplb_sequence_recorder.md
+  h_039687e733652b 93-105
+python/sglang/kernels/ops/moe/sequence_counts.py
+  h_039687e733652b 33,48,52
+python/sglang/srt/eplb/online_sequence_counts.py
+  h_039687e733652b 62-87,113,127-128,133-231,321-329,341,345-347,357-378,383,389-398,623-633,691-693,732,738-747,750-751,753-757,772-782
+python/sglang/srt/eplb/radix_block_routes.py
+  h_039687e733652b 1-466
+python/sglang/srt/eplb/sequence_counts.py
+  h_039687e733652b 9-26,28-38,40-90,152-156,190-192,296,402-426,430-455,459-463,511-514,517-519,528,532-533
+python/sglang/srt/managers/io_struct.py
+  h_039687e733652b 2276-2278
+python/sglang/srt/managers/schedule_batch.py
+  h_039687e733652b 1146-1151,1760-1765,2214,2590-2592,2596,2599-2612,2614-2632
+python/sglang/srt/managers/scheduler.py
+  h_039687e733652b 4076-4079,4189-4190,4192-4205,4207,5223,5228,5232-5240,5242-5243,5248-5252
+python/sglang/srt/managers/tokenizer_manager.py
+  h_039687e733652b 2183-2189,2253-2259
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_039687e733652b 1963,1973
+python/sglang/srt/mem_cache/radix_cache.py
+  h_039687e733652b 264-265,499-507,554-562,746-751
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_039687e733652b 136-137,1075-1080
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_039687e733652b 737-744,827-836
+python/sglang/srt/server_args.py
+  h_039687e733652b 2162-2165,3020-3024,8251-8254
+test/manual/eplb/test_radix_block_routes.py
+  h_039687e733652b 1-344
+test/registered/unit/mem_cache/test_online_radix_sequence_counts.py
+  h_039687e733652b 1,11,17-21,32,60-62,68,91,94,100,102-129,131-143,146,149,154-155,158-161,168,171-174,184-197,208-215,224,227-231,235,239-254,256,258-259,262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c86cbd21604c6e9dcba2d14fade073c231aa4a61",
+  "prompts": {},
+  "humans": {
+    "h_039687e733652b": {
+      "author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

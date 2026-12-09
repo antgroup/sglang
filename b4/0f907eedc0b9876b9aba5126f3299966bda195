@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/kda_prefill/fwd.h
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 45-47
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 806-816,1327
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_launch.cu
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 48-50,88-89,274,317-319,327
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel2.cuh
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 184-185,296-297,329-330,505,800,816-817,936-937
+test/registered/kernels/ops/attention/test_ling_sm90_kda_prefill.py
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 127-136
+python/sglang/srt/layers/attention/linear/kernels/kda_ling_sm90.py
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 103-114,123-126,148,150
+python/sglang/kernels/jit/csrc/kda_prefill/entry.cuh
+  s_f5a50be0fc3a60::t_f11a1252fe3de2 63
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 35,39,54,56-62,116,126,133
+python/sglang/kernels/ops/attention/kda_fused_prefill.py
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 72,79-81,118
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  s_f5a50be0fc3a60::t_fa9e6562ee33a2 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b40f907eedc0b9876b9aba5126f3299966bda195",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

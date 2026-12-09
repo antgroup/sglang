@@ -1,0 +1,40 @@
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_7a64d91f26e78a::t_20e277f5a96bdc 328-335,347,362
+test/registered/kernels/ops/attention/test_ling_csa_id_map.py
+  s_7a64d91f26e78a::t_086ed72ac35df0 35,40-45,68-74,76,78-80,82-84,98
+python/sglang/kernels/ops/attention/ling_csa_id_map.py
+  s_7a64d91f26e78a::t_20e277f5a96bdc 26,47-51,61,65,102
+test/registered/unit/layers/test_ling_csa_backends.py
+  s_7a64d91f26e78a::t_b00cdbb68505c7 89-130
+  s_7a64d91f26e78a::t_086ed72ac35df0 132,188-189
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_7a64d91f26e78a::t_b00cdbb68505c7 868-869
+  s_7a64d91f26e78a::t_20e277f5a96bdc 4070-4072,4076,4091-4095
+  s_7a64d91f26e78a::t_df4aa42a88d10c 849-867,870-871,1697-1699
+  s_7a64d91f26e78a::t_61b26bb7c2583d 4073-4075,4078,4083,4089
+  s_7a64d91f26e78a::t_b6c27cfa75ae82 4079-4082,4084-4088
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38eb52bd06a475a5799f89a5905238f026870c35",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_086ed72ac35df0": 691,
+    "t_20e277f5a96bdc": 691,
+    "t_61b26bb7c2583d": 691,
+    "t_b00cdbb68505c7": 708,
+    "t_b6c27cfa75ae82": 691,
+    "t_df4aa42a88d10c": 708
+  }
+}

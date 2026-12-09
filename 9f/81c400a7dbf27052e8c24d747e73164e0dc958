@@ -1,0 +1,40 @@
+docs/docs/advanced_features/sglang_for_rl.mdx
+  h_1d635ecd767a49 72
+python/sglang/srt/layers/forward_workspace.py
+  h_1d635ecd767a49 13-14,28
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 234,1056,1111,1118,1218
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_1d635ecd767a49 410
+python/sglang/srt/model_executor/model_runner.py
+  h_1d635ecd767a49 82,408,1779,1789
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 18,179-180,254,257-259,417,434,447,461,465,472,492,504,506,510,527,531,533,540-541,560,578
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1d635ecd767a49 1241
+python/sglang/srt/model_executor/runner/eager_runner.py
+  h_1d635ecd767a49 275,329
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 139,266,282,1416,1729
+python/sglang/srt/runtime_context.py
+  h_1d635ecd767a49 488,521
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 2469,2471-2473,2479,2481,5283,5285-5288,5290-5292
+test/registered/kernels/ops/moe/test_minimax_quant_scatter.py
+  h_1d635ecd767a49 28,31,247,254,305,308,317,363,369,372,382-383,411-412,435,450,457,462,465,468,470,477,482,532-533,535,753,816,825,860,866-867,871
+test/registered/unit/managers/test_release_memory_flush_failure.py
+  h_1d635ecd767a49 174
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 76,120,142,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9f81c400a7dbf27052e8c24d747e73164e0dc958",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

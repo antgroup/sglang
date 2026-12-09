@@ -1,0 +1,74 @@
+PR_DESCRIPTION_ling_csa_paged_bf16_gather.md
+  h_5f26e3d5eec073 1-42
+benchmark/ling_owner_route/capture.py
+  h_5f26e3d5eec073 1-55
+benchmark/ling_owner_route/replay.py
+  h_5f26e3d5eec073 1-98
+benchmark/ling_owner_route/request_ab.py
+  h_5f26e3d5eec073 1-60
+benchmark/ling_owner_route/summarize.py
+  h_5f26e3d5eec073 1-66
+python/sglang/kernels/ops/attention/dsa/dequant_k_cache.py
+  h_5f26e3d5eec073 170-194,199-200,244-268
+python/sglang/srt/arg_groups/overrides.py
+  h_5f26e3d5eec073 2814-2824
+python/sglang/srt/environ.py
+  h_5f26e3d5eec073 199-204,1498-1501,1545-1549
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_5f26e3d5eec073 2072,2078-2105,2113,2259-2266,2302,3669-3686
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  h_5f26e3d5eec073 182-191,344-347
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  h_5f26e3d5eec073 111-112
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  h_5f26e3d5eec073 90-91,104-105,125-127
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  h_5f26e3d5eec073 1-337
+python/sglang/srt/layers/attention/ling/csa_row_split.py
+  h_5f26e3d5eec073 139-181
+python/sglang/srt/layers/attention_residual_parallel.py
+  h_5f26e3d5eec073 36-38
+python/sglang/srt/layers/moe/ling_latent_down.py
+  h_5f26e3d5eec073 10-52
+python/sglang/srt/layers/moe/ling_owner_route.py
+  h_5f26e3d5eec073 1-118
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_5f26e3d5eec073 19,1243-1255,1261-1262,1266,1272,1274-1275,1277-1280,1293-1294
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  h_5f26e3d5eec073 75-76
+python/sglang/srt/layers/quantization/fp8.py
+  h_5f26e3d5eec073 1769,1809
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  h_5f26e3d5eec073 22,324-351
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  h_5f26e3d5eec073 141-150,160,255,345,405
+python/sglang/srt/models/bailing_moe_v3.py
+  h_5f26e3d5eec073 1085-1086,1090-1093,1103-1104,1135-1164,1202-1203,1205-1210,1692-1703,1846-1855,2141-2192,2257-2262,2264
+test/registered/kernels/ops/attention/test_ling_csa_block_gather.py
+  h_5f26e3d5eec073 21-78,103
+test/registered/kernels/ops/attention/test_ling_csa_paged_bf16.py
+  h_5f26e3d5eec073 1-58
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  h_5f26e3d5eec073 58-95
+test/registered/unit/layers/attention/test_ling_csa_weight_replica.py
+  h_5f26e3d5eec073 1-136
+test/registered/unit/layers/attention/test_ling_prefill_latent_rows.py
+  h_5f26e3d5eec073 1-190
+test/registered/unit/layers/moe/test_humming_pre_quant_input.py
+  h_5f26e3d5eec073 73-141,197
+test/registered/unit/layers/test_ling_csa_math.py
+  h_5f26e3d5eec073 163-170,202
+test/registered/unit/models/test_bailing_moe_v3_humming_attnres.py
+  h_5f26e3d5eec073 18,274-278,538,541-543,547,556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d6e190b0dfa7e23ee0561e42d5ed590ebb61e241",
+  "prompts": {},
+  "humans": {
+    "h_5f26e3d5eec073": {
+      "author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

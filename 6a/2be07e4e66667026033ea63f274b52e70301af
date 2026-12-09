@@ -1,0 +1,42 @@
+python/sglang/kernels/ops/attention/dsv4/q_rope_rows.py
+  h_0eaad948cda463 7-10,19-20,25,38-124,145-165,184-217
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2425-2428,2447-2463
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 3891-3910,6263-6286,6302-6304,6306-6316
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 855-858,918-942,956,960-978,990-992,1000-1002,1031-1033,1036-1070,1300-1478
+python/sglang/srt/layers/engram.py
+  h_0eaad948cda463 2160-2180
+python/sglang/srt/layers/engram_staging.py
+  h_0eaad948cda463 30-31,42-44,53-54,64-86,93,97-103,110-111,116-122,133
+python/sglang/srt/mem_cache/unified_cache/tree_core_registry.py
+  h_0eaad948cda463 78-82
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 375-378,830-858,2147-2148,2162-2167,2169-2178
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_0eaad948cda463 221-225,233-234
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 71-74,867,2427,2468-2481,3056,3447,3620-3691,3818,3866-3880,3958,5109-5110,5231-5235,5243,5399-5404,5408-5437,5439-5449,5452,5456-5483,5605-5609,5611-5617
+python/sglang/srt/models/deepseek_v4_attn_proj.py
+  h_0eaad948cda463 30,32,189-203
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 568,570,577-606,617-619,623,630,644-648
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 25,34,52-57,66,740-747,769-783,786-800,812,816-818,824-842,850,854-855,858-869,881-883,900,903,907-920,923-928,930-936,938,942-944,946-952,1079-1082,1085-1103
+test/registered/unit/models/test_v24_w3_decode_bitwise.py
+  h_0eaad948cda463 1-1388
+test/registered/unit/models/test_v24_w3_prefill_rusttree_q8q.py
+  h_0eaad948cda463 1-1243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a2be07e4e66667026033ea63f274b52e70301af",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

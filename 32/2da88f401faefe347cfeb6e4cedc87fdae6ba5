@@ -1,0 +1,40 @@
+python/sglang/srt/configs/ling_csa_runtime.py
+  h_d859b76f6c6cda 128-136
+python/sglang/srt/environ.py
+  h_d859b76f6c6cda 1783-1786
+python/sglang/srt/layers/attention/linear/kernels/kda_cudnn.py
+  h_d859b76f6c6cda 10,12,23-180,192-230,242,254-257,260-263,311-409,428-429,435-442,446,501-536,538-542,544,553-554
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  h_d859b76f6c6cda 31-33,45-58,63-64,67,73-82,85-91
+python/sglang/srt/models/bailing_moe_v3.py
+  h_d859b76f6c6cda 3025-3026
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_d859b76f6c6cda 4315-4745
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_d859b76f6c6cda 398-412,419,421
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_d859b76f6c6cda 13-15,22,508-531,533-548,879-884,891-899
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  h_d859b76f6c6cda 62
+python/sglang/srt/managers/schedule_batch.py
+  h_d859b76f6c6cda 2062,2788,2862,2967-2992,3045
+python/sglang/srt/mem_cache/mamba_radix_cache.py
+  h_d859b76f6c6cda 800
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_d859b76f6c6cda 1668-1687
+test/registered/unit/layers/attention/linear/kernels/test_kda_cudnn.py
+  h_d859b76f6c6cda 9,12,171-568
+test/registered/unit/layers/attention/test_hybrid_linear_track_host_copies.py
+  h_d859b76f6c6cda 14,70-90,110-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "322da88f401faefe347cfeb6e4cedc87fdae6ba5",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}
