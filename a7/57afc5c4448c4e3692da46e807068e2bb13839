@@ -1,0 +1,35 @@
+python/sglang/srt/layers/attention/ling/csa_indexer_mxfp8.py
+  s_e4f6b4e83692e9::t_9b7b97d66d69fb 11-14,27-28,30-33,37-45,49,84
+  s_e4f6b4e83692e9::t_6c53602a584a15 1-10,15-26,29,34-36,46-48,50-64,66-67,69-83
+  s_e4f6b4e83692e9::t_4a3e0e25a54328 65,68
+test/registered/unit/layers/attention/test_ling_csa_mxfp8_reference.py
+  s_e4f6b4e83692e9::t_bc7add66f52112 1-72
+python/sglang/srt/layers/attention/ling/csa_mxfp8_reference.py
+  s_e4f6b4e83692e9::t_9b7b97d66d69fb 1-37
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_6c53602a584a15 321-326
+python/sglang/srt/configs/ling.py
+  s_e4f6b4e83692e9::t_9b7b97d66d69fb 391-394,396-398
+  s_e4f6b4e83692e9::t_6c53602a584a15 221,395,400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a757afc5c4448c4e3692da46e807068e2bb13839",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6c53602a584a15": 2291,
+    "t_9b7b97d66d69fb": 2293,
+    "t_bc7add66f52112": 2293
+  }
+}

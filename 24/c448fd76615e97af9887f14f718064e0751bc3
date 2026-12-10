@@ -1,0 +1,60 @@
+python/sglang/srt/mem_cache/dspark_kv_snapshots.py
+  s_7d1062d86614bc::t_85d55135b4c70a 7,52,129,138-139
+  s_7d1062d86614bc::t_f3db75d690ec0e 6,9,192-201
+  s_7d1062d86614bc::t_2fa4fe87838984 1-5,8,10-51,53-128,130-137,140-191,202
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_7d1062d86614bc::t_f3db75d690ec0e 50,1089-1092,1095,1097,1099,1101
+python/sglang/srt/server_args.py
+  s_7d1062d86614bc::t_6cf50e7345444d 10569,10574
+  s_7d1062d86614bc::t_f3db75d690ec0e 2294-2299,10558-10568,10570-10573,10575
+  s_7d1062d86614bc::t_8727441a8271e6 10576
+python/sglang/srt/mem_cache/memory_pool.py
+  s_7d1062d86614bc::t_f3db75d690ec0e 288,353-354
+python/sglang/srt/managers/scheduler.py
+  s_7d1062d86614bc::t_6cf50e7345444d 572,574-578
+  s_7d1062d86614bc::t_204f161b124516 573
+python/sglang/srt/managers/schedule_batch.py
+  s_7d1062d86614bc::t_204f161b124516 1456-1458
+  s_7d1062d86614bc::t_f3db75d690ec0e 4,6-8,1035,1452-1453,1459-1470,1511,1541-1547,1550-1555,2832-2836
+  s_7d1062d86614bc::t_6cf50e7345444d 5,1449-1450,1507-1510,1538-1540,1548-1549,1818
+  s_7d1062d86614bc::t_7f9a70856c1a14 1556
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_7d1062d86614bc::t_f3db75d690ec0e 95-99
+python/sglang/srt/mem_cache/common.py
+  s_7d1062d86614bc::t_f3db75d690ec0e 219,222,225
+  s_7d1062d86614bc::t_6cf50e7345444d 220-221
+test/registered/unit/speculative/test_dspark_draft_kv_snapshots.py
+  s_7d1062d86614bc::t_5b91253c41a361 1-52,59-63,67-72,74,85-97,99-100,131-154,158-166
+  s_7d1062d86614bc::t_204f161b124516 64-66,155-157
+  s_7d1062d86614bc::t_85d55135b4c70a 98,110-126
+  s_7d1062d86614bc::t_6cf50e7345444d 53-58,73,75-84,101-109
+  s_7d1062d86614bc::t_1e992b2325f284 127-130
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_7d1062d86614bc::t_f3db75d690ec0e 478,486-487,499-515
+  s_7d1062d86614bc::t_6cf50e7345444d 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "24c448fd76615e97af9887f14f718064e0751bc3",
+  "prompts": {},
+  "sessions": {
+    "s_7d1062d86614bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b4d-e1df-7600-8547-452f57f190ec",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e992b2325f284": 1,
+    "t_204f161b124516": 1,
+    "t_2fa4fe87838984": 1,
+    "t_5b91253c41a361": 1,
+    "t_6cf50e7345444d": 1,
+    "t_85d55135b4c70a": 1,
+    "t_f3db75d690ec0e": 1
+  }
+}
