@@ -1,0 +1,28 @@
+test/manual/dsv41_v24_diagnostic_tables.py
+  s_4d88875bdafd8c::t_ec48afd81460ff 1-129
+python/sglang/srt/models/deepseek_v4_q2_transport.py
+  s_4d88875bdafd8c::t_ed4feb9d5f475a 25,54-55
+test/manual/dsv41_v24_single_p.py
+  s_4d88875bdafd8c::t_53ce05c792c6e2 18,107,134-140,196,207-221,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b47975666ec4c9dc4144c2f7a66bc48c78c9ab53",
+  "prompts": {},
+  "sessions": {
+    "s_4d88875bdafd8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dea-876a-7763-bc32-3749488ec0be",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_53ce05c792c6e2": 3,
+    "t_ec48afd81460ff": 3,
+    "t_ed4feb9d5f475a": 3
+  }
+}
