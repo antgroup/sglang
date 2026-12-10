@@ -1,0 +1,44 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_15f8448037f6d1::t_380bbc09b85690 81,476-478,2186-2198,3358-3364,3926-3931,3933
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_15f8448037f6d1::t_380bbc09b85690 30-33,113-115,576,747-770,822-824,938
+python/sglang/srt/layers/cp/cp_decode_attn_tp.py
+  s_15f8448037f6d1::t_380bbc09b85690 34-35,156,163-164,174-179,208-216,219-220
+python/sglang/srt/layers/dcp/metadata.py
+  s_15f8448037f6d1::t_380bbc09b85690 18,24-60,62-65,74-77
+python/sglang/srt/layers/dcp/planner.py
+  s_15f8448037f6d1::t_380bbc09b85690 28-31,47-48,122-129,132,144
+test/registered/dcp/test_dcp_layout_unit.py
+  s_15f8448037f6d1::t_dd57943d7a22f9 25-26
+  s_15f8448037f6d1::t_380bbc09b85690 31,197-296
+python/sglang/srt/mem_cache/memory_pool.py
+  s_15f8448037f6d1::t_380bbc09b85690 4067-4070,4091-4109,4393-4432
+python/sglang/srt/models/deepseek_v2.py
+  s_15f8448037f6d1::t_380bbc09b85690 87-96,166-169,219,2035-2037,2042,3289,3291-3334,3347-3348
+python/sglang/kernels/ops/attention/dsa/dequant_k_cache.py
+  s_15f8448037f6d1::t_380bbc09b85690 201-202,209-210,214-222,224-230,237-238,246,250,254
+python/sglang/srt/model_executor/runner/eager_runner.py
+  s_15f8448037f6d1::t_380bbc09b85690 25,34-38,296-301,303-338
+python/sglang/srt/server_args.py
+  s_15f8448037f6d1::t_380bbc09b85690 1233-1240,4106,7423-7524
+python/sglang/srt/layers/dcp/cp_composition.py
+  s_15f8448037f6d1::t_380bbc09b85690 19-23,33-97,118,120,125,127,133-135,145-149
+python/sglang/srt/layers/dcp/comm.py
+  s_15f8448037f6d1::t_380bbc09b85690 39-43,308-309,311-326,328-390,392-443,449,454-455,459-463,489-493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2b0996907d61724b1f3303480b3bc72ce2932009",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
