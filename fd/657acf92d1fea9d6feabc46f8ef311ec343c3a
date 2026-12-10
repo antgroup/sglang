@@ -1,0 +1,30 @@
+docker/ant/aci/sglang_auto.aci.yml
+  h_4b260d30a53a95 27,296,310-320,399-403
+docker/ant/aci/sglang_fast.aci.yml
+  h_4b260d30a53a95 31,43,57-67,146-150
+docker/ant/precompile_gluon_cache.py
+  h_4b260d30a53a95 2,4-10,12-14,16-52,54-65,68-80,83-86,88-160,163-166,168-181,183-195,199-320,322-463
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 1738-1740
+python/sglang/srt/layers/moe/mega_moe_gluon_cache.py
+  h_4b260d30a53a95 1-2,4,6,8,11,13-123,125-254,256-281,283-358
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  h_4b260d30a53a95 24-28,250,256-259,443-450
+python/sglang/srt/model_executor/model_runner_components/mega_moe_gluon_setup.py
+  h_4b260d30a53a95 88,96-100,126-130,139,143-144,167,174,178-179,184-185
+test/registered/unit/layers/moe/test_gluon_cache.py
+  h_4b260d30a53a95 1-3,8-13,16,18,21-26,29-43,45-48,50-194,196-222,224-247,249-279,281-286,288-607,611
+test/registered/unit/layers/moe/test_gluon_prefill.py
+  h_4b260d30a53a95 199-208,483,485-487,490-491,493-605
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fd657acf92d1fea9d6feabc46f8ef311ec343c3a",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

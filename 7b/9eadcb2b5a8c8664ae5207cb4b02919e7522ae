@@ -1,0 +1,40 @@
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  s_b27c2a4e13aa1a::t_c1d829f4b45faa 85,88-89,697-699
+  s_b27c2a4e13aa1a::t_09e6d9e8512298 179-188,469-474,478-479,489,492
+python/sglang/srt/disaggregation/encoder/runtime.py
+  s_b27c2a4e13aa1a::t_c1d829f4b45faa 370-372,379-380,383-384
+  s_b27c2a4e13aa1a::t_09e6d9e8512298 173,368-369,373-378,381-382,454-458,465,485-486,493,521-522,651-652,729,747,802,819,840-841
+python/sglang/srt/multimodal/media_io.py
+  s_b27c2a4e13aa1a::t_c1d829f4b45faa 35,44-48,1079-1080,1098-1103,1126-1130,1137-1143
+python/sglang/srt/observability/metrics_collector.py
+  s_b27c2a4e13aa1a::t_c1d829f4b45faa 3571-3577,3580-3586,3643-3647
+  s_b27c2a4e13aa1a::t_4e6cc58992271a 3648
+test/registered/unit/disaggregation/test_encode_server.py
+  s_b27c2a4e13aa1a::t_6dcbf0cdab0534 987,995,1022,1033-1035
+  s_b27c2a4e13aa1a::t_09e6d9e8512298 2,10,21-23,34,37,56,58,473-507,974-981,986,988-994,996-1009,1011-1012,1014-1016,1018-1020,1024-1025,1027-1032
+  s_b27c2a4e13aa1a::t_c1d829f4b45faa 982-985,1010,1013,1017,1021,1023,1026
+  s_b27c2a4e13aa1a::t_58803319fdf348 1036
+python/sglang/srt/multimodal/cache/identity.py
+  s_b27c2a4e13aa1a::t_09e6d9e8512298 13,133-135,151,160-162,185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b9eadcb2b5a8c8664ae5207cb4b02919e7522ae",
+  "prompts": {},
+  "sessions": {
+    "s_b27c2a4e13aa1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254a9-bf6e-7c22-b7c4-a32b0e3798aa",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09e6d9e8512298": 93,
+    "t_6dcbf0cdab0534": 93,
+    "t_c1d829f4b45faa": 93
+  }
+}
