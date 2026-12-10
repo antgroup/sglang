@@ -1,0 +1,31 @@
+test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
+  s_c0281a5224b9a7::t_69215c72b1ef7f 39
+python/sglang/srt/disaggregation/nixl/conn.py
+  s_c0281a5224b9a7::t_c97dee4aa10be7 3611-3617,3629,3712,3717,3742
+  s_c0281a5224b9a7::t_86f5140ae5b327 9,24-32,58-63,71,444,461,927-931,1248,3544-3548,3582-3587,3589-3610,3618-3628,3630-3643,3645-3646,3650-3652,3663-3664,3666-3672,3674-3677,3679-3690,3692-3711,3713-3716,3731-3741
+python/sglang/srt/disaggregation/common/conn.py
+  s_c0281a5224b9a7::t_ad6bdc879fa254 31
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_c0281a5224b9a7::t_d4afdd9f2885c2 160-201,470-473,1480-1482,1527-1531,2657-2660,3156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8601567d4afec1b723a8e92f1810e4aa707cd4ce",
+  "prompts": {},
+  "sessions": {
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_69215c72b1ef7f": 1,
+    "t_ad6bdc879fa254": 1,
+    "t_c97dee4aa10be7": 1
+  }
+}
