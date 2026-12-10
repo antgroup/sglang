@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_3a4b0b9da4f93f 328,350
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_3a4b0b9da4f93f 1145-1148,1172,1176,1179-1186,1197
+python/sglang/kernels/ops/moe/powlu.py
+  h_3a4b0b9da4f93f 17-19,57-62,140-141,146-148,165-175,193-196,286-288,308-310
+python/sglang/srt/configs/ling_csa_runtime.py
+  h_3a4b0b9da4f93f 82,231,242-244
+python/sglang/srt/layers/moe/moe_runner/triton.py
+  h_3a4b0b9da4f93f 3,157-162,295-300,460-462
+python/sglang/srt/layers/moe/moe_runner/triton_utils/mxfp8_moe_nvidia.py
+  h_3a4b0b9da4f93f 153,248-251,402-405,699,704,990,1024,1026-1031,1057-1059,1092-1100,1120-1124,1137-1139
+test/registered/attention/test_kda_kernels.py
+  h_3a4b0b9da4f93f 656-694,759,789
+test/registered/jit/test_mxfp8_moe_triton_nvidia.py
+  h_3a4b0b9da4f93f 16,61-62,68,105,119-134,144-145,153,460-524
+test/registered/jit/test_powlu.py
+  h_3a4b0b9da4f93f 105-130
+test/registered/unit/layers/attention/linear/test_kda_state_precision.py
+  h_3a4b0b9da4f93f 1-138
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_3a4b0b9da4f93f 1949,1957,3866
+test/registered/unit/layers/test_ling_csa_backends.py
+  h_3a4b0b9da4f93f 122-126,142,864,866,876-878
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9464c2b491acf728f1654b362a781b92542c8cc1",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}
