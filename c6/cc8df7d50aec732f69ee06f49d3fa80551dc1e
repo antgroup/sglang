@@ -1,0 +1,25 @@
+python/sglang/kernels/jit/csrc/attention/kda_packed_decode.cuh
+  s_3d09a3e3306d12::t_f5749b69568ec7 83
+  s_3d09a3e3306d12::t_17445039f6bf9e 66,73-75,91-92,141,143,170,172,242
+python/sglang/kernels/ops/attention/kda_packed_decode.py
+  s_3d09a3e3306d12::t_a3489bb20e23c5 35-36,38,113-117,121-127
+  s_3d09a3e3306d12::t_fa778a3aeb53a0 118-120
+test/registered/kernels/ops/attention/test_kda_packed_decode_geometry.py
+  s_3d09a3e3306d12::t_a3489bb20e23c5 12-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c6cc8df7d50aec732f69ee06f49d3fa80551dc1e",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

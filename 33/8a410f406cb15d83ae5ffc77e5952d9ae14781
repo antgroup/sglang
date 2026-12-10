@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/kvcache/mla_buffer.py
+  s_44f8042d21b134::t_475618b48ff7fa 28,41-78
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_44f8042d21b134::t_f27677882decdf 2154-2179
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  s_44f8042d21b134::t_78eb38ee0f0886 274-289
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_44f8042d21b134::t_765d720b2535c5 139-140,147-149
+python/sglang/srt/layers/attention/ling/csa_prefill_cp_kernels.py
+  s_44f8042d21b134::t_17901f933cc38c 1-211
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_44f8042d21b134::t_4db9e074b3d5d5 391-394,400-403
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  s_44f8042d21b134::t_9fdcf6c3f9db0f 66-74,84-91,93-94,98-115,125-132
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard_kernels.py
+  s_44f8042d21b134::t_89088cb75d4053 64-258
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_44f8042d21b134::t_ebcdc43fce72e6 3568-3891
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_44f8042d21b134::t_9fea88d9471a6f 376-423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "338a410f406cb15d83ae5ffc77e5952d9ae14781",
+  "prompts": {},
+  "sessions": {
+    "s_44f8042d21b134": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14ce6-71d7-7473-b8b7-db366609b31b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

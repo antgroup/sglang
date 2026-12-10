@@ -1,0 +1,42 @@
+test/registered/unit/layers/attention/linear/test_kda_prefill_graph_capture.py
+  s_79aa68980deb8f::t_87e9382407eb5e 1-225
+.github/workflows/pr-test-xpu.yml
+  s_79aa68980deb8f::t_87e9382407eb5e 31-32,34
+python/sglang/kernels/ops/attention/fla/index.py
+  s_79aa68980deb8f::t_87e9382407eb5e 13-14,20-22,24-81,83-86
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_79aa68980deb8f::t_87e9382407eb5e 8-9,14,83-150,1114,1117,1137,1165-1167,1171-1173,1210-1219,1232-1237,1326-1330
+python/sglang/kernels/ops/attention/fla/utils.py
+  s_79aa68980deb8f::t_87e9382407eb5e 122-123
+python/sglang/kernels/ops/attention/cutedsl_gdn.py
+  s_79aa68980deb8f::t_87e9382407eb5e 18-19,83-84,264,316-317,497,543-544,715,761-762,933,1284-1293,1296-1314,1318-1320,1323-1328,1330-1339,1349,1353,1398-1401,1443-1445,1462-1494,1496,1498-1504,1506-1511,1516-1534,1536,1549-1552,1556-1560,1603-1605,1607,1610
+python/sglang/kernels/ops/mamba/lfm_short_conv.py
+  s_79aa68980deb8f::t_87e9382407eb5e 142-175
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_79aa68980deb8f::t_87e9382407eb5e 48-67,681,832,1023,1094
+test/registered/kernels/ops/mamba/test_lfm_short_conv.py
+  s_79aa68980deb8f::t_87e9382407eb5e 6-7,14,90-104,165-294
+  s_79aa68980deb8f::t_44dd7e2777b50b 295
+test/registered/kernels/ops/attention/test_cutedsl_gdn.py
+  s_79aa68980deb8f::t_87e9382407eb5e 57-58,61,102-385
+  s_79aa68980deb8f::t_589ec72f6a4c6f 386-387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "821a3d1d91d5da919472bee2f6d434e39718b299",
+  "prompts": {},
+  "sessions": {
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_87e9382407eb5e": 2
+  }
+}

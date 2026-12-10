@@ -1,0 +1,26 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 1134-1152
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_1d635ecd767a49 361-362,379,428-429,535,537,541,546-565
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 490-499,506-507
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 2473-2475
+test/registered/kernels/ops/moe/test_minimax_quant_scatter.py
+  h_1d635ecd767a49 425,473-477,514-540
+test/registered/unit/managers/test_release_memory_flush_failure.py
+  h_1d635ecd767a49 57-102
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  h_1d635ecd767a49 10,20,27,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a472527af503e6ef7056dde9e63648efca072bf",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

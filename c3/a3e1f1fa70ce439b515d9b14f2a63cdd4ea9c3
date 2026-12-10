@@ -1,0 +1,61 @@
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 229-239,251-267,359-377,655-668,729-733,735-756,771-779,781
+python/sglang/srt/speculative/eagle_utils.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 764,1043-1071
+test/registered/kernels/ops/attention/test_kda_fused_verify_backend.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 284-315
+test/registered/kernels/ops/moe/test_ling_align512.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-44
+test/registered/kernels/ops/sampling/test_verify_temperature_softmax.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-30
+python/sglang/kernels/ops/activation/silu_mul_token_quant.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-92
+test/registered/kernels/ops/activation/test_silu_mul_token_quant.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-53
+python/sglang/srt/layers/moe/moe_runner/ling_h20_tuning.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-161
+python/sglang/srt/layers/quantization/humming.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1072-1082,1095,1341-1351
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 162,201
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 9,33,44-48,119-120
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1097-1110
+python/sglang/kernels/ops/sampling/verify_temperature_softmax.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-104
+python/sglang/srt/environ.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1416-1417
+python/sglang/kernels/jit/csrc/moe/ling_align512.cuh
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-99
+python/sglang/kernels/ops/activation/__init__.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 216-237
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 19-30
+python/sglang/kernels/ops/moe/ling_align512.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-31
+python/sglang/kernels/ops/sampling/__init__.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 184-194
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 312-320,355-367
+python/sglang/kernels/ops/moe/__init__.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 399-409
+python/sglang/kernels/ops/quantization/humming_token_quant.py
+  s_f5a50be0fc3a60::t_0aed99c5b62190 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c3a3e1f1fa70ce439b515d9b14f2a63cdd4ea9c3",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

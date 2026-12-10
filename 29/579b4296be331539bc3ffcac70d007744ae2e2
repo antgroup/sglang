@@ -1,0 +1,38 @@
+python/sglang/srt/environ.py
+  h_1c061c07072f6a 544-545
+python/sglang/srt/layers/sampler.py
+  h_1c061c07072f6a 22,37-38,83-91,284-288
+python/sglang/srt/layers/sampling_renorm.py
+  h_1c061c07072f6a 1-121
+python/sglang/srt/speculative/dflash_utils.py
+  h_1c061c07072f6a 48-50
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_1c061c07072f6a 29,103-105,114-115,142,155-157,160-162,166-168,195-196,205-209,303-304
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_1c061c07072f6a 12,19,41,65,68-71,114-116,148-157,169-170,172-177,202-204,221-227,242
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_1c061c07072f6a 44,95,107,145-153
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1c061c07072f6a 12,65,72,104,106-107,109,241-242,295,370-371,384-385,387,417-419
+python/sglang/srt/speculative/eagle_utils.py
+  h_1c061c07072f6a 832,837-840
+python/sglang/srt/speculative/spec_tp_sync.py
+  h_1c061c07072f6a 1-160
+scripts/patch_flashinfer_0617_topk_det.py
+  h_1c061c07072f6a 1-555
+test/registered/spec/dspark/test_dspark_deep_backend_contracts.py
+  h_1c061c07072f6a 236-239,261-262,269-285,290-307,309-311,318,320,335,338-356,362-383
+test/registered/spec/dspark/test_dspark_det_renorm_and_tp_sync.py
+  h_1c061c07072f6a 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "29579b4296be331539bc3ffcac70d007744ae2e2",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

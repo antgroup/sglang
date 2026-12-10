@@ -1,0 +1,48 @@
+rust/sglang-radix-tree/src/python_bindings.rs
+  s_cdd3da25dc5c52::t_f2e0e8b3ee51cd 2317-2320,3654
+  s_cdd3da25dc5c52::t_243cf69f91eca1 2299-2311,3659-3670
+  s_cdd3da25dc5c52::t_5fc963f8f6a4bd 3655-3658
+  s_cdd3da25dc5c52::t_d943b909f5b981 3671
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py
+  s_cdd3da25dc5c52::t_243cf69f91eca1 1389,1393-1400,1407
+  s_cdd3da25dc5c52::t_f2e0e8b3ee51cd 1408-1413
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 1390-1392,1401-1406
+test/registered/unit/mem_cache/test_rust_tree_core_integration.py
+  s_cdd3da25dc5c52::t_ffdc9fa1df7a43 1554-1598,1602-1606,1610-1621,1625-1633,1641,1645-1647,1652-1656
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 1599-1601,1607-1609,1622-1624,1634-1640,1642-1644,1648-1651
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_cdd3da25dc5c52::t_750e985f83adc6 4660,4665,4683-4685,4687-4689
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 4367-4369,4376-4383
+  s_cdd3da25dc5c52::t_f2e0e8b3ee51cd 4675,4686
+  s_cdd3da25dc5c52::t_4d3e6ad16dcdaa 2837,4097-4099,4366,4370-4375
+  s_cdd3da25dc5c52::t_33d3cd9aef9ec3 4384
+test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
+  s_cdd3da25dc5c52::t_ffdc9fa1df7a43 129-139,146,182
+rust/sglang-radix-tree/src/unified_tree_core.rs
+  s_cdd3da25dc5c52::t_ffdc9fa1df7a43 5059
+  s_cdd3da25dc5c52::t_243cf69f91eca1 5049-5058,5060-5079,5085-5087,5240
+  s_cdd3da25dc5c52::t_f2e0e8b3ee51cd 646-647,705-718,1098,1109,5097,5110-5115,5118,5122-5128,5133-5136,5150-5153,5157,5162,5192-5194,5198-5224,5228-5239
+  s_cdd3da25dc5c52::t_cf103410d85ade 5080-5084,5116-5117,5119-5121,5129-5132,5158-5161,5195-5197,5225-5227
+  s_cdd3da25dc5c52::t_bd7db7a5dce67b 5241
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core_interface.py
+  s_cdd3da25dc5c52::t_f2e0e8b3ee51cd 794-795,797-800
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 766-768,774-776,778-781
+  s_cdd3da25dc5c52::t_243cf69f91eca1 765,769-771,773,777,782
+  s_cdd3da25dc5c52::t_ce9464994068fb 772,796
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0f8c1a46d6462190c71740658486a78f6a07774b",
+  "prompts": {},
+  "sessions": {
+    "s_cdd3da25dc5c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d4d-492a-7592-b0a6-945f2167302e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+python/pyproject.toml
+  s_a1894ed33932ac::t_d515666a139cce 268-269
+docker/ant/generate_fast_auto.py
+  s_a1894ed33932ac::t_a3e00663952aa3 121-127,130
+  s_a1894ed33932ac::t_a3f925ec5ad236 128-129
+test/registered/rust/test_rust_extension.py
+  s_a1894ed33932ac::t_be252028fe44cf 16,702-703,707-717,719-729
+  s_a1894ed33932ac::t_9facbc16769310 718
+  s_a1894ed33932ac::t_70ae72c48b49e7 704-706
+  s_a1894ed33932ac::t_21aea1f3e8b90a 730
+docker/ant/aci/sglang_auto.aci.yml
+  s_a1894ed33932ac::t_98f7c356448dcb 440-445,448
+  s_a1894ed33932ac::t_5f175caa69ec0f 282-283,376-383,386,390-394,404-412,417-429,432-439,446,449-453,459-470,480-482,485-492
+  s_a1894ed33932ac::t_5eebd8574ab687 431,457-458
+  s_a1894ed33932ac::t_cbcb56a407df22 395-403,413-416,430,447,454-456,471-479,483-484
+docker/ant/README.md
+  s_a1894ed33932ac::t_871e10211dddad 31
+  s_a1894ed33932ac::t_be252028fe44cf 32
+docker/ant/build_sglang_wheel.sh
+  s_a1894ed33932ac::t_d515666a139cce 149
+docker/ant/aci/sglang_runtime.aci.yml
+  s_a1894ed33932ac::t_a3e00663952aa3 264-265,358-361
+docker/ant/build_runtime_wheel.py
+  s_a1894ed33932ac::t_a3f925ec5ad236 17-25,35-38,69,76-78,93-101,105
+  s_a1894ed33932ac::t_9facbc16769310 62-64,70
+  s_a1894ed33932ac::t_d515666a139cce 1-16,26-34,39-51,54-61,68,71-75,81-92,102-104,107-111
+  s_a1894ed33932ac::t_be252028fe44cf 52,106
+  s_a1894ed33932ac::t_70ae72c48b49e7 53,79-80
+  s_a1894ed33932ac::t_98f7c356448dcb 65-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a8d4413b0c3224693606a65333042a921fdb0184",
+  "prompts": {},
+  "sessions": {
+    "s_a1894ed33932ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21670-302d-7120-b208-fc60381e470d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

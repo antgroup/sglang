@@ -1,0 +1,71 @@
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_039687e733652b 737-744,827-836
+python/sglang/srt/eplb/radix_block_routes.py
+  h_039687e733652b 1-466
+test/registered/unit/mem_cache/test_online_radix_sequence_counts.py
+  s_c34399b1839882::t_e113d621b7ac5c 2-10,12-16,22-31,33-59,63-67,69-90,92-93,95-99,101,130,144-145,147-148,150-153,156-157,162-167,169-170,175-183,198-207,216-223,225-226,232-234,236-238,255,257,260-261,263-267
+  h_039687e733652b 1,11,17-21,32,60-62,68,91,94,100,102-129,131-143,146,149,154-155,158-161,168,171-174,184-197,208-215,224,227-231,235,239-254,256,258-259,262
+  s_c34399b1839882::t_12cd3956608044 268-270
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_039687e733652b 136-137,1075-1080
+python/sglang/srt/server_args.py
+  h_039687e733652b 2162-2165,3020-3024,8251-8254
+python/sglang/srt/managers/io_struct.py
+  h_039687e733652b 2277-2279
+  h_039687e733652b 2273
+test/manual/eplb/test_radix_block_routes.py
+  h_039687e733652b 1-344
+  h_039687e733652b 345-470
+docs/asystem/eplb_sequence_recorder.md
+  h_039687e733652b 93-105
+  s_c34399b1839882::t_e113d621b7ac5c 78-81
+  s_c34399b1839882::t_e2427e425dc868 106
+python/sglang/srt/managers/scheduler.py
+  s_c34399b1839882::t_e113d621b7ac5c 578-579,5214-5221,5231,5236,5240,5252
+  h_039687e733652b 4076-4079,4189-4190,4192-4205,4207
+  s_c34399b1839882::t_497cd908d6ec07 5222-5224,5228-5230
+  s_c34399b1839882::t_9b151d968b9e6d 5232-5235
+  s_c34399b1839882::t_5b2edf21b69ed9 5237-5239
+  s_c34399b1839882::t_6595d1bcd54747 5241-5243,5249-5251
+  s_c34399b1839882::t_f4231f4b524668 5253-5255
+  h_039687e733652b 5225-5227,5244-5248,5256,5348-5352
+python/sglang/srt/managers/tokenizer_manager.py
+  h_039687e733652b 2183-2189,2253-2259
+python/sglang/srt/managers/schedule_batch.py
+  s_c34399b1839882::t_e113d621b7ac5c 2593-2595,2597-2598,2613
+  h_039687e733652b 1146-1151,1760-1765,2214,2590-2592,2596,2599-2612,2614-2632
+test/registered/unit/managers/test_online_expert_count_slices.py
+  s_c34399b1839882::t_e113d621b7ac5c 6,8,125-138,151-185
+python/sglang/srt/mem_cache/radix_cache.py
+  h_039687e733652b 264-265,499-507,554-562,746-751
+python/sglang/srt/eplb/sequence_counts.py
+  h_039687e733652b 9-26,28-38,40-90,152-156,190-192,296,402-426,430-455,459-463,511-514,517-519,528,532-533
+  s_c34399b1839882::t_e113d621b7ac5c 27,39,91-92,583,593
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_c34399b1839882::t_e113d621b7ac5c 108-109
+python/sglang/srt/eplb/online_sequence_counts.py
+  s_c34399b1839882::t_e113d621b7ac5c 32-33,39-40
+  h_039687e733652b 62-87,113,127-128,133-231,330-338,350,354-356,366-380,385,391-396,759,777-778,780-787
+  h_039687e733652b 287,295,302-307,309-311,381-384,386-390,401,407-418,420-421,645-657,659-660,714,718-720,765-774,788-799,814-844,906-920,923
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d2c32483c8d6bec3c25509767bb0d3b0d21fa27",
+  "prompts": {},
+  "humans": {
+    "h_039687e733652b": {
+      "author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c34399b1839882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2086d-382b-73d0-b1f8-53fcfbb198d8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

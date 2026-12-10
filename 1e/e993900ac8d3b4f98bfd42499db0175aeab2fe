@@ -1,0 +1,76 @@
+docs/docs/references/environment_variables.mdx
+  s_a0ddc3f4115cce::t_84afe6e289ca6e 2209-2218
+python/sglang/srt/disaggregation/encoder/runtime.py
+  s_a0ddc3f4115cce::t_70f1747c7f7bab 72,78,179-180,216-219,221-222,226-251,263-264,382-386,391
+  s_a0ddc3f4115cce::t_a83204cf1ae638 223-225
+  s_a0ddc3f4115cce::t_f50d19df758063 28,181-184
+  s_8d0c38c08c976d::t_86884cab1084a6 72,78,216-219,221-222,226-233,249-251,263-264,382-386,391
+  s_8d0c38c08c976d::t_ee6ede521b889e 234,242-245,247
+  s_8d0c38c08c976d::t_3dde039179a47c 179-180
+  s_8d0c38c08c976d::t_704ee7e57af891 235-241,246,248
+python/sglang/srt/disaggregation/encoder/mm_meta.py
+  s_a0ddc3f4115cce::t_f50d19df758063 28,135-138
+test/registered/unit/disaggregation/test_encode_server.py
+  s_a0ddc3f4115cce::t_70f1747c7f7bab 785-787,793-795,890-903,907-909,912,918-924,926,928-958,960-965,967-981,1051-1101
+  s_a0ddc3f4115cce::t_a83204cf1ae638 904-906,910-911,913-917,925,927,959,966
+  s_a0ddc3f4115cce::t_c3e9113fefc5da 1001-1002,1017-1021,1023-1034,1049
+  s_a0ddc3f4115cce::t_27e1f98cea71d2 2,21,982-1000,1003-1016,1022,1035-1048,1050
+  s_a0ddc3f4115cce::t_7de2329127080a 1102-1104
+  s_8d0c38c08c976d::t_641b1e5f5db0ec 785-787,793-795,895,901-902,908-909,918-919,923-924,926,928-935,936-940,944,946,948,968,972,978,979,981
+  s_8d0c38c08c976d::t_53bdf444de44e7 982
+  s_8d0c38c08c976d::t_4eed377db1beee 896
+  s_8d0c38c08c976d::t_56548db3055d9e 897,899,912,922,945,973-974,1054-1067,1069,1070-1077,1078,1079-1082,1089,1096,1099,1102-1103
+  s_8d0c38c08c976d::t_d8a6098cd97dde 1104
+  s_8d0c38c08c976d::t_357405b767b354 890-894,898,900,947,950-956,962,964,969-971,975-977,980
+  s_8d0c38c08c976d::t_ba82613ddebc1a 903,907,920-921,941-943,949,957-958,960-961,963,965,967,1052-1053,1068,1083-1088,1090-1095,1097-1098,1100-1101
+python/sglang/srt/disaggregation/encoder/server.py
+  s_a0ddc3f4115cce::t_70f1747c7f7bab 83,520,1205,1214-1216,1306,1318,2336-2351,2358,2388
+  s_8d0c38c08c976d::t_86884cab1084a6 1205,1214-1216,1306,1318,2358,2388
+  s_8d0c38c08c976d::t_704ee7e57af891 2336-2339,2342,2346-2347,2350
+  s_8d0c38c08c976d::t_05ff9741c1ed6c 2340-2341,2348-2349
+  s_8d0c38c08c976d::t_36eb62035e6ce0 83
+  s_8d0c38c08c976d::t_714a619879e49d 520,2351
+  s_8d0c38c08c976d::t_d6bc5222081ffc 2343-2345
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  s_a0ddc3f4115cce::t_f50d19df758063 58,140-158,253,257-258,402-405,447-448,509,549-550,552-554,558-559,567,833-835
+  s_a0ddc3f4115cce::t_70f1747c7f7bab 561-566,568-575,788,799,860-864,868-870,887-889,892-896
+  s_a0ddc3f4115cce::t_a83204cf1ae638 255-256,406-408,504-507,551,555-557,836-838
+  s_a0ddc3f4115cce::t_84afe6e289ca6e 430,494,496
+  s_a0ddc3f4115cce::t_f1ae0ec41ecac5 560
+  s_8d0c38c08c976d::t_86884cab1084a6 561-562,568-571,573-575,788,799,860-864,868-870,887-889,892-896
+  s_8d0c38c08c976d::t_704ee7e57af891 572
+  s_8d0c38c08c976d::t_8915aa8c2adaff 254,259,563-566
+python/sglang/srt/environ.py
+  s_a0ddc3f4115cce::t_70f1747c7f7bab 1962
+  s_a0ddc3f4115cce::t_f50d19df758063 1963-1964
+  s_8d0c38c08c976d::t_b6b7beb16bd84b 1962
+test/registered/unit/disaggregation/test_encoder_mm_meta.py
+  s_a0ddc3f4115cce::t_a83204cf1ae638 66,219,285,836,838,841-844
+  s_a0ddc3f4115cce::t_27e1f98cea71d2 15,238-239,241-265
+  s_a0ddc3f4115cce::t_1b5834aa5d9eda 40,240
+  s_a0ddc3f4115cce::t_7baad10d58d92e 266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1ee993900ac8d3b4f98bfd42499db0175aeab2fe",
+  "prompts": {},
+  "sessions": {
+    "s_8d0c38c08c976d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c31-e1d5-7e40-a7b2-5078ab008ae5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    },
+    "s_a0ddc3f4115cce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22cd4-ade0-7760-a687-4c3b21d55912",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

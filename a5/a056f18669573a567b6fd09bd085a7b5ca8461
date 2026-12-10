@@ -1,0 +1,37 @@
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 277,296-301,304,368-371,373-378,380-392,402-408,422,856,945-946
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 10-111,171-215,234,243-256,258-270,290-291,293,348-361,363,379
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 9,339,351-368
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 118-121,124-127
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 153-155,182-189,249-250,262-271,275-277,328-356
+  s_3d09a3e3306d12::t_7cacaf2b2fd605 190
+test/registered/dcp/test_bailing_qsa_cache.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 9-17,628-697
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 5,85-89,340-356,358-364,368-374,376-378,481,742-749,780-782,784-790
+  s_3d09a3e3306d12::t_6c1ddf696f7dea 365-367,375
+python/sglang/srt/layers/attention/dsa/qsa_pooling.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 151-163
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  s_3d09a3e3306d12::t_5f365f0dd12382 53-54,65-68,134,138,156-162,167,170-175,194,209-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a5a056f18669573a567b6fd09bd085a7b5ca8461",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

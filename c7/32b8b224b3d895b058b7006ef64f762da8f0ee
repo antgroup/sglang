@@ -1,0 +1,59 @@
+python/sglang/kernels/jit/csrc/attention/dcp_a2a_lse_fast.cuh
+  s_3d09a3e3306d12::t_31c61b662368ce 1-340
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  s_3d09a3e3306d12::t_029647fad5475d 1-818
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  s_3d09a3e3306d12::t_61bb57e23b12de 228,246-248,254-256,269,271-274,330,333-335,337,384-393,653-659,665,670-677,709-710,768-806
+python/sglang/kernels/ops/attention/dcp_a2a_lse_fast.py
+  s_3d09a3e3306d12::t_e135860da6ad2d 1-157
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_3d09a3e3306d12::t_33c60297ddab34 408,422,436-449,451,457,465,470-472,491,498,512
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_3d09a3e3306d12::t_be474d556d923a 1-534
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  s_3d09a3e3306d12::t_73aa1e402eda6f 141-223
+python/sglang/kernels/ops/attention/rotary_triton.py
+  s_3d09a3e3306d12::t_ac1048800ef451 157,164,166,168,183-185,204-205,226-229,232-235,247,250-261,278,280,282
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  s_3d09a3e3306d12::t_1ae17c2930b1fe 2220-2782
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  s_3d09a3e3306d12::t_3a4c0c732f124d 22-25,44-45,48-49
+python/sglang/srt/environ.py
+  s_3d09a3e3306d12::t_e04bbc9957a475 264,266,1598-1600,1840-1853
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_172017f5aee1ed 327,339-340,343-348,350,353-400,435-454,471-480
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_3d09a3e3306d12::t_7eac25e2e95f7d 112-133
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_204ad79c78ded9 25-28,135-146,397-487,630-632,634-643,653-654,834-873,1731-1756,1769-1783,1788,1794,1802,1810-1836,1845-1847,1858,1865,1867,1872-1873,1879,1887-1888,1890-1898,1900-1924,1926-1929,1931-1936,1938-1947,1949-1963,1965-1994
+python/sglang/srt/layers/attention_residual.py
+  s_3d09a3e3306d12::t_9063d4a89382a9 794,796-798,804,821,829-830,833-837,839-840,849,858-860,863,865-900,910,919
+python/sglang/srt/layers/dcp/comm.py
+  s_3d09a3e3306d12::t_d6acbb32eb4247 506-520,530,542-546,576,600,607-626,654
+python/sglang/srt/layers/k3_ar_fusion.py
+  s_3d09a3e3306d12::t_df3bb28f80ccd6 387-432
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  s_3d09a3e3306d12::t_13677e920e73c6 58-59,69-95,114
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_3d09a3e3306d12::t_5d3561f399f321 264-265,276-280
+python/sglang/srt/models/bailing_moe_v3.py
+  s_3d09a3e3306d12::t_9ee5780a9f2e48 239-262,270,276-281,800,802-836,840-867,877-882,885-923,925-926,929-930,1932-1981,1989-2021,2121-2126,2197-2201,2204-2205,2235-2236,2238-2239,2248-2249,2412-2413,2582-2583,2603-2607,2612-2615,2617-2618,3171-3192,3567-3604,3609-3612,3614-3616,3636,4315-4316
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_3d09a3e3306d12::t_bcff5633c55b22 326,363-376,389-390,580-591,761-762,842-848,850-873,909-910,912-923,962-973,975-976,980,1106-1129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c732b8b224b3d895b058b7006ef64f762da8f0ee",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+python/sglang/srt/arg_groups/fields/schedule.py
+  h_4b260d30a53a95 43
+python/sglang/srt/configs/load_config.py
+  h_4b260d30a53a95 47,110-113
+python/sglang/srt/disaggregation/common/conn.py
+  h_4b260d30a53a95 2721,2741-2742,3191-3213,3223,3226,3235-3238,3243-3248
+python/sglang/srt/disaggregation/decode.py
+  h_4b260d30a53a95 3338-3343,3345,3350-3353,3966-3991,4015-4025,4035-4084,4086-4094,4097-4098,4100-4103,4106-4107,4110-4124,4126-4139,4141,4143-4167,4169-4177,4180
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_4b260d30a53a95 309-311,407,2857-2861,2871,3283-3291,3294-3296,3496-3523,3538
+python/sglang/srt/disaggregation/nixl/conn.py
+  h_4b260d30a53a95 3613
+python/sglang/srt/entrypoints/http_server.py
+  h_4b260d30a53a95 219,475-487,557,3238-3245,3262-3309,3311-3313
+python/sglang/srt/entrypoints/multi_worker_server.py
+  h_4b260d30a53a95 1-122
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 886-892,895-898
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  h_4b260d30a53a95 74,1730,1734
+python/sglang/srt/managers/cache_controller.py
+  h_4b260d30a53a95 467-475,1417-1445,1449-1469,1473-1484,1486-1488,1608-1625,1629-1642
+python/sglang/srt/managers/load_snapshot.py
+  h_4b260d30a53a95 47,54,647-696
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  h_4b260d30a53a95 54,67,426,488-505,511-514
+python/sglang/srt/managers/scheduler.py
+  h_4b260d30a53a95 3889-3893,3984-4025,4071-4079,6116,6365-6370
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_4b260d30a53a95 1244-1247
+python/sglang/srt/managers/scheduler_components/metrics_reporter.py
+  h_4b260d30a53a95 104-108,1487,1490-1491,1518-1524,1562-1563,1578,1588-1682
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_4b260d30a53a95 480-489,494-495,499-500,503-509
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_4b260d30a53a95 429-430,644-647
+python/sglang/srt/managers/tokenizer_control_mixin.py
+  h_4b260d30a53a95 334-338
+python/sglang/srt/managers/tokenizer_manager.py
+  h_4b260d30a53a95 246,3109-3129,4356-4359
+python/sglang/srt/mem_cache/hicache_storage.py
+  h_4b260d30a53a95 113-117
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  h_4b260d30a53a95 1605-1646
+python/sglang/srt/model_executor/model_runner.py
+  h_4b260d30a53a95 196-197,448-449,770-784,1401-1407,1489-1490,1501-1502
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  h_4b260d30a53a95 306-307,332-333,447-451
+python/sglang/srt/model_loader/loader.py
+  h_4b260d30a53a95 355-361,3454-3578,4422,4480-4482
+python/sglang/srt/models/glm4_moe.py
+  h_4b260d30a53a95 1288-1322,1337
+python/sglang/srt/observability/metrics_collector.py
+  h_4b260d30a53a95 153,715-724,733-749,756-760,1599,1606-1610,1893-1896
+python/sglang/srt/observability/req_time_stats.py
+  h_4b260d30a53a95 720,814
+python/sglang/srt/rfork/rfork_worker.py
+  h_4b260d30a53a95 1-343
+python/sglang/srt/rfork/seed_server.py
+  h_4b260d30a53a95 1-93
+python/sglang/srt/rfork/transfer_engine.py
+  h_4b260d30a53a95 1-212
+python/sglang/srt/rfork/utils.py
+  h_4b260d30a53a95 1-253
+python/sglang/srt/utils/cudacore_pyspy_dump_utils.py
+  h_4b260d30a53a95 90-112
+python/sglang/srt/utils/process.py
+  h_4b260d30a53a95 38,46,63-65
+test/registered/unit/disaggregation/test_deferred_decode_kv_release.py
+  h_4b260d30a53a95 668-671,673,676,679-687,693,697-698,706,709,731,776,783,810-815,817,826
+test/registered/unit/disaggregation/test_tracker_pd_hardening_and_rfork.py
+  h_4b260d30a53a95 1-437
+test/registered/unit/observability/test_forward_pass_metrics.py
+  h_4b260d30a53a95 1207-1209,1223-1224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b05b68f908a6e5a4f4025361ae78f0de3b613b0",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

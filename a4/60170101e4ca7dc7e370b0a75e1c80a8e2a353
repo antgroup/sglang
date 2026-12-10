@@ -1,0 +1,33 @@
+python/sglang/srt/layers/moe/topk.py
+  s_8bc7f034952cf5::t_94eb49f5f8af40 1805
+  s_8bc7f034952cf5::t_d77205ec9205c8 1577-1586,1612
+  s_8bc7f034952cf5::t_131b6a73d3cb49 1435,1437,1446-1447,1810,1812,1823-1824
+test/registered/unit/models/test_kimi_k3_tgv_registration.py
+  s_8bc7f034952cf5::t_88799756669081 17,25-28,30-38,50-52
+  s_8bc7f034952cf5::t_d77205ec9205c8 1-16,18-24,29,39-49,53-64
+test/registered/unit/layers/moe/test_topk_routing_inputs.py
+  s_8bc7f034952cf5::t_c8ad67bdbfb466 663-667
+  s_8bc7f034952cf5::t_d77205ec9205c8 53,628,651-662,668-700
+  s_8bc7f034952cf5::t_56d725313cd729 632-639,646
+  s_8bc7f034952cf5::t_e480c9d67d73cf 629-631,640-645,647-650
+  s_8bc7f034952cf5::t_3b923b8aac3a07 701-702
+python/sglang/srt/models/kimi_k3.py
+  s_8bc7f034952cf5::t_d77205ec9205c8 216-221,224,229-231,233-235,3851
+  s_8bc7f034952cf5::t_88799756669081 222-223,225-228,232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a460170101e4ca7dc7e370b0a75e1c80a8e2a353",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

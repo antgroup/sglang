@@ -1,0 +1,88 @@
+python/sglang/kernels/jit/csrc/distributed/glm53_moe_finalize.cuh
+  h_0eaad948cda463 1-152
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm.cuh
+  h_0eaad948cda463 20-21,61-71,286-288,305-311,313-318,359,378-390,556,564-565,570-582,630-641,664-675
+python/sglang/kernels/jit/csrc/glm53/decode_fp8_topk_ag.cuh
+  h_0eaad948cda463 1-218
+python/sglang/kernels/jit/csrc/glm53/kda_interleaved_rs_pull.cuh
+  h_0eaad948cda463 1-196
+python/sglang/kernels/jit/csrc/glm53/moe_fused_mul_sum_rs.cuh
+  h_0eaad948cda463 1-420
+python/sglang/kernels/jit/csrc/glm53/rmsnorm_multicast_ag.cuh
+  h_0eaad948cda463 1-637
+python/sglang/kernels/ops/communication/__init__.py
+  h_0eaad948cda463 18-39
+python/sglang/kernels/ops/communication/glm53_decode_fp8_topk_ag.py
+  h_0eaad948cda463 1-110
+python/sglang/kernels/ops/communication/glm53_moe_finalize.py
+  h_0eaad948cda463 1-376
+python/sglang/kernels/ops/communication/kda_interleaved_rs_pull.py
+  h_0eaad948cda463 1-55
+python/sglang/kernels/ops/communication/moe_fused_mul_sum_rs.py
+  h_0eaad948cda463 1-101
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  h_0eaad948cda463 48-82
+python/sglang/kernels/ops/communication/rmsnorm_multicast_ag.py
+  h_0eaad948cda463 1-116
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_0eaad948cda463 158-202,288-301,352-358,600-610,612-626
+python/sglang/srt/distributed/device_communicators/mooncake_transfer_engine.py
+  h_0eaad948cda463 14,18,30-34,166-169,184-200,203-205,207-237,263-277
+python/sglang/srt/distributed/device_communicators/symm_workspace.py
+  h_0eaad948cda463 63-65,504-505
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_cp_ag.py
+  h_0eaad948cda463 1-1895
+python/sglang/srt/distributed/dsv41_shm_ipc.py
+  h_0eaad948cda463 1-988
+python/sglang/srt/layers/communication/glm53_fused_rs.py
+  h_0eaad948cda463 1-1219
+python/sglang/srt/layers/cp/cp_decode_attn_tp.py
+  h_0eaad948cda463 23,38-42,71-99,195
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 31,33,41,77-127,148-155,175,234-235,243-246,348-379,420-456,467,471,476-483
+python/sglang/srt/layers/cp/interleave_kpool.py
+  h_0eaad948cda463 6,9,13,19,26-27
+python/sglang/srt/layers/layer_boundary/boundary.py
+  h_0eaad948cda463 92,98-102
+python/sglang/srt/layers/layer_boundary/construction.py
+  h_0eaad948cda463 291,350-354
+python/sglang/srt/layers/layer_boundary/exit.py
+  h_0eaad948cda463 252-263
+python/sglang/srt/layers/layer_boundary/factories.py
+  h_0eaad948cda463 1412-1415,1458-1459
+python/sglang/srt/layers/layer_boundary/ops.py
+  h_0eaad948cda463 17,32,159-183,185-215,505-519
+python/sglang/srt/layers/layer_boundary/prepare.py
+  h_0eaad948cda463 28-30,32,229-234,585,590-592,596-597,602-610,613-614
+python/sglang/srt/layers/layer_boundary/stage.py
+  h_0eaad948cda463 207-214,219-233,263-338
+python/sglang/srt/layers/moe/moe_runner/glm53_decode_fp8_topk.py
+  h_0eaad948cda463 1-218
+test/registered/kernels/ops/communication/test_glm53_moe_finalize.py
+  h_0eaad948cda463 1-176
+test/registered/unit/disaggregation/test_common_sender_lifecycle.py
+  h_0eaad948cda463 192-262
+test/registered/unit/distributed/test_dsv41_shm_ipc.py
+  h_0eaad948cda463 1-376
+test/registered/unit/distributed/test_glm53_v10_prefill_pack2.py
+  h_0eaad948cda463 1-1311
+test/registered/unit/distributed/test_glm53_v11_nvlink_comm.py
+  h_0eaad948cda463 1-1597
+test/registered/unit/test_glm53_decode_fp8_topk_ag.py
+  h_0eaad948cda463 1-1083
+test/unit/layer_boundary/test_glm53_fused_rs.py
+  h_0eaad948cda463 1-310
+test/unit/test_glm53_cp4_comm_opt.py
+  h_0eaad948cda463 1-1441
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ae46a5a44efa2c832ddbc2dfff81cfdf917a0311",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

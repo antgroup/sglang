@@ -1,0 +1,26 @@
+test/registered/unit/disaggregation/test_epd_fault_injection.py
+  s_192bfc165d8f62::t_9d2dd1be91c77d 586,744,754-755,757-760
+  s_192bfc165d8f62::t_9401220ba66fc1 581,602-617,713-715,729-731
+  s_192bfc165d8f62::t_2ce4182c5f8ddc 36,583,741
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "be8180f6f52f25e792976826766234fc93e65202",
+  "prompts": {},
+  "sessions": {
+    "s_192bfc165d8f62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a246b9-506c-7351-b61c-a06685a6e78e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2ce4182c5f8ddc": 7,
+    "t_9401220ba66fc1": 7,
+    "t_9d2dd1be91c77d": 7
+  }
+}

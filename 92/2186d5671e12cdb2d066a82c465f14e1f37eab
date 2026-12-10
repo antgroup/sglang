@@ -1,0 +1,54 @@
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 361-370,1010-1015,1651-1656
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  h_4b260d30a53a95 6,24,475,1107-1111,1150-1180
+python/sglang/srt/layers/quantization/mxfp4_flashinfer_trtllm_moe.py
+  h_4b260d30a53a95 273-279,281,283-284,286,289-290,292,294-295,297,300-312
+python/sglang/srt/layers/quantization/nvfp4_online.py
+  h_4b260d30a53a95 456-464
+python/sglang/srt/mem_cache/pool_host/common.py
+  h_4b260d30a53a95 35-158,397
+python/sglang/srt/mem_cache/pool_host/mha.py
+  h_4b260d30a53a95 53,55,252-267,275-282,1048-1055,1074-1088
+python/sglang/srt/mem_cache/pool_host/mla.py
+  h_4b260d30a53a95 42,44,377-380,418-433,439-448
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  h_4b260d30a53a95 4,296-432,457-470,472,474
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  h_4b260d30a53a95 262-263,265-272
+python/sglang/srt/model_executor/runner_backend/base_graph_backend.py
+  h_4b260d30a53a95 18-19,21,31-49,92,97-105
+python/sglang/srt/model_executor/runner_backend/breakable_cuda_graph_backend.py
+  h_4b260d30a53a95 31-33,140-166,168,173-174,221-223
+python/sglang/srt/model_executor/runner_backend/full_cuda_graph_backend.py
+  h_4b260d30a53a95 30,33,167-183,185-196,198,203-207
+python/sglang/srt/model_loader/loader.py
+  h_4b260d30a53a95 35,479-490,493-510,521-523,707-712,929-934,4255-4270,4276-4293,4300-4303,4331-4335,4373,4391-4398,4400-4407,4415-4416,4419-4633,4639,4642-4651,4653-4657,4659-4733,4735-4806,4808-4814
+python/sglang/srt/model_loader/weight_utils.py
+  h_4b260d30a53a95 1087,1092-1095,1098,1103,1107,1116,1119,1125,1140,1156-1178,1488-1509,1775-1778,1780-1782,1784-1813
+python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
+  h_4b260d30a53a95 16,85-154,396-426,440-445,565,568-578,604,680,714,727-731
+python/sglang/srt/utils/compile_cache.py
+  h_4b260d30a53a95 2,800-944,964-970,1103-1113
+test/registered/unit/mem_cache/test_mem_pool_host.py
+  h_4b260d30a53a95 1801-2238
+test/registered/unit/model_executor/runner_backend/test_full_cuda_graph_backend.py
+  h_4b260d30a53a95 224-458
+test/registered/unit/model_loader/test_runai_model_streamer_loader.py
+  h_4b260d30a53a95 465-1905
+test/registered/unit/models/test_deepseek_fast_expert_dispatch.py
+  h_4b260d30a53a95 1-382
+test/registered/unit/utils/test_compile_cache.py
+  h_4b260d30a53a95 10,14,1156-1333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "922186d5671e12cdb2d066a82c465f14e1f37eab",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_787fd455261271 156-157,159-161,166,168-170
+  s_e4f6b4e83692e9::t_5dce7fe33db837 155,158,162-165,229
+  s_e4f6b4e83692e9::t_e37c429f62b422 146-148
+python/sglang/srt/layers/attention/linear/utils.py
+  s_e4f6b4e83692e9::t_787fd455261271 51-53
+  s_e4f6b4e83692e9::t_5dce7fe33db837 22
+python/sglang/srt/server_args.py
+  s_e4f6b4e83692e9::t_5dce7fe33db837 436,7044
+  s_e4f6b4e83692e9::t_cbd1486a5e910f 7096,7102
+docs/references/ling_flashinfer_kda_prefill.md
+  s_e4f6b4e83692e9::t_cbd1486a5e910f 11-12
+python/sglang/srt/models/kimi_linear.py
+  s_e4f6b4e83692e9::t_5dce7fe33db837 452
+test/registered/unit/layers/attention/test_ling_flashinfer_kda_prefill.py
+  s_e4f6b4e83692e9::t_8b919a416bad9c 131
+  s_e4f6b4e83692e9::t_cbd1486a5e910f 111-121,125-130,132-143,147-148
+  s_e4f6b4e83692e9::t_e37c429f62b422 122-124,144-146
+python/sglang/srt/layers/attention/linear/kernels/kda_cudnn.py
+  s_e4f6b4e83692e9::t_5dce7fe33db837 34,47-48,85,148-151
+  s_e4f6b4e83692e9::t_787fd455261271 41,44-46,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "43a8bcbf9d70fe7f286b007eb12afdccca6e6f59",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

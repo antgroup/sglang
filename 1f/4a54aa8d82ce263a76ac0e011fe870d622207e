@@ -1,0 +1,30 @@
+test/registered/spec/dspark/test_bailing_hidden_capture.py
+  s_5e9857548475ef::t_b719e2858d4336 140,186,208-226,230-289
+  s_5e9857548475ef::t_394ab0949cca4b 227-229
+  s_5e9857548475ef::t_1adb91cdaca3e5 290
+python/sglang/srt/models/bailing_moe_v3.py
+  s_5e9857548475ef::t_45bfffa3685d61 3080-3083,3136,3584-3586
+  s_5e9857548475ef::t_d49f67e3e64b6f 2782,3020-3023,3076-3079,3084-3085,3124-3135,3137-3142,3583,3587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1f4a54aa8d82ce263a76ac0e011fe870d622207e",
+  "prompts": {},
+  "sessions": {
+    "s_5e9857548475ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6c-3452-7780-9bf1-98341c2e85bb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_394ab0949cca4b": 25,
+    "t_45bfffa3685d61": 25,
+    "t_b719e2858d4336": 25,
+    "t_d49f67e3e64b6f": 24
+  }
+}

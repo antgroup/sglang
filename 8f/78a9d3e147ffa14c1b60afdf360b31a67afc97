@@ -1,0 +1,25 @@
+test/registered/unit/layers/attention/test_attention_graph_metadata_reuse.py
+  s_f5a50be0fc3a60::t_fab1f0a08675f2 25-79
+python/sglang/srt/hardware_backend/sail/attention/flashmla_backend.py
+  s_f5a50be0fc3a60::t_150b0c014c7fac 124
+python/sglang/srt/layers/attention/flashmla_backend.py
+  s_f5a50be0fc3a60::t_cd39320ab4af08 98-104,112-113,217,239,248,326,485,559,564
+  s_f5a50be0fc3a60::t_150b0c014c7fac 440,443-451,479-483,561-563
+  s_f5a50be0fc3a60::t_fab1f0a08675f2 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8f78a9d3e147ffa14c1b60afdf360b31a67afc97",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

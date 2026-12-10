@@ -1,0 +1,124 @@
+python/sglang/srt/speculative/ling_block_verify.py
+  s_f5a50be0fc3a60::t_07f4740dca1783 145,189
+  s_f5a50be0fc3a60::t_7129a398670b2f 1-45,48-107,109-111,113-117,119-144,146-153,163-179,180-182,190-191,203,208-240,243-263
+  s_f5a50be0fc3a60::t_25a7c29b5cad41 46-47,108,112,118
+  s_f5a50be0fc3a60::t_fab1f0a08675f2 159
+  s_f5a50be0fc3a60::t_838db860307da6 154-156,162,183-188,192-202,204-207,241-242
+  s_f5a50be0fc3a60::t_58dd49007994d2 161
+  s_f5a50be0fc3a60::t_4446c83759a9bf 157-158,160
+test/registered/kernels/ops/speculative/test_block_verification.py
+  s_f5a50be0fc3a60::t_677ad00dadd88c 456-548
+  s_f5a50be0fc3a60::t_07f4740dca1783 549-550
+  s_f5a50be0fc3a60::t_755762f7063a4a 551-583
+python/sglang/kernels/ops/speculative/block_verify.py
+  s_f5a50be0fc3a60::t_96d10a0759b0db 1-16,32-33,43-48,52-61,64-74,78-79,81-90,94-103,106-121,125-155,157-186,190-194,197-201,203-205,208-221,224-238
+  s_f5a50be0fc3a60::t_838db860307da6 18-31,34-42,49-51,62-63,75-77,80,91-93,104-105,122-124,156,187-189,195-196,202,206-207,222-223
+  s_f5a50be0fc3a60::t_4eca5cc46c7b82 17
+python/sglang/srt/speculative/spec_utils.py
+  s_f5a50be0fc3a60::t_25a7c29b5cad41 309-310,314-316
+  s_f5a50be0fc3a60::t_0b6c10270f9131 296-297,299-308,311-313,317-321
+  s_f5a50be0fc3a60::t_07f4740dca1783 298
+python/sglang/srt/speculative/eagle_worker_common.py
+  s_f5a50be0fc3a60::t_7129a398670b2f 886-892,952-954
+python/sglang/kernels/ops/sampling/eagle_proposal.py
+  s_f5a50be0fc3a60::t_0b6c10270f9131 1-129
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_f5a50be0fc3a60::t_f9fb35286da3a1 291-296
+  s_f5a50be0fc3a60::t_7129a398670b2f 268,272-275
+  s_f5a50be0fc3a60::t_25a7c29b5cad41 269-271,1034-1037
+test/registered/unit/spec/test_draft_probs_reduced_vocab.py
+  s_f5a50be0fc3a60::t_fa86ae65fdffae 26-53
+test/registered/unit/layers/attention/test_attention_graph_metadata_reuse.py
+  s_f5a50be0fc3a60::t_fab1f0a08675f2 25-79
+python/sglang/srt/hardware_backend/sail/attention/flashmla_backend.py
+  s_f5a50be0fc3a60::t_150b0c014c7fac 124
+python/sglang/srt/layers/attention/flashmla_backend.py
+  s_f5a50be0fc3a60::t_cd39320ab4af08 98-104,112-113,217,239,248,326,485,559,564
+  s_f5a50be0fc3a60::t_150b0c014c7fac 440,443-451,479-483,561-563
+  s_f5a50be0fc3a60::t_fab1f0a08675f2 44
+python/sglang/kernels/ops/attention/kda_input_quant_beta.py
+  s_f5a50be0fc3a60::t_fd30ace324e702 13
+  s_f5a50be0fc3a60::t_74d5a2dde2f5a9 1-12,14-69
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_2631b30cecd092 1260-1275
+  s_f5a50be0fc3a60::t_dae64c761fd3b0 1276
+  s_f5a50be0fc3a60::t_58dd49007994d2 613-621
+test/registered/kernels/ops/attention/test_kda_input_quant_beta.py
+  s_f5a50be0fc3a60::t_755762f7063a4a 1-5,7-23,28-34
+  s_f5a50be0fc3a60::t_1af032f91a95c0 6,24-27
+python/sglang/srt/layers/quantization/humming.py
+  s_f5a50be0fc3a60::t_2631b30cecd092 1108-1109
+  s_f5a50be0fc3a60::t_cd39320ab4af08 1110-1112
+python/sglang/srt/layers/moe/moe_runner/ling_h20_tuning.py
+  s_f5a50be0fc3a60::t_58dd49007994d2 313-315
+  s_f5a50be0fc3a60::t_98c4f84f9f935d 261-268,276,308-312,316-321
+test/registered/kernels/ops/gemm/test_ling_router_matvec.py
+  s_f5a50be0fc3a60::t_1af032f91a95c0 1-23
+python/sglang/kernels/ops/gemm/router_gate_matvec.py
+  s_f5a50be0fc3a60::t_58dd49007994d2 77-78,88-93,97-99,105-108,173,184-185
+  s_f5a50be0fc3a60::t_1af032f91a95c0 123,167-172
+  s_f5a50be0fc3a60::t_08bc4b6e3e8c69 79-87,94-96,100-104,120-122,174-183
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_1af032f91a95c0 156-163,174-175,247-249
+  s_f5a50be0fc3a60::t_5b4afc841209b8 112-114
+test/registered/unit/sampling/test_sampling_batch_info.py
+  s_f5a50be0fc3a60::t_755762f7063a4a 620-626
+python/sglang/kernels/jit/csrc/sampling/bf16_nucleus.cuh
+  s_f5a50be0fc3a60::t_1dc387396a18c1 5-6,8,10,52-53,57-58,74-75,79-85,97-98,103-104,111-112,148-149,154-162,189-190
+  s_f5a50be0fc3a60::t_9b0247276838e6 1-4,7,9,11-51,54-56,59-73,76-78,86-96,99-102,105-110,113-147,150-153,163-188,191-194
+python/sglang/kernels/ops/sampling/bf16_nucleus.py
+  s_f5a50be0fc3a60::t_9b0247276838e6 1-29
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_f5a50be0fc3a60::t_4446c83759a9bf 133-135,153,155,310-311,644
+python/sglang/srt/layers/logits_processor.py
+  s_f5a50be0fc3a60::t_838db860307da6 1311-1313,1318-1319
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_1af032f91a95c0 41-54
+  s_f5a50be0fc3a60::t_5b4afc841209b8 102-104
+test/registered/attention/test_ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_42f589e6bde977 150-189
+  s_f5a50be0fc3a60::t_2acd2de9387a0d 95-97,103-106
+  s_f5a50be0fc3a60::t_fb61c5b1b6670d 190-217
+python/sglang/kernels/ops/attention/ling_mqa_query_pack.py
+  s_f5a50be0fc3a60::t_42f589e6bde977 13-23,42-44,48-50,68-77
+  s_f5a50be0fc3a60::t_0b651ae906832c 1-12,24-41,45-47,51-67,78-80
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_0b651ae906832c 104-105,155-170,180-181,208-211
+  s_f5a50be0fc3a60::t_42f589e6bde977 171-173,183-185,212
+  s_f5a50be0fc3a60::t_5527c5aad3c2f1 122-124,131-136,138-142,144-153
+  s_f5a50be0fc3a60::t_cf6d026c41daea 10
+python/sglang/kernels/ops/attention/__init__.py
+  s_f5a50be0fc3a60::t_ab56b601e48a81 78-88
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel1.cuh
+  s_f5a50be0fc3a60::t_ca0f2e02995f7d 149-159,161-176
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel2.cuh
+  s_f5a50be0fc3a60::t_6ca08d95e6f3ce 202-203,224,229,304-311
+  s_f5a50be0fc3a60::t_b70ded523be88e 82,92-94,111-112,216,263,348,362-363,458,891,893-899,911-913,916-932,934
+  s_f5a50be0fc3a60::t_003b3827672dd8 79
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_launch.cu
+  s_f5a50be0fc3a60::t_6a9df41620beb1 184-190,191-200,203,205-206,208-217,219-241,243-246,248
+  s_f5a50be0fc3a60::t_b70ded523be88e 106-107,177,201,204,250
+  s_f5a50be0fc3a60::t_ec2922638e9bc7 79,104
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_6dc61d0321ea77 1502,1571-1583
+  s_f5a50be0fc3a60::t_cf6d026c41daea 1498-1501,1503
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_cf6d026c41daea 637,639
+  s_f5a50be0fc3a60::t_6dc61d0321ea77 638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3df4df978013a12e2fddbc5e9caf488c5c77effa",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

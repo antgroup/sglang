@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/benchmark/bench_dsa_row_mapped_topk.py
+  s_94f5a457f10410::t_3b858da2501bae 60-62,65-71,76-81,83-88,97-102,112-114,122-134,146-148
+  s_94f5a457f10410::t_ed28bb6a86eafa 1-59,63-64,72-75,82,89-96,103-111,115-121,135-145,149-152
+python/sglang/kernels/jit/csrc/dsa/kpool_topk_transform.cuh
+  s_94f5a457f10410::t_d65f0cf89a12e6 331
+python/sglang/srt/layers/attention/dsa/dsa_topk_backend.py
+  s_94f5a457f10410::t_a594fa762ca805 164,169
+  s_94f5a457f10410::t_3b858da2501bae 170-174
+  s_94f5a457f10410::t_b69b5c3075f3b8 163,165-168,192-193
+  s_94f5a457f10410::t_d65f0cf89a12e6 175-191
+python/sglang/kernels/ops/moe/kpool_topk_transform.py
+  s_94f5a457f10410::t_d65f0cf89a12e6 12
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_94f5a457f10410::t_b69b5c3075f3b8 1317-1318
+test/registered/kernel/jit/test_fast_topk.py
+  s_94f5a457f10410::t_150c4e7d6bc5a0 131-144,151-162
+  s_94f5a457f10410::t_3b858da2501bae 145-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f8f9dfc0b43e43cc0a2de8369bf2f9625d89e45e",
+  "prompts": {},
+  "sessions": {
+    "s_94f5a457f10410": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e427-cd5e-7760-9efe-e544dbbb2bd5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

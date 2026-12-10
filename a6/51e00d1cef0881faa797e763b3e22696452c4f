@@ -1,0 +1,32 @@
+python/sglang/srt/layers/moe/moe_runner/triton_utils/moe_align_block_size.py
+  s_0dc7f5d19ccfc9::t_44a53c6646e613 81-82
+test/registered/kernels/ops/moe/test_moe_align_block_size.py
+  s_0dc7f5d19ccfc9::t_2cf697d005d1e6 182-183,299-300,366-417
+  s_0dc7f5d19ccfc9::t_31cbfb15976a39 418-419
+python/sglang/kernels/aot/csrc/moe/moe_align_kernel.cu
+  s_0dc7f5d19ccfc9::t_31e9f8dd91b2a8 76-77,82-83
+  s_0dc7f5d19ccfc9::t_e1bc334e89a7de 216
+  s_0dc7f5d19ccfc9::t_d684acbebc8871 84
+python/sglang/kernels/jit/csrc/moe/moe_align_kernel.cu
+  s_0dc7f5d19ccfc9::t_31e9f8dd91b2a8 90-91,96-98,362-363,368-370
+  s_0dc7f5d19ccfc9::t_e1bc334e89a7de 229
+python/sglang/kernels/jit/csrc/trtllm_lora_temp/moe_lora_merged_align_kernel.cu
+  s_0dc7f5d19ccfc9::t_31e9f8dd91b2a8 171-172,177-179,349-350,355-356
+  s_0dc7f5d19ccfc9::t_1caca212425100 357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a651e00d1cef0881faa797e763b3e22696452c4f",
+  "prompts": {},
+  "sessions": {
+    "s_0dc7f5d19ccfc9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15f79-b971-7f43-953e-370a8f286888",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

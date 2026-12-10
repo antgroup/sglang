@@ -1,0 +1,58 @@
+test/registered/unit/multimodal/test_feature_identity.py
+  s_1adff4d92979c6::t_5e2c7a0749a640 54,406,414,431,458,468,505-529,536-540,545-548,552-556
+  s_1adff4d92979c6::t_9f59ec704aa69e 29-32,407-413,445-447,470-473,530-535,541-544,549-551,557-560,569-579
+  s_1adff4d92979c6::t_d4af36f500b237 444
+  s_1adff4d92979c6::t_899f40d532790c 562-568,580
+  s_1adff4d92979c6::t_6f539ee9e79322 561
+python/sglang/srt/disaggregation/decode_kvcache_offload_manager.py
+  s_1adff4d92979c6::t_052d0624ab7977 233,254,259
+  s_1adff4d92979c6::t_8c4670664e519e 40,76,83,217,222,226,243,249-250
+  s_1adff4d92979c6::t_2c7e005dadde63 235-237,255-258
+  s_1adff4d92979c6::t_9f59ec704aa69e 218-220,251-253
+  s_1adff4d92979c6::t_b572cb7330610a 234
+  s_1adff4d92979c6::t_5d90c03d94ec92 34,221
+python/sglang/srt/managers/schedule_batch.py
+  s_1adff4d92979c6::t_93b1878e416a42 1050,1780
+test/registered/unit/mem_cache/test_session_token_share_unit.py
+  s_1adff4d92979c6::t_2c7e005dadde63 109-111
+  s_1adff4d92979c6::t_95d98997a125bc 105,113-114,116
+python/sglang/srt/mem_cache/media_radix_key.py
+  s_1adff4d92979c6::t_4f39ac56577255 18-23,104
+docs/docs/advanced_features/vlm_query.mdx
+  s_1adff4d92979c6::t_93b1878e416a42 60-63
+python/sglang/srt/managers/scheduler.py
+  s_1adff4d92979c6::t_93b1878e416a42 3940-3941,3953
+  s_1adff4d92979c6::t_5d90c03d94ec92 3100
+test/registered/unit/disaggregation/test_decode_hicache_tree_core.py
+  s_1adff4d92979c6::t_a002d077b61236 29,103-105,109-111,115,120-132,136,140-141,146-147
+  s_1adff4d92979c6::t_9f59ec704aa69e 106-108,112-114,116-119,133-135,137-139,142-145
+python/sglang/srt/mem_cache/radix_cache.py
+  s_1adff4d92979c6::t_93b1878e416a42 96-98
+python/sglang/srt/disaggregation/decode_hicache_mixin.py
+  s_1adff4d92979c6::t_93b1878e416a42 92-93,110,152,156,159
+python/sglang/srt/managers/tokenizer_manager.py
+  s_1adff4d92979c6::t_4f39ac56577255 160,2076,2078-2079
+  s_1adff4d92979c6::t_5812712be09f9d 2077
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_1adff4d92979c6::t_a002d077b61236 32,121
+  s_1adff4d92979c6::t_95839ff323cde8 167-168,172-181,185-190,194-195,202-205,213
+  s_1adff4d92979c6::t_9f59ec704aa69e 169-171,182-184,191-193,196-201,206-212
+test/registered/unit/managers/test_scheduler_pause_generation.py
+  s_1adff4d92979c6::t_95d98997a125bc 249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "217078e709a9b63c524815b26845966a2e22b69a",
+  "prompts": {},
+  "sessions": {
+    "s_1adff4d92979c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be6-f6ad-76a3-8bdb-929c9b386050",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

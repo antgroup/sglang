@@ -1,0 +1,48 @@
+python/sglang/kernels/ops/attention/fla/fused_kda_prefill_quant.py
+  h_1f940cd96f2dab 1-121
+python/sglang/kernels/ops/mamba/causal_conv1d_rowmajor.py
+  h_1f940cd96f2dab 1-187
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 1062-1065
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1f940cd96f2dab 652-668,670-674,676-741,743-745,761
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_1f940cd96f2dab 243
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_ep4_h20_ns3.json
+  h_1f940cd96f2dab 1-72
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_1f940cd96f2dab 954-962,985,989-994,1005,1015
+python/sglang/srt/layers/moe/moe_runner/humming_tuning_profiles.py
+  h_1f940cd96f2dab 86-101
+python/sglang/srt/layers/moe/utils.py
+  h_1f940cd96f2dab 658
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 1104
+python/sglang/srt/managers/schedule_batch.py
+  h_1f940cd96f2dab 2888-2900
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_1f940cd96f2dab 2134-2146,2149-2152
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_1f940cd96f2dab 847-868
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_1f940cd96f2dab 872-884
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 722-759,1347-1353
+python/sglang/srt/models/deepseek_v2.py
+  h_1f940cd96f2dab 2290-2329
+python/sglang/srt/models/kimi_linear.py
+  h_1f940cd96f2dab 595,597-600
+python/sglang/srt/models/ling_v3_dspark.py
+  h_1f940cd96f2dab 211-281,285-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5582e091c17192d4db3746d56ca2f397ec4f6f78",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,202 @@
+docs/advanced_features/image_prefix_cache.md
+  h_0eaad948cda463 1-200
+python/sglang/srt/disaggregation/encoder/config.py
+  h_0eaad948cda463 1-13
+python/sglang/srt/disaggregation/encoder/health.py
+  h_0eaad948cda463 1-103
+python/sglang/srt/disaggregation/encoder/http_server.py
+  h_0eaad948cda463 25,29-30,46,75-87,95,106,108-109,113-115,124,142-145,174-207,218-229,235-240,276-314,317,321-337,354-358,361-378,485-488,490-496,530-595,759-770,810-819
+python/sglang/srt/disaggregation/encoder/mm_meta.py
+  h_0eaad948cda463 1-426
+python/sglang/srt/disaggregation/encoder/prefix_prewarm.py
+  h_0eaad948cda463 1-197
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  h_0eaad948cda463 22-24,99-135,162-164,204-212,355-360,372,377-378,383-391,744-748
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_0eaad948cda463 2-3,5,7,19-20,29,33-34,44,84-133,188,190,195-198,220,223,251,255-258,283,285-295,297-300,305-311,325-345,389-393,404-407,412-418,437-441,651,909-976,994-999,1047-1365,1405,1524-1526,1554-1555,1578-1583,1590,1598,1609,1624-1628,1637-1674,1687-1700,1703-1715,1726,1732-1733,1738-1756,1785,1891,1942-1943,1954-1957,1967-2002,2028,2030-2042,2044-2052,2054,2140-2141,2176-2178,2306-2317,2441,2463-2506,2508-2514,2538-2541,2549-2554,2559,2573-2576,2586,2699-2777,2790,2808,2933-2942,2950,2959-2960,2962-2963,2965,2969-2979,2984,2990,2992-2994,2999,3013-3083,3093,3096,3147,3180-3181,3190-3192,3200-3202,3205-3206,3233-3235,3266-3274,3278,3286,3302,3311-3312,3319,3334-3336,3351-3352,3362-3364,3367-3369,3484-3486,3524-3529,3541-3558,3587-3588,3600-3623,3625-3626,3628-3632,3634,3636-3644,3646,3648-3650,3668-3822,3865-3866,3868-3870
+python/sglang/srt/disaggregation/encoder/request_image_cache.py
+  h_0eaad948cda463 1-252
+python/sglang/srt/disaggregation/encoder/runtime.py
+  h_0eaad948cda463 29,145-150,169-176,193-196,254-257,271-289,333,337-345,392-417,445-447,677-684,718,723,727,1334-1336,1526-1531
+python/sglang/srt/disaggregation/encoder/server.py
+  h_0eaad948cda463 3,26-33,37,93,96,336-337,514-515,517-518,520-525,529-537,619-623,706-717,761-771,1063-1065,1073-1102,1208-1227,1277-1282,1300-1305,1322-1323,1741-1742,1770-1771,1858,1865-1870,2004-2008,2043-2052,2056-2063,2067,2075-2077,2139-2140,2142-2143,2186-2193,2198,2209,2301-2304,2339-2340,2372-2376,2382-2384,2386-2389,2396,2407-2413,2415-2417,2419-2422,2424-2425,2427-2431,2435-2510,2512-2519,2533
+python/sglang/srt/entrypoints/http_server.py
+  h_0eaad948cda463 140-145,462-485,2507-2523,2526-2528,2530-2531,2539,2542-2544,2546-2571,2578,2581-2583,2587,2600,2609,2648,2651,2655,2679-2680,2688-2704,2734-2737,2743,2783,2785-2794,2798,2802,2805-2809,2812-2816,2827-2828,2830
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  h_0eaad948cda463 45,92-153,262-271,336,346-348,361,364,409-412,441-447,471,479-486
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_0eaad948cda463 1101
+python/sglang/srt/entrypoints/openai/serving_base.py
+  h_0eaad948cda463 16,18-22,24,48-49,52-56,111-118,137-156
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_0eaad948cda463 4,9,15,18,123-127,142-148,188-220,1154,1255,1263-1286,1342-1346,1827,1874-1881,1914-1918,2009-2014,2072-2073,2257-2288,2295-2297,2299,2315-2317,2319,2335,2365-2366,2368,2386-2387,2393,2397,2402-2416,2418,2427,2430,2440,2449-2453,2455-2460,2462-2479,2581-2583,2638,2710-2717,2898-2904,3397-3402
+python/sglang/srt/entrypoints/server_utils.py
+  h_0eaad948cda463 33,148,156
+python/sglang/srt/hf_transformers/fastokens_compat.py
+  h_0eaad948cda463 1-173
+python/sglang/srt/hf_transformers/processor.py
+  h_0eaad948cda463 420-426
+python/sglang/srt/hf_transformers/tokenizer.py
+  h_0eaad948cda463 467-469
+python/sglang/srt/managers/deferred_image_mixin.py
+  h_0eaad948cda463 1-368
+python/sglang/srt/managers/detokenizer_manager.py
+  h_0eaad948cda463 56,61,90-93,175,177-180,184-190
+python/sglang/srt/managers/image_prefix_mixin.py
+  h_0eaad948cda463 1-386
+python/sglang/srt/managers/long_prompt_tokenizer.py
+  h_0eaad948cda463 1-271
+python/sglang/srt/managers/mm_data_processor.py
+  h_0eaad948cda463 146-150,158
+python/sglang/srt/managers/mm_utils.py
+  h_0eaad948cda463 27,885,887-889,892-900,1679-1684,1713-1720,1787-1792
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  h_0eaad948cda463 41-42,53,72,74,357-361,369-372,375-378,397,404-407,453-457,481-511,554-556
+python/sglang/srt/mem_cache/allocation.py
+  h_0eaad948cda463 68-70,85,87-94,99-110,112,135-139,377-390,393,395-440,456-458,462-465,508,521,619,657-658,660-662,698
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  h_0eaad948cda463 821-835
+python/sglang/srt/mem_cache/embedding_store.py
+  h_0eaad948cda463 5,7,9,60-65,70-89,135-140
+python/sglang/srt/mem_cache/events.py
+  h_0eaad948cda463 36,285,288,379-380,440-454,458-461,491-492
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  h_0eaad948cda463 198,200-207,1233-1237,1246,1254,1689,1697,1872-1873,1898-1910,2176-2178
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  h_0eaad948cda463 8,1121-1148,1164,1634-1641,1646,2609-2613,2618-2626
+python/sglang/srt/mem_cache/kv_cache_builder.py
+  h_0eaad948cda463 50,53-56,110-112,114-116,125-135
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_0eaad948cda463 947,950-952,954,957,2106,2110-2111,2113-2114,2130-2133,2915-2921,3039-3044,3918-3927,3940-3944
+python/sglang/srt/mem_cache/memory_pool.py
+  h_0eaad948cda463 891-901,4770-4781
+python/sglang/srt/mem_cache/multimodal_cache.py
+  h_0eaad948cda463 125-137
+python/sglang/srt/mem_cache/pool_host/base.py
+  h_0eaad948cda463 47-51,57,60-64,78-81,494-495
+python/sglang/srt/mem_cache/pool_host/mha.py
+  h_0eaad948cda463 103-129,135,138-142,145-151,160-165,439,445-449
+python/sglang/srt/mem_cache/prefill_budget.py
+  h_0eaad948cda463 99-101,322-331,340-341,613,1234-1246
+python/sglang/srt/mem_cache/prefix_cache_audit.py
+  h_0eaad948cda463 1-50
+python/sglang/srt/mem_cache/static_kv_storage.py
+  h_0eaad948cda463 16,326,979-989,1121-1123,1202-1204,1361-1364,1375-1380,1387-1388,1392-1407
+python/sglang/srt/mem_cache/storage/mooncake_store/README.md
+  h_0eaad948cda463 378-397
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_direct_linker.py
+  h_0eaad948cda463 42,580-585
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  h_0eaad948cda463 6,634-647,915,1805-1806,1881-1883,1948-1950,1999-2000,2094-2114,2120-2139,2141-2161
+python/sglang/srt/mem_cache/storage/shm/shm_embedding_store.py
+  h_0eaad948cda463 1-378
+python/sglang/srt/mem_cache/unified_cache/async_write_back.py
+  h_0eaad948cda463 153
+python/sglang/srt/mem_cache/unified_cache/components/mamba.py
+  h_0eaad948cda463 109,1453-1458
+python/sglang/srt/mem_cache/unified_cache/components/swa.py
+  h_0eaad948cda463 1586-1591
+python/sglang/srt/mem_cache/unified_cache/storage_attachment.py
+  h_0eaad948cda463 239-248,268
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_0eaad948cda463 95,162-165,555-560,582-583,842-843,1691-1695,1890,2089,2215,2225,2429,2504,2520,2550,2578,2600-2601,2608-2610,2704,2715-2727,2810-2821,2864-2904,3274-3281,3283-3287,3423-3432,3463-3464,3467-3469,3997-3998,4001-4002
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 208-212,264-267,287,321,558,1483-1598,1621-1623,1640-1676,1678,1692-1713,1722-1725,1749-1756,1767-1770,1801-1802,1865-1871,1874,1876-1881,1892-1899,1919,2294-2296,2731,2733-2736,2742-2745,3283,3732-3735,3742,4129-4197,5087-5089,5434-5446,5572-5575,5581-5583,5586-5594,5617,5634-5639,5903-5908,5937-5965
+python/sglang/srt/mem_cache/utils.py
+  h_0eaad948cda463 46
+python/sglang/srt/multimodal/image_prefix_cache.py
+  h_0eaad948cda463 1-133
+python/sglang/srt/multimodal/image_prefix_index.py
+  h_0eaad948cda463 1-339
+python/sglang/srt/multimodal/media_io.py
+  h_0eaad948cda463 1025-1026
+python/sglang/srt/multimodal/multimodal_processor_mixin.py
+  h_0eaad948cda463 25-49,463-466,468-469,481-482
+python/sglang/srt/multimodal/processors/base_processor.py
+  h_0eaad948cda463 39,235-237,264-273,275,378-385,578-585,1141-1144,1150-1151,1163-1164,1169-1170
+python/sglang/srt/multimodal/processors/glm4v.py
+  h_0eaad948cda463 3,5,23-32,34,53-70,539,541,556-607,640-671,704-708,711,713-715,736-860,932-938,952-1001,1004-1013
+python/sglang/srt/multimodal/processors/glm_image_chunks.py
+  h_0eaad948cda463 1-93
+python/sglang/srt/multimodal/processors/glm_image_prefix.py
+  h_0eaad948cda463 1-423
+python/sglang/srt/multimodal/transport/cuda_ipc.py
+  h_0eaad948cda463 158-161,170,241,418-445
+python/sglang/srt/parser/python_chat_template.py
+  h_0eaad948cda463 256-260,278
+test/registered/unit/disaggregation/test_encode_server.py
+  h_0eaad948cda463 729-828
+test/registered/unit/disaggregation/test_kimi_k3_encoder_mode.py
+  h_0eaad948cda463 416-620
+test/registered/unit/entrypoints/openai/test_glm_prompt_tokenization.py
+  h_0eaad948cda463 1-225
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  h_0eaad948cda463 19-20,501-516,751-756,758-759,767,769-770,773-860
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  h_0eaad948cda463 19,33,66-70,418-550,2838-2870,6621-6757
+test/registered/unit/entrypoints/test_glm5_prefill_warmup.py
+  h_0eaad948cda463 1-403
+test/registered/unit/entrypoints/test_glm5_prelisten_warmup.py
+  h_0eaad948cda463 1-265
+test/registered/unit/managers/test_long_prompt_tokenizer.py
+  h_0eaad948cda463 1-252
+test/registered/unit/mem_cache/test_asymmetric_mha_pool_host_unit.py
+  h_0eaad948cda463 155
+test/registered/unit/mem_cache/test_fenced_write_back_storage.py
+  h_0eaad948cda463 1-361
+test/registered/unit/mem_cache/test_hicache_metrics_throttle.py
+  h_0eaad948cda463 1-289
+test/registered/unit/mem_cache/test_hybrid_pool_assembler.py
+  h_0eaad948cda463 2377-2413
+test/registered/unit/mem_cache/test_image_prefix_tree.py
+  h_0eaad948cda463 1-533
+test/registered/unit/mem_cache/test_mamba_transfer_precompile.py
+  h_0eaad948cda463 1-66
+test/registered/unit/mem_cache/test_mooncake_direct_linker_load.py
+  h_0eaad948cda463 11,406-426
+test/registered/unit/mem_cache/test_mooncake_read_batch_cap.py
+  h_0eaad948cda463 1-139
+test/registered/unit/mem_cache/test_page_unified_staging.py
+  h_0eaad948cda463 1,8,408-521
+test/registered/unit/mem_cache/test_split_kda_eviction_guard.py
+  h_0eaad948cda463 1-502
+test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
+  h_0eaad948cda463 732,744
+test/registered/unit/mem_cache/test_unified_hicache_policy.py
+  h_0eaad948cda463 497,652,1438,1569,1596,1601
+test/registered/unit/mem_cache/test_unified_loadback_readers.py
+  h_0eaad948cda463 1-206
+test/registered/unit/mem_cache/test_write_req_to_token_in_place_prefix.py
+  h_0eaad948cda463 1-530
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_load_back.py
+  h_0eaad948cda463 80,94,96-97,100-101,103-104,106-108,110,115,135-136
+test/registered/unit/multimodal/test_embedding_cache_storage_budget.py
+  h_0eaad948cda463 1-167
+test/registered/unit/multimodal/test_glm_gpu_preprocessing_admission.py
+  h_0eaad948cda463 1-786
+test/registered/unit/multimodal/test_glm_image_chunks.py
+  h_0eaad948cda463 1-208
+test/registered/unit/multimodal/test_glm_mrope.py
+  h_0eaad948cda463 1-339
+test/registered/unit/multimodal/test_glm_parallel_sampling_transport.py
+  h_0eaad948cda463 1-332
+test/registered/unit/multimodal/test_image_prefix_cache.py
+  h_0eaad948cda463 1-1396
+test/registered/unit/multimodal/test_image_prefix_index.py
+  h_0eaad948cda463 1-317
+test/registered/unit/multimodal/test_image_prefix_protocol.py
+  h_0eaad948cda463 1-207
+test/registered/unit/multimodal/test_media_url_security.py
+  h_0eaad948cda463 7-8,14,22-23,34-43,103-107,121,136-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aca4a7daf5b8c62217913dda9ce8e508ea08d3a3",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

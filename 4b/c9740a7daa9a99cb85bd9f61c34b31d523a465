@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/csrc/kvcacheio/ling_csa_offload.cuh
+  h_d859b76f6c6cda 1-141
+python/sglang/kernels/ops/kvcache/ling_csa_offload.py
+  h_d859b76f6c6cda 1-13
+python/sglang/srt/environ.py
+  h_d859b76f6c6cda 1599
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_d859b76f6c6cda 375-382,396-397,1265-1332,2320-2327,2360-2361,2722-2738,2754-2758,2913,2941,3039,3096,3115-3137,3139-3147,3149-3216,3218-3220,3236,3594,3670-3675,3705
+python/sglang/srt/layers/attention/ling/qsa_dcp.py
+  h_d859b76f6c6cda 88-89,92-98
+python/sglang/srt/mem_cache/ling_csa_kv_offload.py
+  h_d859b76f6c6cda 1-207
+python/sglang/srt/mem_cache/memory_pool.py
+  h_d859b76f6c6cda 77,4106-4111,4630-4643,4694-4729,4776-4777,4782-4783,4862-4865
+python/sglang/srt/model_executor/pool_configurator.py
+  h_d859b76f6c6cda 43,164-170,272,279-292,454-456
+python/sglang/srt/server_args.py
+  h_d859b76f6c6cda 5120-5184,10593
+test/registered/kernels/ops/kvcache/test_ling_csa_kv_offload.py
+  h_d859b76f6c6cda 1-78
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_d859b76f6c6cda 2020-2336,2444-2445,3619-3620
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4bc9740a7daa9a99cb85bd9f61c34b31d523a465",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  s_c37cdff1ca50b2::t_ee63fbff7f80f7 235-236,240-249
+  s_c37cdff1ca50b2::t_983039e36d445a 237-239
+python/pyproject.toml
+  s_c37cdff1ca50b2::t_8d23897cc10798 41,175
+python/pyproject_other.toml
+  s_c37cdff1ca50b2::t_8d23897cc10798 120
+python/sglang/srt/hf_transformers/tokenizer.py
+  s_c37cdff1ca50b2::t_983039e36d445a 468-469,475
+  s_c37cdff1ca50b2::t_8d23897cc10798 466-467,470-473
+python/sglang/srt/tokenizer/fastokens_compat.py
+  s_c37cdff1ca50b2::t_983039e36d445a 1-37
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  s_c37cdff1ca50b2::t_8d23897cc10798 204-212
+  s_c37cdff1ca50b2::t_983039e36d445a 48,290-300,436-443,453-454,456-459
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3509542d6757f26a60125c8b9f641b2cffe5d07d",
+  "prompts": {},
+  "sessions": {
+    "s_c37cdff1ca50b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bfc-e257-7830-82ae-1ab6557c7228",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

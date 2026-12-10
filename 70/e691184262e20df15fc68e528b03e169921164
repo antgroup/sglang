@@ -1,0 +1,55 @@
+test/registered/unit/disaggregation/test_pp_mla_kv_transfer.py
+  s_8bc7f034952cf5::t_30c289d4f88173 9,79-91
+  s_8bc7f034952cf5::t_3b8dc426f421c8 92
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 25,31,1142-1157
+  s_8bc7f034952cf5::t_f1371b1faf7735 1158-1159
+test/registered/unit/multimodal/test_media_budget.py
+  s_8bc7f034952cf5::t_3f33e9e048694d 23,25,30,54,80,89-90,94-96,101
+  s_8bc7f034952cf5::t_52d6b4109d2279 3,6,15,48-53,55-76
+  s_8bc7f034952cf5::t_30c289d4f88173 1-2,4-5,7-14,16-22,24,26-29,31-47,77-79,81-88,91-93,97-100,102-106
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  s_8bc7f034952cf5::t_30c289d4f88173 38,40,42-44,304,310,607-610,1175-1179
+  s_8bc7f034952cf5::t_52d6b4109d2279 39,41,206,554,625,630-631,661,674
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 675-680
+python/sglang/srt/disaggregation/common/conn.py
+  s_8bc7f034952cf5::t_30c289d4f88173 67,2819-2834
+docker/rocm.Dockerfile
+  s_8bc7f034952cf5::t_30c289d4f88173 1367
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 46-47,395-397,454-455,458-462,1365-1366,1368,1390-1394,1402-1405
+test/registered/unit/disaggregation/test_encoder_preprocessor_media.py
+  s_8bc7f034952cf5::t_52d6b4109d2279 2,11-12,24-52
+  s_8bc7f034952cf5::t_4e1b0f519b15d4 53-54
+python/sglang/srt/disaggregation/encoder/request_image_cache.py
+  s_8bc7f034952cf5::t_30c289d4f88173 21,717-719,743-747
+python/sglang/srt/managers/tokenizer_manager.py
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 182,1636-1648,1651-1652,1654-1658,1660-1664,1666-1680,1682-1692,1696-1712
+  s_8bc7f034952cf5::t_5bf523de547516 1649-1650,1693-1695
+test/registered/unit/spec/test_eagle_verify_tp_broadcast.py
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 186-187
+test/registered/unit/spec/test_verify_custom_logit_processor.py
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 10,121-122,284-286,288-302
+python/sglang/srt/multimodal/media_io.py
+  s_8bc7f034952cf5::t_5bf523de547516 1084-1088
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 49-53,478,677-678,686-692,702,727,730,1013,1042,1055,1062,1072,1081-1083,1094,1144
+python/sglang/srt/multimodal/media_budget.py
+  s_8bc7f034952cf5::t_52d6b4109d2279 1-92
+python/sglang/srt/managers/mm_data_processor.py
+  s_8bc7f034952cf5::t_9c35a4cd2ecb0e 18-19,465-473
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "70e691184262e20df15fc68e528b03e169921164",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

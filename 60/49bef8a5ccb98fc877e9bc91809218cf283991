@@ -1,0 +1,45 @@
+python/sglang/srt/arg_groups/model_hook.py
+  s_4dee742b0b10f5::t_1e39d9a808b48a 207-213
+python/sglang/srt/arg_groups/overrides.py
+  s_4dee742b0b10f5::t_e785f58268b4c7 349,383
+python/sglang/srt/configs/model_config.py
+  s_4dee742b0b10f5::t_c69f71b84022b6 260,283-287,321,571-577,579
+python/sglang/srt/entrypoints/systemone/serving.py
+  s_4dee742b0b10f5::t_c2bb94563d8930 20,49-50,124,130-136,389-480,517,526-527,529-551,556
+python/sglang/srt/layers/attention/d3_backend.py
+  s_4dee742b0b10f5::t_f82b9d199d0a87 1-392
+python/sglang/srt/mem_cache/common.py
+  s_4dee742b0b10f5::t_be8204127d46db 19,176-188,204,229-233,235-246,403-433,457-462
+python/sglang/srt/mem_cache/memory_pool.py
+  s_4dee742b0b10f5::t_49a9e96cdad910 1868-1871
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_4dee742b0b10f5::t_a8a5db519cacdb 48,1291,1382
+python/sglang/srt/models/d3.py
+  s_4dee742b0b10f5::t_9b20f4b4a8b7f0 1-92
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_4dee742b0b10f5::t_2f89c32fdbea37 268-269,473-474,568-571
+test/registered/unit/configs/test_model_config.py
+  s_4dee742b0b10f5::t_9fe17d5a181a8b 220-249,261,267,274-284,293-309
+test/registered/unit/entrypoints/openai/test_serving_decisions.py
+  s_4dee742b0b10f5::t_54467b43f7aaa2 998-1228,1633-1719
+test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py
+  s_4dee742b0b10f5::t_322fdf7e952d65 114,12146-12489
+test/registered/unit/sampling/test_sampling_batch_info.py
+  s_4dee742b0b10f5::t_de1bd98427ba50 748-765
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6049bef8a5ccb98fc877e9bc91809218cf283991",
+  "prompts": {},
+  "sessions": {
+    "s_4dee742b0b10f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e73f-f01d-7931-a17c-1632beee5cbb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "数宸 <yueyun.yy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+python/sglang/kernels/aot/Dockerfile
+  s_8bc7f034952cf5::t_eec32cf2c53b1d 112-114
+test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py
+  s_8bc7f034952cf5::t_01dc49d9b56333 22,276,302-310,314,316
+  s_8bc7f034952cf5::t_6cb6f2fa2fb83a 279
+  s_8bc7f034952cf5::t_f2b2156dcff608 312,317-338
+python/sglang/kernels/aot/build.sh
+  s_8bc7f034952cf5::t_d94b9370aa5f74 10,74-75,78-127,170-175
+  s_8bc7f034952cf5::t_a08e0cfda16c93 76-77
+rust/sglang-server/src/api_server/http/native_api.rs
+  s_8bc7f034952cf5::t_01dc49d9b56333 3283-3290,3292-3293,3310,3317-3318,3399,3429
+  s_8bc7f034952cf5::t_8cecd8cfa716fe 3311-3315,3430,3459,3579,3583,3602,3605,3608,3611
+  s_8bc7f034952cf5::t_b2cf31a090dda8 21,31,129-131,158-162,172-174,184-186,235-238,261,291,452-453,457,473-474,482-485,507,736-759,921,944-969,1013-1015,1020-1040,1152-1154,1223,1253,1259,1305-1335,1397,3099,3337-3398,3400-3428,3431-3458,3460-3578,3580-3582,3584-3601,3603-3604,3606-3607,3609-3610,3612-3613,3632,3647,3823
+rust/sglang-server/src/lib.rs
+  s_8bc7f034952cf5::t_c30044c73f9086 62-64
+  s_8bc7f034952cf5::t_48ef4f25626d19 39-40,366-376
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py
+  s_8bc7f034952cf5::t_c30044c73f9086 1073
+  s_8bc7f034952cf5::t_fde93774ec08bb 89,94,518-570,649-681,888-892,964-973,1022,1072,1168-1170,1277,1436-1439
+docker/ant/build_kernel_wheel.py
+  s_8bc7f034952cf5::t_562c56cc098815 10,12,22
+  s_8bc7f034952cf5::t_7266e4b69819fe 47-49,51-60,68-77
+  s_8bc7f034952cf5::t_f1fe8774197d4d 1-9,11,13-21,23-46,50,61-67,78-85
+python/sglang/srt/managers/tokenizer_manager.py
+  s_8bc7f034952cf5::t_c30044c73f9086 1575,1845,1847-1851,1853-1857,1973,2536,2559
+  s_8bc7f034952cf5::t_6634119fa822a4 1923,1931,1946,1968,2499-2501
+  s_8bc7f034952cf5::t_c956a961ffeff3 2497-2498,2502
+  s_8bc7f034952cf5::t_077a24d9c63838 59,112-116,1471-1475,1477-1478,1480-1481,1499-1504,1518-1519,1528-1536,1541-1542,1553,1556-1566,1569,1572-1574,1576,1609,1621-1629,1660-1673,1896-1922,1924-1930,1932-1945,1947-1967,1969-1972,1974-1975,2529-2535,2537-2542,2550-2558,2560,2563
+test/registered/unit/models/test_rocm_mla_absorb_fusion_gate.py
+  s_8bc7f034952cf5::t_6f6597e51d3396 67-68,105,167,169-170,172,190,193,211-216
+  s_8bc7f034952cf5::t_6cb6f2fa2fb83a 195-197,217-218
+  s_8bc7f034952cf5::t_01dc49d9b56333 14,19
+  s_8bc7f034952cf5::t_3f30dd58668756 210
+python/sglang/srt/utils/auth_levels.json
+  s_8bc7f034952cf5::t_c956a961ffeff3 57,61
+  s_8bc7f034952cf5::t_87997d1d677bc8 129
+test/registered/unit/managers/test_tokenizer_manager_input_embeds_spec_rejection.py
+  s_8bc7f034952cf5::t_4ca436c5dbf33e 23-99,102
+  s_8bc7f034952cf5::t_69e2e3b56d0151 100-101
+  s_8bc7f034952cf5::t_24b28245b30650 1-22,103-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e276aff9b740317dfaae16ce700901af5bc3b52f",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

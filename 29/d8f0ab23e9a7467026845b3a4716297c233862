@@ -1,0 +1,58 @@
+python/sglang/kernels/ops/attention/dsa/tilelang_kernel.py
+  h_0eaad948cda463 2-3,13,54-55,1398-1729,1739-1740,1756-1757,1759,1761-1763,1765-1809
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_0eaad948cda463 28-31,527,561,672-676,703,1079,1089-1112,1152-1153,1178-1181,1228,1244
+python/sglang/kernels/ops/attention/fla/l2norm.py
+  h_0eaad948cda463 226-227,241,246-248
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 5,791-792,797-800,885,920-926,928-931,939-942,1047-1059,1222-1231,1348-1402,1416,1425-1437
+python/sglang/srt/arg_groups/glm53_h20_defaults.py
+  h_0eaad948cda463 54-58,65
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1667-1672
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  h_0eaad948cda463 4,69,97-183,326-331,1151-1172,1224-1225
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_0eaad948cda463 3985-3987
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_0eaad948cda463 1420-1459
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_0eaad948cda463 499,507-508,513-517,667-676,693,695
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_0eaad948cda463 17,108-110,122,125-131,167,182-193,207-209
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_0eaad948cda463 24-25,167-168,189,196-234,244-246,298-311,317,482
+python/sglang/srt/layers/deep_gemm_wrapper/configurer.py
+  h_0eaad948cda463 64-94
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  h_0eaad948cda463 14,243
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_0eaad948cda463 53-55,58,777-794
+test/registered/kernels/ops/attention/test_glm53_query_sharing.py
+  h_0eaad948cda463 1-306
+test/registered/kernels/ops/attention/test_kda_mtp_cutedsl_replayssm_ring.py
+  h_0eaad948cda463 13-15,76-77,134,148-164,168-170,261-402
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_0eaad948cda463 33,39,47-49,53-59,133,135-136,139-140,143,147,153-154,156-158,163,187,197-200,235-236,278-279,347-384
+test/registered/kernels/ops/attention/test_kda_strided_prefill.py
+  h_0eaad948cda463 5,9,60-65,69-73,75,93-97,104,122-123,127,131-145,148,159
+test/registered/kernels/ops/layernorm/test_mhc_h20.py
+  h_0eaad948cda463 1-77
+test/registered/unit/attention/test_dsa_flashmla_head_padding.py
+  h_0eaad948cda463 94-109
+test/registered/unit/layers/deep_gemm_wrapper/test_warmup_memory.py
+  h_0eaad948cda463 1,5,14,19,92-151
+test/registered/unit/test_glm53_h20_defaults.py
+  h_0eaad948cda463 180-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "29d8f0ab23e9a7467026845b3a4716297c233862",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

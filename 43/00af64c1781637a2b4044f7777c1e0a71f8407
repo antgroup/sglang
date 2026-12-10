@@ -1,0 +1,74 @@
+python/sglang/srt/disaggregation/common/staging_buffer.py
+  h_0eaad948cda463 281-284,291-297,300-301
+python/sglang/srt/layers/hc_prefill_tp.py
+  h_0eaad948cda463 39-52,199-212
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 762-766,770
+test/registered/unit/models/test_qwen38_wave3_decode_fp8_gdn.py
+  h_0eaad948cda463 1-939
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm.cuh
+  h_0eaad948cda463 446,448-454,490,598-603
+test/registered/unit/models/test_qwen38_wave3_qsa_hc.py
+  h_0eaad948cda463 1-720
+python/sglang/srt/layers/attention/qsa/qsa_indexer.py
+  h_0eaad948cda463 14,47,49-51,56-58,448-449,451-460,872-874,876-884,888,897-902,920-923,925,932-981,1108,1153,1202,1210-1214,1221,1223,1259-1260,1268-1296,1298-1299,1301,1304,1309-1310,1312-1320,1329,1367,1419-1422,1443,1451
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  h_0eaad948cda463 20-21,44-45,59-60,78-88
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 779-802,808-841,847-855,857-869,875,877-890,1346-1347,1349-1359
+  h_0eaad948cda463 803-807
+python/sglang/srt/layers/attention/qsa/sparse_decode.py
+  s_c53c642340adc0::t_838e598722b4f5 576-920,934,1005-1123
+python/sglang/kernels/ops/elementwise/elementwise.py
+  h_0eaad948cda463 25,27,51-86,96-97,112-114,120-121,132-137,140-178
+python/sglang/srt/layers/hyperconnection.py
+  h_0eaad948cda463 147-174,262-267,298-299,356-403
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  h_0eaad948cda463 1758,1796,1837,1853,1863-1867,1880,1898,2370-2380,2396
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2339-2349
+python/sglang/srt/models/qwen4_exp.py
+  h_0eaad948cda463 3,19-21,31,604,1451,2286-2290,2334,2360,2368,2397-2406,2439-2457,2463-2465,2469,2478-2481,2500-2503,2524-2547
+python/sglang/srt/layers/hc_hopper.py
+  h_0eaad948cda463 583-625
+python/sglang/srt/models/qwen3_5.py
+  h_0eaad948cda463 477,788,919-942,1194-1196,1198-1202,1212-1213,1227-1230,1608
+python/sglang/srt/layers/attention/qsa/sparse_attn.py
+  h_0eaad948cda463 13,280-447,480,505-525,527-530,536-563,565-575,585-588,590-594,804,832-852,854-857,1029,1063-1066,1074,1121-1124,1224,1248,1250-1251,1520-1521
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 60-63,243-249
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  h_0eaad948cda463 1616-1620,1624
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  h_0eaad948cda463 34,55,57-67,746-748
+test/registered/unit/models/test_qwen38_wave3_comm_moe.py
+  h_0eaad948cda463 1-155,177-358
+  h_0eaad948cda463 156-176
+python/sglang/srt/layers/quantization/qwen38_fp8_proj.py
+  h_0eaad948cda463 88,108-112,173-184,322-428,475,496-522,524-543,545-547
+python/sglang/srt/layers/moe/topk.py
+  h_0eaad948cda463 1378-1397
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_0eaad948cda463 70,72,93-100,697,705-709,711-747
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4300af64c1781637a2b4044f7777c1e0a71f8407",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c53c642340adc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a233ca-a077-7d82-8447-5dcb06666510",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

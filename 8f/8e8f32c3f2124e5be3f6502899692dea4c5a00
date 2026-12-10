@@ -1,0 +1,30 @@
+python/sglang/srt/debug_utils/cpu_model_reference.py
+  s_d6119129d2846c::t_72db66cda3feb1 42-50,103-104,155-162,166-170,200,403,479-483
+  s_d6119129d2846c::t_adc1feb762a64f 163-165
+test/registered/debug_utils/test_cpu_model_reference.py
+  s_d6119129d2846c::t_ac892e7b75ec6b 221-223
+  s_d6119129d2846c::t_adc1feb762a64f 150,224,227
+  s_d6119129d2846c::t_08bd24aae11dc0 20,28,85-86,117-149,151-192
+  s_d6119129d2846c::t_ef1f55b7a20599 226,228,237,240,248-262,266-271,283-284,296,339,345-348,482-483,486,508-513
+  s_d6119129d2846c::t_e4d394cded9ade 193-194
+test/registered/debug_utils/test_cpu_reference.py
+  s_d6119129d2846c::t_ef1f55b7a20599 167-172
+test/registered/debug_utils/test_quantization_reference.py
+  s_d6119129d2846c::t_ef1f55b7a20599 77-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f8e8f32c3f2124e5be3f6502899692dea4c5a00",
+  "prompts": {},
+  "sessions": {
+    "s_d6119129d2846c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23603-c966-71d3-94bc-917d51dfe92a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "灵应 <weiyipeng.wyp@antgroup.com>"
+    }
+  }
+}

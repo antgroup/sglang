@@ -1,0 +1,29 @@
+python/sglang/srt/configs/ling_csa_runtime.py
+  h_d859b76f6c6cda 128-136
+python/sglang/srt/environ.py
+  h_d859b76f6c6cda 1783-1786
+python/sglang/srt/layers/attention/linear/kernels/kda_cudnn.py
+  h_d859b76f6c6cda 33-71,96-99
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  h_d859b76f6c6cda 31-33,45-58,63-64,67,73-82,85-91
+python/sglang/srt/models/bailing_moe_v3.py
+  h_d859b76f6c6cda 3025-3026
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_d859b76f6c6cda 4315-4745
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  h_d859b76f6c6cda 359-455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a36a1c0caeb76baee9dba77c80a3dc804422ecff",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ca734954dc3060": 2089
+  }
+}

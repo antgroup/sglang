@@ -1,0 +1,26 @@
+python/sglang/srt/distributed/parallel_state.py
+  h_d859b76f6c6cda 2476-2479,2483
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  h_d859b76f6c6cda 12-15,22-23,28-219,252,274,306-312,328-350,367,373-374
+python/sglang/srt/layers/attention/ling/csa_prefill_cp_kernels.py
+  h_d859b76f6c6cda 16-32,47-66,142-437,545-763
+python/sglang/srt/managers/data_parallel_controller.py
+  h_d859b76f6c6cda 19,23,25,140-231,282-296,346-348,928-951
+test/registered/unit/distributed/test_parallel_state.py
+  h_d859b76f6c6cda 169-228
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  h_d859b76f6c6cda 424-563
+test/registered/unit/managers/test_dp_prefix_affinity.py
+  h_d859b76f6c6cda 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8e7b5324737004e0e8ed37abe220ad3288549999",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

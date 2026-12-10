@@ -1,0 +1,48 @@
+test/registered/unit/spec/test_block_verification_args.py
+  s_30b5371163c17b::t_c7a8ed2e96b034 84-107,111
+  s_30b5371163c17b::t_e5a35740fdd062 108-110,112-114
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_30b5371163c17b::t_44e5a1573860c5 5
+  s_30b5371163c17b::t_585ac3fb1c3fd4 78-93
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_30b5371163c17b::t_9a4d9afefa3288 234-239,252-254,379-385
+  s_30b5371163c17b::t_44e5a1573860c5 233,240-251,255-262,291-296,1143-1150,1157
+test/registered/unit/spec/test_dflash_draft_temperature.py
+  s_30b5371163c17b::t_9a4d9afefa3288 20-24,34-57,62-68,71-75,78-85,88-90,94-99,102-104,106-109,111-113,122-133,135-145,149-155,169-182,195-199,204-206,208-211
+  s_30b5371163c17b::t_cb43ce06b82e1c 1-19,25-33,58-61,69-70,76-77,86-87,91-93,100-101,105,110,114-121,134,146-148,156-168,183-194,200-203,207,212-216
+  s_30b5371163c17b::t_0333318ac60b4a 217-300
+python/sglang/srt/server_args.py
+  s_30b5371163c17b::t_d4de789148967e 2255-2260
+python/sglang/srt/speculative/eagle_utils.py
+  s_50b8af1f79de57::t_53cdf2d5f87369 54,269-273
+python/sglang/srt/speculative/multi_layer_eagle_draft_extend_cuda_graph_runner.py
+  s_50b8af1f79de57::t_07e93024cddfe9 77,377,387-395
+python/sglang/srt/speculative/multi_layer_eagle_worker_v2.py
+  s_50b8af1f79de57::t_bf8342a3b87195 84,673,884
+python/sglang/srt/speculative/spec_utils.py
+  s_30b5371163c17b::t_071f9a97eb086c 151-168,176,179-180,190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c08ac9669b07a7f34bf6cbf5b65b223e5257e47f",
+  "prompts": {},
+  "sessions": {
+    "s_30b5371163c17b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aef8-89cd-75a0-93b1-aa759070c0e4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_50b8af1f79de57": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a216a6-6851-712c-837a-3f5a9df025b3",
+        "model": "unknown"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

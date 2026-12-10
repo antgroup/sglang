@@ -1,0 +1,40 @@
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  h_0eaad948cda463 95-96,113-116,119,124,129,196-201,218-244,275,287,348
+python/sglang/kernels/ops/attention/dsa/tilelang_kernel.py
+  h_0eaad948cda463 1453-1456,1552-1553
+python/sglang/srt/batch_overlap/two_batch_overlap.py
+  h_0eaad948cda463 772
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1638
+python/sglang/srt/layers/attention/dsa/utils.py
+  h_0eaad948cda463 236-239
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_0eaad948cda463 1917,5224-5233
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_0eaad948cda463 492,717-718
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 185-188
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 330-355,659-661,1264-1268
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_0eaad948cda463 1571-1574
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 2632,2642-2643
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 7,68,222-272,1407-1440,1442-1447,2020-2036,2561-2583
+test/registered/kernels/ops/attention/test_glm53_query_sharing.py
+  h_0eaad948cda463 162-219
+test/registered/unit/model_executor/test_glm53_small_cp_extend.py
+  h_0eaad948cda463 1-462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d4f7c254b6dc8ea9dcd81cbc253f483d4d152c67",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

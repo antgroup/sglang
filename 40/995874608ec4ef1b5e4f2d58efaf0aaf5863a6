@@ -1,0 +1,53 @@
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_4b27f20836e17c::t_85bba9cd281151 93-95,143-159
+3rdparty/deepgemm/README.md
+  s_4b27f20836e17c::t_33684966697825 1-23
+3rdparty/deepgemm/maxvl-powlu-megamoe.patch
+  s_4b27f20836e17c::t_fddc31e94ac308 1-575
+docker/Dockerfile
+  s_4b27f20836e17c::t_a8d10e37cd4177 187,243-252
+docker/sgl-deep-gemm.Dockerfile
+  s_4b27f20836e17c::t_0ace6e51dc2aa3 18
+python/pyproject.toml
+  s_4b27f20836e17c::t_5f3cbee37a0a73 78
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_4b27f20836e17c::t_6d26f8b948be6c 196-243,828-946,984
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_4b27f20836e17c::t_71bd9da70cfb0c 35
+python/sglang/srt/environ.py
+  s_4b27f20836e17c::t_07c8fb1d98782d 1188
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_4b27f20836e17c::t_7bcba9a157f894 258-261,264-267,271
+python/sglang/srt/layers/moe/mega_moe.py
+  s_4b27f20836e17c::t_1c25c17c8b368e 54,65,76-77,83-165
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_4b27f20836e17c::t_fc5963c8210722 578-590,1367-1372
+python/sglang/srt/models/bailing_moe_v3.py
+  s_4b27f20836e17c::t_ff4fa423382a64 1118-1162,1957-1962
+test/manual/scheduler/test_pp_sharded_residual_transport.py
+  s_4b27f20836e17c::t_7d0af6b7eb3809 1-90
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_4b27f20836e17c::t_29df5562364d37 230-317
+test/registered/kernels/ops/moe/test_mega_moe_pre_dispatch.py
+  s_4b27f20836e17c::t_ac6f60ed202dcf 12-39
+test/registered/unit/layers/test_ling_csa_backends.py
+  s_4b27f20836e17c::t_17821b8f0940ae 535
+test/registered/unit/managers/test_pp_unified_cache_stream_order.py
+  s_4b27f20836e17c::t_55b01fe993b28a 18-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "40995874608ec4ef1b5e4f2d58efaf0aaf5863a6",
+  "prompts": {},
+  "sessions": {
+    "s_4b27f20836e17c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211af-62c0-7ab0-9538-d5dbb3eaa9d8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  }
+}

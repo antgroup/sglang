@@ -1,0 +1,76 @@
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/kernel.cuh
+  h_0eaad948cda463 226,828
+python/sglang/kernels/ops/attention/dsv4/dequant_k_cache.py
+  h_0eaad948cda463 181-269,276,278,280-284,289-298,322,463-471,490-491,517-529,550-551,578-602
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer.py
+  h_0eaad948cda463 244,259,273,276,280-282,291,389,404,426,429,432-434,443,589,662-665,667,674-676
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 46-52,72-100,338,362,772,776-777,793-796,885-951,971-1128,1130-1135,1138-1142,1145-1148,1150-1151,1208-1213,1215-1223,1251,1253,1304,1317-1320,1356-1370,1378,1386-1435,1437-1466,1487-1489,1508
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  h_0eaad948cda463 393
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_prefill_sm90.py
+  h_0eaad948cda463 288,397-399,468-470,558-559,605-607
+python/sglang/kernels/ops/gemm/bf16_fp32.py
+  h_0eaad948cda463 170,175
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 12,31-32,45-50,54-87,98-101,103-120,324-325,341-342,344-346,348,351,359-363,365,376-443,478,480-481,492-493,502-503,507,511-531,533-540,542-545
+python/sglang/srt/disaggregation/decode.py
+  h_0eaad948cda463 501-529,2201-2205,2250-2252,2255,2263-2271,2273-2275,2278-2287,2289-2305,2307-2308,2310-2339,2341-2361,2363-2368,2370-2389,2391-2394,2396-2433,2443-2444,2479,2487,2496-2497,2545,2558,2560,2563-2567,2570-2571,2574-2575,2579-2603,2606-2617,2635-2640,2642-2651,4149-4155,4316-4322
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2385-2388
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 2796,2804,2913,3874-3875,5941-5944,6278,6282-6286,6288-6299,6301-6303,6368,6370,6372,6374,6388-6395,6397-6407,6411-6417,6419-6447,6453,6455,6458-6461,6465,6472
+python/sglang/srt/layers/attention/dsv4/sparse_prefill_utils.py
+  h_0eaad948cda463 163
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_0eaad948cda463 92-106,164,208
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 69-70,102,344-355
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  h_0eaad948cda463 14-17
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/kernel/humming.cuh
+  h_0eaad948cda463 138-141,179,181-189,210-218,231,247,254,273,282
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_b.cuh
+  h_0eaad948cda463 1-229
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_bs.cuh
+  h_0eaad948cda463 1-195
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_pipeline.cuh
+  h_0eaad948cda463 1-525
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 95-98,558-571,657-660
+python/sglang/srt/sampling/penalties.py
+  h_0eaad948cda463 241-247
+test/manual/dsv4/check_v24_humming_w2k_h20.py
+  h_0eaad948cda463 1-249
+test/manual/dsv4/check_v24_indexer_h20.py
+  h_0eaad948cda463 1-650
+test/manual/dsv4/check_v24_q8kv8_v41_h20.py
+  h_0eaad948cda463 1-639
+test/manual/dsv4/check_v24_router_h20.py
+  h_0eaad948cda463 1-435
+test/registered/kernels/ops/attention/test_dsv41_shared_prefill_kv.py
+  h_0eaad948cda463 217,239
+test/registered/kernels/ops/attention/test_q8kv8_sparse_prefill_backend.py
+  h_0eaad948cda463 534,536,544
+test/registered/unit/layers/moe/test_humming_sm90.py
+  h_0eaad948cda463 436-444
+test/registered/unit/models/test_v24_w1_bubbles.py
+  h_0eaad948cda463 1-1657
+test/registered/unit/models/test_v24_w1_indexer_opts.py
+  h_0eaad948cda463 1-708
+test/registered/unit/models/test_v24_w1_q8kv8_v41_cp8.py
+  h_0eaad948cda463 1-786
+test/registered/unit/models/test_v24_w1_row_invariant_router.py
+  h_0eaad948cda463 1-806
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c88e00a8ba44c3b3497126d6dc9d372abf86ef3f",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
