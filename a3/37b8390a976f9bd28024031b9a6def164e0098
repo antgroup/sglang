@@ -1,0 +1,42 @@
+docs/docs/advanced_features/server_arguments.mdx
+  s_3e4a55f3f80e4f::t_60e2f3293bbe24 2857-2861
+  s_3e4a55f3f80e4f::t_e90c09b3dd9338 2856
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_3e4a55f3f80e4f::t_a44ec9bb76405e 63-64,84-85,94-95,103-105
+  s_3e4a55f3f80e4f::t_bb13715fa4857a 61-62,65,70-71,77-83,86-93,96-102,106-111
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_3e4a55f3f80e4f::t_bb13715fa4857a 962-963,967-969
+  s_3e4a55f3f80e4f::t_a44ec9bb76405e 964-966
+  s_3e4a55f3f80e4f::t_ba4b086d1cbfe3 74
+python/sglang/srt/managers/tokenizer_manager.py
+  s_3e4a55f3f80e4f::t_60e2f3293bbe24 1577
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_3e4a55f3f80e4f::t_60e2f3293bbe24 1120-1122
+python/sglang/srt/arg_groups/fields/serving.py
+  s_3e4a55f3f80e4f::t_60e2f3293bbe24 253-256
+python/sglang/srt/arg_groups/field_order.py
+  s_3e4a55f3f80e4f::t_83f29ca6ab2aba 578
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a337b8390a976f9bd28024031b9a6def164e0098",
+  "prompts": {},
+  "sessions": {
+    "s_3e4a55f3f80e4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a03c24-ee4c-7c60-879b-38244e8233f3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_60e2f3293bbe24": 102,
+    "t_83f29ca6ab2aba": 102,
+    "t_a44ec9bb76405e": 102,
+    "t_ba4b086d1cbfe3": 102,
+    "t_bb13715fa4857a": 102
+  }
+}
