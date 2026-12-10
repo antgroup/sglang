@@ -1,0 +1,60 @@
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_4b260d30a53a95 832,834,854,864-868,873
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_4b260d30a53a95 930,938
+python/sglang/kernels/ops/speculative/reject_sampling.py
+  h_4b260d30a53a95 1127-1135,1168
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_4b260d30a53a95 3762-3783
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  h_4b260d30a53a95 355-356,358-372,457-460,471-472,483-490,539-542
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2102-2105
+python/sglang/srt/hf_transformers/fastokens_compat.py
+  h_4b260d30a53a95 11,25-42
+python/sglang/srt/layers/cp/interleave.py
+  h_4b260d30a53a95 354
+python/sglang/srt/models/glm5_next.py
+  h_4b260d30a53a95 1519
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_4b260d30a53a95 396,471-472,1440-1448,4186-4187
+python/sglang/srt/utils/log_utils.py
+  h_4b260d30a53a95 271-280,282-285,290-291,293-294,300-301
+test/registered/kernels/ops/attention/test_kpool_metadata_jit_alignment.py
+  h_4b260d30a53a95 4,16-18,153-156
+test/registered/kernels/ops/speculative/test_block_verification.py
+  h_4b260d30a53a95 219-222,242-251
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  h_4b260d30a53a95 419
+test/registered/unit/layers/test_cp_embed_reduce_scatter.py
+  h_4b260d30a53a95 11-13
+test/registered/unit/layers/test_cp_multimem_ag.py
+  h_4b260d30a53a95 32,35-36
+test/registered/unit/layers/test_interleave_kpool_inputs.py
+  h_4b260d30a53a95 63-69
+test/registered/unit/mem_cache/test_mamba_transfer_precompile.py
+  h_4b260d30a53a95 1,10-12,71-74
+test/registered/unit/model_executor/test_cuda_graph_prefix_views.py
+  h_4b260d30a53a95 12-14
+test/registered/unit/model_executor/test_tbo_disabled_sync.py
+  h_4b260d30a53a95 1-2,7-9,37-40
+test/registered/unit/models/test_glm5_mhc_prewarm.py
+  h_4b260d30a53a95 1,16-18,32-34,57-59,62-65
+test/registered/unit/utils/test_async_file_logging_and_cp_stats.py
+  h_4b260d30a53a95 114
+test/registered/unit/utils/test_fastokens_packed_ids.py
+  h_4b260d30a53a95 18-20,125-128
+test/registered/unit/utils/test_fastokens_thread_safety.py
+  h_4b260d30a53a95 21-23,159-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1eeac8c330ecf03cecfa465cdcedb546c3b6533c",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}
