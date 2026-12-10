@@ -1,0 +1,67 @@
+python/sglang/srt/speculative/dspark_components/dspark_backend_contract.py
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 16-29,31,34,36-37,65,67-68
+  s_548a240e639ff7::t_16949e469f1315 30,32-33,35
+  s_548a240e639ff7::t_5507260734ec40 66
+python/sglang/srt/speculative/dspark_components/dspark_config.py
+  s_548a240e639ff7::t_5507260734ec40 352-355,357,371
+  s_548a240e639ff7::t_a784cb163fc6a3 16-18,27,40,199-268
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 32,41-47
+  s_548a240e639ff7::t_2b424603c935a1 156-159
+  s_548a240e639ff7::t_5de8249486e72d 269-270
+test/registered/spec/dspark/test_dspark_deep_backend_contracts.py
+  s_548a240e639ff7::t_2b424603c935a1 91,113-182
+  s_548a240e639ff7::t_8eb9a53ae565bb 183
+python/sglang/srt/layers/moe/ep_moe/layer.py
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 45,54,301-314,316-317
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 15,52,57-73,78
+  s_548a240e639ff7::t_2b424603c935a1 56
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_548a240e639ff7::t_16949e469f1315 145
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 12,17,37-38,112-115,143-144,146-148,151-152,164,574
+python/sglang/srt/models/bailing_moe_v3.py
+  s_548a240e639ff7::t_5507260734ec40 4457-4458,5068,5074,5086
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 373
+python/sglang/srt/configs/model_config.py
+  s_548a240e639ff7::t_a784cb163fc6a3 695-707,1103-1117
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_548a240e639ff7::t_2b424603c935a1 387
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 388-390
+test/registered/spec/dspark/test_bailing_hidden_capture.py
+  s_548a240e639ff7::t_2b424603c935a1 58-77
+python/sglang/srt/models/bailing_hidden_capture.py
+  s_548a240e639ff7::t_5507260734ec40 4-7
+python/sglang/srt/layers/moe/moe_runner/triton.py
+  s_548a240e639ff7::t_cbf4a5a3eb62d6 475,495
+python/sglang/srt/layers/quantization/unquant.py
+  s_548a240e639ff7::t_16949e469f1315 746,770
+python/sglang/srt/models/ling_v3_dspark.py
+  s_548a240e639ff7::t_a784cb163fc6a3 1-36,38-364
+  s_548a240e639ff7::t_2b424603c935a1 37
+  s_548a240e639ff7::t_37fb19e2755abb 365-379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e2e7931d57b30551773038a32797674017e3af37",
+  "prompts": {},
+  "sessions": {
+    "s_548a240e639ff7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25eaf-b7bf-73d2-8685-6cc2a6fe253b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_16949e469f1315": 5,
+    "t_2b424603c935a1": 5,
+    "t_505549d629b9a5": 5,
+    "t_5507260734ec40": 5,
+    "t_a784cb163fc6a3": 5,
+    "t_cbf4a5a3eb62d6": 5
+  }
+}
