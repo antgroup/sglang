@@ -1,0 +1,32 @@
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_4b260d30a53a95 3649,3733-3761,3809-3813,3851-3860,4284-4294
+python/sglang/srt/disaggregation/prefill.py
+  h_4b260d30a53a95 1887-1891
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 859-863,907-908
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_4b260d30a53a95 752-758
+python/sglang/srt/mem_cache/hicache_auto_size.py
+  h_4b260d30a53a95 125,128-130,133,138-148
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_4b260d30a53a95 3784-3805,3807-3812,3815,3823-3824,3836-3839,3842
+python/sglang/srt/mem_cache/pool_host/rocm_budget.py
+  h_4b260d30a53a95 1-81
+python/sglang/srt/models/glm5_next.py
+  h_4b260d30a53a95 124,1382-1385,1462,1931-1934
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  h_4b260d30a53a95 122,156-160,210-218
+test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
+  h_4b260d30a53a95 709-733
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "42538e052f100fe2621b47c0ed04fedbd2e8a98e",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}
