@@ -1,0 +1,66 @@
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_33c1491406f6a3::t_7fd128291d8525 392-393,399-400,403,405-406
+  s_33c1491406f6a3::t_28380298505b09 394-398,407-408
+python/sglang/srt/models/mistral_eagle.py
+  s_33c1491406f6a3::t_88e081c777f19f 39-42,168-170
+  s_33c1491406f6a3::t_28380298505b09 165-167,171
+  s_33c1491406f6a3::t_d046cc15707855 16-17,36,125-126,157-160,162,164,172-180
+scripts/export_glm45_nextn.py
+  s_33c1491406f6a3::t_4674018010bb4c 2,4-8,10-14,59-61,67
+  s_33c1491406f6a3::t_88e081c777f19f 41-48,52-54,56-58,62-64
+  s_33c1491406f6a3::t_7fd128291d8525 1,3,9,15-40,49-51,55,65-66,68
+test/registered/unit/models/test_glm5_nextn_weight_loading.py
+  s_33c1491406f6a3::t_4674018010bb4c 1-125
+python/sglang/srt/models/deepseek_nextn.py
+  s_33c1491406f6a3::t_7524cade3846d4 20,157,331-333
+  s_33c1491406f6a3::t_c407ffabf61530 32,36,109-111,115-121,241,316-320,322,325-328,334,362
+  s_33c1491406f6a3::t_69ced5dbd6ada1 50-53,55,349-351,353,361,363-364
+  s_33c1491406f6a3::t_3371a6417e99d2 54
+  s_33c1491406f6a3::t_88e081c777f19f 122-124
+  s_33c1491406f6a3::t_2e75d8e7a1b0b3 125,365
+test/registered/unit/models/test_llama_eagle.py
+  s_33c1491406f6a3::t_3371a6417e99d2 3-41,43-44,46-55,64-72,76-77,98-101
+  s_33c1491406f6a3::t_4674018010bb4c 1-2,42,45,102-105
+  s_33c1491406f6a3::t_88e081c777f19f 56-63,73-75,78-97
+python/sglang/srt/models/glm5_next_nextn.py
+  s_33c1491406f6a3::t_3371a6417e99d2 19,36
+  s_33c1491406f6a3::t_c407ffabf61530 61-62,85
+python/sglang/srt/models/glm4_moe_nextn.py
+  s_33c1491406f6a3::t_3371a6417e99d2 41-45
+  s_33c1491406f6a3::t_88e081c777f19f 84-86
+  s_33c1491406f6a3::t_69ced5dbd6ada1 30,77-83,87-94,121-126,128-131,166-170,172,175-178,184,198-200,202
+  s_33c1491406f6a3::t_7524cade3846d4 18,181-183
+python/sglang/srt/models/deepseek_v2.py
+  s_33c1491406f6a3::t_7524cade3846d4 2290,2704,2747
+python/sglang/srt/models/llama_eagle.py
+  s_33c1491406f6a3::t_c407ffabf61530 23,30,33-34,56,58,88-100,109,115-116,118-121,127,133-134,168-169,173,182-183
+  s_33c1491406f6a3::t_88e081c777f19f 128-132,154-156,161-162
+  s_33c1491406f6a3::t_7524cade3846d4 22,29,126,170-172
+  s_33c1491406f6a3::t_69ced5dbd6ada1 43,57,153,157,176-181,184
+python/sglang/srt/models/utils.py
+  s_33c1491406f6a3::t_7fd128291d8525 74,88-89,93
+  s_33c1491406f6a3::t_88e081c777f19f 84-86,90-92,96-98
+  s_33c1491406f6a3::t_69ced5dbd6ada1 73,75-83,87,94-95,99-104
+  s_33c1491406f6a3::t_3371a6417e99d2 66-72
+python/sglang/srt/models/llama_eagle3.py
+  s_33c1491406f6a3::t_69ced5dbd6ada1 320-322
+  s_33c1491406f6a3::t_c407ffabf61530 31,34,164-181,261-264
+test/registered/unit/models/test_draft_sliding_window_rules.py
+  s_33c1491406f6a3::t_3371a6417e99d2 106-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0b12905305de52b10203c359d3594bc888aeff0b",
+  "prompts": {},
+  "sessions": {
+    "s_33c1491406f6a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ef-e6d0-7501-a70b-3781d5d38e2f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

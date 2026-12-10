@@ -1,0 +1,45 @@
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 26,104-111,324-330,369-386,389-391,393-397,541-569,622-630,634-639,641-643,717-747,754-758,787-789,822-827,875-881
+python/sglang/kernels/ops/attention/fixup_zero_kv.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 7-12,20
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 52-53,65-68,89-90,124-127,142-143,168-169,182-183,221-222
+python/sglang/srt/mem_cache/memory_pool.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 4622-4627
+python/sglang/srt/server_args.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 4386,4388,4390-4396
+  s_15f8448037f6d1::t_f641687f6075c7 4387,4389
+python/sglang/kernels/jit/csrc/attention/fixup_zero_kv.cuh
+  s_15f8448037f6d1::t_63697f3dbb2a00 71,91-92,96-97,102,133-141
+python/sglang/srt/layers/dcp/comm.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 250-266,270,272-274,278-286
+python/sglang/srt/layers/dcp/__init__.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 41,74
+python/sglang/srt/managers/scheduler.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 4542
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 17-19,30,478-513,609-610,618,626-637,852-853,859-868,2182-2184,2217-2218,2533-2534,3504-3505,3514-3515,3518-3527,3543,3562-3571,3586-3589,3593-3613,3687,3742-3752
+  s_15f8448037f6d1::t_bc2d2e0c4fe6fd 2181
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 280-283
+python/sglang/srt/models/deepseek_v2.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 3272-3276
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_15f8448037f6d1::t_63697f3dbb2a00 146-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b0121f1983bd9b93f20ae56024588e0c242cebc",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
