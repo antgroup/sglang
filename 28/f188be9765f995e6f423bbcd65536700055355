@@ -1,0 +1,71 @@
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_0eaad948cda463 124-127,129,131
+  h_0eaad948cda463 128,132-133
+python/sglang/kernels/jit/csrc/deepseek_v4/moe_fused_mul_sum_p2p_scatter.cuh
+  h_0eaad948cda463 59-88,107-110,112-120,159-164,189-191,229,233-235,242-258,277-278,328-342,361-381
+  h_0eaad948cda463 259-260
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 34-35,60-64,66,68,695-713,940-944,948-970,1212
+  h_0eaad948cda463 65,693,714,747,890,914,945,971,1023,1052,1213-1214,1217,1227
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 89,160-168,974-997,1302-1323,1485-1500,1900-1901
+python/sglang/srt/layers/attention/dsv4/v41_indexer/types.py
+  h_0eaad948cda463 10,142-168,183,203,207
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_0eaad948cda463 144
+python/sglang/kernels/ops/communication/moe_scatter_mhc_decode.py
+  h_0eaad948cda463 16-17,33,35-36,43-83,85-91,139-141,163-174,185-186
+python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+  h_0eaad948cda463 24,300-305,308,347-353
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  h_0eaad948cda463 132,141-144,161
+python/sglang/kernels/ops/attention/dsv4/candidate_blocks.py
+  h_0eaad948cda463 176-178
+python/sglang/srt/layers/attention/dsv4/sm90_decode.py
+  h_0eaad948cda463 58,60-61,67-72,74-94
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_0eaad948cda463 1,10,157,182,193-201,207-218,240-249,260,286,294,307-320,430,434,438,442-457,493-508,511
+python/sglang/benchmark/dspark_sps_profiler.py
+  h_0eaad948cda463 70-71,170-171,174-255,366-367,369-379,421,436-439,482,501,526-530,534-535,855-856,887-888,935-936,1252-1253,1376-1377,1515-1517,1522-1544,1556-1560,1579-1587,1600-1602,1605-1622,1626,1629-1633,1639-1641,1653-1656,1701-1729,1747-1749,1960-1966,2051,2068
+  h_0eaad948cda463 172-173,368,1588,1967
+python/sglang/kernels/ops/attention/dsv4/flashmla_sparse_sched.py
+  h_0eaad948cda463 15,22,45-51,62-191,219-235,241
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_0eaad948cda463 664-667,672,677
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm_planes.cuh
+  h_0eaad948cda463 15,21-22,45-57,109,118-119,125,135,148-149,165-175
+  h_0eaad948cda463 176
+python/sglang/srt/speculative/dspark_components/dspark_sps.py
+  h_0eaad948cda463 4-5,165-315
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 7,9,856-859,919-953,967,971-972,974-990,1007-1011,1019-1021,1050-1052,1055-1102,1332-1734
+  h_0eaad948cda463 991-995,1005,1735-1736
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 1529-1533,1558,1592,2803,2811,2920,3881-3882,3898-3917,4417-4418,5599-5609,5623,5982-5985,6284-6306,6323-6325,6327-6331,6333-6337,6341-6345,6347-6358,6360-6362,6427,6429,6431,6433,6447-6454,6456-6466,6470-6476,6478-6506,6512,6514,6517-6520,6524,6531
+  h_0eaad948cda463 6307,6332
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_0eaad948cda463 17,950-957
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 3,209-212,691-692,696,750-753,983,988-1043,1835
+  h_0eaad948cda463 1044-1083,1151,1177,1448,1870-1878
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 32,41,56-59,66,146,149-246,493-495,569-591,593-632,746-780,833-840,845-848,895-903,940-953,999-1244,1295-1296,1302,1320-1321,1390,1394-1445,1489-1518,1579-1595,1597-1598,1616-1622,1646,1648,1690-1712
+  h_0eaad948cda463 67,73,147-148,247,319,464,496,592,633-656,781-791,841-842,849,854,904-906,954,1245-1246,1297,1303,1318,1322,1391,1446-1450,1457-1460,1468,1519-1523,1551-1555,1596,1599-1603,1610,1623-1627,1647,1649-1651,1653,1660,1669,1713-1717
+python/sglang/srt/speculative/dspark_components/dspark_planner.py
+  h_0eaad948cda463 6,44,51,179-183,199-234,246-248,314-326,360-376,445-489,523,526,529,576,578-585,623-629,641,651,1400-1403,1416-1434,1436-1494,1496-1499,1511,1515-1520,1537-1543,1619-1621,1627-1629,1671-1675,1681-1684
+  h_0eaad948cda463 327,490,568-569
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 690,693-707,709-719,730,747-759,1108-1114,1187,1191-1193,1198,1229,1238-1239,1495-1611,1615-1620,1641,1646-1652,1705-1717,1719,1723,2101,2132-2148,2400-2406,2573-2574,2577-2584,2790,2792-2795,2799,2802,2810,2813,2818-2854
+  h_0eaad948cda463 1612-1613,1718,1720-1722,1724-1725,2575-2576,2585-2593,2789,2796-2797,2800-2801,2803-2806,2855-2865,2955,3118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "28f188be9765f995e6f423bbcd65536700055355",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

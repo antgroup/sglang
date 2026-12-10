@@ -1,0 +1,65 @@
+python/sglang/srt/models/kimi_linear.py
+  s_e4f6b4e83692e9::t_ceee192429cbb2 472
+test/registered/attention/test_kda_prefill_flashkda.py
+  s_e4f6b4e83692e9::t_ce1ed3cd9d64f8 12-13,50,226-230
+  s_e4f6b4e83692e9::t_188f04a615905f 85,110,126,146,176,201-225,231-250
+  s_e4f6b4e83692e9::t_86ae690f293a74 251-252
+test/registered/kernels/test_ling_flashinfer_kda_prefill_gpu.py
+  s_e4f6b4e83692e9::t_3575f762b00d4c 6,23-38,72-75,84-85,92,112-117,131-132,135-137,142-152
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_5b81516ef4844b 2008-2010,2012-2015
+  s_e4f6b4e83692e9::t_ceee192429cbb2 2011
+test/registered/unit/mem_cache/test_flashkda_strided_state_access.py
+  s_e4f6b4e83692e9::t_188f04a615905f 48-49,181,186
+  s_e4f6b4e83692e9::t_ce1ed3cd9d64f8 152
+python/sglang/srt/layers/attention/linear/kernels/kda_flashkda.py
+  s_e4f6b4e83692e9::t_188f04a615905f 143,148,152-155,210-214,225-229
+  s_e4f6b4e83692e9::t_ceee192429cbb2 82-83,87-89,130,159-162,176-188,190-193
+  s_e4f6b4e83692e9::t_e2dfdeca127258 141,163-175,189
+  s_e4f6b4e83692e9::t_5b81516ef4844b 1,15-16,90-91,126-129,132-140,142,144-147,149-151,156-157,199,209,215-221,223-224,230,238,267,283,305-307
+  s_e4f6b4e83692e9::t_ce1ed3cd9d64f8 13,243
+docs/references/ling_flashkda_prefill.md
+  s_e4f6b4e83692e9::t_20f670a4f532ff 7-8,17-18
+  s_e4f6b4e83692e9::t_ee940900adfe04 1-6,9-16,19-22
+python/sglang/srt/layers/attention/linear/utils.py
+  s_e4f6b4e83692e9::t_ceee192429cbb2 21,49-50
+  s_e4f6b4e83692e9::t_efbcfc2dcc30cb 51
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_e2dfdeca127258 861,872
+  s_e4f6b4e83692e9::t_4420b13242c95a 862-871
+  s_e4f6b4e83692e9::t_ceee192429cbb2 143,148-160,244,873,903
+python/sglang/srt/server_args.py
+  s_e4f6b4e83692e9::t_ceee192429cbb2 435,7190
+  s_e4f6b4e83692e9::t_e2dfdeca127258 7133-7138
+python/sglang/srt/entrypoints/engine.py
+  s_e4f6b4e83692e9::t_ceee192429cbb2 1694
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e84ae1aee2ffb2b02c81cae0240a0030edae971f",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_17dd3fae8daec9": 623,
+    "t_188f04a615905f": 2093,
+    "t_20f670a4f532ff": 2107,
+    "t_3575f762b00d4c": 2107,
+    "t_4420b13242c95a": 2107,
+    "t_5b81516ef4844b": 2093,
+    "t_ce1ed3cd9d64f8": 2093,
+    "t_ceee192429cbb2": 2107,
+    "t_dd7d7d54d06677": 2131,
+    "t_e2dfdeca127258": 2107,
+    "t_ee940900adfe04": 2093
+  }
+}

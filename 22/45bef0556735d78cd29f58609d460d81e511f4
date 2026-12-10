@@ -1,0 +1,33 @@
+test/registered/unit/disaggregation/test_receiver_connection_pool.py
+  s_6c0549dcabc2b3::t_61a528c96c2de3 40,122,127-129
+  s_6c0549dcabc2b3::t_1ff68606a38b74 118,143,153,160-161
+  s_6c0549dcabc2b3::t_4a400c27344ced 8,109-117,119-121,123-126,130-142,144-152,154-159
+  s_6c0549dcabc2b3::t_73725e60b99f5f 162-163
+test/registered/unit/disaggregation/test_pd_role_switch.py
+  s_6c0549dcabc2b3::t_1ff68606a38b74 568,570
+python/sglang/srt/disaggregation/common/conn.py
+  s_6c0549dcabc2b3::t_1ff68606a38b74 1969-1972,1974-1977,1979-1981,1986-1987,2002,2005,2011-2020
+  s_6c0549dcabc2b3::t_55bfb4a8859dbb 1988-1990
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2245bef0556735d78cd29f58609d460d81e511f4",
+  "prompts": {},
+  "sessions": {
+    "s_6c0549dcabc2b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234e0-6f6a-77a0-a98c-b2b857ff0431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ff68606a38b74": 70,
+    "t_4a400c27344ced": 70,
+    "t_55bfb4a8859dbb": 70,
+    "t_61a528c96c2de3": 70
+  }
+}

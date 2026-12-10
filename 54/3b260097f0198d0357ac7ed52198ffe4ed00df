@@ -1,0 +1,33 @@
+python/sglang/kernels/jit/csrc/glm53/kda_interleaved_rs_pull.cuh
+  s_a88b61a894b6b7::t_dba33812acc830 1-196
+python/sglang/kernels/jit/csrc/glm53/moe_fused_mul_sum_rs.cuh
+  s_a88b61a894b6b7::t_6443cd4a3b193f 1-420
+python/sglang/kernels/jit/csrc/glm53/rmsnorm_multicast_ag.cuh
+  s_a88b61a894b6b7::t_4d25cce7dba9be 1-637
+python/sglang/kernels/ops/communication/kda_interleaved_rs_pull.py
+  s_a88b61a894b6b7::t_478dba807486cc 1-55
+python/sglang/kernels/ops/communication/moe_fused_mul_sum_rs.py
+  s_a88b61a894b6b7::t_71cba2f8823aa5 1-101
+python/sglang/kernels/ops/communication/rmsnorm_multicast_ag.py
+  s_a88b61a894b6b7::t_90fcfc6e85d7e3 1-116
+test/registered/unit/test_glm53_v12_lane_m1_cpu.py
+  s_a88b61a894b6b7::t_80b96d717c14be 1-251
+test/unit/layer_boundary/test_glm53_fused_rs.py
+  s_a88b61a894b6b7::t_e1eb8b3952cfde 1-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "543b260097f0198d0357ac7ed52198ffe4ed00df",
+  "prompts": {},
+  "sessions": {
+    "s_a88b61a894b6b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a248c2-4709-78e2-bb8b-0f39b8a8fac6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

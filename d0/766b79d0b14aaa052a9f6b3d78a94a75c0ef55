@@ -1,0 +1,132 @@
+docs/docs/advanced_features/server_arguments.mdx
+  s_8bc7f034952cf5::t_4557d5cf64fe8c 602
+docs/docs/advanced_features/hicache_best_practices.mdx
+  s_8bc7f034952cf5::t_4557d5cf64fe8c 110-138
+docs/docs/advanced_features/hyperparameter_tuning.mdx
+  s_8bc7f034952cf5::t_3b0b9a4275bb92 33-34
+  s_8bc7f034952cf5::t_4557d5cf64fe8c 35-46
+python/sglang/srt/arg_groups/fields/schedule.py
+  s_8bc7f034952cf5::t_4557d5cf64fe8c 192
+python/sglang/srt/mem_cache/unified_cache/components/swa.py
+  s_8bc7f034952cf5::t_811743f7610673 74-76,623-645
+test/registered/hicache/test_hicache_spec_mooncake_storage.py
+  s_8bc7f034952cf5::t_f6b47a1fc2012f 68,156-160
+  s_8bc7f034952cf5::t_ef62898690669b 69-71,76-77
+python/sglang/kernels/aot/benchmark/bench_moe_align_block_size.py
+  s_d0f01a3ac35a30::t_f0bcb275a65afd 9
+python/sglang/kernels/aot/tests/test_merge_state_v2.py
+  s_d0f01a3ac35a30::t_6d30d71081e43f 198
+python/sglang/kernels/kda_kernels/sana_wm_temporal_k.py
+  s_d0f01a3ac35a30::t_0e0218289cfb67 1-2,5-6,8,11-53,55-82
+python/sglang/kernels/ops/attention/dsv4/triton_sparse_decode/triton_mla_kernels_decode_fused.py
+  s_d0f01a3ac35a30::t_98d6d79e046147 116,628,2556-2557
+python/sglang/kernels/ops/attention/prefill_attention.py
+  s_d0f01a3ac35a30::t_eabd008351f4f0 183
+python/sglang/kernels/ops/diffusion/__init__.py
+  s_d0f01a3ac35a30::t_34c905b32c0056 479-484,907
+python/sglang/kernels/ops/moe/mxfp4_compact_a4_moe.py
+  s_d0f01a3ac35a30::t_de8a93db29684c 50-51
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  s_d0f01a3ac35a30::t_53ffacd4b1b6b9 601
+python/sglang/multimodal_gen/configs/pipeline_configs/minimax_h3_image.py
+  s_d0f01a3ac35a30::t_da657c65c42d73 431
+python/sglang/multimodal_gen/runtime/managers/gpu_worker.py
+  s_d0f01a3ac35a30::t_59ba1e78638600 1829
+python/sglang/multimodal_gen/runtime/models/dits/hidream_o1_image.py
+  s_d0f01a3ac35a30::t_afa2fef7602203 156-182,303-304,337-340,378-379,386-388,433-434,441,590,604-606,615-616,647,655
+python/sglang/multimodal_gen/runtime/models/dits/hunyuan_image3.py
+  s_d0f01a3ac35a30::t_e8df954b01ccf4 432,613
+python/sglang/multimodal_gen/runtime/models/dits/sana_wm.py
+  s_d0f01a3ac35a30::t_e827059453c37d 471-478,486-494,496-498,500-503,542-563,573,633-637
+python/sglang/multimodal_gen/runtime/models/dits/sana_wm_components.py
+  s_d0f01a3ac35a30::t_adcda9ff5797cd 20-22,34-37,2147,2182-2223,2329-2333,2538,2691,3241
+python/sglang/multimodal_gen/runtime/models/vaes/fast_path_gate.py
+  s_d0f01a3ac35a30::t_f77cfc1fe5122d 13,17,30,37-38,42
+python/sglang/multimodal_gen/runtime/models/vaes/qwen_image21_vae_cuda_opt.py
+  s_d0f01a3ac35a30::t_22fff454ecbc05 265,273,276-281,307-324
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/decoding.py
+  s_d0f01a3ac35a30::t_8dd7be05d140c1 438
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/hidream_o1_image.py
+  s_d0f01a3ac35a30::t_ba9e05ec5fa717 12-13,21,52-53,343-360,373-391,490-491,502
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/prequeue.py
+  s_d0f01a3ac35a30::t_ae2e7947bbeda8 223,379
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/sana_wm/base.py
+  s_d0f01a3ac35a30::t_f96dc70968e04a 825-861,1006-1009,1027
+python/sglang/multimodal_gen/test/unit/sana_wm/test_streaming_forward_long.py
+  s_d0f01a3ac35a30::t_e107981194fa4a 353-379
+python/sglang/multimodal_gen/test/unit/test_hidream_o1_image_stages.py
+  s_d0f01a3ac35a30::t_19277054e4de82 30,42,622-676
+python/sglang/srt/elastic_ep/expert_backup_manager.py
+  s_d0f01a3ac35a30::t_d0f2cbcd4afdce 180
+python/sglang/srt/hardware_backend/npu/moe/activation.py
+  s_d0f01a3ac35a30::t_b8f7184a444ac3 2
+python/sglang/srt/layers/moe/token_dispatcher/nixl.py
+  s_d0f01a3ac35a30::t_414f17b49c6e54 494
+python/sglang/srt/mem_cache/storage/aibrix_kvcache/unit_test.py
+  s_d0f01a3ac35a30::t_049f7eaba7cdc7 86
+python/sglang/srt/mem_cache/unified_cache/components/README.md
+  s_d0f01a3ac35a30::t_8d148564404856 289
+python/sglang/srt/mem_cache/unified_cache/components/base.py
+  s_d0f01a3ac35a30::t_35ce7905406d12 26,255-256,604-627
+python/sglang/srt/mem_cache/unified_cache/components/full.py
+  s_d0f01a3ac35a30::t_aaa2e0ec254aa4 50-51
+python/sglang/srt/models/deepseek_common/attention_backend_handler.py
+  s_d0f01a3ac35a30::t_67ba2c66b7a315 99,135,190
+python/sglang/srt/models/llada2.py
+  s_d0f01a3ac35a30::t_5573cb489c33e0 118,660
+python/sglang/srt/models/qwen2_vl.py
+  s_d0f01a3ac35a30::t_d013fe25b040da 28
+python/sglang/srt/models/qwen3_5.py
+  s_d0f01a3ac35a30::t_8b5b3a7018e272 50
+python/sglang/srt/models/qwen3_vl.py
+  s_d0f01a3ac35a30::t_58428e997e1335 22
+python/sglang/test/test_deterministic.py
+  s_d0f01a3ac35a30::t_bdf99ed16b1ef9 584,589,646
+rust/sglang-radix-tree/src/components/full.rs
+  s_d0f01a3ac35a30::t_49c928a9ca6dad 91
+rust/sglang-radix-tree/src/components/mod.rs
+  s_d0f01a3ac35a30::t_d548f77692ec04 268-270,276-277
+rust/sglang-radix-tree/src/components/swa.rs
+  s_d0f01a3ac35a30::t_6d550b8983f469 656,679-681
+rust/sglang-radix-tree/src/node.rs
+  s_d0f01a3ac35a30::t_97ed6f052b2bae 465-487
+test/registered/kernels/ops/diffusion/test_model_fast_paths_sm103.py
+  s_d0f01a3ac35a30::t_97c5dde6aa6923 10,13-16,25,50-80
+test/registered/kernels/ops/diffusion/test_sana_wm_temporal_k.py
+  s_d0f01a3ac35a30::t_4f5d4abf7f9148 1,3-4,8-131
+test/registered/unit/mem_cache/test_component_split_contract.py
+  s_d0f01a3ac35a30::t_116841a3d100b8 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0766b79d0b14aaa052a9f6b3d78a94a75c0ef55",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b0b9a4275bb92": 33,
+    "t_449e7d46708649": 33,
+    "t_4557d5cf64fe8c": 33,
+    "t_811743f7610673": 33,
+    "t_be45c137f64b30": 33,
+    "t_ef62898690669b": 33,
+    "t_f6b47a1fc2012f": 33
+  }
+}

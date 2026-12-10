@@ -1,0 +1,44 @@
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_7a64d91f26e78a::t_944c734f68e903 522-524,867-869
+  s_7a64d91f26e78a::t_b17a91a888ae14 510,528,887-889
+test/registered/unit/layers/attention/linear/test_kda_qkv_prefill_dispatch.py
+  s_7a64d91f26e78a::t_f377e31f6c711b 25,29,51,71-74
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_7a64d91f26e78a::t_b17a91a888ae14 132-136,138,256
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  s_7a64d91f26e78a::t_b17a91a888ae14 32-33
+test/registered/unit/layers/attention/test_kda_prefill_dp_padding.py
+  s_7a64d91f26e78a::t_7e5bd7f96e683f 33-35,109-119,130-140,145-150,158-160,165-180,185-187
+  s_7a64d91f26e78a::t_c9e5ba5d2579f8 92-104
+  s_7a64d91f26e78a::t_e2af0eff7b60c6 106
+  s_7a64d91f26e78a::t_42d1174aa51af2 1-32,36-91,105,107-108,120-129,141-144,151,156-157,161-164,181-184,188-191
+  s_7a64d91f26e78a::t_dbd31390de5433 152-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fd6c5d9a25d1584cb726bc1c07ec5569e922d033",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_42d1174aa51af2": 626,
+    "t_52fb062acdf387": 2143,
+    "t_7e5bd7f96e683f": 626,
+    "t_820393b45f1bda": 626,
+    "t_944c734f68e903": 626,
+    "t_b17a91a888ae14": 626,
+    "t_c9e5ba5d2579f8": 626,
+    "t_dbd31390de5433": 626,
+    "t_e2af0eff7b60c6": 626,
+    "t_f377e31f6c711b": 626
+  }
+}

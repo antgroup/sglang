@@ -1,0 +1,46 @@
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  h_d859b76f6c6cda 136,142-158
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_d859b76f6c6cda 763-764,774-794,4339-4769
+python/sglang/srt/environ.py
+  s_efb2483301d319::t_9bf57d299990b9 1195-1201
+  h_d859b76f6c6cda 1785-1788
+python/sglang/srt/layers/moe/mega_moe.py
+  s_efb2483301d319::t_a59c07f482b007 117-122,156-160,170,172
+python/sglang/srt/managers/schedule_batch.py
+  s_efb2483301d319::t_9851890daffdfc 2389
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  s_efb2483301d319::t_3e9a2664dd7503 202-230,237-241
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_efb2483301d319::t_b0286cf73e0628 535,826
+python/sglang/srt/models/bailing_moe_v3.py
+  s_efb2483301d319::t_486bb70558d564 1856,1903-1910,2283,2288,2677-2722,2837-2847,2882,2890-2892,3042-3044,3053-3083
+  h_d859b76f6c6cda 3203-3204
+python/sglang/srt/configs/ling_csa_runtime.py
+  h_d859b76f6c6cda 132-140
+python/sglang/srt/layers/attention/linear/kernels/kda_cudnn.py
+  h_d859b76f6c6cda 192-230,260-263
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  h_d859b76f6c6cda 31-33,45-58,63-64,67,73-82,85-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bee8a0bb77b7c17d72dacebd802d01b48ca604e8",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_efb2483301d319": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b43-8045-7cc2-85c2-834fc280b735",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

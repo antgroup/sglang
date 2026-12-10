@@ -1,0 +1,57 @@
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_7a64d91f26e78a::t_0f39e1d5c05ab7 103-116,140,196,265,267,323,353,440-461,899
+  s_7a64d91f26e78a::t_868dbb47aeec29 101-102,660-663,676,680,693,709,713,850-851,893-898
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_7a64d91f26e78a::t_0f39e1d5c05ab7 479,483-484
+  s_7a64d91f26e78a::t_609bba9ef26eea 480-482
+  s_7a64d91f26e78a::t_a60b8d59ec804e 31,477-478,485-488,490,493
+test/registered/unit/speculative/test_dspark_dcp_context.py
+  s_7a64d91f26e78a::t_609bba9ef26eea 4-18,23-184,214
+  s_7a64d91f26e78a::t_9d8e894c3b6428 20
+  s_7a64d91f26e78a::t_2287dbf900bccb 1-3
+  s_7a64d91f26e78a::t_4c61a74434042a 19
+  s_7a64d91f26e78a::t_8bddda98adf0dd 21-22
+  s_7a64d91f26e78a::t_4e047db8907d92 185-187,211-213
+  s_7a64d91f26e78a::t_99ebbc32cbd40d 215-217
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  s_7a64d91f26e78a::t_0f39e1d5c05ab7 251
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_7a64d91f26e78a::t_0f39e1d5c05ab7 391-395,404-407,410-412,417-420
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_7a64d91f26e78a::t_1f642cc849c3f9 97-98
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_7a64d91f26e78a::t_33dc58362398b8 2282,2288-2296,2390,2511,2552-2553,2556,2569,2579-2580,4017-4065
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_7a64d91f26e78a::t_4dea58ccdc82b9 335-340
+python/sglang/srt/managers/schedule_batch.py
+  s_7a64d91f26e78a::t_bd4a54b4194fc7 2392-2393,3795
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_7a64d91f26e78a::t_d87b8965417151 901
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_7a64d91f26e78a::t_69197aa995ce9d 1,30,38-41,116-128,130-138,203,329
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_7a64d91f26e78a::t_41ae80d0db4496 3,231,305-311,328,528,535,859
+test/registered/unit/layers/test_ling_csa_backends.py
+  s_7a64d91f26e78a::t_492aad7647f861 37-40,88-155,271-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b2e801e534253025247d3169b87bb260ec2a1e8a",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0f39e1d5c05ab7": 676,
+    "t_609bba9ef26eea": 676,
+    "t_9d8e894c3b6428": 676
+  }
+}

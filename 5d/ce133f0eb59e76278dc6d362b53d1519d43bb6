@@ -1,0 +1,29 @@
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_780b3146920bab 223-228
+  s_3d09a3e3306d12::t_cc722f91b68086 215-216
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_cc722f91b68086 84-86
+  s_3d09a3e3306d12::t_780b3146920bab 14,194,196-197,199-200,203,205-206
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_3d09a3e3306d12::t_780b3146920bab 112-115,149-150,183
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_780b3146920bab 397-404,422
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  s_3d09a3e3306d12::t_cc722f91b68086 3,7-9,11,25-27,29-75,98,115,120-125,130-132,141-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5dce133f0eb59e76278dc6d362b53d1519d43bb6",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}
