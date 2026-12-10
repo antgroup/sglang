@@ -1,0 +1,34 @@
+docker/ant/sglang-router/tests/test_paired_sse.py
+  s_d0f01a3ac35a30::t_34ef178256d8d6 1-195
+  s_d0f01a3ac35a30::t_a11e7ec207f475 196-272
+docker/ant/sglang-router/tests/test_mini_lb.py
+  s_d0f01a3ac35a30::t_67e2f3b02ee7b1 41-48,89-91
+docker/ant/sglang-router/build-wheel.sh
+  s_d0f01a3ac35a30::t_e01094314464e3 7
+docker/ant/sglang-router/03-validate-paired-sse.patch
+  s_d0f01a3ac35a30::t_c97172a61c490d 1-12,15-86,88-97,99-107,110-112,114-131,133-249,252
+  s_d0f01a3ac35a30::t_0c32d4aa5215eb 13-14,87,98,108-109,113,132,250-251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ee19c2b7b96a4f4f7b4c5937abf9811c84fe53a2",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c32d4aa5215eb": 18,
+    "t_34ef178256d8d6": 18,
+    "t_67e2f3b02ee7b1": 18,
+    "t_c97172a61c490d": 18,
+    "t_e01094314464e3": 18
+  }
+}

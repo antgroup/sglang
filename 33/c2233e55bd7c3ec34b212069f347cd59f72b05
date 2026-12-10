@@ -1,0 +1,31 @@
+test/registered/kernels/ops/attention/qsa/test_qsa.py
+  s_1ac15575147f66::t_610cf4b0673d53 7,9,55,57-65,69,83-86
+python/sglang/srt/layers/attention/qsa/sparse_decode.py
+  s_1ac15575147f66::t_5000f484a9e891 93-94
+test/registered/kernels/ops/attention/qsa/test_qsa_h20_direct_decode.py
+  s_1ac15575147f66::t_610cf4b0673d53 1-37,41-55,59-92
+  s_1ac15575147f66::t_577b38df74d2f4 38-40,56-58
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_1ac15575147f66::t_5000f484a9e891 20,185-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33c2233e55bd7c3ec34b212069f347cd59f72b05",
+  "prompts": {},
+  "sessions": {
+    "s_1ac15575147f66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a244ac-10a0-7250-9212-1bfea82b1832",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5000f484a9e891": 4,
+    "t_577b38df74d2f4": 4,
+    "t_610cf4b0673d53": 4
+  }
+}

@@ -1,0 +1,22 @@
+test/registered/kernels/test_attention_residual.py
+  s_be1db62cd409ad::t_713bf10fd0d22b 88,95-101
+  s_be1db62cd409ad::t_c2eb37433d4f5b 102-107
+python/sglang/srt/layers/attention_residual.py
+  s_be1db62cd409ad::t_713bf10fd0d22b 75-76,79,81-86,90-92,95,358
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46e0ea1e5edbc62355639dca690111d3a6f40408",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

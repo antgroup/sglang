@@ -1,0 +1,38 @@
+bench/bench_router.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 36
+python/sglang/kernels/ops/attention/kda_packed_decode_triton.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 122,125-126
+python/sglang/kernels/ops/attention/ling_csa_decode_pending.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 67-68,77,134-140,183-184,224-225,234,241-249,296-302
+  s_15f8448037f6d1::t_29c5689a2f8c38 303
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 12,212-234,236-258
+python/sglang/kernels/ops/moe/router.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 515,517,520-523,525-534,538-543,546,551,553,555
+python/sglang/kernels/jit/csrc/gemm/router_gate_gemm_fp32.cuh
+  s_15f8448037f6d1::t_d2b97b10fa1246 1-78,81-166
+  s_15f8448037f6d1::t_8d683f66a7fa85 79-80
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 391-435
+python/sglang/srt/models/bailing_moe_v3.py
+  s_15f8448037f6d1::t_d2b97b10fa1246 16,18,863-880
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "07978e874e475170524784befe50a9d8744065f1",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_8e5fbf6699cdd9": 454
+  }
+}

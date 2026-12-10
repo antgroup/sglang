@@ -1,0 +1,24 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/c2.cuh
+  h_0eaad948cda463 329-771,783-785,799-803,886-947
+python/sglang/kernels/ops/attention/dsv4/low_ratio_compress.py
+  h_0eaad948cda463 110-125,147,269-349
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 4494-4495,4497,4502-4505,4507-4520,4867-5010
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 286-303,439-466,558-623,718-751
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 24,26-27,39,43,74-76,218-222,258-599
+test/registered/kernels/ops/attention/dsv4/test_dsv41_v221_cp_c2_local_compress.py
+  h_0eaad948cda463 1-1380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b8f4351c98884fe7ab7232a38abc4679f043664d",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

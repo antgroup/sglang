@@ -1,0 +1,97 @@
+python/sglang/srt/managers/scheduler.py
+  s_ceb0b6914ee56e::t_a8fbeef2f90792 2918-2921
+  s_ceb0b6914ee56e::t_0e05a91a3a9fc6 76
+  s_ceb0b6914ee56e::t_33deaab4b152d1 77
+  s_ceb0b6914ee56e::t_ffbdf7bbb86acd 2915-2917
+  s_ceb0b6914ee56e::t_3f7bfba6c34835 2922-2924
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_ceb0b6914ee56e::t_a8fbeef2f90792 511-513,566-567
+python/sglang/srt/managers/scheduler_components/checkpoint_manager.py
+  s_ceb0b6914ee56e::t_a8fbeef2f90792 102-103,107,109-191
+  s_ceb0b6914ee56e::t_2850796a8a50ae 104-106,108
+  s_ceb0b6914ee56e::t_289bcb02cd13d5 1-101,192-206
+python/sglang/srt/managers/tokenizer_control_mixin.py
+  s_ceb0b6914ee56e::t_12d1fd2fe41231 969-981,1006-1008
+  s_ceb0b6914ee56e::t_a8fbeef2f90792 965,989-994,998
+  s_ceb0b6914ee56e::t_a6049b23c9bc70 1024
+  s_ceb0b6914ee56e::t_2850796a8a50ae 966,995-997
+  s_ceb0b6914ee56e::t_aa7c4ced87a7c6 9,23-26,33,66,149,948-964,967-968,982-988,999-1005,1009-1023,1025-1030
+python/sglang/srt/entrypoints/http_server.py
+  s_ceb0b6914ee56e::t_dd76796922fa45 2959-2962,3435-3437,3444-3446
+  s_ceb0b6914ee56e::t_a8fbeef2f90792 2040-2043
+  s_ceb0b6914ee56e::t_6c552b675f4411 271,2889,2915-2958,2963-2967,2973,2986-2993,2995-2996,3420,3434,3629-3630
+  s_ceb0b6914ee56e::t_cef4d8c903126e 336,342
+  s_ceb0b6914ee56e::t_a7396d93536b4d 359-364
+  s_ceb0b6914ee56e::t_bebf6e82438724 48,166-167,243,1996-1999,2006-2039,2044-2049,2842,2868-2871
+test/registered/unit/mem_cache/test_unified_stage_capacity_multiprocess.py
+  s_ceb0b6914ee56e::t_d570b5f188461a 318
+test/registered/unit/utils/test_compile_cache_startup_logging.py
+  s_ceb0b6914ee56e::t_d570b5f188461a 128,137,223,238
+python/sglang/srt/managers/tokenizer_manager.py
+  s_ceb0b6914ee56e::t_12d1fd2fe41231 3830-3832,3865-3867,3878-3881
+  s_ceb0b6914ee56e::t_a7396d93536b4d 1141,3908
+  s_ceb0b6914ee56e::t_66848080bcf2c7 3884-3885
+  s_ceb0b6914ee56e::t_a6049b23c9bc70 31,154,1140,3827-3829,3836,3860-3864,3869,3883,3886-3892,3909-3914
+  s_ceb0b6914ee56e::t_216d904d5d1be5 1142-1146
+test/registered/unit/entrypoints/test_ready.py
+  s_ceb0b6914ee56e::t_c8a9ad62a7f57d 10,58-63
+  s_ceb0b6914ee56e::t_cef4d8c903126e 2-3,5,7,57,64-94
+  s_ceb0b6914ee56e::t_6131239d84cd95 95-96
+test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py
+  s_ceb0b6914ee56e::t_6c552b675f4411 85
+test/registered/unit/managers/test_scheduler_checkpoint_manager.py
+  s_ceb0b6914ee56e::t_a6049b23c9bc70 80-120
+  s_ceb0b6914ee56e::t_2850796a8a50ae 182-183,185-291,312
+  s_ceb0b6914ee56e::t_5f11fbd0db0f98 77-79
+  s_ceb0b6914ee56e::t_45b064b749a818 121-123,179-181
+  s_ceb0b6914ee56e::t_44b93a26c74b69 184
+  s_ceb0b6914ee56e::t_a2db08578e2494 292-294,309-311
+  s_ceb0b6914ee56e::t_05b287f1e74e76 313-315
+python/sglang/srt/managers/io_struct.py
+  s_ceb0b6914ee56e::t_d91c9e7824616f 2412-2418,2423
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_ceb0b6914ee56e::t_12d1fd2fe41231 631-633
+  s_ceb0b6914ee56e::t_a7396d93536b4d 467,594-597,696
+  s_ceb0b6914ee56e::t_d91c9e7824616f 60,468,635-636
+  s_ceb0b6914ee56e::t_a6049b23c9bc70 630,634,681-695,697-703
+  s_ceb0b6914ee56e::t_25b5fd51c4753e 704
+test/registered/unit/managers/test_multi_tokenizer_mixin.py
+  s_ceb0b6914ee56e::t_c8a9ad62a7f57d 8,31-32,35,206-216,220,230-235,239-241,245-248
+  s_ceb0b6914ee56e::t_12d1fd2fe41231 217-219,221-229,236-238,242-244
+python/sglang/srt/arg_groups/validation_hook.py
+  s_ceb0b6914ee56e::t_6906b75a82be25 152-153,367-376
+test/registered/unit/server_args/test_server_args.py
+  s_ceb0b6914ee56e::t_d105352fd36a78 6536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38331e64f1b319e9527ed00173e30e8a9d647aa2",
+  "prompts": {},
+  "sessions": {
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e05a91a3a9fc6": 7,
+    "t_12d1fd2fe41231": 7,
+    "t_2850796a8a50ae": 7,
+    "t_66848080bcf2c7": 7,
+    "t_6c552b675f4411": 7,
+    "t_a6049b23c9bc70": 7,
+    "t_a7396d93536b4d": 7,
+    "t_a8fbeef2f90792": 7,
+    "t_bd54e0ca61bf54": 7,
+    "t_c8a9ad62a7f57d": 7,
+    "t_cef4d8c903126e": 7,
+    "t_d570b5f188461a": 7,
+    "t_d91c9e7824616f": 7,
+    "t_dd76796922fa45": 7
+  }
+}

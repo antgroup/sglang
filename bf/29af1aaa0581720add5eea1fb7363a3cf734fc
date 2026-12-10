@@ -1,0 +1,43 @@
+python/sglang/srt/models/qwen3_vl.py
+  s_8e7d7f89da19e4::t_ba7713ba4879c4 105-109
+  s_8e7d7f89da19e4::t_df643964b2d442 1152-1156,1158-1181
+  s_8e7d7f89da19e4::t_8d80ce4f2d43fb 19
+  s_8e7d7f89da19e4::t_7aee776ba515e7 392-393,398
+  s_8e7d7f89da19e4::t_86907ed366d735 484-488
+python/sglang/srt/layers/attention/vision.py
+  s_69fe8b52a8e188::t_ded965cae3474f 615-621
+python/sglang/srt/model_loader/loader.py
+  s_69fe8b52a8e188::t_b4fb3a1beb16b6 1054-1105
+python/sglang/srt/model_loader/weight_utils.py
+  s_69fe8b52a8e188::t_ab44208bed8838 1721-1727,1731-1736
+python/sglang/srt/models/bailing_mm_v3.py
+  s_69fe8b52a8e188::t_96f96c6a6ad5ff 372-377
+python/sglang/srt/multimodal/processors/bailing_mm.py
+  s_69fe8b52a8e188::t_20d21046871f7f 53-232,249-260
+python/sglang/srt/multimodal/vit_cuda_graph_runner.py
+  s_69fe8b52a8e188::t_c76c88c6a1d05f 196-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bf29af1aaa0581720add5eea1fb7363a3cf734fc",
+  "prompts": {},
+  "sessions": {
+    "s_69fe8b52a8e188": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "911b5cf7-36a1-491b-a13a-8c831b859ed7",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_8e7d7f89da19e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3098b3cf-ee9f-4c33-9c66-83389b538ecc",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
