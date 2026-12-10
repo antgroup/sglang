@@ -1,0 +1,33 @@
+python/sglang/srt/layers/logits_processor.py
+  s_0c928b148e3636::t_5c1363d7b6d915 431
+python/sglang/srt/layers/logprob_processor.py
+  s_0c928b148e3636::t_32805fa8838b4e 197-198,214-215,233-235,247-250,252-257,262,269,468-469,491,504-505,639,681-689
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_0c928b148e3636::t_0dd5d36335237e 473,635
+python/sglang/srt/managers/scheduler_components/logprob_result_processor.py
+  s_0c928b148e3636::t_42590396c04d98 255-262,322-323,333-344
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_0c928b148e3636::t_d19c1836970e10 18-21,58,359-361,387,2449-2450
+python/sglang/srt/managers/utils.py
+  s_0c928b148e3636::t_50093ddda52dd2 5,169-174,300-321,325,330,338-343,345-354,365,373-378,391-392,401-407
+test/registered/unit/layers/test_logprob_chunk_stitching.py
+  s_0c928b148e3636::t_09f974223a5669 77,93,140-163
+test/registered/unit/managers/test_pp_topk_feedback.py
+  s_0c928b148e3636::t_f358673ef19980 9-12,23,71-72,81-85,91-105,112,129-130,149-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1fdc76e7d1a1833e58958a8008b8a1496f37bd83",
+  "prompts": {},
+  "sessions": {
+    "s_0c928b148e3636": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bbc-a4fa-7512-9f53-db4e22703dc4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "祝迪 <liqiumao.lqm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+python/sglang/srt/managers/scheduler.py
+  s_84210a0ce54fce::t_df55bd0f4ffc46 2445-2447,4693-4703
+  s_84210a0ce54fce::t_c8d8dc19531ec8 4704
+python/sglang/srt/managers/load_snapshot.py
+  s_84210a0ce54fce::t_df55bd0f4ffc46 217-219
+python/sglang/srt/managers/tokenizer_manager.py
+  s_84210a0ce54fce::t_df55bd0f4ffc46 3755,3767,3776,3787-3789,3806-3832,3836-3838,3842-3843,3851,3856-3865
+  s_84210a0ce54fce::t_06eae36248adbc 3833-3835,3839-3841,3844-3850,3852-3855
+  s_84210a0ce54fce::t_72c2c2c9533c81 3866
+python/sglang/srt/disaggregation/common/conn.py
+  s_84210a0ce54fce::t_06eae36248adbc 1917-1920,1942-1945
+  s_84210a0ce54fce::t_38d488aad78be0 1913-1916,1921,1946-1947
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_84210a0ce54fce::t_06eae36248adbc 869-871,899-901
+  s_84210a0ce54fce::t_4c31c8e4bc6ef1 843-868,872-898,902-909
+test/registered/unit/disaggregation/test_deferred_decode_kv_release.py
+  s_84210a0ce54fce::t_06eae36248adbc 148-150
+  s_84210a0ce54fce::t_3910e6a822c03c 15,28,128,140-141,159-178
+python/sglang/srt/disaggregation/decode.py
+  s_84210a0ce54fce::t_06eae36248adbc 2103-2105,2515-2517,2524-2527
+  s_84210a0ce54fce::t_7fe8b8838481d0 2101-2102,2495-2497,2500-2514,2518-2519,2521,2523,2528-2534,2538,2542
+test/registered/unit/managers/test_load_inquirer.py
+  s_84210a0ce54fce::t_4c31c8e4bc6ef1 97-118
+  s_84210a0ce54fce::t_3910e6a822c03c 96
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_84210a0ce54fce::t_df55bd0f4ffc46 59-69,253
+test/registered/unit/disaggregation/test_pd_drain_protocol.py
+  s_84210a0ce54fce::t_06eae36248adbc 202-205,207-208
+  s_84210a0ce54fce::t_3910e6a822c03c 209
+python/sglang/srt/entrypoints/http_server.py
+  s_84210a0ce54fce::t_3f001445eb589d 2843-2845
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3451f97f6b63d20ca1994030ec338c671372d383",
+  "prompts": {},
+  "sessions": {
+    "s_84210a0ce54fce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e982-4b63-7532-9253-f16e29205f4d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

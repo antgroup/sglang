@@ -1,0 +1,31 @@
+python/sglang/srt/layers/linear.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 28-31,1690-1709
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 284,346
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 928
+python/sglang/srt/models/deepseek_v2.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 2084-2088,2098,2100-2135
+python/sglang/srt/models/kimi_linear.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 19,37-38,190-192,236,265,305-314,486-497,503-506,508-520,554-555,558-560,586-588,596-630,632-659
+python/sglang/srt/models/bailing_moe_v3.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 51,184-210,232-236,324-325,328-353,939-940,944-976,1022-1027,1163-1166,1181,1296-1301,2468,2470-2475,2482,2484,2491,2493,2502-2505
+python/sglang/srt/layers/quantization/fp8.py
+  s_be1db62cd409ad::t_f154b340ff6ba1 1160-1217,3025-3037,3039-3041
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c7bbc8005bcf951775e9e44d1a2d1297c5b021b9",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

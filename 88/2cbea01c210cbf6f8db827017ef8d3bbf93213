@@ -1,0 +1,27 @@
+test/registered/unit/function_call/test_deepseek_dsml_streaming.py
+  s_d0f01a3ac35a30::t_3a20faa24fae6b 158-166,176-185,189-191
+  s_d0f01a3ac35a30::t_20ccb92db32f30 167-175,186-188
+python/sglang/srt/function_call/deepseekv32_detector_v8.py
+  s_d0f01a3ac35a30::t_66c7cae870efd5 578-584
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "882cbea01c210cbf6f8db827017ef8d3bbf93213",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20ccb92db32f30": 27,
+    "t_3a20faa24fae6b": 27,
+    "t_66c7cae870efd5": 27
+  }
+}

@@ -1,0 +1,32 @@
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_d0f01a3ac35a30::t_62e8f993320c37 557-572,921,1245-1256,1258
+python/sglang/srt/environ.py
+  s_d0f01a3ac35a30::t_c636f1794d17ca 668-670
+python/sglang/srt/layers/logits_processor.py
+  s_d0f01a3ac35a30::t_62e8f993320c37 1418-1420,1426,1718-1726
+test/registered/core/test_dsv41_v221_decode_verify_graph.py
+  s_d0f01a3ac35a30::t_f7f81930c9ff8a 38,591-600
+  s_d0f01a3ac35a30::t_62e8f993320c37 35,551-574,576-588,601-661
+  s_d0f01a3ac35a30::t_c636f1794d17ca 589-590
+  s_d0f01a3ac35a30::t_95fc0605eec89d 662-663
+  s_d0f01a3ac35a30::t_ed5c2278a60779 575
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_d0f01a3ac35a30::t_62e8f993320c37 766,788
+  s_d0f01a3ac35a30::t_c636f1794d17ca 771-774
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9ebff4ec4745450395996183263cb36fc035c5b",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

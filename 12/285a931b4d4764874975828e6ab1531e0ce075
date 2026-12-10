@@ -1,0 +1,26 @@
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  s_3d09a3e3306d12::t_f2fb8ba25d6ec0 1229-1231
+  s_3d09a3e3306d12::t_32a07aee681eac 1222-1228,1232-1276
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  s_3d09a3e3306d12::t_32a07aee681eac 362
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_3d09a3e3306d12::t_cfe327e5a66019 66,71-72,76
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_3d09a3e3306d12::t_cfe327e5a66019 2264,2295-2296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "12285a931b4d4764874975828e6ab1531e0ce075",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

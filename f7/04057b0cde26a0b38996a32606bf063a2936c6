@@ -1,0 +1,48 @@
+test/registered/unit/mem_cache/test_mooncake_tenant_config.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 90-91,110-142
+  s_aa46e01e828984::t_f48f84177c3088 143-144
+test/registered/unit/mem_cache/test_dsa_pool_host_unit.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 4,324-474
+  s_aa46e01e828984::t_8d8b61c21d22cb 475
+python/sglang/srt/managers/cache_controller.py
+  s_aa46e01e828984::t_d550abfdcd4011 1042-1044
+  s_aa46e01e828984::t_355fb74b31a467 1645
+  s_aa46e01e828984::t_a6b3a9745c0b07 823-829,1040-1041,1067-1069
+  s_aa46e01e828984::t_4df44777ecc0d0 472-480,1429-1457,1461-1481,1485-1496,1498-1500,1620-1637,1641-1644,1646-1652
+python/sglang/srt/mem_cache/hicache_storage.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 58-63,97-98,102-103
+  s_aa46e01e828984::t_4df44777ecc0d0 130-134
+python/sglang/srt/mem_cache/pool_host/mla.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 1062-1066,1078-1100
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 2322-2324,2326-2331,2336
+python/sglang/srt/mem_cache/pool_host/dsa.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 484-489,552-560
+test/registered/unit/mem_cache/test_mooncake_hybrid_storage_keys.py
+  s_aa46e01e828984::t_a6b3a9745c0b07 7-8,10-15,91-156
+  s_aa46e01e828984::t_a582134dd627f7 162
+  s_aa46e01e828984::t_b7da97bf9454b7 158,160-161,163-165,169-170,174-208
+  s_aa46e01e828984::t_8f759b4e438f57 3-6,9,159,166-168,171-173
+  s_aa46e01e828984::t_090d3673f7ab7a 157
+  s_aa46e01e828984::t_5fb0afa0ab0a9a 209-210
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  s_aa46e01e828984::t_0c2c2a5e6cf0c3 1822
+  s_aa46e01e828984::t_a6b3a9745c0b07 843-854
+  s_aa46e01e828984::t_4df44777ecc0d0 1804,1807-1821,1823-1846
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f704057b0cde26a0b38996a32606bf063a2936c6",
+  "prompts": {},
+  "sessions": {
+    "s_aa46e01e828984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bbd-0d67-71d2-823a-22894980c86d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

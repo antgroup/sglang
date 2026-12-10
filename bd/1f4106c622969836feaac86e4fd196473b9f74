@@ -1,0 +1,72 @@
+python/sglang/kernels/jit/csrc/distributed/glm53_moe_finalize.cuh
+  h_0eaad948cda463 2-6,9-10,12-75,87-104,182,184-203,253-311,313-476
+python/sglang/kernels/jit/csrc/elementwise/mhc_post_fast.cuh
+  h_0eaad948cda463 1-201
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/entry.cuh
+  h_0eaad948cda463 90-91,97,158-178
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/kernel.cuh
+  h_0eaad948cda463 223-234,401-414,452-490,505,511-527,529,543-565,598,639-656,659,672-692,723,967-974,981,1126-1131,1136,1354-1375,1377,1383,1386-1397,1528-1537
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/token_pack_prepare.cuh
+  h_0eaad948cda463 48,58-59,196-372,393-394,489-512,514-521,525-552
+python/sglang/kernels/jit/csrc/kda_replayssm_fold/kda_replayssm_fold.cuh
+  h_0eaad948cda463 1-714
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  h_0eaad948cda463 25,27,536,544-549,565-572,579,607-608,790-810,813,815-817,827-830,864-892,903,980-990,1085-1090,1108-1146,1235-1254,1261-1265,1294-1313
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_splitkv_sm90.py
+  h_0eaad948cda463 44,46-48,50,55,69-70,170,172,197-203,208-212,276
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 42,44,49-312,523-558,651-686
+python/sglang/kernels/ops/communication/glm53_moe_finalize.py
+  h_0eaad948cda463 20,31,34,37,124-127,147-157,342-356,360-477,479,513-549
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 14-19,29,1409-1481,1494-1503,1508,2210-2222
+python/sglang/kernels/ops/speculative/topk1.py
+  h_0eaad948cda463 163-463
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py
+  h_0eaad948cda463 19,37-42,89-112,296,305,307-308,310-352,360,362,365,387-388,407-419,430-432,442-443,447-452,454-468,513-515,518-520,534
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_cp_ag.py
+  h_0eaad948cda463 47,51,208-348,360,370,372-410,429,436,438,444-488,494-538,561,641-848,1127,1132,1134-1135,1148-1151,1257-1261,1294-1295,1303-1308,1328,1345-1346,1425-1426,1437,1444-1446,1469,1676-1678,1692,1727-1729,1745,1766-1771,1788,1840-1843,1860-1862,1876,1915,1937-1938,1942,1944-1947,1969,1972,1980,1984-1985,2004,2043,2052,2054,2056-2057,2073,2089,2103-2104
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 31,40,387-422
+python/sglang/srt/layers/layer_boundary/ops.py
+  h_0eaad948cda463 158-179,194-198
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 525-529,581-584,641-687,850-853,857-860,933-965,971-972,977-982,1539,1560,1572-1576,1766-1804,1817-1818
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_0eaad948cda463 234
+python/sglang/srt/models/glm53_draft_fp8_lm_head.py
+  h_0eaad948cda463 48-51,60-67,79,83-88,242-275,509-661,663-669,675-748,812-816,853-915,933-936,943-953,962-963,1050-1055,1057-1066,1074,1078,1086-1087,1120,1122,1140-1141,1143-1152,1154,1178-1216,1218-1224
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 1447,1449,1460-1461,1763-1772,1830-1837,1851-1855,1860-1866,1870-2113
+python/sglang/srt/models/glm5_next_nextn.py
+  h_0eaad948cda463 114
+python/sglang/srt/speculative/eagle_post_verify_graphs.py
+  h_0eaad948cda463 284,287-290,306-307
+python/sglang/srt/speculative/eagle_worker_common.py
+  h_0eaad948cda463 165-193,861-952,1056-1063
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_0eaad948cda463 9-10,13,197-199,365-447,544-554,674-677,1028,1030-1047,1090-1092,1114-1122,1146-1150,1154-1155,1691-1707,1709-1710,1714,1718
+python/sglang/srt/speculative/fused_verify_probs.py
+  h_0eaad948cda463 19-21,25-35,37,49-53
+test/registered/unit/distributed/test_glm53_v11_nvlink_comm.py
+  h_0eaad948cda463 1-1677
+test/registered/unit/layers/attention/test_glm53_v11_kda_fold.py
+  h_0eaad948cda463 1-657
+test/registered/unit/layers/attention/test_glm53_v11_sparse_mla_fast.py
+  h_0eaad948cda463 1-942
+test/registered/unit/layers/test_glm53_v11_mhc_fast.py
+  h_0eaad948cda463 1-882
+test/registered/unit/spec/test_glm53_v11_lm_head_pack.py
+  h_0eaad948cda463 1-1343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bd1f4106c622969836feaac86e4fd196473b9f74",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

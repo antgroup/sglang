@@ -1,0 +1,30 @@
+bench/bench_csa_pending.py
+  s_15f8448037f6d1::t_2fa060e3c7b54b 9-12,14-16
+  s_15f8448037f6d1::t_b5d92209bee3c1 209-243,269-270,272-278
+  s_15f8448037f6d1::t_cd1e11ccff8888 322-326,330-331,333-336
+python/sglang/srt/multimodal/processors/bailing_mm.py
+  s_15f8448037f6d1::t_e649c6cf94d29e 389-394,396-399,416-426
+  s_15f8448037f6d1::t_7066cf1ec41748 24
+  s_15f8448037f6d1::t_2430123db0b125 402-406
+bench/bench_csa_meta.py
+  s_15f8448037f6d1::t_4a7b7ce097d14f 195-196
+  s_15f8448037f6d1::t_57d19efb795931 138-172,198-204
+  s_15f8448037f6d1::t_2c7ed73cc6b084 243-247,251-252,254-258
+  s_15f8448037f6d1::t_788aa8c1071d0f 7-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bbc8c4b86557e023cf1eae85d28711af2fd2eb09",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+test/registered/unit/mem_cache/test_mem_pool_host.py
+  h_4b260d30a53a95 1801-2238
+python/sglang/srt/mem_cache/pool_host/mla.py
+  h_4b260d30a53a95 42,44,377-380,418-433,439-448
+python/sglang/srt/mem_cache/pool_host/mha.py
+  h_4b260d30a53a95 53,55,252-267,275-282,1048-1055,1074-1088
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 1010-1015
+  h_4b260d30a53a95 361-370,1651-1656
+python/sglang/srt/model_loader/loader.py
+  s_c8384b01332b33::t_fe918b9b9345af 4216-4223,4229-4241,4248-4249,4277-4281,4319,4337-4344,4346-4353,4361-4362,4365-4545,4558,4565,4589,4604,4612-4613,4621,4626,4631-4632,4643,4647,4673
+  s_c8384b01332b33::t_8c59962348b116 4546-4548,4555-4557
+  s_c8384b01332b33::t_fa7ee4ac0605b5 4559-4564
+  s_c8384b01332b33::t_1a2714ef56034f 4566-4568,4586-4588
+  s_c8384b01332b33::t_48f57d6814adb5 4603
+  s_c8384b01332b33::t_c40c122685888f 4605-4607,4609-4611
+  s_c8384b01332b33::t_ad8752bf3894ba 4614
+  s_c8384b01332b33::t_40bd4d875290fb 4618-4620
+  s_c8384b01332b33::t_e9d45373752c91 4622-4625
+  s_c8384b01332b33::t_ea1e93c5a9e772 4627-4630
+  s_c8384b01332b33::t_4bfc1982cc5463 4633-4635,4640-4642
+  s_c8384b01332b33::t_864862093d7721 4644-4646
+  s_c8384b01332b33::t_1c364b0e9fd745 4648-4650,4670-4672
+  s_c8384b01332b33::t_97a1ba48b44bba 4674-4676
+  h_4b260d30a53a95 4549-4554,4569-4585,4595,4598-4601,4608,4617,4636-4639,4651-4669,4677-4682,4684-4691
+python/sglang/srt/mem_cache/pool_host/common.py
+  h_4b260d30a53a95 35-158,397
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  h_4b260d30a53a95 6,24,475,1107-1111,1150-1180
+python/sglang/srt/layers/quantization/mxfp4_flashinfer_trtllm_moe.py
+  h_4b260d30a53a95 273-279,281,283-284,286,289-290,292,294-295,297,300-312
+python/sglang/srt/layers/quantization/nvfp4_online.py
+  h_4b260d30a53a95 456-464
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  h_4b260d30a53a95 4,296-432,457-470,472,474
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  h_4b260d30a53a95 262-263,265-272
+python/sglang/srt/model_executor/runner_backend/base_graph_backend.py
+  h_4b260d30a53a95 18-19,21,31-49,92,97-105
+python/sglang/srt/model_executor/runner_backend/breakable_cuda_graph_backend.py
+  h_4b260d30a53a95 31-33,140-166,168,173-174,221-223
+python/sglang/srt/model_executor/runner_backend/full_cuda_graph_backend.py
+  h_4b260d30a53a95 30,33,167-183,185-196,198,203-207
+python/sglang/srt/model_loader/weight_utils.py
+  h_4b260d30a53a95 1087,1092-1095,1098,1103,1107,1116,1119,1125,1140,1156-1178,1488-1509,1775-1778,1780-1782,1784-1813
+python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
+  h_4b260d30a53a95 16,85-154,396-426,440-445,565,568-578,604,680,714,727-731
+python/sglang/srt/utils/compile_cache.py
+  h_4b260d30a53a95 2,800-944,964-970,1103-1113
+test/registered/unit/model_executor/runner_backend/test_full_cuda_graph_backend.py
+  h_4b260d30a53a95 224-458
+test/registered/unit/model_loader/test_runai_model_streamer_loader.py
+  h_4b260d30a53a95 465-1346
+test/registered/unit/models/test_deepseek_fast_expert_dispatch.py
+  h_4b260d30a53a95 1-382
+test/registered/unit/utils/test_compile_cache.py
+  h_4b260d30a53a95 10,14,1156-1333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a337c6c4a1402d2f048a6ca9b765ebb594af7582",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c8384b01332b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fd0-f2c9-7ff0-92c7-fdc12b5aff9b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+python/sglang/kernels/ops/attention/linear/kda_blackwell/safe_gate.py
+  s_7a64d91f26e78a::t_e719d9d95796f1 8-9,12,141-150,166-171,173-174
+  s_7a64d91f26e78a::t_3bad623830fe2f 58-62,65-67,70-73,83-85,139-140,151-165,172,175,177-184,191-192
+  s_7a64d91f26e78a::t_e231b65d947e3f 37,96,99-109,113-116,122,136,138
+  s_7a64d91f26e78a::t_7a2b9ebf8526cc 41-49,74-75,78,80,123-124,126-129
+  s_7a64d91f26e78a::t_6c7509c2c01873 185-190
+  s_7a64d91f26e78a::t_1abf9d59ed615d 2,15,19-21,24-36,50-53,56-57,63-64,68,76-77,79,81,86,90,110-112,125,130-135
+  s_7a64d91f26e78a::t_841128b8fa5626 176
+  s_7a64d91f26e78a::t_cde968c19a2ecf 117-121
+  s_7a64d91f26e78a::t_f9af060b27d144 1,3-7,10-11,13-14,16-18,22-23,38-40,54-55,69,82,87-89,91-95,97-98,137
+python/sglang/kernels/ops/attention/linear/kda_blackwell/__init__.py
+  s_7a64d91f26e78a::t_c61228eaa8bc24 161
+  s_7a64d91f26e78a::t_13ebf42beadbaf 140-143,156,167
+  s_7a64d91f26e78a::t_d605dc9cae046b 144-155
+python/sglang/kernels/ops/attention/linear/kda_blackwell/kernel_h.py
+  s_7a64d91f26e78a::t_3f995b6ac886b1 299-301,320-326,339-345,366-372,385-391,464-466,511-513,531-533,537-539,564-566,623-628,632-637,665-667,739-741,798-800
+  s_7a64d91f26e78a::t_df44eaf0a40381 473,545,690
+  s_7a64d91f26e78a::t_e231b65d947e3f 262-264,266,720-721
+  s_7a64d91f26e78a::t_1d595077e97104 577-579
+  s_7a64d91f26e78a::t_42efdeadd133a7 50,62,212-215,418-422,491-495,510,529-530,534,562-563,567,619-622,629,631,661-664,668-669,711,775
+test/registered/attention/test_kda_kernels.py
+  s_7a64d91f26e78a::t_cc07dc3987e29c 767,778,781-797
+test/registered/attention/test_kda_prefill_cutedsl.py
+  s_7a64d91f26e78a::t_d43f6d6d867963 237-246,265-267
+  s_7a64d91f26e78a::t_79c57fb63c091a 292-301,308,317-326
+  s_7a64d91f26e78a::t_cf6e0b961d07b1 39-44,199
+  s_7a64d91f26e78a::t_b5e89dd6521bef 173-174
+  s_7a64d91f26e78a::t_cc07dc3987e29c 12-13,109-111,115-117,120,127-150,171-172,176-186,188-189,198,200
+  s_7a64d91f26e78a::t_b79da6132987e1 106-108,112,114,118-119,121-122,126,194
+  s_7a64d91f26e78a::t_df2d4c975737c7 51-67,71-79,94-96,100-102
+  s_7a64d91f26e78a::t_746a23814a1612 68-70,80-93,97-99
+  s_7a64d91f26e78a::t_628410e46ef287 151-155,166-167,196-197
+  s_7a64d91f26e78a::t_5910ee18ce5143 201-202
+  s_7a64d91f26e78a::t_097f76103d0989 156-165
+  s_7a64d91f26e78a::t_2c1714f77c5830 204,235-236,247-248,257-264,268
+  s_7a64d91f26e78a::t_32f7a96c96e2fc 271-291,302-307,309-316,327-331
+  s_7a64d91f26e78a::t_a8927ca1f0b118 203,205-224,234,252-256,269-270
+  s_7a64d91f26e78a::t_fa02d5f8367fd2 175,187,195
+  s_7a64d91f26e78a::t_d605dc9cae046b 225-233,249-251,445-452
+  s_7a64d91f26e78a::t_c61228eaa8bc24 453
+  s_7a64d91f26e78a::t_13ecf8bbcc3e5a 190-193
+  s_7a64d91f26e78a::t_a8dff3a19f5290 103-105,123-125,168-170
+  s_7a64d91f26e78a::t_e31216d96d1d83 113
+python/sglang/srt/layers/attention/linear/kernels/kernel_backend.py
+  s_7a64d91f26e78a::t_fa02d5f8367fd2 48
+  s_7a64d91f26e78a::t_732612302d6a04 15-16
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_7a64d91f26e78a::t_f569b1403787a5 198-202,208,336-340
+  s_7a64d91f26e78a::t_fa02d5f8367fd2 335
+  s_7a64d91f26e78a::t_cf6e0b961d07b1 261-263
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_7a64d91f26e78a::t_3c0f16af59a89f 1110,1177-1178
+  s_7a64d91f26e78a::t_13ebf42beadbaf 1109,1111,1179,1198
+  s_7a64d91f26e78a::t_f7178cbae1662d 976
+  s_7a64d91f26e78a::t_cde968c19a2ecf 1068
+  s_7a64d91f26e78a::t_6b08918b7c312b 954,978,1069-1072,1090
+  s_7a64d91f26e78a::t_1d595077e97104 699-704
+test/registered/kernels/ops/attention/test_kda_prefill.py
+  s_7a64d91f26e78a::t_7e39da208b25b3 2,7,83-97,101-105
+  s_7a64d91f26e78a::t_66e012c8936b11 98-100
+python/sglang/kernels/ops/attention/linear/kda_blackwell/kernel_o.py
+  s_7a64d91f26e78a::t_df44eaf0a40381 465
+python/sglang/kernels/ops/attention/linear/kda_blackwell/kernel_kkt_inv_uw.py
+  s_7a64d91f26e78a::t_df44eaf0a40381 653,672
+python/sglang/srt/layers/attention/linear/kernels/kda_cutedsl.py
+  s_7a64d91f26e78a::t_6c7509c2c01873 139-149
+  s_7a64d91f26e78a::t_3bad623830fe2f 133-138,150
+  s_7a64d91f26e78a::t_b5e89dd6521bef 29-30,161-163,171-176
+  s_7a64d91f26e78a::t_fa02d5f8367fd2 192
+  s_7a64d91f26e78a::t_732612302d6a04 28,33,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "09d55d121b9b76ce6911f23af3d16e17a4c66bf3",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

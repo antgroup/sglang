@@ -1,0 +1,42 @@
+python/sglang/srt/model_executor/model_runner.py
+  s_6c0549dcabc2b3::t_25a5215ab8114b 1484-1493
+python/sglang/srt/layers/moe/moe_runner/humming_tuning_override.py
+  s_6c0549dcabc2b3::t_2831f5899b2231 105-107,169-171,202-203
+  s_6c0549dcabc2b3::t_59262e2662e05a 149,153,178-189,192,204-205,208,210-216,222,226
+test/unit/test_humming_tuning_override.py
+  s_6c0549dcabc2b3::t_59262e2662e05a 119-143
+  s_6c0549dcabc2b3::t_2831f5899b2231 144-161
+  s_6c0549dcabc2b3::t_bbc7abfd2835b9 218-220,239-241,271-273,294
+  s_6c0549dcabc2b3::t_32c18138ca1453 204-217,221-238,242-265
+  s_6c0549dcabc2b3::t_3cec7c9dcf6f41 266
+python/sglang/srt/layers/quantization/humming.py
+  s_6c0549dcabc2b3::t_25a5215ab8114b 4,9,68,1331-1402
+  s_6c0549dcabc2b3::t_ab49aed56a849f 1403-1404
+test/registered/unit/layers/quantization/test_glm53_online_block_fp8_qkv.py
+  s_6c0549dcabc2b3::t_6dde7b724d3642 11
+  s_6c0549dcabc2b3::t_9f1db585ceeca1 6-7,56-106
+  s_6c0549dcabc2b3::t_52451f843672eb 107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e753948e91528b6939dee9257004cea9a0dae17a",
+  "prompts": {},
+  "sessions": {
+    "s_6c0549dcabc2b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234e0-6f6a-77a0-a98c-b2b857ff0431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_25a5215ab8114b": 59,
+    "t_59262e2662e05a": 59,
+    "t_6dde7b724d3642": 59,
+    "t_9f1db585ceeca1": 59,
+    "t_bbc7abfd2835b9": 59
+  }
+}

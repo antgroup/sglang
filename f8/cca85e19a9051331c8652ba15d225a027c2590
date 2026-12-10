@@ -1,0 +1,26 @@
+test/registered/unit/model_executor/test_native_cache_profile.py
+  s_b69e70270aec4a::t_5e8ba905de41e8 33,55,72-75
+  s_b69e70270aec4a::t_dd82607b726e90 76
+python/sglang/srt/entrypoints/online_prewarm.py
+  s_b69e70270aec4a::t_5e8ba905de41e8 16-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f8cca85e19a9051331c8652ba15d225a027c2590",
+  "prompts": {},
+  "sessions": {
+    "s_b69e70270aec4a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24437-c9d3-76f1-8f5a-84056b53f347",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5020778f1a9bc2": 3,
+    "t_5e8ba905de41e8": 3
+  }
+}

@@ -1,0 +1,33 @@
+python/sglang/srt/environ.py
+  s_044f7dce3f3825::t_d9043b2c4707b7 1228-1229
+python/sglang/srt/speculative/spec_utils.py
+  s_044f7dce3f3825::t_d9043b2c4707b7 999-1002,1011
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  s_044f7dce3f3825::t_d9043b2c4707b7 72,159-160,196,254,276,335,352,381
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_044f7dce3f3825::t_d9043b2c4707b7 101,312-314,409,421-429,564
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_044f7dce3f3825::t_d9043b2c4707b7 1270-1272,1282
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_044f7dce3f3825::t_cd1e371b4e39dd 5-7,26-32,222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "86d9914970c9f4eb75e8e7a37d96780c76d4af51",
+  "prompts": {},
+  "sessions": {
+    "s_044f7dce3f3825": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a9b-8994-7b53-aa71-11ce2e722a4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_cd1e371b4e39dd": 16,
+    "t_d9043b2c4707b7": 16
+  }
+}

@@ -1,0 +1,2575 @@
+docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+  h_1f940cd96f2dab 251,366
+docs/docs/sglang-diffusion/api/cli.mdx
+  h_1f940cd96f2dab 207-210
+docs/docs/sglang-diffusion/quantization.mdx
+  h_1f940cd96f2dab 586-628
+docs/src/snippets/configs/Qwen/qwen4.jsx
+  h_1f940cd96f2dab 119-120,189-190,212-213,232-233,257-258,277-278,302-303,326-327,350-351,371-372,397-398,418-419,444-445,467-468,490-491,510-511,535-536,555-556,581-582,601-602,626-627,649-650,669-670,694-695,718-719,739-740,765-766,790-791,814-815,838-839,857-858,883-884,902-903,928-929,952-953,975-976,994-995,1013-1014,1040-1041,1066-1067,1088-1089,1116-1117,1151-1152,1177-1178,1208-1209,1247-1248,1276-1277,1300-1301,1321-1322,1341-1342,1367-1368,1392-1393,1413-1414,1440-1441,1475-1476,1509-1510,1543-1544,1577-1578
+python/sglang/cli/_commands/Qwen--Qwen4-35B-A3B-FP8.json
+  h_1f940cd96f2dab 2-9
+python/sglang/cli/_commands/Qwen--Qwen4-35B-A3B.json
+  h_1f940cd96f2dab 2-9
+python/sglang/cli/_commands/RadixArk--Qwen4-35B-A3B-NVFP4.json
+  h_1f940cd96f2dab 2-7
+python/sglang/multimodal_gen/runtime/distributed/group_coordinator.py
+  h_1f940cd96f2dab 213,216-222,886-887,920,922
+python/sglang/multimodal_gen/runtime/distributed/parallel_state.py
+  h_1f940cd96f2dab 165,206-207,279,305-319,393-405,486-493,697,979-982
+python/sglang/multimodal_gen/runtime/layers/quantization/__init__.py
+  h_1f940cd96f2dab 59-61,89
+python/sglang/multimodal_gen/runtime/layers/quantization/mixed_precision.py
+  h_1f940cd96f2dab 1-320
+python/sglang/multimodal_gen/runtime/loader/component_loaders/transformer_loader.py
+  h_1f940cd96f2dab 23-26,107-137,458-459,561-565,662-663
+python/sglang/multimodal_gen/runtime/loader/transformer_load_utils.py
+  h_1f940cd96f2dab 23,40-44,195-198,875-881,1084-1096,1158-1162
+python/sglang/multimodal_gen/runtime/managers/gpu_worker.py
+  h_1f940cd96f2dab 475-477,1359-1365,1371,1373,1375,1386
+python/sglang/multimodal_gen/runtime/models/dits/minimax_h3.py
+  h_1f940cd96f2dab 113-115,2911-2915
+python/sglang/multimodal_gen/runtime/pipelines_core/composed_pipeline_base.py
+  h_1f940cd96f2dab 206-212
+python/sglang/multimodal_gen/runtime/server_args/server_args.py
+  h_1f940cd96f2dab 399-401,2261,3124-3142,3770-3799
+python/sglang/multimodal_gen/test/unit/test_mixed_precision_quant.py
+  h_1f940cd96f2dab 1-289
+python/sglang/multimodal_gen/test/unit/test_single_rank_device_group.py
+  h_1f940cd96f2dab 3,14,19-20,64-103,105-107
+python/sglang/multimodal_gen/test/unit/test_transformer_quant.py
+  h_1f940cd96f2dab 80-83,100,610,2132-2247
+python/sglang/srt/disaggregation/decode.py
+  h_1f940cd96f2dab 160,4350-4356,4359-4360,4386-4396,4400-4401,4406-4408
+test/registered/attention/test_deterministic.py
+  h_1f940cd96f2dab 27
+test/registered/attention/test_dflash_mla_backends.py
+  h_1f940cd96f2dab 29
+test/registered/attention/test_flash_attention_4.py
+  h_1f940cd96f2dab 16
+test/registered/attention/test_gdn_flashinfer_post_capture.py
+  h_1f940cd96f2dab 14
+test/registered/attention/test_gdn_prefill_strided_pool.py
+  h_1f940cd96f2dab 47-48
+test/registered/attention/test_gemma4_swa_triton_oob_regression.py
+  h_1f940cd96f2dab 26
+test/registered/attention/test_gemma4_unified_swa_virtual_ids.py
+  h_1f940cd96f2dab 51
+test/registered/attention/test_hybrid_attn_backend.py
+  h_1f940cd96f2dab 14
+test/registered/attention/test_qwen35_deterministic.py
+  h_1f940cd96f2dab 15
+test/registered/attention/test_tree_attention.py
+  h_1f940cd96f2dab 22
+test/registered/attention/test_triton_attention_kernels.py
+  h_1f940cd96f2dab 32
+test/registered/attention/test_trtllm_mha_encoder_only.py
+  h_1f940cd96f2dab 20
+test/registered/attention/test_trtllm_mha_graph_metadata.py
+  h_1f940cd96f2dab 34
+test/registered/attention/test_trtllm_mla_stride_parity.py
+  h_1f940cd96f2dab 25
+test/registered/attention/test_unified_memory_deterministic.py
+  h_1f940cd96f2dab 30
+test/registered/attention/unittests/dense/test_extend_init_contract.py
+  h_1f940cd96f2dab 39,41
+test/registered/attention/unittests/dense/test_fa3.py
+  h_1f940cd96f2dab 33
+test/registered/attention/unittests/dense/test_fa4.py
+  h_1f940cd96f2dab 32-33
+test/registered/attention/unittests/dense/test_flashinfer.py
+  h_1f940cd96f2dab 35-36
+test/registered/attention/unittests/dense/test_flex_attention.py
+  h_1f940cd96f2dab 17
+test/registered/attention/unittests/dense/test_hybrid_attn.py
+  h_1f940cd96f2dab 21-22
+test/registered/attention/unittests/dense/test_tbo.py
+  h_1f940cd96f2dab 24-25
+test/registered/attention/unittests/dense/test_torch_native.py
+  h_1f940cd96f2dab 14
+test/registered/attention/unittests/dense/test_triton.py
+  h_1f940cd96f2dab 33
+test/registered/attention/unittests/dense/test_trtllm_mha.py
+  h_1f940cd96f2dab 36-37
+test/registered/attention/unittests/dsa/test_dsa.py
+  h_1f940cd96f2dab 34-35
+test/registered/attention/unittests/dsa/test_dsa_npu_indexer_query_shard.py
+  h_1f940cd96f2dab 42
+test/registered/attention/unittests/dsv4/test_deepseek_v4.py
+  h_1f940cd96f2dab 43-44
+test/registered/attention/unittests/dsv4/test_dsv41_fused_compress.py
+  h_1f940cd96f2dab 15
+test/registered/attention/unittests/gdn/test_flashinfer.py
+  h_1f940cd96f2dab 33-34
+test/registered/attention/unittests/gdn/test_flashinfer_cp_prewarm.py
+  h_1f940cd96f2dab 17
+test/registered/attention/unittests/gdn/test_gdn_replayssm_direct_commit.py
+  h_1f940cd96f2dab 44
+test/registered/attention/unittests/gdn/test_gdn_replayssm_spec_fold.py
+  h_1f940cd96f2dab 23
+test/registered/attention/unittests/gdn/test_torch_native.py
+  h_1f940cd96f2dab 18
+test/registered/attention/unittests/gdn/test_triton.py
+  h_1f940cd96f2dab 32
+test/registered/attention/unittests/kda/test_triton.py
+  h_1f940cd96f2dab 25
+test/registered/attention/unittests/lightning/test_triton.py
+  h_1f940cd96f2dab 22
+test/registered/attention/unittests/mamba/test_mamba2.py
+  h_1f940cd96f2dab 35
+test/registered/attention/unittests/mamba/test_replay_state_indices_validator.py
+  h_1f940cd96f2dab 10
+test/registered/attention/unittests/mla/test_flashinfer.py
+  h_1f940cd96f2dab 35-36
+test/registered/attention/unittests/mla/test_flashmla.py
+  h_1f940cd96f2dab 61-62
+test/registered/attention/unittests/mla/test_triton.py
+  h_1f940cd96f2dab 31-32
+test/registered/attention/unittests/swa/test_flashinfer.py
+  h_1f940cd96f2dab 30-31
+test/registered/attention/unittests/swa/test_swa_out_cache_loc.py
+  h_1f940cd96f2dab 26
+test/registered/attention/unittests/swa/test_torch_native.py
+  h_1f940cd96f2dab 15
+test/registered/attention/unittests/swa/test_triton.py
+  h_1f940cd96f2dab 30
+test/registered/backends/test_flashinfer_fusion_preflight.py
+  h_1f940cd96f2dab 14
+test/registered/bench_fn/test_bench_serving_reasoning_stream.py
+  h_1f940cd96f2dab 29
+test/registered/bench_fn/test_benchmark_datasets_api.py
+  h_1f940cd96f2dab 65
+test/registered/bench_fn/test_steady_state_benchmark.py
+  h_1f940cd96f2dab 11
+test/registered/chunked_prefill/test_mm_chunked_embedding_unit.py
+  h_1f940cd96f2dab 23
+test/registered/chunked_prefill/test_scripted_core_1gpu.py
+  h_1f940cd96f2dab 13
+test/registered/chunked_prefill/test_scripted_core_4gpu.py
+  h_1f940cd96f2dab 14
+test/registered/chunked_prefill/test_scripted_swa_1gpu.py
+  h_1f940cd96f2dab 8
+test/registered/core/test_basic_sanity.py
+  h_1f940cd96f2dab 27
+test/registered/core/test_basic_sanity_dflash.py
+  h_1f940cd96f2dab 25
+test/registered/core/test_basic_sanity_dspark.py
+  h_1f940cd96f2dab 24
+test/registered/core/test_basic_sanity_eagle3.py
+  h_1f940cd96f2dab 27
+test/registered/core/test_rust_server_multi_node.py
+  h_1f940cd96f2dab 40
+test/registered/core/test_srt_empty_deps.py
+  h_1f940cd96f2dab 15
+test/registered/cp/test_cp_strategy_unit.py
+  h_1f940cd96f2dab 33
+test/registered/cuda_graph/breakable/test_bcg_with_speculative_decoding.py
+  h_1f940cd96f2dab 15
+test/registered/dcp/test_dcp_layout_unit.py
+  h_1f940cd96f2dab 37
+test/registered/dcp/test_dsa_dcp_attention.py
+  h_1f940cd96f2dab 17
+test/registered/dcp/test_trtllm_mla_family_dcp_metadata.py
+  h_1f940cd96f2dab 29
+test/registered/disaggregation/test_disaggregation_basic.py
+  h_1f940cd96f2dab 34
+test/registered/disaggregation/test_disaggregation_chunked_prefill_abort.py
+  h_1f940cd96f2dab 15
+test/registered/disaggregation/test_disaggregation_decode_offload.py
+  h_1f940cd96f2dab 20
+test/registered/disaggregation/test_disaggregation_decode_radix_cache_swa.py
+  h_1f940cd96f2dab 20
+test/registered/disaggregation/test_disaggregation_decode_radix_linker.py
+  h_1f940cd96f2dab 26
+test/registered/disaggregation/test_disaggregation_hisparse.py
+  h_1f940cd96f2dab 14
+test/registered/disaggregation/test_disaggregation_hybrid_attention.py
+  h_1f940cd96f2dab 14
+test/registered/disaggregation/test_disaggregation_kv_checksum.py
+  h_1f940cd96f2dab 26
+test/registered/disaggregation/test_disaggregation_optimistic_prefill.py
+  h_1f940cd96f2dab 56
+test/registered/disaggregation/test_disaggregation_rust_server.py
+  h_1f940cd96f2dab 30
+test/registered/disaggregation/test_epd_disaggregation.py
+  h_1f940cd96f2dab 27
+test/registered/dllm/test_dllm_batching_fdfo.py
+  h_1f940cd96f2dab 3
+test/registered/dllm/test_dllm_fdfo_joint_threshold.py
+  h_1f940cd96f2dab 3
+test/registered/dp_attn/test_dp_attention.py
+  h_1f940cd96f2dab 24
+test/registered/dp_attn/test_dp_attention_bcg_kl.py
+  h_1f940cd96f2dab 31
+test/registered/dp_attn/test_dp_attention_deepseek_v3.py
+  h_1f940cd96f2dab 19
+test/registered/e2e/cp/test_cp_decode_attn_tp.py
+  h_1f940cd96f2dab 11
+test/registered/e2e/cp/test_flashinfer_prefill_cp.py
+  h_1f940cd96f2dab 15
+test/registered/e2e/cuda_graph/persistence/test_cuda_graph_persistence.py
+  h_1f940cd96f2dab 31
+test/registered/e2e/cuda_graph/persistence/test_cuda_graph_persistence_multigpu.py
+  h_1f940cd96f2dab 13
+test/registered/e2e/disaggregation/test_disaggregation_kv_cache_sharding.py
+  h_1f940cd96f2dab 31
+test/registered/e2e/disaggregation/test_disaggregation_swa_different_tp.py
+  h_1f940cd96f2dab 16
+test/registered/e2e/disaggregation/test_disaggregation_unified_memory_swa.py
+  h_1f940cd96f2dab 32
+test/registered/e2e/disaggregation/test_disaggregation_unified_memory_tri.py
+  h_1f940cd96f2dab 35
+test/registered/e2e/disaggregation/test_prefill_complete_allocation.py
+  h_1f940cd96f2dab 18
+test/registered/e2e/dp_attn/test_dp_attention_local_control_broadcast.py
+  h_1f940cd96f2dab 32
+test/registered/e2e/entrypoints/test_engine_multi_tokenizer.py
+  h_1f940cd96f2dab 15
+test/registered/e2e/gdn/test_qwen35_gdn_multi_item_scoring.py
+  h_1f940cd96f2dab 17
+test/registered/e2e/hicache/test_hicache_unified_memory.py
+  h_1f940cd96f2dab 22
+test/registered/e2e/lora/test_lora_moe_prefill_cuda_graph.py
+  h_1f940cd96f2dab 29
+test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py
+  h_1f940cd96f2dab 13
+test/registered/e2e/models/test_deepseek_v41_flash_gb300_encoder_bcg.py
+  h_1f940cd96f2dab 13
+test/registered/e2e/models/test_deepseek_v41_flash_gb300_trtllm_bounded_bcg.py
+  h_1f940cd96f2dab 13
+test/registered/e2e/models/test_deepseek_v4_flash_fp4_b200.py
+  h_1f940cd96f2dab 25
+test/registered/e2e/models/test_deepseek_v4_flash_fp4_b200_trtllm.py
+  h_1f940cd96f2dab 22
+test/registered/e2e/models/test_deepseek_v4_flash_fp4_h200.py
+  h_1f940cd96f2dab 27
+test/registered/e2e/models/test_deepseek_v4_flash_fp4_megamoe_b200.py
+  h_1f940cd96f2dab 24
+test/registered/e2e/models/test_dsa_glm52_pd_kv_shard_hicache.py
+  h_1f940cd96f2dab 32
+test/registered/e2e/models/test_generation_models.py
+  h_1f940cd96f2dab 4
+test/registered/e2e/models/test_glm53_flash_h200_low_latency.py
+  h_1f940cd96f2dab 10
+test/registered/e2e/models/test_inkling.py
+  h_1f940cd96f2dab 35
+test/registered/e2e/models/test_inkling2_small_gb300.py
+  h_1f940cd96f2dab 30
+test/registered/e2e/models/test_inkling_small_nvfp4.py
+  h_1f940cd96f2dab 51
+test/registered/e2e/models/test_inkling_unified.py
+  h_1f940cd96f2dab 47
+test/registered/e2e/models/test_kimi_k31_b300.py
+  h_1f940cd96f2dab 15
+test/registered/e2e/models/test_kimi_k31_low_latency_b300.py
+  h_1f940cd96f2dab 17
+test/registered/e2e/models/test_kimi_k3_b300.py
+  h_1f940cd96f2dab 19
+test/registered/e2e/models/test_kimi_k3_b300_low_latency.py
+  h_1f940cd96f2dab 20
+test/registered/e2e/models/test_kimi_linear_unified_memory_dcp_blackwell.py
+  h_1f940cd96f2dab 48
+test/registered/e2e/models/test_layernorm_sp.py
+  h_1f940cd96f2dab 23
+test/registered/e2e/models/test_muse_spark_12_b300_pd.py
+  h_1f940cd96f2dab 27
+test/registered/e2e/models/test_qwen35_fp4_mtp.py
+  h_1f940cd96f2dab 17
+test/registered/e2e/models/test_qwen4_exp_models.py
+  h_1f940cd96f2dab 16
+test/registered/e2e/moe/test_paged_experts.py
+  h_1f940cd96f2dab 29
+test/registered/e2e/moe/test_paged_experts_gpt_oss.py
+  h_1f940cd96f2dab 10
+test/registered/e2e/multimodal/test_qwen_processor_bitwise.py
+  h_1f940cd96f2dab 55
+test/registered/e2e/openai_server/test_synthid_watermark.py
+  h_1f940cd96f2dab 23
+test/registered/e2e/openai_server/test_watermark.py
+  h_1f940cd96f2dab 19
+test/registered/e2e/pp/test_pp_spec.py
+  h_1f940cd96f2dab 26
+test/registered/e2e/quantization/test_gptqmodel_dynamic.py
+  h_1f940cd96f2dab 17
+test/registered/e2e/rust_server/test_mm_transport_1node_tp2_shm.py
+  h_1f940cd96f2dab 17
+test/registered/e2e/rust_server/test_mm_transport_2node_cpu.py
+  h_1f940cd96f2dab 17
+test/registered/e2e/scoring/test_setwise_scoring.py
+  h_1f940cd96f2dab 32
+test/registered/e2e/speculative/test_dflash_domino.py
+  h_1f940cd96f2dab 17
+test/registered/ep/test_deepep_small.py
+  h_1f940cd96f2dab 18
+test/registered/ep/test_flashinfer_dispatcher.py
+  h_1f940cd96f2dab 33
+test/registered/ep/test_routed_experts_dp_readback.py
+  h_1f940cd96f2dab 22
+test/registered/ep/test_tbo_shared_experts_fusion.py
+  h_1f940cd96f2dab 14
+test/registered/eplb/test_lplb_distributed.py
+  h_1f940cd96f2dab 43
+test/registered/expert_pack/test_expert_pack_runtime.py
+  h_1f940cd96f2dab 16
+test/registered/function_call/test_kimik2_detector.py
+  h_1f940cd96f2dab 14
+test/registered/function_call/test_kimik3_detector.py
+  h_1f940cd96f2dab 17
+test/registered/hicache/test_hicache_l3_object_layout.py
+  h_1f940cd96f2dab 41
+test/registered/hicache/test_hicache_spec_file_storage.py
+  h_1f940cd96f2dab 20
+test/registered/hicache/test_hicache_spec_mooncake_storage.py
+  h_1f940cd96f2dab 32
+test/registered/hicache/test_hicache_storage.py
+  h_1f940cd96f2dab 3
+test/registered/hicache/test_hicache_storage_3fs_backend.py
+  h_1f940cd96f2dab 23
+test/registered/hicache/test_hicache_storage_file_backend.py
+  h_1f940cd96f2dab 33
+test/registered/hicache/test_hicache_storage_mooncake_backend.py
+  h_1f940cd96f2dab 46
+test/registered/hicache/test_hicache_storage_mooncake_unified_cross_tp.py
+  h_1f940cd96f2dab 37
+test/registered/hicache/test_hicache_storage_runtime_attach_detach.py
+  h_1f940cd96f2dab 31
+test/registered/hicache/test_hicache_variants.py
+  h_1f940cd96f2dab 3
+test/registered/hicache/test_pp_with_hicache.py
+  h_1f940cd96f2dab 8
+test/registered/hicache/test_qwen35_hicache.py
+  h_1f940cd96f2dab 22
+test/registered/input_embedding/test_input_embeds_chunked.py
+  h_1f940cd96f2dab 37
+test/registered/kernels/ops/activation/test_fused_op_gpu_parity.py
+  h_1f940cd96f2dab 16
+test/registered/kernels/ops/attention/dsv4/test_dsv41_compact_verify.py
+  h_1f940cd96f2dab 17
+test/registered/kernels/ops/attention/test_dcp_lse_combine.py
+  h_1f940cd96f2dab 19
+test/registered/kernels/ops/attention/test_dsa_dcp_fused_topk.py
+  h_1f940cd96f2dab 40
+test/registered/kernels/ops/attention/test_dsa_dcp_topk_merge.py
+  h_1f940cd96f2dab 28
+test/registered/kernels/ops/attention/test_dsa_indexer.py
+  h_1f940cd96f2dab 44
+test/registered/kernels/ops/attention/test_dsv32_indexer_fusion.py
+  h_1f940cd96f2dab 34
+test/registered/kernels/ops/attention/test_dsv4_paged_prefill_launch_config.py
+  h_1f940cd96f2dab 36
+test/registered/kernels/ops/attention/test_flash_attention_4_sm103.py
+  h_1f940cd96f2dab 26
+test/registered/kernels/ops/communication/test_ar_fusion.py
+  h_1f940cd96f2dab 41
+test/registered/kernels/ops/communication/test_collectives.py
+  h_1f940cd96f2dab 32
+test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py
+  h_1f940cd96f2dab 262-264
+test/registered/kernels/ops/communication/test_moe_front_ag.py
+  h_1f940cd96f2dab 29
+test/registered/kernels/ops/communication/test_symm_mem_all_gather.py
+  h_1f940cd96f2dab 38
+test/registered/kernels/ops/diffusion/test_model_fast_paths_sm103.py
+  h_1f940cd96f2dab 21
+test/registered/kernels/ops/diffusion/test_sites.py
+  h_1f940cd96f2dab 39
+test/registered/kernels/ops/gemm/test_hopper_bf16_gemv.py
+  h_1f940cd96f2dab 12
+test/registered/kernels/ops/gemm/test_marlin_moe_gemv.py
+  h_1f940cd96f2dab 11
+test/registered/kernels/ops/gemm/test_nvfp4_marlin.py
+  h_1f940cd96f2dab 22
+test/registered/kernels/ops/kv_canary/test_canary_info_fuzz.py
+  h_1f940cd96f2dab 20
+test/registered/kernels/ops/kv_canary/test_canary_info_hand.py
+  h_1f940cd96f2dab 28
+test/registered/kernels/ops/kv_canary/test_utils.py
+  h_1f940cd96f2dab 11
+test/registered/kernels/ops/layernorm/test_mhc_kernels.py
+  h_1f940cd96f2dab 11-12
+test/registered/kernels/ops/moe/test_marlin_moe.py
+  h_1f940cd96f2dab 15
+test/registered/kernels/ops/moe/test_moe_wna16_marlin.py
+  h_1f940cd96f2dab 32
+test/registered/kernels/ops/quantization/test_fp8_kernel.py
+  h_1f940cd96f2dab 13
+test/registered/kernels/ops/speculative/test_lilicorr_cuda.py
+  h_1f940cd96f2dab 15
+test/registered/kv_canary/test_self_e2e_baseline.py
+  h_1f940cd96f2dab 10
+test/registered/kv_canary/test_self_e2e_bench_speed.py
+  h_1f940cd96f2dab 27
+test/registered/kv_canary/test_self_e2e_canary_info.py
+  h_1f940cd96f2dab 16
+test/registered/kv_canary/test_self_e2e_pd_baseline.py
+  h_1f940cd96f2dab 8
+test/registered/kv_canary/test_self_e2e_perturb_raise.py
+  h_1f940cd96f2dab 10
+test/registered/kv_canary/test_self_e2e_perturb_req_to_token.py
+  h_1f940cd96f2dab 10
+test/registered/kv_canary/test_self_e2e_pp_baseline.py
+  h_1f940cd96f2dab 9
+test/registered/kv_canary/test_self_e2e_pp_perturb.py
+  h_1f940cd96f2dab 11
+test/registered/kv_canary/test_self_e2e_pr_25015.py
+  h_1f940cd96f2dab 12
+test/registered/kv_canary/test_self_e2e_pr_26329.py
+  h_1f940cd96f2dab 14
+test/registered/kv_canary/test_self_unit_canary_info.py
+  h_1f940cd96f2dab 55
+test/registered/kv_canary/test_self_unit_capacities.py
+  h_1f940cd96f2dab 21
+test/registered/kv_canary/test_self_unit_future_tensor.py
+  h_1f940cd96f2dab 17
+test/registered/kv_canary/test_self_unit_perturb.py
+  h_1f940cd96f2dab 46
+test/registered/kv_canary/test_self_unit_plan_input.py
+  h_1f940cd96f2dab 21
+test/registered/kv_canary/test_self_unit_pool_patcher.py
+  h_1f940cd96f2dab 27
+test/registered/kv_canary/test_self_unit_req_to_expected_token_ids_manager.py
+  h_1f940cd96f2dab 25
+test/registered/kv_canary/test_self_unit_runner_per_forward.py
+  h_1f940cd96f2dab 23
+test/registered/kv_canary/test_self_unit_runner_swa_divergence.py
+  h_1f940cd96f2dab 28
+test/registered/kv_canary/test_self_unit_runner_sweep.py
+  h_1f940cd96f2dab 19
+test/registered/kv_canary/test_self_unit_sweep_plan_builder.py
+  h_1f940cd96f2dab 16
+test/registered/kv_canary/test_self_unit_token_oracle.py
+  h_1f940cd96f2dab 16
+test/registered/layers/mamba/test_mamba2_mixer.py
+  h_1f940cd96f2dab 22
+test/registered/layers/mamba/test_mamba_ssm.py
+  h_1f940cd96f2dab 7
+test/registered/lora/test_lora_openai_api.py
+  h_1f940cd96f2dab 19
+test/registered/lora/test_lora_tp.py
+  h_1f940cd96f2dab 29
+test/registered/mem_cache/test_int8_checkpoint_store.py
+  h_1f940cd96f2dab 25
+test/registered/mem_cache/test_post_capture_kv_sizing.py
+  h_1f940cd96f2dab 31
+test/registered/mlx/test_fx_lowering.py
+  h_1f940cd96f2dab 41
+test/registered/mock_model/test_e2e_cp.py
+  h_1f940cd96f2dab 9
+test/registered/mock_model/test_e2e_pd.py
+  h_1f940cd96f2dab 22
+test/registered/mock_model/test_e2e_pp.py
+  h_1f940cd96f2dab 9
+test/registered/mock_model/test_e2e_spec_eagle.py
+  h_1f940cd96f2dab 9
+test/registered/mock_model/test_e2e_tp.py
+  h_1f940cd96f2dab 9
+test/registered/mock_model/test_self_e2e_perturb_next_token_swap.py
+  h_1f940cd96f2dab 8
+test/registered/mock_model/test_self_unit_install.py
+  h_1f940cd96f2dab 15
+test/registered/mock_model/test_self_unit_oracle_torch_vs_ref.py
+  h_1f940cd96f2dab 13
+test/registered/mock_model/test_self_unit_sampler_hookpoint.py
+  h_1f940cd96f2dab 24
+test/registered/model_loading/test_load_weights_from_remote_instance.py
+  h_1f940cd96f2dab 44
+test/registered/model_loading/test_weight_cache_daemon.py
+  h_1f940cd96f2dab 38
+test/registered/moe/test_cutedsl_moe.py
+  h_1f940cd96f2dab 24
+test/registered/moe/test_flashinfer_fp8_routed.py
+  h_1f940cd96f2dab 21
+test/registered/moe/test_hpc_ops_moe.py
+  h_1f940cd96f2dab 28
+test/registered/moe/test_moe_ep.py
+  h_1f940cd96f2dab 17
+test/registered/moe/test_moe_ep_extra.py
+  h_1f940cd96f2dab 21
+test/registered/moe/test_shared_expert_routing_extra.py
+  h_1f940cd96f2dab 20
+test/registered/moe/test_torch_compile_moe.py
+  h_1f940cd96f2dab 19
+test/registered/moe/test_xing4_0_model.py
+  h_1f940cd96f2dab 14
+test/registered/observability/test_priority_metrics.py
+  h_1f940cd96f2dab 24
+test/registered/observability/test_tracing.py
+  h_1f940cd96f2dab 49
+test/registered/observability/test_tracing_disaggregation.py
+  h_1f940cd96f2dab 38
+test/registered/openai_server/basic/test_http2_server.py
+  h_1f940cd96f2dab 30
+test/registered/openai_server/features/test_openai_server_hidden_states.py
+  h_1f940cd96f2dab 19
+test/registered/page_major/test_page_major_gpt_oss.py
+  h_1f940cd96f2dab 17
+test/registered/page_major/test_page_major_qwen_hybrid.py
+  h_1f940cd96f2dab 18
+test/registered/pp/test_pp_parallel_compat.py
+  h_1f940cd96f2dab 14
+test/registered/pp/test_pp_single_node.py
+  h_1f940cd96f2dab 34
+test/registered/pp/test_pp_single_node_extra.py
+  h_1f940cd96f2dab 26
+test/registered/prefill_only/test_multi_item_scoring.py
+  h_1f940cd96f2dab 31
+test/registered/prefill_only/test_nemotron3_embedding.py
+  h_1f940cd96f2dab 24
+test/registered/prefill_only/test_pooled_hidden_states.py
+  h_1f940cd96f2dab 30
+test/registered/prefill_only/test_reward_models.py
+  h_1f940cd96f2dab 27
+test/registered/prefill_only/test_score_engine.py
+  h_1f940cd96f2dab 29
+test/registered/profiling/test_start_profile.py
+  h_1f940cd96f2dab 37
+test/registered/radix_cache/test_int8_mamba_checkpoint_e2e.py
+  h_1f940cd96f2dab 37
+test/registered/radix_cache/test_mamba2_extra_buffer_kl.py
+  h_1f940cd96f2dab 29
+test/registered/radix_cache/test_mamba_cache_kl.py
+  h_1f940cd96f2dab 17
+test/registered/radix_cache/test_swa_radix_cache_kl.py
+  h_1f940cd96f2dab 9
+test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kimi_linear.py
+  h_1f940cd96f2dab 25
+test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kl_inkling.py
+  h_1f940cd96f2dab 27
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_cp.py
+  h_1f940cd96f2dab 14
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_dcp.py
+  h_1f940cd96f2dab 27
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_dsv4_pp.py
+  h_1f940cd96f2dab 8
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_full.py
+  h_1f940cd96f2dab 15
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_glm52.py
+  h_1f940cd96f2dab 24
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_glm53_bcg.py
+  h_1f940cd96f2dab 38
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_mamba.py
+  h_1f940cd96f2dab 24
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_swa.py
+  h_1f940cd96f2dab 14
+test/registered/rl/test_multi_instance_release_memory_occupation.py
+  h_1f940cd96f2dab 23
+test/registered/rl/test_patch_torch.py
+  h_1f940cd96f2dab 12
+test/registered/rl/test_return_indexer_topk.py
+  h_1f940cd96f2dab 20
+test/registered/rl/test_return_routed_experts.py
+  h_1f940cd96f2dab 27
+test/registered/rl/test_return_routed_experts_pp.py
+  h_1f940cd96f2dab 11
+test/registered/rl/test_update_weights_from_distributed.py
+  h_1f940cd96f2dab 49
+test/registered/rl/test_update_weights_from_tensor.py
+  h_1f940cd96f2dab 3
+test/registered/rl/test_update_weights_from_tensor_spec.py
+  h_1f940cd96f2dab 22
+test/registered/rotary/test_mrope_axis_map.py
+  h_1f940cd96f2dab 16
+test/registered/rotary/test_rope_cache_invalidation.py
+  h_1f940cd96f2dab 12
+test/registered/rust/test_rust_extension.py
+  h_1f940cd96f2dab 20
+test/registered/sampling/test_pytorch_sampling_backend.py
+  h_1f940cd96f2dab 18
+test/registered/sampling/test_sampling_mask.py
+  h_1f940cd96f2dab 40
+test/registered/scheduler/test_abort_with_metrics.py
+  h_1f940cd96f2dab 21
+test/registered/scheduler/test_load_snapshot_server.py
+  h_1f940cd96f2dab 22
+test/registered/scheduler/test_retract_decode.py
+  h_1f940cd96f2dab 17
+test/registered/sessions/test_session_control.py
+  h_1f940cd96f2dab 28
+test/registered/sessions/test_streaming_session.py
+  h_1f940cd96f2dab 26
+test/registered/sessions/test_streaming_session_extra.py
+  h_1f940cd96f2dab 13
+test/registered/sessions/test_streaming_session_swa.py
+  h_1f940cd96f2dab 23
+test/registered/sessions/test_streaming_session_swa_extra.py
+  h_1f940cd96f2dab 16
+test/registered/spec/dspark/test_dspark_block_accept_estimator.py
+  h_1f940cd96f2dab 15
+test/registered/spec/dspark/test_dspark_confidence_metrics.py
+  h_1f940cd96f2dab 11
+test/registered/spec/dspark/test_dspark_dp_spec_prefill_coordination.py
+  h_1f940cd96f2dab 20
+test/registered/spec/dspark/test_dspark_dp_tier.py
+  h_1f940cd96f2dab 16
+test/registered/spec/dspark/test_dspark_info_dumper.py
+  h_1f940cd96f2dab 19
+test/registered/spec/dspark/test_dspark_int8_markov_walk.py
+  h_1f940cd96f2dab 19
+test/registered/spec/dspark/test_dspark_minimax_mxfp8_stacked_kv.py
+  h_1f940cd96f2dab 18
+test/registered/spec/dspark/test_dspark_scheduler.py
+  h_1f940cd96f2dab 22
+test/registered/spec/dspark/test_dspark_sps_table.py
+  h_1f940cd96f2dab 13
+test/registered/spec/dspark/test_dspark_sts.py
+  h_1f940cd96f2dab 13
+test/registered/spec/dspark/test_ragged_verify.py
+  h_1f940cd96f2dab 13
+test/registered/spec/eagle/test_dp_spec_prefill_coordination_mixed.py
+  h_1f940cd96f2dab 23
+test/registered/spec/eagle/test_eagle_dp_attention.py
+  h_1f940cd96f2dab 24
+test/registered/spec/eagle/test_eagle_reject_sampling.py
+  h_1f940cd96f2dab 18
+test/registered/spec/eagle/test_spec_eagle_fa3.py
+  h_1f940cd96f2dab 20
+test/registered/spec/eagle/test_spec_eagle_topk.py
+  h_1f940cd96f2dab 24
+test/registered/spec/eagle/test_spec_eagle_topk_page.py
+  h_1f940cd96f2dab 21
+test/registered/spec/test_constrained_decoding_spec_reasoning.py
+  h_1f940cd96f2dab 16
+test/registered/spec/test_prefill_draft_extend_split_kv.py
+  h_1f940cd96f2dab 25
+test/registered/spec/test_spec_mixed_chunk.py
+  h_1f940cd96f2dab 36
+test/registered/spec/test_spec_ngram.py
+  h_1f940cd96f2dab 13
+test/registered/spec/test_spec_ngram_extra.py
+  h_1f940cd96f2dab 17
+test/registered/spec/test_spec_standalone.py
+  h_1f940cd96f2dab 14
+test/registered/spec/test_spec_standalone_extra.py
+  h_1f940cd96f2dab 10
+test/registered/spec/uno/test_uno.py
+  h_1f940cd96f2dab 29
+test/registered/spec/utils/test_build_eagle_tree.py
+  h_1f940cd96f2dab 12
+test/registered/tokenizer/test_multi_tokenizer.py
+  h_1f940cd96f2dab 22
+test/registered/tokenizer/test_skip_tokenizer_init.py
+  h_1f940cd96f2dab 28
+test/registered/unit/api/v1/test_json_contract.py
+  h_1f940cd96f2dab 10
+test/registered/unit/api/v1/test_parity.py
+  h_1f940cd96f2dab 40
+test/registered/unit/batch_invariant_ops/test_batch_invariant_context.py
+  h_1f940cd96f2dab 10
+test/registered/unit/batch_overlap/test_tbo_children_dummy_token_mask.py
+  h_1f940cd96f2dab 29
+test/registered/unit/batch_overlap/test_tbo_cuda_graph_num_token_device.py
+  h_1f940cd96f2dab 30
+test/registered/unit/batch_overlap/test_tbo_filter_batch_marker.py
+  h_1f940cd96f2dab 24
+test/registered/unit/beam_search/test_beam_search_core.py
+  h_1f940cd96f2dab 26
+test/registered/unit/beam_search/test_fork.py
+  h_1f940cd96f2dab 19
+test/registered/unit/beam_search/test_output_decode.py
+  h_1f940cd96f2dab 24
+test/registered/unit/bench/test_bench_serving_benchmark.py
+  h_1f940cd96f2dab 19
+test/registered/unit/bench/test_bench_serving_prompt_len.py
+  h_1f940cd96f2dab 19
+test/registered/unit/bench/test_one_batch_dp_listeners.py
+  h_1f940cd96f2dab 19
+test/registered/unit/cli/test_serve_backends.py
+  h_1f940cd96f2dab 34,391
+test/registered/unit/cli/test_utils.py
+  h_1f940cd96f2dab 19
+test/registered/unit/configs/test_inkling_config.py
+  h_1f940cd96f2dab 16
+test/registered/unit/configs/test_laguna_config.py
+  h_1f940cd96f2dab 22
+test/registered/unit/configs/test_model_config.py
+  h_1f940cd96f2dab 39
+test/registered/unit/configs/test_model_config_scaling.py
+  h_1f940cd96f2dab 8
+test/registered/unit/configs/test_model_config_shapes.py
+  h_1f940cd96f2dab 11
+test/registered/unit/configs/test_multimodal_piecewise_cuda_graph.py
+  h_1f940cd96f2dab 17
+test/registered/unit/configs/test_quant_config_parsing.py
+  h_1f940cd96f2dab 14
+test/registered/unit/constrained/test_grammar_cache.py
+  h_1f940cd96f2dab 12
+test/registered/unit/constrained/test_grammar_manager.py
+  h_1f940cd96f2dab 70
+test/registered/unit/constrained/test_json_schema_validation.py
+  h_1f940cd96f2dab 16
+test/registered/unit/constrained/test_llguidance_accept_token.py
+  h_1f940cd96f2dab 15
+test/registered/unit/constrained/test_llguidance_batched_mask.py
+  h_1f940cd96f2dab 12
+test/registered/unit/constrained/test_reasoner_grammar_backend.py
+  h_1f940cd96f2dab 48
+test/registered/unit/constrained/test_token_filter_ops.py
+  h_1f940cd96f2dab 20
+test/registered/unit/constrained/test_utils.py
+  h_1f940cd96f2dab 17
+test/registered/unit/cp/test_qsa_cp_unit.py
+  h_1f940cd96f2dab 18
+test/registered/unit/disaggregation/test_admission_abort_not_enqueued.py
+  h_1f940cd96f2dab 49
+test/registered/unit/disaggregation/test_dcp_pack.py
+  h_1f940cd96f2dab 18
+test/registered/unit/disaggregation/test_decode_hicache_l2.py
+  h_1f940cd96f2dab 43
+test/registered/unit/disaggregation/test_decode_hicache_tree_core.py
+  h_1f940cd96f2dab 38
+test/registered/unit/disaggregation/test_decode_queue_cleanup.py
+  h_1f940cd96f2dab 36
+test/registered/unit/disaggregation/test_decode_req_to_token_pool.py
+  h_1f940cd96f2dab 31
+test/registered/unit/disaggregation/test_deferred_bootstrap.py
+  h_1f940cd96f2dab 9
+test/registered/unit/disaggregation/test_deferred_decode_kv_release.py
+  h_1f940cd96f2dab 53
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  h_1f940cd96f2dab 76
+test/registered/unit/disaggregation/test_dsa_sharded_pd_transfer.py
+  h_1f940cd96f2dab 22
+test/registered/unit/disaggregation/test_encode_receiver.py
+  h_1f940cd96f2dab 62
+test/registered/unit/disaggregation/test_encode_server.py
+  h_1f940cd96f2dab 54
+test/registered/unit/disaggregation/test_fake_kv_sender.py
+  h_1f940cd96f2dab 12
+test/registered/unit/disaggregation/test_head_slice_params.py
+  h_1f940cd96f2dab 16
+test/registered/unit/disaggregation/test_hybrid_dsa_draft_disagg_state_kv_args.py
+  h_1f940cd96f2dab 14
+test/registered/unit/disaggregation/test_kv_events.py
+  h_1f940cd96f2dab 37
+test/registered/unit/disaggregation/test_kv_transfer_replica_metric.py
+  h_1f940cd96f2dab 20
+test/registered/unit/disaggregation/test_mooncake_deferred_kv_release.py
+  h_1f940cd96f2dab 28
+test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+  h_1f940cd96f2dab 27
+test/registered/unit/disaggregation/test_nixl_backend_basic.py
+  h_1f940cd96f2dab 46
+test/registered/unit/disaggregation/test_nixl_deferred_kv_release.py
+  h_1f940cd96f2dab 30
+test/registered/unit/disaggregation/test_nixl_kv_packing.py
+  h_1f940cd96f2dab 16
+test/registered/unit/disaggregation/test_pd_receive_lifecycle.py
+  h_1f940cd96f2dab 39
+test/registered/unit/disaggregation/test_pd_role_switch.py
+  h_1f940cd96f2dab 26
+test/registered/unit/disaggregation/test_pd_spec_kv_layout.py
+  h_1f940cd96f2dab 3
+test/registered/unit/disaggregation/test_pp_consensus_store.py
+  h_1f940cd96f2dab 15
+test/registered/unit/disaggregation/test_pp_hybrid_kv_transfer.py
+  h_1f940cd96f2dab 25
+test/registered/unit/disaggregation/test_pp_mla_kv_transfer.py
+  h_1f940cd96f2dab 13
+test/registered/unit/disaggregation/test_pp_prefill_release_consensus.py
+  h_1f940cd96f2dab 56
+test/registered/unit/disaggregation/test_prefill_abort_result_cleanup.py
+  h_1f940cd96f2dab 31
+test/registered/unit/disaggregation/test_prefill_complete_integration.py
+  h_1f940cd96f2dab 75
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  h_1f940cd96f2dab 55
+test/registered/unit/disaggregation/test_prefill_send_protection.py
+  h_1f940cd96f2dab 35
+test/registered/unit/disaggregation/test_receiver_connection_pool.py
+  h_1f940cd96f2dab 5
+test/registered/unit/disaggregation/test_register_to_bootstrap.py
+  h_1f940cd96f2dab 5
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  h_1f940cd96f2dab 40
+test/registered/unit/disaggregation/test_unified_memory_move_gate.py
+  h_1f940cd96f2dab 35
+test/registered/unit/disaggregation/test_unified_window_lengths.py
+  h_1f940cd96f2dab 31
+test/registered/unit/disaggregation/test_unified_window_wire.py
+  h_1f940cd96f2dab 39
+test/registered/unit/distributed/test_attn_cp_tp_broadcast.py
+  h_1f940cd96f2dab 15
+test/registered/unit/distributed/test_gated_launch.py
+  h_1f940cd96f2dab 3
+test/registered/unit/distributed/test_gated_transfer.py
+  h_1f940cd96f2dab 45-46
+test/registered/unit/distributed/test_get_default_distributed_backend.py
+  h_1f940cd96f2dab 11
+test/registered/unit/distributed/test_pp_comm_overlap.py
+  h_1f940cd96f2dab 26
+test/registered/unit/distributed/test_pynccl.py
+  h_1f940cd96f2dab 12
+test/registered/unit/distributed/test_symm_mem_registration_watchdog.py
+  h_1f940cd96f2dab 13
+test/registered/unit/distributed/test_symm_workspace_finalize_order.py
+  h_1f940cd96f2dab 10
+test/registered/unit/distributed/test_tent_transfer_engine.py
+  h_1f940cd96f2dab 13
+test/registered/unit/dllm/test_gemma4_renoise.py
+  h_1f940cd96f2dab 11
+test/registered/unit/dsa/test_dcp_gather_request_rows.py
+  h_1f940cd96f2dab 14
+test/registered/unit/dsa/test_dsa_gfx950_fused_workspace.py
+  h_1f940cd96f2dab 15
+test/registered/unit/dsa/test_dsa_metadata_runtime_bs.py
+  h_1f940cd96f2dab 11
+test/registered/unit/elastic_ep/test_topology.py
+  h_1f940cd96f2dab 25
+test/registered/unit/entrypoints/anthropic/test_serving.py
+  h_1f940cd96f2dab 29
+test/registered/unit/entrypoints/openai/test_audio_chunking.py
+  h_1f940cd96f2dab 27
+test/registered/unit/entrypoints/openai/test_chat_prompt_round_trip.py
+  h_1f940cd96f2dab 15
+test/registered/unit/entrypoints/openai/test_kimi_token_provenance.py
+  h_1f940cd96f2dab 10
+test/registered/unit/entrypoints/openai/test_matched_stop.py
+  h_1f940cd96f2dab 6
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  h_1f940cd96f2dab 46
+test/registered/unit/entrypoints/openai/test_protocol.py
+  h_1f940cd96f2dab 47
+test/registered/unit/entrypoints/openai/test_responses_custom_tools.py
+  h_1f940cd96f2dab 29
+test/registered/unit/entrypoints/openai/test_responses_namespace_tools.py
+  h_1f940cd96f2dab 14
+test/registered/unit/entrypoints/openai/test_responses_namespaces.py
+  h_1f940cd96f2dab 20
+test/registered/unit/entrypoints/openai/test_responses_protocol.py
+  h_1f940cd96f2dab 15
+test/registered/unit/entrypoints/openai/test_responses_shell.py
+  h_1f940cd96f2dab 19
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  h_1f940cd96f2dab 79
+test/registered/unit/entrypoints/openai/test_serving_completions.py
+  h_1f940cd96f2dab 30
+test/registered/unit/entrypoints/openai/test_serving_decisions.py
+  h_1f940cd96f2dab 34
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  h_1f940cd96f2dab 10
+test/registered/unit/entrypoints/openai/test_serving_embedding.py
+  h_1f940cd96f2dab 61
+test/registered/unit/entrypoints/openai/test_serving_lora_path.py
+  h_1f940cd96f2dab 23
+test/registered/unit/entrypoints/openai/test_serving_responses.py
+  h_1f940cd96f2dab 60
+test/registered/unit/entrypoints/openai/test_serving_responses_stream.py
+  h_1f940cd96f2dab 26
+test/registered/unit/entrypoints/openai/test_serving_tokenize.py
+  h_1f940cd96f2dab 28
+test/registered/unit/entrypoints/openai/test_serving_transcription.py
+  h_1f940cd96f2dab 41
+test/registered/unit/entrypoints/openai/test_transcription_adapters.py
+  h_1f940cd96f2dab 25
+test/registered/unit/entrypoints/openai/test_whisper_adapter.py
+  h_1f940cd96f2dab 19
+test/registered/unit/entrypoints/systemone/test_joint_schema.py
+  h_1f940cd96f2dab 41
+test/registered/unit/entrypoints/test_generate_api_contract.py
+  h_1f940cd96f2dab 19
+test/registered/unit/entrypoints/test_http_server_auth_levels.py
+  h_1f940cd96f2dab 8
+test/registered/unit/entrypoints/test_http_server_port_reservation.py
+  h_1f940cd96f2dab 24
+test/registered/unit/entrypoints/test_http_server_reuseport.py
+  h_1f940cd96f2dab 18
+test/registered/unit/entrypoints/test_ready.py
+  h_1f940cd96f2dab 10
+test/registered/unit/entrypoints/test_rust_server_dp_ports.py
+  h_1f940cd96f2dab 19
+test/registered/unit/entrypoints/test_rust_server_error_frames.py
+  h_1f940cd96f2dab 23
+test/registered/unit/entrypoints/test_rust_server_shutdown.py
+  h_1f940cd96f2dab 29
+test/registered/unit/entrypoints/test_rust_server_startup_flags.py
+  h_1f940cd96f2dab 24
+test/registered/unit/entrypoints/test_sagemaker_invocations.py
+  h_1f940cd96f2dab 15
+test/registered/unit/entrypoints/test_server_info.py
+  h_1f940cd96f2dab 48
+test/registered/unit/entrypoints/test_ssl_cert_refresher.py
+  h_1f940cd96f2dab 11
+test/registered/unit/entrypoints/test_uvicorn_worker_spawn.py
+  h_1f940cd96f2dab 28
+test/registered/unit/entrypoints/test_v1_loads_aggregate.py
+  h_1f940cd96f2dab 31
+test/registered/unit/eplb/test_balanced_packing.py
+  h_1f940cd96f2dab 5
+test/registered/unit/eplb/test_compute_logical_to_rank_dispatch_physical_map.py
+  h_1f940cd96f2dab 5
+test/registered/unit/eplb/test_dispatch_dtype_preservation.py
+  h_1f940cd96f2dab 12
+test/registered/unit/eplb/test_expert_distribution_disabled_pass.py
+  h_1f940cd96f2dab 5
+test/registered/unit/eplb/test_expert_location_weight_loading.py
+  h_1f940cd96f2dab 5
+test/registered/unit/eplb/test_megamoe_prefill_recorder.py
+  h_1f940cd96f2dab 16
+test/registered/unit/eplb/test_waterfill_eplb.py
+  h_1f940cd96f2dab 6
+test/registered/unit/function_call/test_deepseekv32_detector.py
+  h_1f940cd96f2dab 11
+test/registered/unit/function_call/test_deepseekv41_detector.py
+  h_1f940cd96f2dab 23
+test/registered/unit/function_call/test_dots_detector.py
+  h_1f940cd96f2dab 8
+test/registered/unit/function_call/test_ernie55_detector.py
+  h_1f940cd96f2dab 25
+test/registered/unit/function_call/test_function_call_parser.py
+  h_1f940cd96f2dab 48
+test/registered/unit/function_call/test_glm47_schema_types.py
+  h_1f940cd96f2dab 9
+test/registered/unit/function_call/test_granite_toolcall_detector.py
+  h_1f940cd96f2dab 13
+test/registered/unit/function_call/test_hermes_detector.py
+  h_1f940cd96f2dab 10
+test/registered/unit/function_call/test_hunyuan_detector.py
+  h_1f940cd96f2dab 11
+test/registered/unit/function_call/test_iquest_q1_detector.py
+  h_1f940cd96f2dab 16
+test/registered/unit/function_call/test_json_schema_constraint.py
+  h_1f940cd96f2dab 22
+test/registered/unit/function_call/test_k2_v3_detector.py
+  h_1f940cd96f2dab 11
+test/registered/unit/function_call/test_kimik3_structural_tag.py
+  h_1f940cd96f2dab 31
+test/registered/unit/function_call/test_llama32_detector.py
+  h_1f940cd96f2dab 10
+test/registered/unit/function_call/test_minicpm5_detector.py
+  h_1f940cd96f2dab 10
+test/registered/unit/function_call/test_minimax_m3_detector.py
+  h_1f940cd96f2dab 10
+test/registered/unit/function_call/test_mistral_detector.py
+  h_1f940cd96f2dab 10
+test/registered/unit/function_call/test_muse_glimmer_detector.py
+  h_1f940cd96f2dab 19
+test/registered/unit/function_call/test_muse_glimmer_format.py
+  h_1f940cd96f2dab 24
+test/registered/unit/function_call/test_normalize_json_schema_types.py
+  h_1f940cd96f2dab 16
+test/registered/unit/function_call/test_poolside_v1_detector.py
+  h_1f940cd96f2dab 11
+test/registered/unit/function_call/test_spark25_detector.py
+  h_1f940cd96f2dab 13
+test/registered/unit/function_call/test_unknown_tool_name.py
+  h_1f940cd96f2dab 13
+test/registered/unit/hardware_backend/mlx/test_mlx_quantization_override.py
+  h_1f940cd96f2dab 14
+test/registered/unit/hardware_backend/mlx/test_mlx_remote_code_gate.py
+  h_1f940cd96f2dab 22
+test/registered/unit/kernel_plugins/amd/test_mono_contract.py
+  h_1f940cd96f2dab 12
+test/registered/unit/kernel_plugins/amd/test_mono_framework.py
+  h_1f940cd96f2dab 43
+test/registered/unit/kernel_plugins/nvidia/test_eagle_binding.py
+  h_1f940cd96f2dab 48
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_binding.py
+  h_1f940cd96f2dab 15
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_draft_capture.py
+  h_1f940cd96f2dab 35
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_guards.py
+  h_1f940cd96f2dab 22
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_runtime.py
+  h_1f940cd96f2dab 34
+test/registered/unit/kernels/test_arch_gates.py
+  h_1f940cd96f2dab 22
+test/registered/unit/kernels/test_fused_op.py
+  h_1f940cd96f2dab 26
+test/registered/unit/kernels/test_fused_op_dispatch.py
+  h_1f940cd96f2dab 46
+test/registered/unit/kernels/test_jit_cache.py
+  h_1f940cd96f2dab 46
+test/registered/unit/kernels/test_kernels_namespace.py
+  h_1f940cd96f2dab 17
+test/registered/unit/lang/test_frontend.py
+  h_1f940cd96f2dab 29
+test/registered/unit/layer_boundary/test_append_stages.py
+  h_1f940cd96f2dab 37
+test/registered/unit/layer_boundary/test_attn_bank_residual_ops.py
+  h_1f940cd96f2dab 35
+test/registered/unit/layer_boundary/test_aux_capture_deferred_allreduce.py
+  h_1f940cd96f2dab 39
+test/registered/unit/layer_boundary/test_aux_hidden_states.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layer_boundary/test_batch_owned_residual.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layer_boundary/test_boundary_edges.py
+  h_1f940cd96f2dab 21
+test/registered/unit/layer_boundary/test_boundary_output_contracts.py
+  h_1f940cd96f2dab 31
+test/registered/unit/layer_boundary/test_boundary_output_policy.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layer_boundary/test_cp_decode_dispatch.py
+  h_1f940cd96f2dab 30
+test/registered/unit/layer_boundary/test_custom_all_reduce_fusion.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layer_boundary/test_cutedsl_ar_fusion.py
+  h_1f940cd96f2dab 35
+test/registered/unit/layer_boundary/test_declared_attention_cp.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layer_boundary/test_declared_decoder_boundary.py
+  h_1f940cd96f2dab 58
+test/registered/unit/layer_boundary/test_deepstack_deferred_allreduce.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layer_boundary/test_dp_attention_cp_gather.py
+  h_1f940cd96f2dab 41
+test/registered/unit/layer_boundary/test_ffn_exit.py
+  h_1f940cd96f2dab 32
+test/registered/unit/layer_boundary/test_gated_residual_ops.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py
+  h_1f940cd96f2dab 24
+test/registered/unit/layer_boundary/test_ihc_residual_ops.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layer_boundary/test_independent_stage_construction.py
+  h_1f940cd96f2dab 35
+test/registered/unit/layer_boundary/test_kimi_k3_stage_kernels.py
+  h_1f940cd96f2dab 26
+test/registered/unit/layer_boundary/test_layernorm_sp.py
+  h_1f940cd96f2dab 51
+test/registered/unit/layer_boundary/test_moe_output_reduction.py
+  h_1f940cd96f2dab 20
+test/registered/unit/layer_boundary/test_nemotron_h_aux_capture.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layer_boundary/test_prepare_attn_steps.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layer_boundary/test_producer_completion.py
+  h_1f940cd96f2dab 36
+test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layer_boundary/test_reduction_fusion.py
+  h_1f940cd96f2dab 33
+test/registered/unit/layer_boundary/test_residual_stream.py
+  h_1f940cd96f2dab 32
+test/registered/unit/layer_boundary/test_row_transport.py
+  h_1f940cd96f2dab 28
+test/registered/unit/layer_boundary/test_short_conv_boundary.py
+  h_1f940cd96f2dab 33
+test/registered/unit/layer_boundary/test_stage_boundaries_built_once.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layer_boundary/test_stage_layers_built_in_a_stack.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layer_boundary/test_stage_producers_leave_sums.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layer_boundary/test_token_order_attention.py
+  h_1f940cd96f2dab 29
+test/registered/unit/layers/attention/linear/kernels/test_fla_layernorm_gated.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layers/attention/linear/kernels/test_kda_flashinfer_prefill.py
+  h_1f940cd96f2dab 24
+test/registered/unit/layers/attention/linear/kernels/test_kda_nvidia.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/attention/linear/kernels/test_kda_ptx.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/attention/test_aiter_verify_metadata.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/attention/test_attention_graph_metadata_reuse.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layers/attention/test_cuda_graph_window_rail_completeness.py
+  h_1f940cd96f2dab 49
+test/registered/unit/layers/attention/test_dsa_backend_dp_padding.py
+  h_1f940cd96f2dab 24
+test/registered/unit/layers/attention/test_dsa_eager_metadata_no_host_sync.py
+  h_1f940cd96f2dab 19
+test/registered/unit/layers/attention/test_dsa_indexer_idle.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/attention/test_dsa_kernel_metadata_hook.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layers/attention/test_dsa_q8kv8_bf16_prefill_routing.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/attention/test_dsa_unified_pool.py
+  h_1f940cd96f2dab 37
+test/registered/unit/layers/attention/test_encoder_decoder_varlen_gather.py
+  h_1f940cd96f2dab 28
+test/registered/unit/layers/attention/test_flashattention_return_lse.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/attention/test_gdn_flashinfer_alignment.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layers/attention/test_gdn_prefill_backend_policy.py
+  h_1f940cd96f2dab 33
+test/registered/unit/layers/attention/test_index_topk_share.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layers/attention/test_kda_helion_dispatcher.py
+  h_1f940cd96f2dab 24
+test/registered/unit/layers/attention/test_kv_translate_ownership.py
+  h_1f940cd96f2dab 45
+test/registered/unit/layers/attention/test_linear_attn_config.py
+  h_1f940cd96f2dab 45
+test/registered/unit/layers/attention/test_local_attention.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/attention/test_mamba_track_state_dtype.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/attention/test_minimax_indexer_cp_gate.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/attention/test_mla_decode_geometry.py
+  h_1f940cd96f2dab 42
+test/registered/unit/layers/attention/test_triton_several_windows.py
+  h_1f940cd96f2dab 47
+test/registered/unit/layers/attention/test_triton_verify_metadata.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/attention/test_trtllm_mha_paged_kv.py
+  h_1f940cd96f2dab 39
+test/registered/unit/layers/attention/test_trtllm_mha_unified_window.py
+  h_1f940cd96f2dab 38
+test/registered/unit/layers/attention/test_verify_mask.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layers/attention/test_vision_backend_selection.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layers/attention/test_vision_strided_qkv.py
+  h_1f940cd96f2dab 21
+test/registered/unit/layers/moe/paged_experts/test_expert_cache.py
+  h_1f940cd96f2dab 47
+test/registered/unit/layers/moe/paged_experts/test_paged_experts.py
+  h_1f940cd96f2dab 57
+test/registered/unit/layers/moe/test_deepep_import_guard.py
+  h_1f940cd96f2dab 21
+test/registered/unit/layers/moe/test_deepep_v2_buffer_lifecycle.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/moe/test_deepep_v2_masked_slab.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layers/moe/test_deepep_v2_wire_dtype.py
+  h_1f940cd96f2dab 20
+test/registered/unit/layers/moe/test_flashinfer_cutlass_swiglu_params.py
+  h_1f940cd96f2dab 22
+test/registered/unit/layers/moe/test_flashinfer_dispatcher.py
+  h_1f940cd96f2dab 21
+test/registered/unit/layers/moe/test_flashinfer_megamoe.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layers/moe/test_fused_moe_native.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/moe/test_fused_shared_expert_scaling.py
+  h_1f940cd96f2dab 7
+test/registered/unit/layers/moe/test_humming_runner.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/moe/test_mega_moe_decode_capacity.py
+  h_1f940cd96f2dab 21
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  h_1f940cd96f2dab 38
+test/registered/unit/layers/moe/test_moe_expert_executor.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/moe/test_moe_utils.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layers/moe/test_standard_dispatcher.py
+  h_1f940cd96f2dab 25
+test/registered/unit/layers/moe/test_topk_correction_bias_cache.py
+  h_1f940cd96f2dab 13
+test/registered/unit/layers/moe/test_topk_routing_inputs.py
+  h_1f940cd96f2dab 52
+test/registered/unit/layers/moe/test_w4afp8_deepep_dtype.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/moe/test_w4afp8_deepep_post_reorder.py
+  h_1f940cd96f2dab 13
+test/registered/unit/layers/muse_spark/test_muse_spark_projection_support.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/quantization/test_compressed_tensors_fp4_schemes.py
+  h_1f940cd96f2dab 9
+test/registered/unit/layers/quantization/test_compressed_tensors_fp8_moe_non_gated.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layers/quantization/test_compressed_tensors_kv_cache.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_compressed_tensors_lm_head.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_compressed_tensors_mixed_precision.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/quantization/test_compressed_tensors_w8a8_fp8.py
+  h_1f940cd96f2dab 28
+test/registered/unit/layers/quantization/test_compressed_tensors_w8a8_mxfp8.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layers/quantization/test_compressed_tensors_wna16_moe_no_linear.py
+  h_1f940cd96f2dab 20
+test/registered/unit/layers/quantization/test_compressed_tensors_wna16_moe_tp_split.py
+  h_1f940cd96f2dab 13
+test/registered/unit/layers/quantization/test_deepgemm_ue8m0_requant.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_dense_swiglu_fp8.py
+  h_1f940cd96f2dab 19
+test/registered/unit/layers/quantization/test_flashinfer_trtllm_bf16_moe_reload.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layers/quantization/test_flashinfer_trtllm_fp8_fallback.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/quantization/test_fp4_kv_cache_quant_method.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_fp8_blockwise_linear_backends.py
+  h_1f940cd96f2dab 37,39
+test/registered/unit/layers/quantization/test_fp8_lm_head_mxfp8.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layers/quantization/test_fp8_moe_runner_ownership.py
+  h_1f940cd96f2dab 28
+test/registered/unit/layers/quantization/test_fp8_moe_weight_gating.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/quantization/test_fp8_utils.py
+  h_1f940cd96f2dab 29
+test/registered/unit/layers/quantization/test_gptq_marlin_moe.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/quantization/test_halops_mxfp8.py
+  h_1f940cd96f2dab 25
+test/registered/unit/layers/quantization/test_humming_utils.py
+  h_1f940cd96f2dab 20
+test/registered/unit/layers/quantization/test_humming_w4afp8_schemas.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layers/quantization/test_int8_linear_methods.py
+  h_1f940cd96f2dab 25
+test/registered/unit/layers/quantization/test_is_layer_skipped.py
+  h_1f940cd96f2dab 8
+test/registered/unit/layers/quantization/test_modelopt_nvfp4.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/quantization/test_modelopt_nvfp4_moe_dispatch.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layers/quantization/test_modelopt_nvfp4_moe_scales.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/quantization/test_modelslim_mapping.py
+  h_1f940cd96f2dab 21
+test/registered/unit/layers/quantization/test_modelslim_moe_skip.py
+  h_1f940cd96f2dab 7
+test/registered/unit/layers/quantization/test_modelslim_mxfp8.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/quantization/test_moe_wna16_ep_shard.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/quantization/test_mxfp4_aiter_runner_selection.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layers/quantization/test_mxfp4_flashinfer_activation_prep.py
+  h_1f940cd96f2dab 15
+test/registered/unit/layers/quantization/test_mxfp4_sm100_trtllm_gen.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/quantization/test_mxfp4_sm90_cutlass.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/quantization/test_mxfp4_trtllm_autotune_key.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layers/quantization/test_nvfp4_cutedsl_w4a16_situ_moe.py
+  h_1f940cd96f2dab 28
+test/registered/unit/layers/quantization/test_nvfp4_embedding.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/quantization/test_nvfp4_linear_backends.py
+  h_1f940cd96f2dab 33
+test/registered/unit/layers/quantization/test_nvfp4_moe_backends.py
+  h_1f940cd96f2dab 28
+test/registered/unit/layers/quantization/test_nvfp4_online_weight_loader.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layers/quantization/test_quark_config.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_quark_mxfp4_asm.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_quark_shared_expert_online_mxfp4_loader.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_quark_utils.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layers/quantization/test_quark_w8a8_fp8.py
+  h_1f940cd96f2dab 5
+test/registered/unit/layers/quantization/test_quark_w8a8_fp8_ptpc.py
+  h_1f940cd96f2dab 10
+test/registered/unit/layers/test_attn_tp_reduce_rejection.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/test_bailing_mrope_shape.py
+  h_1f940cd96f2dab 13
+test/registered/unit/layers/test_conv_layer.py
+  h_1f940cd96f2dab 3
+test/registered/unit/layers/test_dp_attention_cp_replicas.py
+  h_1f940cd96f2dab 22
+test/registered/unit/layers/test_dsv41_candidate_blocks.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/test_dsv41_candidate_graph_variants.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/test_dsv41_full_topk_cp.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layers/test_dsv41_indexer_tp_shard.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py
+  h_1f940cd96f2dab 35
+test/registered/unit/layers/test_dsv4_kv_splits_heuristic.py
+  h_1f940cd96f2dab 24
+test/registered/unit/layers/test_dsv4_nonpaged_indexer.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layers/test_dual_gemm.py
+  h_1f940cd96f2dab 16
+test/registered/unit/layers/test_engram_group_shards.py
+  h_1f940cd96f2dab 13
+test/registered/unit/layers/test_flashattention_paged_mha.py
+  h_1f940cd96f2dab 20
+test/registered/unit/layers/test_fp8_bpreshuffle_scale.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/test_gdn_mis_metadata.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layers/test_joint_schema_head.py
+  h_1f940cd96f2dab 24
+test/registered/unit/layers/test_kda_decode_mtp_slot_stride.py
+  h_1f940cd96f2dab 3-4
+test/registered/unit/layers/test_kpool_planner_cpu_mirror.py
+  h_1f940cd96f2dab 11
+test/registered/unit/layers/test_kpool_stream_scheduling.py
+  h_1f940cd96f2dab 22
+test/registered/unit/layers/test_layernorm_allreduce_fusion.py
+  h_1f940cd96f2dab 20
+test/registered/unit/layers/test_logprob_chunk_stitching.py
+  h_1f940cd96f2dab 22
+test/registered/unit/layers/test_logprob_fast_input.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/test_mamba2_track_ssm_indices.py
+  h_1f940cd96f2dab 14
+test/registered/unit/layers/test_mamba_prefill_track_metadata.py
+  h_1f940cd96f2dab 25
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/test_minicpm_sparse_cache.py
+  h_1f940cd96f2dab 27
+test/registered/unit/layers/test_pooler_score_and_pool.py
+  h_1f940cd96f2dab 22
+test/registered/unit/layers/test_radix_attention.py
+  h_1f940cd96f2dab 23
+test/registered/unit/layers/test_radix_attention_padded_extend.py
+  h_1f940cd96f2dab 18
+test/registered/unit/layers/test_radix_linear_attention.py
+  h_1f940cd96f2dab 12
+test/registered/unit/layers/test_sampler_token_id_sync.py
+  h_1f940cd96f2dab 22
+test/registered/unit/layers/test_token_id_rows_logprobs.py
+  h_1f940cd96f2dab 17
+test/registered/unit/layers/test_yarn_cache_extension.py
+  h_1f940cd96f2dab 10
+test/registered/unit/lora/test_eviction_policy.py
+  h_1f940cd96f2dab 23
+test/registered/unit/lora/test_lm_head_pruning.py
+  h_1f940cd96f2dab 28
+test/registered/unit/lora/test_lora_drainer.py
+  h_1f940cd96f2dab 16
+test/registered/unit/lora/test_lora_inactive_batch_skip.py
+  h_1f940cd96f2dab 15
+test/registered/unit/lora/test_lora_manager_init_modules.py
+  h_1f940cd96f2dab 33
+test/registered/unit/lora/test_lora_moe_inplace_unit.py
+  h_1f940cd96f2dab 10
+test/registered/unit/lora/test_lora_overlap_loader_unit.py
+  h_1f940cd96f2dab 34
+test/registered/unit/lora/test_lora_pp.py
+  h_1f940cd96f2dab 45
+test/registered/unit/lora/test_mem_pool_ep_unit.py
+  h_1f940cd96f2dab 19
+test/registered/unit/lora/test_moe_lora_contiguous_bounds.py
+  h_1f940cd96f2dab 11
+test/registered/unit/lora/test_moe_lora_gemm_config_store.py
+  h_1f940cd96f2dab 20
+test/registered/unit/lora/test_moe_lora_masked_capacity.py
+  h_1f940cd96f2dab 9
+test/registered/unit/lora/test_moe_lora_plan_tables.py
+  h_1f940cd96f2dab 13
+test/registered/unit/lora/test_triton_dp_attention_unit.py
+  h_1f940cd96f2dab 26
+test/registered/unit/managers/scheduler_components/test_dp_attn.py
+  h_1f940cd96f2dab 28
+test/registered/unit/managers/scheduler_components/test_dynamic_chunk_sizer.py
+  h_1f940cd96f2dab 13
+test/registered/unit/managers/scheduler_components/test_exit_ledger.py
+  h_1f940cd96f2dab 17
+test/registered/unit/managers/scheduler_components/test_gc_freezer.py
+  h_1f940cd96f2dab 8
+test/registered/unit/managers/scheduler_components/test_invariant_checker.py
+  h_1f940cd96f2dab 41
+test/registered/unit/managers/scheduler_components/test_request_list.py
+  h_1f940cd96f2dab 38
+test/registered/unit/managers/scheduler_components/test_request_retirer.py
+  h_1f940cd96f2dab 20
+test/registered/unit/managers/scheduler_components/test_shm_tag_exchange.py
+  h_1f940cd96f2dab 30
+test/registered/unit/managers/test_async_shm_materializer.py
+  h_1f940cd96f2dab 19
+test/registered/unit/managers/test_auxiliary_output.py
+  h_1f940cd96f2dab 33
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  h_1f940cd96f2dab 45
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  h_1f940cd96f2dab 39
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  h_1f940cd96f2dab 37
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  h_1f940cd96f2dab 35
+test/registered/unit/managers/test_bounded_lpm.py
+  h_1f940cd96f2dab 17
+test/registered/unit/managers/test_bounded_lpm_v2.py
+  h_1f940cd96f2dab 17
+test/registered/unit/managers/test_configure_logging.py
+  h_1f940cd96f2dab 6
+test/registered/unit/managers/test_data_parallel_controller.py
+  h_1f940cd96f2dab 56
+test/registered/unit/managers/test_dcp_logical_capacity.py
+  h_1f940cd96f2dab 21
+test/registered/unit/managers/test_deferred_output.py
+  h_1f940cd96f2dab 35
+test/registered/unit/managers/test_deterministic_chunk_align.py
+  h_1f940cd96f2dab 12
+test/registered/unit/managers/test_disagg_idle_step_counters.py
+  h_1f940cd96f2dab 50
+test/registered/unit/managers/test_embed_overrides.py
+  h_1f940cd96f2dab 29
+test/registered/unit/managers/test_exportable_env_vars.py
+  h_1f940cd96f2dab 12
+test/registered/unit/managers/test_fanout_communicator.py
+  h_1f940cd96f2dab 10
+test/registered/unit/managers/test_field_writes.py
+  h_1f940cd96f2dab 12
+test/registered/unit/managers/test_finish_length_speculative.py
+  h_1f940cd96f2dab 30
+test/registered/unit/managers/test_flat_raw_sampling_mask.py
+  h_1f940cd96f2dab 20
+test/registered/unit/managers/test_flat_raw_top_logprobs.py
+  h_1f940cd96f2dab 63
+test/registered/unit/managers/test_grammar_stop_speculative.py
+  h_1f940cd96f2dab 10
+test/registered/unit/managers/test_incremental_detokenize.py
+  h_1f940cd96f2dab 26
+test/registered/unit/managers/test_input_length_truncation.py
+  h_1f940cd96f2dab 14
+test/registered/unit/managers/test_kv_page_invariants.py
+  h_1f940cd96f2dab 18
+test/registered/unit/managers/test_load_inquirer.py
+  h_1f940cd96f2dab 22
+test/registered/unit/managers/test_load_snapshot_backends.py
+  h_1f940cd96f2dab 32
+test/registered/unit/managers/test_loadstat_wire.py
+  h_1f940cd96f2dab 33
+test/registered/unit/managers/test_lora_lru_unload_unit.py
+  h_1f940cd96f2dab 42
+test/registered/unit/managers/test_lora_update_result_merge.py
+  h_1f940cd96f2dab 36
+test/registered/unit/managers/test_lpm_opportunity.py
+  h_1f940cd96f2dab 15
+test/registered/unit/managers/test_lpm_opportunity_equivalence.py
+  h_1f940cd96f2dab 12
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  h_1f940cd96f2dab 35
+test/registered/unit/managers/test_mix_with_running_mamba_track.py
+  h_1f940cd96f2dab 29
+test/registered/unit/managers/test_mm_hashes.py
+  h_1f940cd96f2dab 33
+test/registered/unit/managers/test_mm_pad_input_tokens.py
+  h_1f940cd96f2dab 14
+test/registered/unit/managers/test_mm_placeholder_token_ids.py
+  h_1f940cd96f2dab 24
+test/registered/unit/managers/test_mm_process_config.py
+  h_1f940cd96f2dab 13
+test/registered/unit/managers/test_mm_shm_error_consensus.py
+  h_1f940cd96f2dab 46
+test/registered/unit/managers/test_mm_token_counts.py
+  h_1f940cd96f2dab 11
+test/registered/unit/managers/test_mm_utils_split.py
+  h_1f940cd96f2dab 34
+test/registered/unit/managers/test_multi_tokenizer_mixin.py
+  h_1f940cd96f2dab 46
+test/registered/unit/managers/test_multimodal_abort_cleanup.py
+  h_1f940cd96f2dab 39
+test/registered/unit/managers/test_output_streamer_customized_info.py
+  h_1f940cd96f2dab 60
+test/registered/unit/managers/test_output_streamer_logprobs.py
+  h_1f940cd96f2dab 16
+test/registered/unit/managers/test_pp_cp_rank_offsets.py
+  h_1f940cd96f2dab 21
+test/registered/unit/managers/test_pp_decode_transfer_outcome.py
+  h_1f940cd96f2dab 26
+test/registered/unit/managers/test_pp_output_exchange_order.py
+  h_1f940cd96f2dab 34
+test/registered/unit/managers/test_pp_skip_output_retirement.py
+  h_1f940cd96f2dab 24
+test/registered/unit/managers/test_pp_war_barrier.py
+  h_1f940cd96f2dab 19
+test/registered/unit/managers/test_prefill_adder.py
+  h_1f940cd96f2dab 54
+test/registered/unit/managers/test_prefill_delayer_gather.py
+  h_1f940cd96f2dab 12
+test/registered/unit/managers/test_prefill_delayer_high_watermark.py
+  h_1f940cd96f2dab 17
+test/registered/unit/managers/test_prefill_demand_agreement.py
+  h_1f940cd96f2dab 57
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  h_1f940cd96f2dab 57
+test/registered/unit/managers/test_req_custom_params_ref.py
+  h_1f940cd96f2dab 16
+test/registered/unit/managers/test_req_finish_state.py
+  h_1f940cd96f2dab 16
+test/registered/unit/managers/test_req_kv_lengths.py
+  h_1f940cd96f2dab 14
+test/registered/unit/managers/test_request_class_override_points.py
+  h_1f940cd96f2dab 41
+test/registered/unit/managers/test_retraction_order.py
+  h_1f940cd96f2dab 10
+test/registered/unit/managers/test_sampling_mask_validation.py
+  h_1f940cd96f2dab 16
+test/registered/unit/managers/test_schedule_batch_convert_decode_to_extend.py
+  h_1f940cd96f2dab 27
+test/registered/unit/managers/test_schedule_batch_out_of_place.py
+  h_1f940cd96f2dab 30
+test/registered/unit/managers/test_schedule_batch_prepare_for_decode.py
+  h_1f940cd96f2dab 15
+test/registered/unit/managers/test_schedule_policy.py
+  h_1f940cd96f2dab 21
+test/registered/unit/managers/test_scheduler_chunked_abort_race.py
+  h_1f940cd96f2dab 44
+test/registered/unit/managers/test_scheduler_chunked_req_gate.py
+  h_1f940cd96f2dab 30
+test/registered/unit/managers/test_scheduler_dp_converted_batch_full.py
+  h_1f940cd96f2dab 23
+test/registered/unit/managers/test_scheduler_flush_cache.py
+  h_1f940cd96f2dab 11
+test/registered/unit/managers/test_scheduler_flush_cache_after_retract.py
+  h_1f940cd96f2dab 33
+test/registered/unit/managers/test_scheduler_health_check_signal.py
+  h_1f940cd96f2dab 45
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  h_1f940cd96f2dab 35
+test/registered/unit/managers/test_scheduler_hicache_attach.py
+  h_1f940cd96f2dab 22
+test/registered/unit/managers/test_scheduler_hicache_events.py
+  h_1f940cd96f2dab 21
+test/registered/unit/managers/test_scheduler_init_req_max_new_tokens.py
+  h_1f940cd96f2dab 26
+test/registered/unit/managers/test_scheduler_on_idle_load.py
+  h_1f940cd96f2dab 48
+test/registered/unit/managers/test_scheduler_pause_generation.py
+  h_1f940cd96f2dab 63
+test/registered/unit/managers/test_scheduler_prefill_decode_interval.py
+  h_1f940cd96f2dab 30
+test/registered/unit/managers/test_scheduler_recv_skipper.py
+  h_1f940cd96f2dab 21
+test/registered/unit/managers/test_scheduler_running_reqs.py
+  h_1f940cd96f2dab 42
+test/registered/unit/managers/test_scheduler_rust_control_ack.py
+  h_1f940cd96f2dab 25
+test/registered/unit/managers/test_scheduler_sampling_mask_validation.py
+  h_1f940cd96f2dab 28
+test/registered/unit/managers/test_scheduler_schedule_decision_log.py
+  h_1f940cd96f2dab 14
+test/registered/unit/managers/test_scheduler_timeouts.py
+  h_1f940cd96f2dab 46
+test/registered/unit/managers/test_scheduler_weight_version_tracking.py
+  h_1f940cd96f2dab 45
+test/registered/unit/managers/test_setwise_score_mixin.py
+  h_1f940cd96f2dab 28
+test/registered/unit/managers/test_stop_str_speculative.py
+  h_1f940cd96f2dab 15
+test/registered/unit/managers/test_token_ids_logprob_rows_request.py
+  h_1f940cd96f2dab 17
+test/registered/unit/managers/test_tokenizer_config_updates.py
+  h_1f940cd96f2dab 20
+test/registered/unit/managers/test_tokenizer_control_mixin.py
+  h_1f940cd96f2dab 19
+test/registered/unit/managers/test_tokenizer_manager_audio_rejection.py
+  h_1f940cd96f2dab 39
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  h_1f940cd96f2dab 83
+test/registered/unit/managers/test_trim_matched_stop.py
+  h_1f940cd96f2dab 15
+test/registered/unit/managers/test_uniboost_policy.py
+  h_1f940cd96f2dab 27
+test/registered/unit/managers/test_validate_input_length.py
+  h_1f940cd96f2dab 20
+test/registered/unit/managers/test_vocab_boundary_finish.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/kv/test_chain_plan.py
+  h_1f940cd96f2dab 28
+test/registered/unit/mem_cache/kv/test_composite_sub_pool.py
+  h_1f940cd96f2dab 41
+test/registered/unit/mem_cache/kv/test_dsa_page_layout.py
+  h_1f940cd96f2dab 29
+test/registered/unit/mem_cache/kv/test_forward_state_slots.py
+  h_1f940cd96f2dab 29
+test/registered/unit/mem_cache/kv/test_host_layout.py
+  h_1f940cd96f2dab 23
+test/registered/unit/mem_cache/kv/test_import_order.py
+  h_1f940cd96f2dab 17
+test/registered/unit/mem_cache/kv/test_ple_state_coordinates.py
+  h_1f940cd96f2dab 23
+test/registered/unit/mem_cache/kv/test_request_demand.py
+  h_1f940cd96f2dab 32
+test/registered/unit/mem_cache/kv/test_request_rows.py
+  h_1f940cd96f2dab 27
+test/registered/unit/mem_cache/kv/test_state_entry_alignment.py
+  h_1f940cd96f2dab 29
+test/registered/unit/mem_cache/kv/test_uncached_state_share.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_asymmetric_mha_pool_host_unit.py
+  h_1f940cd96f2dab 16
+test/registered/unit/mem_cache/test_buffer_mode_sidecar.py
+  h_1f940cd96f2dab 46
+test/registered/unit/mem_cache/test_buffer_swa_tail_only.py
+  h_1f940cd96f2dab 33
+test/registered/unit/mem_cache/test_component_split_contract.py
+  h_1f940cd96f2dab 26
+test/registered/unit/mem_cache/test_decode_radix_lock_ref.py
+  h_1f940cd96f2dab 28
+test/registered/unit/mem_cache/test_dense_fused_draft_geometry.py
+  h_1f940cd96f2dab 48
+test/registered/unit/mem_cache/test_dllm_fdfo_kv_reuse.py
+  h_1f940cd96f2dab 24
+test/registered/unit/mem_cache/test_draft_depth_state.py
+  h_1f940cd96f2dab 6
+test/registered/unit/mem_cache/test_dsa_layer_shard_utils.py
+  h_1f940cd96f2dab 11
+test/registered/unit/mem_cache/test_dsa_layer_split_broadcast.py
+  h_1f940cd96f2dab 25
+test/registered/unit/mem_cache/test_dsv4_c4_state_lifecycle.py
+  h_1f940cd96f2dab 17
+test/registered/unit/mem_cache/test_dsv4_compressed_pools.py
+  h_1f940cd96f2dab 41
+test/registered/unit/mem_cache/test_dsv4_hicache_l3.py
+  h_1f940cd96f2dab 34
+test/registered/unit/mem_cache/test_dsv4_unified_fp8_pool.py
+  h_1f940cd96f2dab 16
+test/registered/unit/mem_cache/test_eic_storage_config.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_embedding_cache_controller.py
+  h_1f940cd96f2dab 26
+test/registered/unit/mem_cache/test_ernie55_memory_pool.py
+  h_1f940cd96f2dab 30
+test/registered/unit/mem_cache/test_evict_policy.py
+  h_1f940cd96f2dab 5
+test/registered/unit/mem_cache/test_external_integration_surface.py
+  h_1f940cd96f2dab 10
+test/registered/unit/mem_cache/test_external_linker_factory.py
+  h_1f940cd96f2dab 5
+test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py
+  h_1f940cd96f2dab 25
+test/registered/unit/mem_cache/test_free_kv_row_coalesce.py
+  h_1f940cd96f2dab 21
+test/registered/unit/mem_cache/test_full_loc_fast_path.py
+  h_1f940cd96f2dab 31
+test/registered/unit/mem_cache/test_fused_draft_placement.py
+  h_1f940cd96f2dab 59
+test/registered/unit/mem_cache/test_hicache_auto_size.py
+  h_1f940cd96f2dab 25
+test/registered/unit/mem_cache/test_hicache_backup_settlement.py
+  h_1f940cd96f2dab 43
+test/registered/unit/mem_cache/test_hicache_copy_rounds.py
+  h_1f940cd96f2dab 11
+test/registered/unit/mem_cache/test_hicache_dcp_host_pool.py
+  h_1f940cd96f2dab 36
+test/registered/unit/mem_cache/test_hicache_fast_file_unit.py
+  h_1f940cd96f2dab 10
+test/registered/unit/mem_cache/test_hicache_file_lru_unit.py
+  h_1f940cd96f2dab 17
+test/registered/unit/mem_cache/test_hicache_file_storage_path_unit.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_hicache_hf3fs_backend_factory.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_hicache_host_register.py
+  h_1f940cd96f2dab 25
+test/registered/unit/mem_cache/test_hicache_kvcacheio_gate.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_hicache_mamba_slot_side_states.py
+  h_1f940cd96f2dab 27
+test/registered/unit/mem_cache/test_hicache_mtp_state.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_hicache_nixl_cleaner.py
+  h_1f940cd96f2dab 5
+test/registered/unit/mem_cache/test_hicache_pp_sync_drain.py
+  h_1f940cd96f2dab 30
+test/registered/unit/mem_cache/test_hicache_seaweedfs_storage.py
+  h_1f940cd96f2dab 12
+test/registered/unit/mem_cache/test_hicache_sidecar_restore.py
+  h_1f940cd96f2dab 24
+test/registered/unit/mem_cache/test_hicache_staged_write_back_dispatch.py
+  h_1f940cd96f2dab 45
+test/registered/unit/mem_cache/test_hicache_storage_format_tag.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_hicache_storage_identity.py
+  h_1f940cd96f2dab 28
+test/registered/unit/mem_cache/test_hicache_storage_registration_hook.py
+  h_1f940cd96f2dab 43
+test/registered/unit/mem_cache/test_hicache_storage_worker_liveness.py
+  h_1f940cd96f2dab 32
+test/registered/unit/mem_cache/test_hicache_write_back_ordering.py
+  h_1f940cd96f2dab 20
+test/registered/unit/mem_cache/test_hisparse_allocator.py
+  h_1f940cd96f2dab 18
+test/registered/unit/mem_cache/test_hisparse_max_token_pool_size.py
+  h_1f940cd96f2dab 27
+test/registered/unit/mem_cache/test_hisparse_pool_mapping.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_hisparse_slot_translation.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_host_memory.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_hybrid_cache_checkpoints_level.py
+  h_1f940cd96f2dab 39
+test/registered/unit/mem_cache/test_hybrid_pool_assembler.py
+  h_1f940cd96f2dab 71
+test/registered/unit/mem_cache/test_index_key_cache_move.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_iteration_ids.py
+  h_1f940cd96f2dab 65
+test/registered/unit/mem_cache/test_kda_fused_decode_strided_state.py
+  h_1f940cd96f2dab 38
+test/registered/unit/mem_cache/test_kv_cache_configurator_npu_indexer.py
+  h_1f940cd96f2dab 22
+test/registered/unit/mem_cache/test_kv_plan_uniform_extend.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_kv_stride_hygiene.py
+  h_1f940cd96f2dab 42
+test/registered/unit/mem_cache/test_kv_weight_version_tracker.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_linker_pool_assembler.py
+  h_1f940cd96f2dab 29
+test/registered/unit/mem_cache/test_lmcache_component_cursors.py
+  h_1f940cd96f2dab 38
+test/registered/unit/mem_cache/test_mamba_capacity.py
+  h_1f940cd96f2dab 24
+test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
+  h_1f940cd96f2dab 44
+test/registered/unit/mem_cache/test_mamba_path_state_cap.py
+  h_1f940cd96f2dab 9
+test/registered/unit/mem_cache/test_mamba_state_transfer_buffers.py
+  h_1f940cd96f2dab 8
+test/registered/unit/mem_cache/test_mem_cache_utils.py
+  h_1f940cd96f2dab 18
+test/registered/unit/mem_cache/test_mem_pool_host.py
+  h_1f940cd96f2dab 51
+test/registered/unit/mem_cache/test_mha_pool_fused_kv_layout.py
+  h_1f940cd96f2dab 19
+test/registered/unit/mem_cache/test_minimax_m31_cache_transfer.py
+  h_1f940cd96f2dab 39
+test/registered/unit/mem_cache/test_mla_host_dedup_primitives.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_mm_routing_labels.py
+  h_1f940cd96f2dab 41
+test/registered/unit/mem_cache/test_mmap_allocator.py
+  h_1f940cd96f2dab 3
+test/registered/unit/mem_cache/test_mooncake_direct_linker_load.py
+  h_1f940cd96f2dab 22
+test/registered/unit/mem_cache/test_mooncake_group_semantics.py
+  h_1f940cd96f2dab 19
+test/registered/unit/mem_cache/test_mooncake_linker_tp_dedup.py
+  h_1f940cd96f2dab 24
+test/registered/unit/mem_cache/test_mooncake_ssd_offload_path.py
+  h_1f940cd96f2dab 11
+test/registered/unit/mem_cache/test_mooncake_store_request_context_unit.py
+  h_1f940cd96f2dab 28
+test/registered/unit/mem_cache/test_mooncake_tenant_config.py
+  h_1f940cd96f2dab 11
+test/registered/unit/mem_cache/test_mooncake_unified_keys.py
+  h_1f940cd96f2dab 23
+test/registered/unit/mem_cache/test_multi_ended_allocator.py
+  h_1f940cd96f2dab 43
+test/registered/unit/mem_cache/test_multiwindow_placement.py
+  h_1f940cd96f2dab 30
+test/registered/unit/mem_cache/test_mxfp8_mha_pool_host_unit.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_page_interleave_gather_multi_gpu.py
+  h_1f940cd96f2dab 91
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  h_1f940cd96f2dab 135
+test/registered/unit/mem_cache/test_page_sharded_dsa_attention.py
+  h_1f940cd96f2dab 32-33
+test/registered/unit/mem_cache/test_page_unified_layout.py
+  h_1f940cd96f2dab 21
+test/registered/unit/mem_cache/test_page_unified_staging.py
+  h_1f940cd96f2dab 20
+test/registered/unit/mem_cache/test_paged_allocator_lazy_release.py
+  h_1f940cd96f2dab 12
+test/registered/unit/mem_cache/test_paged_free_segment.py
+  h_1f940cd96f2dab 20
+test/registered/unit/mem_cache/test_paged_view.py
+  h_1f940cd96f2dab 38
+test/registered/unit/mem_cache/test_pd_envelope_transfer_layout.py
+  h_1f940cd96f2dab 31
+test/registered/unit/mem_cache/test_physical_write_loc.py
+  h_1f940cd96f2dab 46
+test/registered/unit/mem_cache/test_platform_kv_cache_dtype.py
+  h_1f940cd96f2dab 18
+test/registered/unit/mem_cache/test_pp_prefetch_ticket.py
+  h_1f940cd96f2dab 44
+test/registered/unit/mem_cache/test_prefill_memory_budget.py
+  h_1f940cd96f2dab 42
+test/registered/unit/mem_cache/test_pure_swa_radix_cache.py
+  h_1f940cd96f2dab 23
+test/registered/unit/mem_cache/test_quantized_kv_pool.py
+  h_1f940cd96f2dab 10
+test/registered/unit/mem_cache/test_radix_force_miss.py
+  h_1f940cd96f2dab 10
+test/registered/unit/mem_cache/test_registry.py
+  h_1f940cd96f2dab 7
+test/registered/unit/mem_cache/test_request_table.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_retraction_mamba_backup.py
+  h_1f940cd96f2dab 10
+test/registered/unit/mem_cache/test_routed_kv_cache_shape.py
+  h_1f940cd96f2dab 8
+test/registered/unit/mem_cache/test_runner_ids.py
+  h_1f940cd96f2dab 33
+test/registered/unit/mem_cache/test_runner_ids_draft_disposition.py
+  h_1f940cd96f2dab 54
+test/registered/unit/mem_cache/test_rust_tree_core_errors.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_rust_tree_core_integration.py
+  h_1f940cd96f2dab 19
+test/registered/unit/mem_cache/test_session_token_share_unit.py
+  h_1f940cd96f2dab 17
+test/registered/unit/mem_cache/test_session_unified_radix_cache.py
+  h_1f940cd96f2dab 5
+test/registered/unit/mem_cache/test_sharded_dsa_hicache.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_state_admission_limits.py
+  h_1f940cd96f2dab 26
+test/registered/unit/mem_cache/test_storage_prefetch_lifecycle.py
+  h_1f940cd96f2dab 54
+test/registered/unit/mem_cache/test_streaming_session_unit.py
+  h_1f940cd96f2dab 16
+test/registered/unit/mem_cache/test_swa_alloc_extend_page_estimation.py
+  h_1f940cd96f2dab 18
+test/registered/unit/mem_cache/test_swa_cpu_copy_filter.py
+  h_1f940cd96f2dab 12
+test/registered/unit/mem_cache/test_swa_eviction_interval.py
+  h_1f940cd96f2dab 19
+test/registered/unit/mem_cache/test_swa_locked_full_recover_unified.py
+  h_1f940cd96f2dab 54
+test/registered/unit/mem_cache/test_swa_pool_v_head_dim.py
+  h_1f940cd96f2dab 31
+test/registered/unit/mem_cache/test_swa_ring_page_return.py
+  h_1f940cd96f2dab 22
+test/registered/unit/mem_cache/test_tlru_eviction_policy.py
+  h_1f940cd96f2dab 26
+test/registered/unit/mem_cache/test_tree_core_registry.py
+  h_1f940cd96f2dab 28
+test/registered/unit/mem_cache/test_umbp_direct_linker_rank_keys.py
+  h_1f940cd96f2dab 18
+test/registered/unit/mem_cache/test_unified_allocator_trace.py
+  h_1f940cd96f2dab 22
+test/registered/unit/mem_cache/test_unified_byte_accounting.py
+  h_1f940cd96f2dab 38
+test/registered/unit/mem_cache/test_unified_byte_budget_sizing.py
+  h_1f940cd96f2dab 34
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  h_1f940cd96f2dab 80
+test/registered/unit/mem_cache/test_unified_capacity_decisions.py
+  h_1f940cd96f2dab 39
+test/registered/unit/mem_cache/test_unified_capacity_memo.py
+  h_1f940cd96f2dab 40
+test/registered/unit/mem_cache/test_unified_chain_realize.py
+  h_1f940cd96f2dab 41-42
+test/registered/unit/mem_cache/test_unified_conv_compaction.py
+  h_1f940cd96f2dab 17-18
+test/registered/unit/mem_cache/test_unified_fixed_free_pages.py
+  h_1f940cd96f2dab 25
+test/registered/unit/mem_cache/test_unified_float_move_gate.py
+  h_1f940cd96f2dab 24
+test/registered/unit/mem_cache/test_unified_free_no_host_sync.py
+  h_1f940cd96f2dab 50
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py
+  h_1f940cd96f2dab 69
+test/registered/unit/mem_cache/test_unified_host_transfer_tracking.py
+  h_1f940cd96f2dab 31
+test/registered/unit/mem_cache/test_unified_joint_allocation_eviction.py
+  h_1f940cd96f2dab 32
+test/registered/unit/mem_cache/test_unified_kv_storage.py
+  h_1f940cd96f2dab 33
+test/registered/unit/mem_cache/test_unified_layout_golden.py
+  h_1f940cd96f2dab 36
+test/registered/unit/mem_cache/test_unified_mamba_compaction.py
+  h_1f940cd96f2dab 22-23
+test/registered/unit/mem_cache/test_unified_mamba_views.py
+  h_1f940cd96f2dab 36
+test/registered/unit/mem_cache/test_unified_mha_views.py
+  h_1f940cd96f2dab 26
+test/registered/unit/mem_cache/test_unified_mla_views.py
+  h_1f940cd96f2dab 27
+test/registered/unit/mem_cache/test_unified_mxfp8_views.py
+  h_1f940cd96f2dab 14
+test/registered/unit/mem_cache/test_unified_npool_sweep.py
+  h_1f940cd96f2dab 37
+test/registered/unit/mem_cache/test_unified_page_writability.py
+  h_1f940cd96f2dab 45
+test/registered/unit/mem_cache/test_unified_pipeline_capacity.py
+  h_1f940cd96f2dab 8
+test/registered/unit/mem_cache/test_unified_pricing_property.py
+  h_1f940cd96f2dab 38
+test/registered/unit/mem_cache/test_unified_radix_allocation_eviction.py
+  h_1f940cd96f2dab 23
+test/registered/unit/mem_cache/test_unified_radix_hicache_dispatch.py
+  h_1f940cd96f2dab 13
+test/registered/unit/mem_cache/test_unified_reclaim_victim_loop.py
+  h_1f940cd96f2dab 28
+test/registered/unit/mem_cache/test_unified_release_after_forward.py
+  h_1f940cd96f2dab 57-58
+test/registered/unit/mem_cache/test_unified_row_state_reset.py
+  h_1f940cd96f2dab 34
+test/registered/unit/mem_cache/test_unified_scheduler_hooks.py
+  h_1f940cd96f2dab 29
+test/registered/unit/mem_cache/test_unified_stage_capacity.py
+  h_1f940cd96f2dab 16
+test/registered/unit/mem_cache/test_unified_state_usage.py
+  h_1f940cd96f2dab 16
+test/registered/unit/mem_cache/test_unified_take_clearance_runs.py
+  h_1f940cd96f2dab 15
+test/registered/unit/mem_cache/test_unified_transfer_ordering.py
+  h_1f940cd96f2dab 27
+test/registered/unit/mem_cache/test_unified_tri_joint_reclaim.py
+  h_1f940cd96f2dab 48
+test/registered/unit/mem_cache/test_unified_tri_pool.py
+  h_1f940cd96f2dab 69
+test/registered/unit/mem_cache/test_unified_window_sub_pools.py
+  h_1f940cd96f2dab 36-37
+test/registered/unit/mem_cache/test_window_read.py
+  h_1f940cd96f2dab 19
+test/registered/unit/mem_cache/test_write_back_eviction_batching.py
+  h_1f940cd96f2dab 46
+test/registered/unit/mem_cache/test_write_back_eviction_parity.py
+  h_1f940cd96f2dab 38
+test/registered/unit/memory/test_ptr_table.py
+  h_1f940cd96f2dab 10
+test/registered/unit/model_executor/model_runner_components/test_aux_hidden_state_capture.py
+  h_1f940cd96f2dab 23
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  h_1f940cd96f2dab 13
+test/registered/unit/model_executor/model_runner_components/test_dcp_target_verify_backend.py
+  h_1f940cd96f2dab 27
+test/registered/unit/model_executor/model_runner_components/test_layer_setup.py
+  h_1f940cd96f2dab 20
+test/registered/unit/model_executor/model_runner_components/test_spec_aux_hidden_state.py
+  h_1f940cd96f2dab 19
+test/registered/unit/model_executor/model_runner_components/test_startup_weight_load.py
+  h_1f940cd96f2dab 38
+test/registered/unit/model_executor/model_runner_components/test_weight_exporter.py
+  h_1f940cd96f2dab 14
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  h_1f940cd96f2dab 42
+test/registered/unit/model_executor/runner/test_dsv41_draft_metadata_glue.py
+  h_1f940cd96f2dab 17
+test/registered/unit/model_executor/runner/test_flashinfer_managed_autotune_cache.py
+  h_1f940cd96f2dab 12
+test/registered/unit/model_executor/runner/test_freeze_gc.py
+  h_1f940cd96f2dab 23
+test/registered/unit/model_executor/runner/test_graph_routing_context.py
+  h_1f940cd96f2dab 43
+test/registered/unit/model_executor/runner/test_hidden_state_graph_recapture.py
+  h_1f940cd96f2dab 17
+test/registered/unit/model_executor/runner/test_prefill_cuda_graph_padding.py
+  h_1f940cd96f2dab 24
+test/registered/unit/model_executor/runner/test_prefill_shared_read_done.py
+  h_1f940cd96f2dab 27
+test/registered/unit/model_executor/runner_backend/test_backend_resolution.py
+  h_1f940cd96f2dab 18
+test/registered/unit/model_executor/runner_backend/test_full_cuda_graph_backend.py
+  h_1f940cd96f2dab 41
+test/registered/unit/model_executor/runner_utils/test_imports.py
+  h_1f940cd96f2dab 9
+test/registered/unit/model_executor/test_chunked_prefix_cache_gate.py
+  h_1f940cd96f2dab 10
+test/registered/unit/model_executor/test_compensated_mhc_update_guard.py
+  h_1f940cd96f2dab 17
+test/registered/unit/model_executor/test_cp_model_interfaces.py
+  h_1f940cd96f2dab 24
+test/registered/unit/model_executor/test_cuda_graph_buffer_registry.py
+  h_1f940cd96f2dab 33
+test/registered/unit/model_executor/test_cuda_graph_config_backends.py
+  h_1f940cd96f2dab 16
+test/registered/unit/model_executor/test_cuda_graph_lifetime_tracer.py
+  h_1f940cd96f2dab 21
+test/registered/unit/model_executor/test_derived_weight_cache.py
+  h_1f940cd96f2dab 14
+test/registered/unit/model_executor/test_draft_graph_recapture.py
+  h_1f940cd96f2dab 8
+test/registered/unit/model_executor/test_eager_on_graph.py
+  h_1f940cd96f2dab 22
+test/registered/unit/model_executor/test_encoder_swa_replay.py
+  h_1f940cd96f2dab 45
+test/registered/unit/model_executor/test_forward_metadata_plan_record.py
+  h_1f940cd96f2dab 23
+test/registered/unit/model_executor/test_forward_observer.py
+  h_1f940cd96f2dab 17
+test/registered/unit/model_executor/test_kv_canary_headroom.py
+  h_1f940cd96f2dab 18
+test/registered/unit/model_executor/test_mlp_sync_hybrid_target_verify.py
+  h_1f940cd96f2dab 13
+test/registered/unit/model_executor/test_mlp_sync_pad_unpad.py
+  h_1f940cd96f2dab 38
+test/registered/unit/model_executor/test_model_runner_kv_cache_dtype.py
+  h_1f940cd96f2dab 21
+test/registered/unit/model_executor/test_num_token_non_padded_localization.py
+  h_1f940cd96f2dab 22
+test/registered/unit/model_executor/test_pool_configurator.py
+  h_1f940cd96f2dab 19
+test/registered/unit/model_executor/test_prefill_cuda_graph_dcp.py
+  h_1f940cd96f2dab 27
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py
+  h_1f940cd96f2dab 41
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner_helpers.py
+  h_1f940cd96f2dab 25
+test/registered/unit/model_executor/test_resolve_sliding_window_size.py
+  h_1f940cd96f2dab 39
+test/registered/unit/model_executor/test_spec_mrope_positions.py
+  h_1f940cd96f2dab 14
+test/registered/unit/model_executor/test_unified_out_cache_loc_rebind.py
+  h_1f940cd96f2dab 39
+test/registered/unit/model_executor/test_weight_checker_cpu.py
+  h_1f940cd96f2dab 14
+test/registered/unit/model_executor/test_weight_update_tensor_rank.py
+  h_1f940cd96f2dab 24
+test/registered/unit/model_loader/test_default_model_loader.py
+  h_1f940cd96f2dab 17
+test/registered/unit/model_loader/test_prefetch_checkpoints.py
+  h_1f940cd96f2dab 35
+test/registered/unit/model_loader/test_presharded_loader.py
+  h_1f940cd96f2dab 21
+test/registered/unit/model_loader/test_remote_instance_loader.py
+  h_1f940cd96f2dab 21
+test/registered/unit/model_loader/test_runai_model_streamer_loader.py
+  h_1f940cd96f2dab 27
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  h_1f940cd96f2dab 52
+test/registered/unit/model_loader/test_weight_cache_vmm_fd.py
+  h_1f940cd96f2dab 66
+test/registered/unit/model_loader/test_weight_utils.py
+  h_1f940cd96f2dab 27
+test/registered/unit/models/test_bailing_vl_loader.py
+  h_1f940cd96f2dab 14
+test/registered/unit/models/test_clip.py
+  h_1f940cd96f2dab 29
+test/registered/unit/models/test_deepseek_moe_transport.py
+  h_1f940cd96f2dab 17
+test/registered/unit/models/test_deepseek_nextn_mm_embed.py
+  h_1f940cd96f2dab 18
+test/registered/unit/models/test_deepseek_quark_block_fp8_loading.py
+  h_1f940cd96f2dab 5
+test/registered/unit/models/test_deepseek_v41_bcg_multimodal.py
+  h_1f940cd96f2dab 19
+test/registered/unit/models/test_deepseek_v41_cp_bounded_replay.py
+  h_1f940cd96f2dab 19
+test/registered/unit/models/test_deepseek_v41_multimodal_cp.py
+  h_1f940cd96f2dab 23
+test/registered/unit/models/test_deepseek_v4_amd_fused_mhc.py
+  h_1f940cd96f2dab 10
+test/registered/unit/models/test_deepseek_v4_boundary.py
+  h_1f940cd96f2dab 17
+test/registered/unit/models/test_deepseek_v4_cp_tail_scatter.py
+  h_1f940cd96f2dab 13
+test/registered/unit/models/test_deepseek_v4_mxfp4_shared_expert_requant.py
+  h_1f940cd96f2dab 11
+test/registered/unit/models/test_deepseek_v4_pipeline.py
+  h_1f940cd96f2dab 14
+test/registered/unit/models/test_deepseek_v4_platform_dispatch.py
+  h_1f940cd96f2dab 14
+test/registered/unit/models/test_deepseek_v4_rope_policy.py
+  h_1f940cd96f2dab 20
+test/registered/unit/models/test_deepseek_v4_tbo_collectives.py
+  h_1f940cd96f2dab 9
+test/registered/unit/models/test_deepseek_v4_unified_fp8_q_pair.py
+  h_1f940cd96f2dab 22
+test/registered/unit/models/test_draft_entry_hook_parity.py
+  h_1f940cd96f2dab 10
+test/registered/unit/models/test_draft_kept_quant_config.py
+  h_1f940cd96f2dab 39
+test/registered/unit/models/test_fused_set_kv_buffer_gate.py
+  h_1f940cd96f2dab 25
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  h_1f940cd96f2dab 14
+test/registered/unit/models/test_glm5_next_layernorm_sp.py
+  h_1f940cd96f2dab 13
+test/registered/unit/models/test_glm5_next_modelopt.py
+  h_1f940cd96f2dab 13
+test/registered/unit/models/test_glm_moe_gate_fp32.py
+  h_1f940cd96f2dab 5
+test/registered/unit/models/test_glmmoedsa_correction_bias_fp32.py
+  h_1f940cd96f2dab 26
+test/registered/unit/models/test_gpt_oss_runai_ownership.py
+  h_1f940cd96f2dab 21
+test/registered/unit/models/test_granitemoe_split_expert_loading.py
+  h_1f940cd96f2dab 14
+test/registered/unit/models/test_hunyuan_v4.py
+  h_1f940cd96f2dab 10
+test/registered/unit/models/test_inkling2.py
+  h_1f940cd96f2dab 46
+test/registered/unit/models/test_inkling_aux_hidden_states.py
+  h_1f940cd96f2dab 20
+test/registered/unit/models/test_kimi_k25.py
+  h_1f940cd96f2dab 80
+test/registered/unit/models/test_kimi_k3_bfa_overlap.py
+  h_1f940cd96f2dab 19
+test/registered/unit/models/test_kimi_k3_expert_placement.py
+  h_1f940cd96f2dab 15
+test/registered/unit/models/test_kimi_k3_packed_modules_mapping.py
+  h_1f940cd96f2dab 20
+test/registered/unit/models/test_kimi_k3_pipeline_layers.py
+  h_1f940cd96f2dab 19
+test/registered/unit/models/test_kimi_k3_rocm_quant.py
+  h_1f940cd96f2dab 5
+test/registered/unit/models/test_kimi_k3_vision.py
+  h_1f940cd96f2dab 15
+test/registered/unit/models/test_llada2.py
+  h_1f940cd96f2dab 22
+test/registered/unit/models/test_llava.py
+  h_1f940cd96f2dab 17
+test/registered/unit/models/test_llava_processor_pool.py
+  h_1f940cd96f2dab 16
+test/registered/unit/models/test_minimax_m31_model.py
+  h_1f940cd96f2dab 28
+test/registered/unit/models/test_mistral3_vision_feature.py
+  h_1f940cd96f2dab 18
+test/registered/unit/models/test_mla_compressed_tensors_wna16_loading.py
+  h_1f940cd96f2dab 12
+test/registered/unit/models/test_model_registry.py
+  h_1f940cd96f2dab 11
+test/registered/unit/models/test_moss_vl_processor.py
+  h_1f940cd96f2dab 11
+test/registered/unit/models/test_nano_nemotron_vl.py
+  h_1f940cd96f2dab 20
+test/registered/unit/models/test_native_moe_routing_policy.py
+  h_1f940cd96f2dab 24
+test/registered/unit/models/test_nemotron_h_mtp.py
+  h_1f940cd96f2dab 17
+test/registered/unit/models/test_nemotron_h_shared_add.py
+  h_1f940cd96f2dab 11
+test/registered/unit/models/test_nemotron_h_weight_loading.py
+  h_1f940cd96f2dab 13
+test/registered/unit/models/test_nope_mha_k_cast.py
+  h_1f940cd96f2dab 15
+test/registered/unit/models/test_paddleocr_vl_vision.py
+  h_1f940cd96f2dab 21
+test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py
+  h_1f940cd96f2dab 54
+test/registered/unit/models/test_qwen3_5_modelopt_fp4.py
+  h_1f940cd96f2dab 44
+test/registered/unit/models/test_qwen3_5_mtp_quant_config.py
+  h_1f940cd96f2dab 11
+test/registered/unit/models/test_qwen3_5_packed_weight_loader.py
+  h_1f940cd96f2dab 13
+test/registered/unit/models/test_qwen3_5_pipeline_parallel.py
+  h_1f940cd96f2dab 18
+test/registered/unit/models/test_qwen3_embedding_registration.py
+  h_1f940cd96f2dab 11
+test/registered/unit/models/test_qwen3_vl_feature_materialization.py
+  h_1f940cd96f2dab 21
+test/registered/unit/models/test_radio.py
+  h_1f940cd96f2dab 12
+test/registered/unit/models/test_rocm_hisparse_fused_kv.py
+  h_1f940cd96f2dab 15
+test/registered/unit/models/test_rocm_mla_absorb_fusion_gate.py
+  h_1f940cd96f2dab 27
+test/registered/unit/models/test_shared_experts_fusion_gates.py
+  h_1f940cd96f2dab 16
+test/registered/unit/models/test_unlimited_ocr_spatial_metadata.py
+  h_1f940cd96f2dab 18
+test/registered/unit/models/test_vit_pos_embed_interpolate.py
+  h_1f940cd96f2dab 26
+test/registered/unit/models/test_zaya_cca.py
+  h_1f940cd96f2dab 37
+test/registered/unit/models/test_zaya_mod_tp.py
+  h_1f940cd96f2dab 28
+test/registered/unit/models/unlimited_ocr_v2/test_document_split.py
+  h_1f940cd96f2dab 26
+test/registered/unit/multimodal/rust/inkling/test_bindings.py
+  h_1f940cd96f2dab 25
+test/registered/unit/multimodal/rust/qwen/test_driver.py
+  h_1f940cd96f2dab 36
+test/registered/unit/multimodal/rust/qwen/test_preprocess.py
+  h_1f940cd96f2dab 37
+test/registered/unit/multimodal/rust/qwen/test_rust_mm_processor.py
+  h_1f940cd96f2dab 29
+test/registered/unit/multimodal/rust/qwen/test_token_layout_mrope.py
+  h_1f940cd96f2dab 33
+test/registered/unit/multimodal/rust/shared/test_fetch.py
+  h_1f940cd96f2dab 27
+test/registered/unit/multimodal/rust/shared/test_image_decode.py
+  h_1f940cd96f2dab 22
+test/registered/unit/multimodal/rust/shared/test_partition_cores.py
+  h_1f940cd96f2dab 20
+test/registered/unit/multimodal/rust/shared/test_rust_mm_gate.py
+  h_1f940cd96f2dab 32
+test/registered/unit/multimodal/rust/shared/test_rust_server_extension.py
+  h_1f940cd96f2dab 27
+test/registered/unit/multimodal/rust/shared/test_wrap_encoded.py
+  h_1f940cd96f2dab 28
+test/registered/unit/multimodal/test_audio_container_decode.py
+  h_1f940cd96f2dab 21
+test/registered/unit/multimodal/test_base_processor_bad_input.py
+  h_1f940cd96f2dab 9
+test/registered/unit/multimodal/test_base_processor_image_decode.py
+  h_1f940cd96f2dab 14
+test/registered/unit/multimodal/test_cuda_ipc_pool_budget.py
+  h_1f940cd96f2dab 10
+test/registered/unit/multimodal/test_deepseek_v41_processor.py
+  h_1f940cd96f2dab 23
+test/registered/unit/multimodal/test_dots_note_omni.py
+  h_1f940cd96f2dab 19
+test/registered/unit/multimodal/test_evs.py
+  h_1f940cd96f2dab 6
+test/registered/unit/multimodal/test_feature_identity.py
+  h_1f940cd96f2dab 63
+test/registered/unit/multimodal/test_feature_materialization.py
+  h_1f940cd96f2dab 11
+test/registered/unit/multimodal/test_glm4v_mixed_offsets.py
+  h_1f940cd96f2dab 22
+test/registered/unit/multimodal/test_gpu_feature_transport.py
+  h_1f940cd96f2dab 14
+test/registered/unit/multimodal/test_inkling_media_errors.py
+  h_1f940cd96f2dab 5
+test/registered/unit/multimodal/test_kimi_image_identity.py
+  h_1f940cd96f2dab 40
+test/registered/unit/multimodal/test_kimi_k3_gpu_preprocess.py
+  h_1f940cd96f2dab 16
+test/registered/unit/multimodal/test_media_artifact_processor.py
+  h_1f940cd96f2dab 20
+test/registered/unit/multimodal/test_media_input_errors.py
+  h_1f940cd96f2dab 30
+test/registered/unit/multimodal/test_media_url_security.py
+  h_1f940cd96f2dab 36
+test/registered/unit/multimodal/test_minimax_m31_processor.py
+  h_1f940cd96f2dab 27
+test/registered/unit/multimodal/test_mm_inline_storage.py
+  h_1f940cd96f2dab 19
+test/registered/unit/multimodal/test_mm_token_expansion.py
+  h_1f940cd96f2dab 74
+test/registered/unit/multimodal/test_mrope_encoder_utils.py
+  h_1f940cd96f2dab 16
+test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py
+  h_1f940cd96f2dab 25
+test/registered/unit/multimodal/test_pixtral_processor.py
+  h_1f940cd96f2dab 28
+test/registered/unit/multimodal/test_precomputed_embedding_validation.py
+  h_1f940cd96f2dab 5
+test/registered/unit/multimodal/test_preprocess_cache.py
+  h_1f940cd96f2dab 25
+test/registered/unit/multimodal/test_processor_async_call_sites.py
+  h_1f940cd96f2dab 27
+test/registered/unit/multimodal/test_processor_device_selection.py
+  h_1f940cd96f2dab 46
+test/registered/unit/multimodal/test_qwen_tokenized_media.py
+  h_1f940cd96f2dab 95
+test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py
+  h_1f940cd96f2dab 5
+test/registered/unit/multimodal/test_tensor_transport_mode.py
+  h_1f940cd96f2dab 10
+test/registered/unit/multimodal/test_token_space_registry.py
+  h_1f940cd96f2dab 24
+test/registered/unit/multimodal/test_video_decoder_wrapper_callers.py
+  h_1f940cd96f2dab 27
+test/registered/unit/multimodal/test_vit_cuda_graph_runner.py
+  h_1f940cd96f2dab 9
+test/registered/unit/multimodal_gen/test_lora_merge_cache_key.py
+  h_1f940cd96f2dab 13
+test/registered/unit/observability/test_cpu_monitor.py
+  h_1f940cd96f2dab 10
+test/registered/unit/observability/test_crash_dump.py
+  h_1f940cd96f2dab 43
+test/registered/unit/observability/test_forward_pass_metrics.py
+  h_1f940cd96f2dab 4
+test/registered/unit/observability/test_func_timer.py
+  h_1f940cd96f2dab 5
+test/registered/unit/observability/test_http_request_metrics.py
+  h_1f940cd96f2dab 3
+test/registered/unit/observability/test_metrics_utils.py
+  h_1f940cd96f2dab 9
+test/registered/unit/observability/test_prealloc_token_usage.py
+  h_1f940cd96f2dab 29
+test/registered/unit/observability/test_ray_wrappers.py
+  h_1f940cd96f2dab 30
+test/registered/unit/observability/test_req_time_stats.py
+  h_1f940cd96f2dab 27
+test/registered/unit/observability/test_request_logger_multimodal.py
+  h_1f940cd96f2dab 14
+test/registered/unit/observability/test_request_logger_redaction.py
+  h_1f940cd96f2dab 19
+test/registered/unit/observability/test_request_metrics_exporter.py
+  h_1f940cd96f2dab 8
+test/registered/unit/observability/test_rust_metrics_fixtures.py
+  h_1f940cd96f2dab 13
+test/registered/unit/observability/test_scheduler_stage_metrics.py
+  h_1f940cd96f2dab 18
+test/registered/unit/observability/test_stat_loggers_di.py
+  h_1f940cd96f2dab 20
+test/registered/unit/observability/test_trace.py
+  h_1f940cd96f2dab 7
+test/registered/unit/observability/test_window_pool_metrics.py
+  h_1f940cd96f2dab 28
+test/registered/unit/parser/test_beam_response_template.py
+  h_1f940cd96f2dab 16
+test/registered/unit/parser/test_chat_parsing.py
+  h_1f940cd96f2dab 34
+test/registered/unit/parser/test_code_completion_parser.py
+  h_1f940cd96f2dab 20
+test/registered/unit/parser/test_conversation.py
+  h_1f940cd96f2dab 35
+test/registered/unit/parser/test_deepseek_recipe_renderer.py
+  h_1f940cd96f2dab 7
+test/registered/unit/parser/test_glm53_chat_template.py
+  h_1f940cd96f2dab 29
+test/registered/unit/parser/test_harmony_parser.py
+  h_1f940cd96f2dab 15
+test/registered/unit/parser/test_inkling2_renderer.py
+  h_1f940cd96f2dab 22
+test/registered/unit/parser/test_inkling_renderer.py
+  h_1f940cd96f2dab 16
+test/registered/unit/parser/test_jinja_template_utils.py
+  h_1f940cd96f2dab 14
+test/registered/unit/parser/test_k2_v3_reasoning_parser.py
+  h_1f940cd96f2dab 7
+test/registered/unit/parser/test_reasoning_parser.py
+  h_1f940cd96f2dab 31
+test/registered/unit/parser/test_template_manager.py
+  h_1f940cd96f2dab 21
+test/registered/unit/platforms/test_platform_interface.py
+  h_1f940cd96f2dab 31
+test/registered/unit/plugins/test_hook_registry.py
+  h_1f940cd96f2dab 19
+test/registered/unit/plugins/test_load_plugins.py
+  h_1f940cd96f2dab 22
+test/registered/unit/sampling/test_ascend_sampler.py
+  h_1f940cd96f2dab 18
+test/registered/unit/sampling/test_custom_logit_processor.py
+  h_1f940cd96f2dab 5
+test/registered/unit/sampling/test_grammar_mask_traverse_tree.py
+  h_1f940cd96f2dab 20
+test/registered/unit/sampling/test_penalty_state_pool.py
+  h_1f940cd96f2dab 13
+test/registered/unit/sampling/test_sampling_batch_info.py
+  h_1f940cd96f2dab 5
+test/registered/unit/sampling/test_sampling_metadata_staging.py
+  h_1f940cd96f2dab 26
+test/registered/unit/sampling/test_sampling_params.py
+  h_1f940cd96f2dab 5
+test/registered/unit/sampling/test_synthid.py
+  h_1f940cd96f2dab 25
+test/registered/unit/sampling/test_synthid_adapter.py
+  h_1f940cd96f2dab 26
+test/registered/unit/sampling/test_torch_sampling_top_k_bound.py
+  h_1f940cd96f2dab 5
+test/registered/unit/scripted_runtime/test_tree_core_inspection.py
+  h_1f940cd96f2dab 29
+test/registered/unit/server_args/test_attn_dp_size.py
+  h_1f940cd96f2dab 16
+test/registered/unit/server_args/test_compute_world_size.py
+  h_1f940cd96f2dab 9
+test/registered/unit/server_args/test_declared_fallbacks.py
+  h_1f940cd96f2dab 40
+test/registered/unit/server_args/test_model_config_cache.py
+  h_1f940cd96f2dab 35
+test/registered/unit/server_args/test_model_source_paths.py
+  h_1f940cd96f2dab 27
+test/registered/unit/server_args/test_page_major_backend_allowlist.py
+  h_1f940cd96f2dab 45
+test/registered/unit/server_args/test_record_holds_the_raw_input.py
+  h_1f940cd96f2dab 24
+test/registered/unit/server_args/test_resolution_declarations.py
+  h_1f940cd96f2dab 26
+test/registered/unit/server_args/test_resolution_hook_registry.py
+  h_1f940cd96f2dab 7
+test/registered/unit/server_args/test_resolution_is_reproducible.py
+  h_1f940cd96f2dab 53
+test/registered/unit/server_args/test_server_args.py
+  h_1f940cd96f2dab 154
+test/registered/unit/server_args/test_server_args_docs_coverage.py
+  h_1f940cd96f2dab 21
+test/registered/unit/server_args/test_unified_memory_spec_gate.py
+  h_1f940cd96f2dab 37
+test/registered/unit/server_args/test_unified_prefill_cuda_graph_gate.py
+  h_1f940cd96f2dab 51
+test/registered/unit/spec/test_adaptive_runtime_state.py
+  h_1f940cd96f2dab 9
+test/registered/unit/spec/test_adaptive_spec_params.py
+  h_1f940cd96f2dab 13
+test/registered/unit/spec/test_block_verification_args.py
+  h_1f940cd96f2dab 10
+test/registered/unit/spec/test_decode_bookkeeping_ownership.py
+  h_1f940cd96f2dab 23
+test/registered/unit/spec/test_dflash_confidence_verify.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_dflash_domino.py
+  h_1f940cd96f2dab 14
+test/registered/unit/spec/test_dflash_dp_attention.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_dflash_draft_kv_ring.py
+  h_1f940cd96f2dab 24
+test/registered/unit/spec/test_dflash_logits.py
+  h_1f940cd96f2dab 28
+test/registered/unit/spec/test_dflash_mla.py
+  h_1f940cd96f2dab 26
+test/registered/unit/spec/test_dflash_mla_draft_window.py
+  h_1f940cd96f2dab 9
+test/registered/unit/spec/test_dflash_model_config.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_dp_spec_prefill_coordination.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_draft_construction_isolation.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_draft_per_runner_config.py
+  h_1f940cd96f2dab 30
+test/registered/unit/spec/test_draft_probs_reduced_vocab.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_draft_tp_context.py
+  h_1f940cd96f2dab 19
+test/registered/unit/spec/test_dspark_accept_tail.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_dspark_blockwise_rejection.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_dspark_deferred_draft_kv.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_dspark_dp_spec_prefill_coordination.py
+  h_1f940cd96f2dab 16
+test/registered/unit/spec/test_dspark_draft_block.py
+  h_1f940cd96f2dab 26
+test/registered/unit/spec/test_dspark_greedy_draft_accept.py
+  h_1f940cd96f2dab 13
+test/registered/unit/spec/test_dspark_step_inputs_once.py
+  h_1f940cd96f2dab 14
+test/registered/unit/spec/test_eagle_draft_cuda_graph_runner.py
+  h_1f940cd96f2dab 39
+test/registered/unit/spec/test_eagle_draft_extend_cuda_graph_runner.py
+  h_1f940cd96f2dab 21
+test/registered/unit/spec/test_eagle_draft_extend_logits.py
+  h_1f940cd96f2dab 10
+test/registered/unit/spec/test_eagle_gate_routing.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_eagle_post_verify_graphs.py
+  h_1f940cd96f2dab 45
+test/registered/unit/spec/test_eagle_worker_v2_topk1_fastpath.py
+  h_1f940cd96f2dab 24
+test/registered/unit/spec/test_gdn_replayssm_dflash_commit.py
+  h_1f940cd96f2dab 33
+test/registered/unit/spec/test_multimodal_draft_embeddings.py
+  h_1f940cd96f2dab 14
+test/registered/unit/spec/test_ngram_corpus.py
+  h_1f940cd96f2dab 16
+test/registered/unit/spec/test_ngram_mamba_verify_update.py
+  h_1f940cd96f2dab 10
+test/registered/unit/spec/test_ngram_worker_prompt.py
+  h_1f940cd96f2dab 11
+test/registered/unit/spec/test_online_acceptance_estimator.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_plugin_hook_signatures.py
+  h_1f940cd96f2dab 28
+test/registered/unit/spec/test_pp_draft_embedding.py
+  h_1f940cd96f2dab 36
+test/registered/unit/spec/test_prefill_draft_extend_split.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_sharded_verify.py
+  h_1f940cd96f2dab 18
+test/registered/unit/spec/test_simulated_acc_len_ranks.py
+  h_1f940cd96f2dab 16
+test/registered/unit/spec/test_spec_registry.py
+  h_1f940cd96f2dab 24
+test/registered/unit/spec/test_verify_penalty_paths.py
+  h_1f940cd96f2dab 29
+test/registered/unit/spec/test_weight_update_runners.py
+  h_1f940cd96f2dab 9
+test/registered/unit/speculative/test_dspark_sampling_accept_graph.py
+  h_1f940cd96f2dab 24
+test/registered/unit/speculative/test_pd_eagle_draft_proposal.py
+  h_1f940cd96f2dab 24
+test/registered/unit/state_capturer/test_routed_experts_scattered_a2a.py
+  h_1f940cd96f2dab 19
+test/registered/unit/test_check_env.py
+  h_1f940cd96f2dab 12
+test/registered/unit/test_checkpoint_quantization.py
+  h_1f940cd96f2dab 15
+test/registered/unit/test_environ.py
+  h_1f940cd96f2dab 19
+test/registered/unit/test_flashinfer_sparse_mla.py
+  h_1f940cd96f2dab 13
+test/registered/unit/test_global_config_read_ratchet.py
+  h_1f940cd96f2dab 10
+test/registered/unit/test_parallel_consumers.py
+  h_1f940cd96f2dab 17
+test/registered/unit/test_platform_context.py
+  h_1f940cd96f2dab 19
+test/registered/unit/test_pre_publish_readers.py
+  h_1f940cd96f2dab 18
+test/registered/unit/test_profiler_cli.py
+  h_1f940cd96f2dab 10
+test/registered/unit/test_runai_utils.py
+  h_1f940cd96f2dab 8
+test/registered/unit/test_runtime_context.py
+  h_1f940cd96f2dab 5
+test/registered/unit/test_runtime_context_config_bags.py
+  h_1f940cd96f2dab 22
+test/registered/unit/test_runtime_context_override.py
+  h_1f940cd96f2dab 18
+test/registered/unit/test_server_args_cli_metadata.py
+  h_1f940cd96f2dab 10
+test/registered/unit/test_server_args_migration.py
+  h_1f940cd96f2dab 25
+test/registered/unit/test_server_args_namespaces.py
+  h_1f940cd96f2dab 25
+test/registered/unit/test_split_attention_backend_decisions.py
+  h_1f940cd96f2dab 32
+test/registered/unit/test_token_scoring.py
+  h_1f940cd96f2dab 21
+test/registered/unit/tokenizer/test_mistral_empty_assistant.py
+  h_1f940cd96f2dab 8
+test/registered/unit/tokenizer/test_tekken_tokenizer_routing.py
+  h_1f940cd96f2dab 11
+test/registered/unit/utils/test_auth.py
+  h_1f940cd96f2dab 24
+test/registered/unit/utils/test_common.py
+  h_1f940cd96f2dab 32
+test/registered/unit/utils/test_cpp_extension_loader.py
+  h_1f940cd96f2dab 10
+test/registered/unit/utils/test_diffusion_torch_fallback.py
+  h_1f940cd96f2dab 16
+test/registered/unit/utils/test_field_validators.py
+  h_1f940cd96f2dab 10
+test/registered/unit/utils/test_foundry_adapter.py
+  h_1f940cd96f2dab 23
+test/registered/unit/utils/test_gauge_histogram.py
+  h_1f940cd96f2dab 3
+test/registered/unit/utils/test_hf_transformers.py
+  h_1f940cd96f2dab 43
+test/registered/unit/utils/test_hf_transformers_fastokens.py
+  h_1f940cd96f2dab 18
+test/registered/unit/utils/test_hf_transformers_loading.py
+  h_1f940cd96f2dab 33
+test/registered/unit/utils/test_invariants.py
+  h_1f940cd96f2dab 25
+test/registered/unit/utils/test_json_response.py
+  h_1f940cd96f2dab 26
+test/registered/unit/utils/test_make_pp_layers.py
+  h_1f940cd96f2dab 11
+test/registered/unit/utils/test_network.py
+  h_1f940cd96f2dab 12
+test/registered/unit/utils/test_profile_merger.py
+  h_1f940cd96f2dab 20
+test/registered/unit/utils/test_rust_request_log.py
+  h_1f940cd96f2dab 41
+test/registered/unit/utils/test_safe_unpickler.py
+  h_1f940cd96f2dab 17
+test/registered/unit/utils/test_subprocess_watchdog.py
+  h_1f940cd96f2dab 27
+test/registered/unit/utils/test_weight_versions.py
+  h_1f940cd96f2dab 28
+test/registered/utils/test_log_utils.py
+  h_1f940cd96f2dab 16
+test/registered/utils/test_network_address.py
+  h_1f940cd96f2dab 9
+test/registered/utils/test_numa_utils.py
+  h_1f940cd96f2dab 24,26
+test/registered/utils/test_socket_utils.py
+  h_1f940cd96f2dab 19
+test/registered/utils/test_stale_shm_cleanup.py
+  h_1f940cd96f2dab 11
+test/registered/utils/test_type_based_dispatcher.py
+  h_1f940cd96f2dab 7
+test/registered/vlm/test_paddleocr_vl_server.py
+  h_1f940cd96f2dab 21
+test/registered/vlm/test_unlimited_ocr_server.py
+  h_1f940cd96f2dab 11
+test/registered/vlm/test_video_utils.py
+  h_1f940cd96f2dab 15
+test/registered/vlm/test_vision_chunked_prefill.py
+  h_1f940cd96f2dab 3
+test/registered/vlm/test_vision_openai_server_a.py
+  h_1f940cd96f2dab 32
+test/registered/vlm/test_vision_openai_server_extra.py
+  h_1f940cd96f2dab 9
+test/registered/vlm/test_vlm_input_format.py
+  h_1f940cd96f2dab 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2623fa715efd589ed9b786d98f4cfcb1584c139a",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6c61a9639ef743": 5
+  }
+}

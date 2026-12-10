@@ -1,0 +1,28 @@
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3d09a3e3306d12::t_b10fd764e1352c 340,409
+python/sglang/srt/model_executor/runner_utils/capture_mode.py
+  s_3d09a3e3306d12::t_b10fd764e1352c 74
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  s_3d09a3e3306d12::t_3fe865c567381c 907-909,912
+  s_3d09a3e3306d12::t_b10fd764e1352c 14
+python/sglang/srt/model_executor/runner/shape_key.py
+  s_3d09a3e3306d12::t_b10fd764e1352c 33
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_3d09a3e3306d12::t_b10fd764e1352c 592,595-599,1182,1192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "939375e8713072d21eeda5bae1bf3aa4d9531238",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

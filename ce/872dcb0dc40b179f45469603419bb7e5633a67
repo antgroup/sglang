@@ -1,0 +1,29 @@
+test/registered/dcp/test_bailing_qsa_collective.py
+  s_3d09a3e3306d12::t_f2fb8ba25d6ec0 173-175,182-184,210-213
+  s_3d09a3e3306d12::t_d55f3225c2c73d 52-54,157-172,176-181,185-209,214-220,287-288
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_e2cda967464145 437
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_3d09a3e3306d12::t_e2cda967464145 119,124
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_3d09a3e3306d12::t_992b4035ddf177 88-89,91-93,103,106,113,117,122
+  s_3d09a3e3306d12::t_e2cda967464145 1,40,78-79,83,90,94-101,112,115-116,118-121,125-142
+  s_3d09a3e3306d12::t_b39b60d952abdd 143
+  s_3d09a3e3306d12::t_f2fb8ba25d6ec0 80-82,84-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ce872dcb0dc40b179f45469603419bb7e5633a67",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

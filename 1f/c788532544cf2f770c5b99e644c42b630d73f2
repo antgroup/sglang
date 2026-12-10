@@ -1,0 +1,32 @@
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 4335-4341,4350,4352
+python/sglang/srt/layers/cp/padding.py
+  h_0eaad948cda463 78,80-81,87
+python/sglang/srt/layers/sampler.py
+  h_0eaad948cda463 209
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 248-249
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_0eaad948cda463 129,180
+python/sglang/srt/speculative/dflash_utils.py
+  h_0eaad948cda463 1207
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 1753
+test/registered/unit/managers/test_dp_decode_running_first.py
+  h_0eaad948cda463 140-142,147,149,162
+test/registered/unit/spec/test_dspark_fast_mixed_verify.py
+  h_0eaad948cda463 266,274,299-308,311-312,471-472,474-478,487-490,579-582,584-592,607-610,927-928,933-936,939
+test/registered/unit/spec/test_dspark_fp8_int8_markov.py
+  h_0eaad948cda463 1259,1261-1262,1265-1267,1271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1fc788532544cf2f770c5b99e644c42b630d73f2",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+test/registered/unit/entrypoints/openai/test_serving_decisions.py
+  s_110f71e5138e51::t_0e6913b3c0c0ac 1098-1102,1105-1116,1118,1122-1123,1128,1132-1133,1136-1137,1142,1146-1149
+  s_110f71e5138e51::t_dc920ef476e702 1139-1140
+  s_110f71e5138e51::t_fc17f6b06c80d7 1119,1121,1124-1126,1143-1145
+  s_110f71e5138e51::t_40bd641f5c729b 1097,1103-1104,1117,1120,1127,1129-1131,1134-1135,1138,1141
+python/sglang/srt/configs/model_config.py
+  s_110f71e5138e51::t_21ee0ab690a290 303-315
+python/sglang/srt/entrypoints/systemone/serving.py
+  s_110f71e5138e51::t_fc17f6b06c80d7 98-99
+  s_110f71e5138e51::t_6fd8f050ba3ca5 460,462-469,471-473
+  s_110f71e5138e51::t_e944c905c599e5 11,54-56,87
+  s_110f71e5138e51::t_21ee0ab690a290 88-97,100-102,344-345,452-454,458,547-554
+  s_110f71e5138e51::t_8ecf374937b867 555-556
+docs/docs/supported-models/decision_models.mdx
+  s_110f71e5138e51::t_6fd8f050ba3ca5 244
+test/registered/unit/configs/test_model_config.py
+  s_110f71e5138e51::t_0e6913b3c0c0ac 274,279,286-301
+  s_110f71e5138e51::t_930c6baa807fca 302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a087b59a0e0ba16847e3dabe53444761901fe96c",
+  "prompts": {},
+  "sessions": {
+    "s_110f71e5138e51": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fb4-6b76-7253-85a4-714a46b1c244",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

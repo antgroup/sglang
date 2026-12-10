@@ -1,0 +1,25 @@
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_cf6d026c41daea 10
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_6dc61d0321ea77 1502,1571-1583
+  s_f5a50be0fc3a60::t_cf6d026c41daea 1498-1501,1503
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_cf6d026c41daea 637,639
+  s_f5a50be0fc3a60::t_6dc61d0321ea77 638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b0b301f434776b3da135dc646e3fdca01330a2f0",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+test/registered/rust/test_rust_extension.py
+  s_59989ec1695445::t_3e6b74c1b7fc75 6,673-699
+  s_59989ec1695445::t_da97c542dc8d2e 700,703-704
+docker/ant/README.md
+  s_59989ec1695445::t_fbb219bd87f8db 29,31,222
+docker/ant/aci/sglang_runtime.aci.yml
+  s_59989ec1695445::t_907549b7b11d20 300-306
+docker/Dockerfile.community
+  s_59989ec1695445::t_0cd8d48b3ba32e 189
+test/registered/unit/utils/test_compile_cache_startup_logging.py
+  s_59989ec1695445::t_2da8f71ff1af6f 127,138
+  s_59989ec1695445::t_a43f45b8696d49 133
+docker/ant/check_rust_input_locks.py
+  s_59989ec1695445::t_fbb219bd87f8db 1-31,35-42
+  s_59989ec1695445::t_3e6b74c1b7fc75 32-34
+docker/ant/build_sglang_wheel.sh
+  s_59989ec1695445::t_fbb219bd87f8db 63
+docker/ant/aci/sglang_auto.aci.yml
+  s_59989ec1695445::t_91a1cf97ff4540 318-324
+docker/ant/Dockerfile.compile
+  s_59989ec1695445::t_0cd8d48b3ba32e 92
+python/sglang/srt/entrypoints/engine.py
+  s_59989ec1695445::t_bd6bf4b3f38cab 1319-1323,1325-1330
+test/registered/unit/layers/moe/test_standard_dispatcher.py
+  s_59989ec1695445::t_67144790650130 246,328,881
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b70a21dcffe318d5ce6e726f3bdd876269df5410",
+  "prompts": {},
+  "sessions": {
+    "s_59989ec1695445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c8-0725-7e90-b4b8-e1045a53822a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

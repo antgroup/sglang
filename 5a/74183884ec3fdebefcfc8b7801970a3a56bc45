@@ -1,0 +1,64 @@
+python/sglang/kernels/ops/speculative/reject_sampling.py
+  h_0eaad948cda463 457-458,551-569,575,588,602-630,982-983,991,1004-1011,1081-1082,1089-1100,1105-1129,1133-1134,1140,1142,1152-1155,1158-1184
+python/sglang/srt/disaggregation/encoder/http_server.py
+  h_0eaad948cda463 389-394
+python/sglang/srt/disaggregation/encoder/prefix_prewarm.py
+  h_0eaad948cda463 26,92-106,122,136-154,159-161,215-223
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  h_0eaad948cda463 410-412,419-423,428-431,444-447
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_0eaad948cda463 906-917
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  h_0eaad948cda463 552-594
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_0eaad948cda463 468,639-663,672-681,686,688-700,900,2108-2117,2122,2136,2683,3298
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 77,153-156
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 3507-3513,3851-3857
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_0eaad948cda463 448-449
+python/sglang/srt/managers/tokenizer_manager.py
+  h_0eaad948cda463 72,1150-1151,1181-1183,5612-5616,5661-5664,5683-5689
+python/sglang/srt/mem_cache/buffer_mode/pipeline.py
+  h_0eaad948cda463 71,1595-1617,1756-1797,1802-1805,1813-1815,1818-1821,2087-2089
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_0eaad948cda463 91,99-100,294,297-302,416-418,422-427,436
+python/sglang/srt/speculative/dspark_components/dspark_observability.py
+  h_0eaad948cda463 681,699,858-862,949
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 126-139,548,751,761-763,1057-1059,1243-1255
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 546,711,713-715
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp4_indexer.py
+  h_0eaad948cda463 272-274,355,424,431
+test/registered/kernels/ops/speculative/test_block_verification.py
+  h_0eaad948cda463 232-234
+test/registered/unit/disaggregation/test_deferred_decode_kv_release.py
+  h_0eaad948cda463 771,805,869,878,881-883,906-907
+test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
+  h_0eaad948cda463 424-427
+test/registered/unit/distributed/test_nvlink_multimem_dp.py
+  h_0eaad948cda463 215-217
+test/registered/unit/mem_cache/test_v202_mm_page_tags_and_host_heap.py
+  h_0eaad948cda463 84,101,131,149,181
+test/registered/unit/models/test_dsv41_prefill_graph.py
+  h_0eaad948cda463 36-48
+test/registered/unit/spec/test_dspark_context_boundary.py
+  h_0eaad948cda463 13,37-42,44-50
+test/registered/unit/speculative/test_dspark_sampling_accept_graph.py
+  h_0eaad948cda463 289-308
+test/registered/unit/speculative/test_lane2_decode_sync_and_dp_epilogue.py
+  h_0eaad948cda463 65-74,81,111-114,122,129,150,165-194,232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5a74183884ec3fdebefcfc8b7801970a3a56bc45",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

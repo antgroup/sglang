@@ -1,0 +1,24 @@
+test/registered/unit/layers/attention/test_ling_kv4_latent_distributed.py
+  s_4b27f20836e17c::t_9fe6c5fbad3c76 30,45-50,53-55,69-70,168,173,184,188,200-201
+  s_4b27f20836e17c::t_ca7f8811b7ad6e 202-207
+python/sglang/srt/models/bailing_moe_v3.py
+  s_4b27f20836e17c::t_ca7f8811b7ad6e 1569-1570,1573,1603,1624
+python/sglang/srt/environ.py
+  s_4b27f20836e17c::t_ca7f8811b7ad6e 1616-1617
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fce89fdb660ffff3a62476d997395db199de341f",
+  "prompts": {},
+  "sessions": {
+    "s_4b27f20836e17c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211af-62c0-7ab0-9538-d5dbb3eaa9d8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  }
+}

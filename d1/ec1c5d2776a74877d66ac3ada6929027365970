@@ -1,0 +1,40 @@
+python/sglang/srt/layers/moe/topk.py
+  h_1d635ecd767a49 1950-1951,1964,1994-2009,2509
+python/sglang/srt/managers/scheduler.py
+  h_1d635ecd767a49 4459-4460
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_1d635ecd767a49 140-147,919,947-949,984
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  h_1d635ecd767a49 4,60,175-178,186-187,189-212
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1d635ecd767a49 87,101-106,145,156,219,222-230,261,286-288,308,460-466,473-482,488,523-525,529,572-575,584-600,615-617,668-712,1009-1016,1119-1120,1153-1154,1410-1411,1415-1418,2863-2864,3190,3198-3202,3204-3205
+python/sglang/srt/managers/utils.py
+  h_1d635ecd767a49 85-86
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_1d635ecd767a49 1982,1985-2013,2018
+python/sglang/srt/model_executor/model_runner.py
+  h_1d635ecd767a49 208,1038-1042,1677-1686,1699
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1d635ecd767a49 1314-1315,1317-1335
+python/sglang/srt/state_capturer/base.py
+  h_1d635ecd767a49 237,247-251
+python/sglang/srt/state_capturer/pp_routes.py
+  h_1d635ecd767a49 1-372
+python/sglang/srt/state_capturer/routed_experts.py
+  h_1d635ecd767a49 25-45,87,114,129,133-142,165,167,213-242,264-296
+test/registered/unit/distributed/test_pp_token_relay.py
+  h_1d635ecd767a49 321-328,532-559,578-580,649
+test/registered/unit/state_capturer/test_routed_experts_pp.py
+  h_1d635ecd767a49 11,42-68,91,101,222,240,342,381,417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1ec1c5d2776a74877d66ac3ada6929027365970",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

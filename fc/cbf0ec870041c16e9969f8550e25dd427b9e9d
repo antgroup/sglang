@@ -1,0 +1,35 @@
+test/registered/unit/layers/quantization/test_humming_linear.py
+  s_f5a50be0fc3a60::t_837edc45914be0 5-7,10,14,22-23,50-82,90-92,96
+  s_f5a50be0fc3a60::t_335141805c4c04 97
+  s_f5a50be0fc3a60::t_c3cf90ae591612 83-89,93-95
+python/sglang/srt/layers/moe/moe_runner/ling_h20_tuning.py
+  s_f5a50be0fc3a60::t_7b2cecb18b9c2e 120,122,125-130,143-147,153-154
+  s_f5a50be0fc3a60::t_3671ac5c9adbae 148-150
+  s_f5a50be0fc3a60::t_1e78132887a031 155
+python/sglang/srt/layers/quantization/humming.py
+  s_f5a50be0fc3a60::t_1e78132887a031 1065-1068,1074-1076,1110-1112,1127-1131
+  s_f5a50be0fc3a60::t_7de5de29c4ede0 1134
+  s_f5a50be0fc3a60::t_c3a95f6f3f0d0c 1059-1064,1069-1073,1077-1083,1109,1113-1126,1132-1133
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_340548a8c4ffe0 985
+  s_f5a50be0fc3a60::t_e4cddba275320b 98,975-984,986
+  s_f5a50be0fc3a60::t_9831b7e0a29a1f 75-79
+python/sglang/srt/layers/linear.py
+  s_f5a50be0fc3a60::t_dff2823b15749d 1809-1817
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fccbf0ec870041c16e9969f8550e25dd427b9e9d",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
