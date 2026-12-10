@@ -1,0 +1,37 @@
+python/sglang/srt/models/dsv41_v24_diagnostics.py
+  s_4d88875bdafd8c::t_e8528d782c647f 15,108
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  s_4d88875bdafd8c::t_e8528d782c647f 326-335
+python/sglang/srt/models/deepseek_v4_q2_transport.py
+  s_4d88875bdafd8c::t_e8528d782c647f 9,17-38,72-78,80-81
+  s_4d88875bdafd8c::t_da3fd74d4753cc 57
+python/sglang/srt/layers/moe/dsv41_q2_prefill.py
+  s_4d88875bdafd8c::t_da3fd74d4753cc 22-25,68-71,111-120,122-137,142-159,162-165,203-213,216-217,223,225-226
+test/manual/dsv41_v24_replay.py
+  s_4d88875bdafd8c::t_da3fd74d4753cc 164
+test/manual/dsv41_v24_diagnostic_tables.py
+  s_4d88875bdafd8c::t_e8528d782c647f 65,98-99,130,134,141-145
+test/manual/dsv41_v24_single_p.py
+  s_4d88875bdafd8c::t_da3fd74d4753cc 99,102-103,251
+  s_4d88875bdafd8c::t_e8528d782c647f 111-114,256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a1fd89e6d5600a43f6b4184b529357d96271b0dd",
+  "prompts": {},
+  "sessions": {
+    "s_4d88875bdafd8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dea-876a-7763-bc32-3749488ec0be",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_da3fd74d4753cc": 7,
+    "t_e8528d782c647f": 7
+  }
+}
