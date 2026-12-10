@@ -1,0 +1,47 @@
+python/sglang/kernels/ops/attention/ling_csa_verify_prepare.py
+  s_7a64d91f26e78a::t_d753e3f8f75d74 10-51,78-79,85-86,91-92,96-97,108-110,112-114,123-125,135-137,140-144,149-151,158-166,177-179,191-196,198-242
+  s_7a64d91f26e78a::t_eb091133d5f42d 1-9,52-59,62-77,80-84,87-90,93-95,98-107,111,115-122,126-134,138-139,145-148,152-157,167-176,180-190,197,243-244
+  s_7a64d91f26e78a::t_20c81a95b2c4c0 60-61
+test/registered/kernels/ops/attention/test_ling_csa_verify_prepare.py
+  s_7a64d91f26e78a::t_20c81a95b2c4c0 39
+  s_7a64d91f26e78a::t_54b00de9380053 40-42,49-51,64-65,106-108,115-119,121-124,149-151,163-165,173-175,180-181,187,214-219,222-225
+  s_7a64d91f26e78a::t_e0691ac0504499 1-38,43-48,52-63,66-105,109-114,120,125-148,152-162,166-172,176-179,182-186,188-213,220-221,226-231
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_7a64d91f26e78a::t_d753e3f8f75d74 220-221
+  s_7a64d91f26e78a::t_10a76ed90d11dd 3,12,219
+test/registered/unit/layers/test_ling_csa_math.py
+  s_7a64d91f26e78a::t_10a76ed90d11dd 228,260
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_7a64d91f26e78a::t_d753e3f8f75d74 469-478,498-506,514-521
+  s_7a64d91f26e78a::t_10a76ed90d11dd 468,479-497,507-513,522-524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a4ab43b0bf3183d7f587f5bab514d38aaf966a6c",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10a76ed90d11dd": 817,
+    "t_11d1f1bcca4c5a": 2,
+    "t_20c81a95b2c4c0": 817,
+    "t_3d1c5216d946d3": 2,
+    "t_4c218a24780358": 817,
+    "t_54b00de9380053": 2,
+    "t_62f85b1024f3a6": 2,
+    "t_8315f1ee540c5b": 2,
+    "t_b49f799020ce8e": 2,
+    "t_c615e67fad54cc": 2,
+    "t_e0691ac0504499": 2,
+    "t_eb091133d5f42d": 817
+  }
+}
