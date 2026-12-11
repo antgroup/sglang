@@ -1,0 +1,44 @@
+tests/test_router_modalities.py
+  s_7485f1a7b10eab::t_4eea1cce0d4b63 1-16,25-28,37-62
+  s_7485f1a7b10eab::t_a8a69b8575b50b 17-24,29-36
+  s_7485f1a7b10eab::t_24b73ba36dc075 63-76
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_7485f1a7b10eab::t_56f0bc4761c82f 486,882-885
+python/sglang/srt/eplb/expert_distribution.py
+  s_7485f1a7b10eab::t_0bbe1c6c1a13c6 591-592
+  s_7485f1a7b10eab::t_56f0bc4761c82f 48,58,99,588-590,593-604,606,609,612-615,976-978,999-1002,1068-1070,1072
+  s_7485f1a7b10eab::t_4eea1cce0d4b63 605,607-608
+  s_7485f1a7b10eab::t_0e2465794a94ce 100-102,105-111,113-115,118-120,979-984,1067,1076
+  s_7485f1a7b10eab::t_22a8b0a99df2b0 103-104,112,116-117,1003-1005,1022-1024,1071,1073-1075,1077-1080
+python/sglang/srt/environ.py
+  s_7485f1a7b10eab::t_56f0bc4761c82f 1022
+python/sglang/srt/eplb/router_modalities.py
+  s_7485f1a7b10eab::t_56f0bc4761c82f 1-10,13-22,26-33,37-56
+  s_7485f1a7b10eab::t_0bbe1c6c1a13c6 11-12
+  s_7485f1a7b10eab::t_a8a69b8575b50b 23-25,34-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1db55c3583c07fc0617389dbb66ec7e7bbb1eb1d",
+  "prompts": {},
+  "sessions": {
+    "s_7485f1a7b10eab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2630e-7b55-76e3-8184-9e643f19ccce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0bbe1c6c1a13c6": 25,
+    "t_0e2465794a94ce": 25,
+    "t_24b73ba36dc075": 25,
+    "t_4eea1cce0d4b63": 25,
+    "t_56f0bc4761c82f": 25,
+    "t_a8a69b8575b50b": 25,
+    "t_daff9dcb333183": 25
+  }
+}
