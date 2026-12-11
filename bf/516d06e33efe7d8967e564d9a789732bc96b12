@@ -1,0 +1,30 @@
+tests/test_supervalid_ppl.py
+  s_181c8454db8f9b::t_afe5595deece2c 90-120
+docker/ant/Dockerfile.supervalid
+  s_181c8454db8f9b::t_be81f809882bca 1-2,5,7
+examples/runtime/supervalid_router_dist.py
+  s_181c8454db8f9b::t_b953c51aacdfed 26,47-52,54,56,67-73,154,167,206-207,291-292,324-326,337,339-341,344-346,370,372-384,394-397
+docker/ant/aci/supervalid_router.aci.yml
+  s_181c8454db8f9b::t_be81f809882bca 3,16,31,39,47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf516d06e33efe7d8967e564d9a789732bc96b12",
+  "prompts": {},
+  "sessions": {
+    "s_181c8454db8f9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255fe-30e3-71d3-826d-f5ba95862784",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_afe5595deece2c": 100,
+    "t_b953c51aacdfed": 100,
+    "t_be81f809882bca": 100
+  }
+}
