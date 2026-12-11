@@ -1,0 +1,86 @@
+python/sglang/srt/mem_cache/hiradix_cache.py
+  s_c34399b1839882::t_049ed022bc75bd 30,1445
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_c34399b1839882::t_049ed022bc75bd 124-126,129,703-708,790,1789-1797
+python/sglang/srt/state_capturer/base.py
+  s_c34399b1839882::t_049ed022bc75bd 64,72-77,101,114-117,120-124,136,143-144,148-157,178-179,184-188,206-207,215-216,233,236-237,261-262,280-281,290-300,302-307,319-362,381-389,397-414,436-452,461,468-472,475-476
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_c34399b1839882::t_049ed022bc75bd 20,112,121-122,124-130,132,134-146,150,152-154,156,158-160,162-175
+python/sglang/srt/managers/tokenizer_manager.py
+  s_c34399b1839882::t_049ed022bc75bd 1709,3023-3031
+python/sglang/srt/models/bailing_moe_linear.py
+  s_c34399b1839882::t_049ed022bc75bd 790
+python/sglang/srt/model_loader/utils.py
+  s_c34399b1839882::t_049ed022bc75bd 358-380
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_c34399b1839882::t_049ed022bc75bd 2066-2067
+python/sglang/srt/managers/io_struct.py
+  s_c34399b1839882::t_049ed022bc75bd 165,371-376,970,1142-1143,1607-1609,1701-1702
+  s_c34399b1839882::t_1c24f255cc47a3 1703
+python/sglang/srt/managers/schedule_batch.py
+  s_c34399b1839882::t_049ed022bc75bd 102,905,1157,1159,1163-1166,1805-1807,1844
+python/sglang/srt/disaggregation/decode.py
+  s_c34399b1839882::t_049ed022bc75bd 1131
+python/sglang/srt/managers/scheduler.py
+  s_c34399b1839882::t_049ed022bc75bd 2549,2804
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_c34399b1839882::t_049ed022bc75bd 108,121,1261-1263
+python/sglang/srt/model_executor/model_runner.py
+  s_c34399b1839882::t_049ed022bc75bd 1700-1701,1751,2283-2287
+python/sglang/srt/state_capturer/routed_experts.py
+  s_c34399b1839882::t_049ed022bc75bd 1-2,49-136,175-188,195-196,211-212,216,219-244,265-266,270-273,275,312-324,330-352,360-372,375-392,427-429
+  s_c34399b1839882::t_eb8266887347fe 430-431
+python/sglang/srt/session/session_controller.py
+  s_c34399b1839882::t_049ed022bc75bd 353
+python/sglang/srt/managers/detokenizer_manager.py
+  s_c34399b1839882::t_049ed022bc75bd 482-483
+test/registered/unit/state_capturer/test_routed_experts_mtp.py
+  s_c34399b1839882::t_049ed022bc75bd 16,77,168,179
+python/sglang/srt/entrypoints/engine.py
+  s_c34399b1839882::t_049ed022bc75bd 413,450,541,577
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_c34399b1839882::t_049ed022bc75bd 28-31,1187,1384
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_c34399b1839882::t_049ed022bc75bd 143-145,157,275,312-313,350-352,607-615,715-716
+python/sglang/srt/state_capturer/_capture_routes.py
+  s_c34399b1839882::t_049ed022bc75bd 1-62
+test/registered/unit/state_capturer/test_routed_experts_pp.py
+  s_c34399b1839882::t_049ed022bc75bd 105,378,386,390-392,394,399,401-404,407-410,412
+python/sglang/srt/server_args.py
+  s_c34399b1839882::t_a8516b00b817b2 8235-8238
+  s_c34399b1839882::t_7be93b27a6564b 8239-8245
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_c34399b1839882::t_049ed022bc75bd 267-272,396-401
+test/registered/unit/state_capturer/test_routed_experts_counts_bypass.py
+  s_c34399b1839882::t_f5bc3921c2fb9e 446-471
+  s_c34399b1839882::t_049ed022bc75bd 1-445,472-811
+python/sglang/srt/mem_cache/common.py
+  s_c34399b1839882::t_049ed022bc75bd 17,40-44
+  s_c34399b1839882::t_f70a194c8b4e92 45-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "28be8b16042d3bb87b3454dac2de0d9c6002b350",
+  "prompts": {},
+  "sessions": {
+    "s_c34399b1839882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2086d-382b-73d0-b1f8-53fcfbb198d8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_049ed022bc75bd": 65,
+    "t_2f659c7735c15c": 66,
+    "t_79ea265f4677ea": 66,
+    "t_7be93b27a6564b": 66,
+    "t_a8516b00b817b2": 66,
+    "t_ca0fda9528949b": 66,
+    "t_d555275800be9e": 65,
+    "t_f5bc3921c2fb9e": 66
+  }
+}
