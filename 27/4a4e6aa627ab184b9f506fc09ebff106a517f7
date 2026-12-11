@@ -1,0 +1,60 @@
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_1d635ecd767a49 146-147,158-159,171-172,182-183,188-189,204,206-207,309
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_1d635ecd767a49 424,686
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_fusion.cuh
+  h_1d635ecd767a49 246,330,587,593
+python/sglang/kernels/jit/csrc/kimi_k3/comm/gemm_ag.cuh
+  h_1d635ecd767a49 39,70,127-130,182-183,343,357-358,361-367
+python/sglang/kernels/jit/csrc/kimi_k3/comm/sp_collective.cuh
+  h_1d635ecd767a49 155,201
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_1d635ecd767a49 675
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1705,1717
+python/sglang/srt/distributed/parallel_state.py
+  h_1d635ecd767a49 1320-1321
+python/sglang/srt/entrypoints/online_prewarm.py
+  h_1d635ecd767a49 1-484
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 467,1540
+python/sglang/srt/layers/radix_linear_attention.py
+  h_1d635ecd767a49 72-73,76-77
+python/sglang/srt/managers/scheduler.py
+  h_1d635ecd767a49 281,529-530,1694-1695
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_1d635ecd767a49 584-590
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1d635ecd767a49 1343-1344
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 40,255,647
+python/sglang/srt/model_executor/native_cache_profile.py
+  h_1d635ecd767a49 1-86
+python/sglang/srt/multimodal/processors/base_processor.py
+  h_1d635ecd767a49 758-759
+python/sglang/srt/state_capturer/routed_experts.py
+  h_1d635ecd767a49 23,198-210,260
+test/registered/unit/managers/test_pp_stage_media.py
+  h_1d635ecd767a49 18,99-146
+test/registered/unit/managers/test_release_memory_flush_failure.py
+  h_1d635ecd767a49 172-215
+test/registered/unit/model_executor/test_native_cache_profile.py
+  h_1d635ecd767a49 1-535
+test/registered/unit/models/test_bailing_kda_fused_decode.py
+  h_1d635ecd767a49 1,107,117-118,122,127
+test/registered/unit/state_capturer/test_routed_experts_pp.py
+  h_1d635ecd767a49 623-629,709-715
+test/registered/unit/utils/test_mm_feature_pool_release.py
+  h_1d635ecd767a49 109-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "274a4e6aa627ab184b9f506fc09ebff106a517f7",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}
