@@ -1,0 +1,125 @@
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_1adff4d92979c6::t_a002d077b61236 32,121
+  s_1adff4d92979c6::t_9f59ec704aa69e 169-171,182-184,191-193,196-201,206-212
+  s_1adff4d92979c6::t_95839ff323cde8 167-168,172-181,185-190,194-195,202-205,213
+  s_1adff4d92979c6::t_6d835b031caee9 55
+python/sglang/srt/managers/req_types.py
+  s_1adff4d92979c6::t_9c9898f3e7bf37 180
+  s_1adff4d92979c6::t_257290a1ec5cdc 102
+python/sglang/srt/disaggregation/decode_kvcache_offload_manager.py
+  s_1adff4d92979c6::t_9f59ec704aa69e 218-220,251-253
+  s_1adff4d92979c6::t_2c7e005dadde63 235-237,255-258
+  s_1adff4d92979c6::t_8c4670664e519e 40,76,83,217,222,226,243,249-250
+  s_1adff4d92979c6::t_052d0624ab7977 233,254,259
+  s_1adff4d92979c6::t_b572cb7330610a 234
+  s_1adff4d92979c6::t_5d90c03d94ec92 34,221
+  s_1adff4d92979c6::t_795e32c602d0ae 428-430
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_1adff4d92979c6::t_3b3d47d8b27e63 823-824,1933-1934,2004-2005,2130-2131
+python/sglang/srt/managers/scheduler.py
+  s_1adff4d92979c6::t_7b001801d7f821 696
+  s_1adff4d92979c6::t_5d90c03d94ec92 3100
+  s_1adff4d92979c6::t_3b3d47d8b27e63 364,3939,3955
+  s_1adff4d92979c6::t_2f1aecce550782 695,697,3763,4309
+  s_1adff4d92979c6::t_93b1878e416a42 3940-3941,3953
+python/sglang/srt/managers/tokenizer_manager.py
+  s_1adff4d92979c6::t_4f39ac56577255 160,2076,2078-2079
+  s_1adff4d92979c6::t_5812712be09f9d 2077
+python/sglang/srt/mem_cache/kv_cache_builder.py
+  s_1adff4d92979c6::t_7b001801d7f821 78,81
+  s_1adff4d92979c6::t_2f1aecce550782 55,79-80,82-86
+  s_a1894ed33932ac::t_6f3d720b7abdbc 87-88
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py
+  s_1adff4d92979c6::t_2369f0e3ecbcbc 39,140,150,158
+python/sglang/srt/mem_cache/media_radix_key.py
+  s_1adff4d92979c6::t_e1e26601fce99a 27,37,46,48-49,51,53-61,63-64
+  s_1adff4d92979c6::t_a9aaa33615f62c 1-12,16-17,38-45,47,50,52,62,66-69,91
+  s_1adff4d92979c6::t_795e32c602d0ae 25-26,28-29
+  s_1adff4d92979c6::t_7b001801d7f821 13-15,65,72-80,83,85-90,92-103,105-111
+  s_1adff4d92979c6::t_abf882ad8ce7fc 70-71,81-82,84
+  s_a1894ed33932ac::t_005328325c5e33 24,30-31
+  s_1adff4d92979c6::t_715cde9a67f5f3 32-36
+  s_1adff4d92979c6::t_4f39ac56577255 18-23,104
+python/sglang/srt/mem_cache/radix_cache.py
+  s_1adff4d92979c6::t_93b1878e416a42 96-98
+  s_1adff4d92979c6::t_e1e26601fce99a 50,89-95
+  s_1adff4d92979c6::t_795e32c602d0ae 485
+  s_1adff4d92979c6::t_2f1aecce550782 86-88,100,484,508-509
+  s_1adff4d92979c6::t_cd1026ca6ef3bc 99
+test/registered/unit/managers/test_scheduler_pause_generation.py
+  s_1adff4d92979c6::t_95d98997a125bc 249
+python/sglang/srt/managers/schedule_policy.py
+  s_1adff4d92979c6::t_257290a1ec5cdc 619,621,625,636
+test/registered/unit/disaggregation/test_decode_hicache_tree_core.py
+  s_1adff4d92979c6::t_9f59ec704aa69e 106-108,112-114,116-119,133-135,137-139,142-145
+  s_1adff4d92979c6::t_a002d077b61236 29,103-105,109-111,115,120-132,136,140-141,146-147
+docs/docs/advanced_features/vlm_query.mdx
+  s_1adff4d92979c6::t_7b001801d7f821 58-59
+  s_1adff4d92979c6::t_257290a1ec5cdc 52-57
+  s_1adff4d92979c6::t_93b1878e416a42 60-63
+python/sglang/srt/mem_cache/common.py
+  s_1adff4d92979c6::t_2f1aecce550782 146
+python/sglang/srt/managers/lpm_opportunity.py
+  s_1adff4d92979c6::t_715cde9a67f5f3 9,46
+  s_1adff4d92979c6::t_6fbe94b44f91e5 5-8,43-45
+test/registered/unit/mem_cache/test_session_token_share_unit.py
+  s_1adff4d92979c6::t_95d98997a125bc 105,113-114,116
+  s_1adff4d92979c6::t_2c7e005dadde63 109-111
+python/sglang/srt/mem_cache/events.py
+  s_1adff4d92979c6::t_2369f0e3ecbcbc 36,408
+python/sglang/srt/mem_cache/buffer_mode/pipeline.py
+  s_1adff4d92979c6::t_fa08107693b377 54
+  s_1adff4d92979c6::t_cd1026ca6ef3bc 1909
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_1adff4d92979c6::t_3b3d47d8b27e63 470-471
+python/sglang/srt/disaggregation/decode_hicache_mixin.py
+  s_1adff4d92979c6::t_93b1878e416a42 92-93,110,152,156,159
+  s_1adff4d92979c6::t_cd1026ca6ef3bc 19,91,106,111,151,161
+python/sglang/srt/managers/schedule_batch.py
+  s_1adff4d92979c6::t_93b1878e416a42 1050,1780
+  s_1adff4d92979c6::t_2f1aecce550782 1035,1054-1057
+  s_1adff4d92979c6::t_e1e26601fce99a 600,1051,1053,1061
+  s_a1894ed33932ac::t_4242c1f85964d9 1059
+  s_1adff4d92979c6::t_257290a1ec5cdc 1060
+test/registered/unit/multimodal/test_feature_identity.py
+  s_1adff4d92979c6::t_6f539ee9e79322 561
+  s_1adff4d92979c6::t_5e2c7a0749a640 54,406,414,431,458,468,505-529,536-540,545-548,552-556
+  s_1adff4d92979c6::t_6fbe94b44f91e5 453-455,474-477
+  s_1adff4d92979c6::t_d4af36f500b237 444
+  s_1adff4d92979c6::t_39abee4e4209e2 344-346,369-371,384-386,390-392,397-399
+  s_a1894ed33932ac::t_c5b367e8c99046 401
+  s_1adff4d92979c6::t_a5bea863d21e0a 1,34,309-312,319
+  s_1adff4d92979c6::t_715cde9a67f5f3 440-442
+  s_1adff4d92979c6::t_899f40d532790c 562-568,580
+  s_1adff4d92979c6::t_6172843cd9e829 436,443,451-452
+  s_1adff4d92979c6::t_912d06d6c46f1d 314-316,321-332,335-343,347-368,372-383,387-389,393-396,400
+  s_1adff4d92979c6::t_afc9d8e859fd40 402-405,415-425,432-435,437-439,448-450,456-457,459-460,465-467,469,478,483,487-488,492-494,503-504
+  s_1adff4d92979c6::t_b00bacc2e821b1 333-334
+  s_1adff4d92979c6::t_9f59ec704aa69e 29-32,407-413,445-447,470-473,530-535,541-544,549-551,557-560,569-579
+  s_1adff4d92979c6::t_2369f0e3ecbcbc 313,317-318,320
+  s_1adff4d92979c6::t_795e32c602d0ae 426-430,461-464,479-482,484-486,489-491,495-502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eb65eb339c37431bb999554c6ff53766ed3ac4c3",
+  "prompts": {},
+  "sessions": {
+    "s_1adff4d92979c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21be6-f6ad-76a3-8bdb-929c9b386050",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_a1894ed33932ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21670-302d-7120-b208-fc60381e470d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+test/registered/kernels/ops/attention/test_kda_decode_mtp.py
+  s_901084d86fccf3::t_df5e3b893e03f2 113-123,523,683,734
+  s_901084d86fccf3::t_00dbaf70d9aa43 510-513,524-531
+  s_901084d86fccf3::t_daef677d42bb78 413-509,514-522,532-623
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  s_901084d86fccf3::t_608deeede6a4a1 532
+  s_901084d86fccf3::t_df5e3b893e03f2 507-512,519-527,533-542,552-563,567-569
+  s_901084d86fccf3::t_1923c3ca76697b 513-518,528-531,543-551,564-566
+  s_901084d86fccf3::t_16ffef2d847d44 1237-1265,2088
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_901084d86fccf3::t_804bbc40596dda 3827
+  s_901084d86fccf3::t_2954e608bf16d5 649-650,672,3818-3819
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_901084d86fccf3::t_0ded8ea8cb09c8 404
+  s_901084d86fccf3::t_ab741d3a82d85c 16,399-403,405-419,3047,3051,3082-3084,3086-3089,3099
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_901084d86fccf3::t_608deeede6a4a1 466-468,531
+  s_901084d86fccf3::t_ccd6f425ddb1b7 449,498-507,509,579,596-647,674,856,864,866,868-884,931,1006,1064,1338,1360
+  s_901084d86fccf3::t_699642ddde94c8 37,40,65,255-264,324-336,366,412-413,416-419,422-423,439-448,450,458-465,469,473-478,481-486,492-497,518-530,532,536,542-543,560-578,580-595,999-1001,1007-1013,1020-1025,1053-1063,1214,1241-1242,1265-1304,1309,1311,1318-1320,1323,1326-1337,1339-1342,1344,1348,1351-1359,1361,1375,1378-1381,1397-1400
+python/sglang/kernels/ops/attention/kda_decode_mtp_wy.py
+  s_901084d86fccf3::t_00dbaf70d9aa43 208-210
+  s_901084d86fccf3::t_c55945885490fe 1-207,211-1061
+test/registered/unit/dllm/test_nemotron_fast_diffuser.py
+  s_901084d86fccf3::t_ae41cdeca19519 658
+  s_901084d86fccf3::t_2fc18c58fcecb9 675-677,686-688,846-848,943-945
+python/sglang/srt/models/deepseek_common/utils.py
+  s_901084d86fccf3::t_230aa933d95be6 15,41-43,114,128-130,133,135-141
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_901084d86fccf3::t_230aa933d95be6 349,436
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py
+  s_901084d86fccf3::t_230aa933d95be6 1255
+test/registered/unit/models/test_rocm_mla_absorb_fusion_gate.py
+  s_901084d86fccf3::t_a08dbe145a7eb5 156
+  s_901084d86fccf3::t_230aa933d95be6 80
+test/registered/unit/layers/test_radix_attention_padded_extend.py
+  s_901084d86fccf3::t_9176f09dbc3462 216
+  s_901084d86fccf3::t_b6514f4940ed88 8,202-214
+python/sglang/srt/managers/io_struct.py
+  s_901084d86fccf3::t_7c3be87ed18371 1382-1387
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_901084d86fccf3::t_f406d5f08f08d3 1018,1023
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a58f68a8016ec11f51a9c434f11ee1571e11a65",
+  "prompts": {},
+  "sessions": {
+    "s_901084d86fccf3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ce0-5c11-7293-8e58-b70a2a66648a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00dbaf70d9aa43": 7,
+    "t_0ded8ea8cb09c8": 7,
+    "t_1923c3ca76697b": 7,
+    "t_230aa933d95be6": 7,
+    "t_368211c615d33d": 7,
+    "t_608deeede6a4a1": 7,
+    "t_804bbc40596dda": 7,
+    "t_9176f09dbc3462": 7,
+    "t_a08dbe145a7eb5": 7,
+    "t_ae41cdeca19519": 7,
+    "t_b6514f4940ed88": 7,
+    "t_ccd6f425ddb1b7": 7,
+    "t_df5e3b893e03f2": 7
+  }
+}

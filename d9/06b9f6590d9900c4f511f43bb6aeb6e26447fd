@@ -1,0 +1,38 @@
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_f32c46ccfbc025::t_2f4de0197fd64d 2936
+test/registered/unit/disaggregation/test_encode_server.py
+  s_f32c46ccfbc025::t_220b48afad0a06 375-380,386-388,390-394,398-408,413-417,420-422,426,451-453,458-460
+  s_f32c46ccfbc025::t_673cabdd4cc8cc 6,16,366-374,381-385,389,395-397,409-412,418-419,423-424,427-434,436,439-441,446-450,454-457,461
+  s_f32c46ccfbc025::t_757fe2aa4ffa54 425,435,437-438,442-445
+  s_f32c46ccfbc025::t_0ecd79dfd0a657 462-463
+test/registered/unit/utils/test_network.py
+  s_f32c46ccfbc025::t_220b48afad0a06 22-29,32-35
+  s_f32c46ccfbc025::t_673cabdd4cc8cc 4,16-21,30-31,36-39
+  s_f32c46ccfbc025::t_9ebc3157a90112 40-41
+python/sglang/srt/disaggregation/encoder/server.py
+  s_f32c46ccfbc025::t_2f4de0197fd64d 108,111,2315-2316,2318-2319
+python/sglang/srt/utils/network.py
+  s_f32c46ccfbc025::t_2f4de0197fd64d 310-317,323-324,337,344-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d906b9f6590d9900c4f511f43bb6aeb6e26447fd",
+  "prompts": {},
+  "sessions": {
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_220b48afad0a06": 1,
+    "t_2f4de0197fd64d": 1,
+    "t_673cabdd4cc8cc": 1,
+    "t_757fe2aa4ffa54": 1
+  }
+}

@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_4b260d30a53a95 23-41,440-760,775,905-944,956-1045,1075,1092,1114,1117-1119,1134
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2083-2088
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_4b260d30a53a95 18,40,109-111,126-127,162,241,366
+python/sglang/srt/models/glm5_next.py
+  h_4b260d30a53a95 44,69,414,418-420,672,683-712,858,1330,1335-1342,1414-1420
+test/registered/unit/kernels/test_causal_conv1d_fast_cpu.py
+  h_4b260d30a53a95 1-410
+test/registered/unit/layer_boundary/test_aux_capture_deferred_allreduce.py
+  h_4b260d30a53a95 302-307
+test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py
+  h_4b260d30a53a95 8-10,19-24,26,28,51-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b69a34ed0afd2ba71b3cf2b4cc8818c6884e77b0",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}
