@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  h_1d635ecd767a49 138-151,979-1216,1252-1253,1318-1360
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_1d635ecd767a49 6,370-787
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_1d635ecd767a49 358,403-422
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  h_1d635ecd767a49 132,142-145,175
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1351,1353-1355,1381-1383,2243-2284
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1616-1623
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_1d635ecd767a49 476-478,484-503
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  h_1d635ecd767a49 208-209,234-253,272,275-277
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1d635ecd767a49 386-468
+python/sglang/srt/layers/logits_processor.py
+  h_1d635ecd767a49 29,61,791-811,832-833
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 3060-3061
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6fb3747f28c7b514a4cf0982d5c5b4acee0feaf2",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}
