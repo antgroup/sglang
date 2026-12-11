@@ -1,0 +1,78 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_1d635ecd767a49 4-6,464-479,490-491,748-757,860,923,944-1134
+python/sglang/kernels/jit/csrc/gemm/dsv3_fused_a_gemm.cuh
+  h_1d635ecd767a49 607
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_1d635ecd767a49 228,263,395,400,402-408,410-411,414-417,419-421,425-428,521,653,663,686,688-803,806,808-815,817-830,832-865,867-871,873,875-881,883-899,901-919,921-922,924-937,939-940,942-947,949-956,958-965,967-968,970-1022,1024-1033,1036-1037,1041-1043,1047-1054,1056,1058-1065,1067-1116,1118-1125,1127,1129-1136,1150-1152,1185,1235-1239,1241
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_fusion.cuh
+  h_1d635ecd767a49 716-719,725,732-733,735,737-739,755,1352,1366-1369,1371-1373,1375,1383,1387-1388
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 1098,1494,1533-1534,1546-1549,1558-1559,1689-1690,1698,1702,1761,1771,1831,1840,1852,1855,1882,1889,1910,1912-1913,1919,1921-1922,1929
+python/sglang/kernels/jit/csrc/kimi_k3/comm/gemm_ag.cuh
+  h_1d635ecd767a49 421-422,540-541,580-581,681-683,693,714-716,719-732,737-761,764-774,822,1332,1353-1363
+python/sglang/kernels/jit/csrc/sampling/fast_gumbel_sample.cuh
+  h_1d635ecd767a49 1-6,9,11-30,32-44,46-78,80-138,140-192,196-201,203-206,209-213,216-217,219-224,226-229,232,236-247,249-254,256-259,262-271,276-284,286-343,346
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_1d635ecd767a49 717,778-779,802,854
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  h_1d635ecd767a49 18,57-60,81-85,95
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_1d635ecd767a49 360,434-463
+python/sglang/kernels/ops/attention/rotary_triton.py
+  h_1d635ecd767a49 164,166,203-204,225-228,231-234,248-259,276,278
+python/sglang/kernels/ops/kimi_k3/all_reduce.py
+  h_1d635ecd767a49 365
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  h_1d635ecd767a49 51,72
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 181,191,317,333-334,337-338,340-341,345,350,362,366
+python/sglang/kernels/ops/sampling/fast_gumbel_sample.py
+  h_1d635ecd767a49 1,5-6,9-13,19-21,26-94
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1d635ecd767a49 215,257-263
+python/sglang/srt/distributed/parallel_state.py
+  h_1d635ecd767a49 497-498
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1176,1594,1602,1606,1610,1618,1620,1622,1624,1630-1641
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  h_1d635ecd767a49 231-264
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1d635ecd767a49 1727-1728,1763-1795,1839-1841,1854-1858,1871-1888
+python/sglang/srt/layers/attention_residual.py
+  h_1d635ecd767a49 964,967
+python/sglang/srt/layers/dcp/comm.py
+  h_1d635ecd767a49 517,526-531,542,590,602,655
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_1d635ecd767a49 106-108,110,116
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1d635ecd767a49 414-415
+python/sglang/srt/layers/k3_sp_collective.py
+  h_1d635ecd767a49 76
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 1808
+python/sglang/srt/layers/quantization/fp8.py
+  h_1d635ecd767a49 1308,1732
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1d635ecd767a49 2511,2513
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  h_1d635ecd767a49 58-59,69-93
+python/sglang/srt/layers/sampler.py
+  h_1d635ecd767a49 150-183,201-240
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 618-721,936-937,939,943-959,961-963,974-976,1599-1601,1854,1922,1924,2036-2037,2041,2118,2141-2142,2176,2178-2180,2326,2335,2337,2392-2396,2529,2622,2765,2861-2864,3084-3086,3094,3102,3131,3158-3160,3162-3164,3168,3170,3173-3177,3189,3191-3193,3225,3233,3800,4299,4311-4313,4343,4532,5440-5441
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1d635ecd767a49 360-362,378-379,488-496,503,581-585,587-588,958-960,969,973,1107
+python/sglang/srt/models/kimi_linear.py
+  h_1d635ecd767a49 229,233-240,251-258,441-442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4d46fc3b06929bb93c3388cbbb1ff73243931704",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}
