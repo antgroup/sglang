@@ -1,0 +1,23 @@
+test/registered/e2e/disaggregation/test_prefill_queue_refusal.py
+  s_cdd3da25dc5c52::t_75a937d3ee234a 9-12
+  s_cdd3da25dc5c52::t_1d24757c6b0f1d 79-84
+  s_cdd3da25dc5c52::t_72e90a6ed4ab08 18,23,29-30,148-152
+  s_cdd3da25dc5c52::t_88550d6a0a064f 1-8,13,17,19-22,24-28,31-37,41-42,51-52,76-78,85-92,98,101-123,127-134,138-147,153-156
+  s_cdd3da25dc5c52::t_4189c6ee95adad 14-16,38-40,43-50,53-75,93-97,99-100,124-126,135-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4135de77766683537774a5ed19d693cea2d39e5b",
+  "prompts": {},
+  "sessions": {
+    "s_cdd3da25dc5c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d4d-492a-7592-b0a6-945f2167302e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

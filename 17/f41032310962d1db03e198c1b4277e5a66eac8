@@ -1,0 +1,50 @@
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm.cuh
+  h_0eaad948cda463 61-64,389-390,393-394
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 225,246-247,249,251,268-274,278,281
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode.json
+  h_0eaad948cda463 1-51
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 133-134,146,148-149,153,156-164,186,188,190,207-208,220-221,331-333
+python/sglang/srt/disaggregation/encoder/prefix_prewarm.py
+  h_0eaad948cda463 121-125
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 920-922,1510-1511,1515,1517-1520,1524,1529-1530
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 123
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode.json
+  h_0eaad948cda463 2,12-13,21-23
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_narrow.json
+  h_0eaad948cda463 34-37
+python/sglang/srt/managers/schedule_batch.py
+  h_0eaad948cda463 54,1076-1084,1093-1098
+python/sglang/srt/mem_cache/common.py
+  h_0eaad948cda463 152
+python/sglang/srt/mem_cache/radix_cache.py
+  h_0eaad948cda463 60-115,119-126,135,148,193-200,210,216,290-329,355-364,589,615-617
+python/sglang/srt/mem_cache/unified_cache/components/full.py
+  h_0eaad948cda463 15-20,67-68,70,256-261,265-267,270-274,292-301,303,306,311-312,314-318,325-329,332
+python/sglang/srt/mem_cache/unified_cache/tree_core_registry.py
+  h_0eaad948cda463 13,71-72
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 842-850,887-889,1946-1951,2087-2089,2171-2173,2314-2316
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 491-527,544
+test/registered/kernels/ops/quantization/test_fp8_block32_act_quant.py
+  h_0eaad948cda463 81,89,97-116
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  h_0eaad948cda463 99-103,123,128-131
+test/registered/unit/mem_cache/test_v202_mm_page_tags_and_host_heap.py
+  h_0eaad948cda463 1-255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17f41032310962d1db03e198c1b4277e5a66eac8",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

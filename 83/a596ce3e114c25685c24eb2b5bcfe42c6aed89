@@ -1,0 +1,34 @@
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  h_4b260d30a53a95 409-412,441-447,479-486
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_4b260d30a53a95 9,123-127,1248,2203-2242,2249-2250,2252,2268-2269,2271,2287,2317,2319,2337,2384-2398,2401,2405
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2126-2133
+python/sglang/srt/hf_transformers/fastokens_compat.py
+  h_4b260d30a53a95 1-173
+python/sglang/srt/hf_transformers/tokenizer.py
+  h_4b260d30a53a95 467-469
+python/sglang/srt/managers/tokenizer_manager.py
+  h_4b260d30a53a95 1980-1982
+python/sglang/srt/parser/python_chat_template.py
+  h_4b260d30a53a95 256-260,278
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  h_4b260d30a53a95 751-756,758-759,767,769-770,773-787
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  h_4b260d30a53a95 64-68,414-586
+test/registered/unit/utils/test_fastokens_packed_ids.py
+  h_4b260d30a53a95 1-121
+test/registered/unit/utils/test_fastokens_thread_safety.py
+  h_4b260d30a53a95 1-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "83a596ce3e114c25685c24eb2b5bcfe42c6aed89",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

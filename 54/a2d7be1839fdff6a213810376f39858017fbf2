@@ -1,0 +1,83 @@
+python/sglang/srt/distributed/parallel_state.py
+  s_0810342c5264fb::t_fc912bb347df53 54,2476,2478-2482
+python/sglang/srt/disaggregation/decode.py
+  s_0810342c5264fb::t_fc912bb347df53 1328,1407-1414,1418-1419,1464
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_0810342c5264fb::t_fc912bb347df53 69-70,104-107,153,161-167,190-193
+test/registered/kernels/ops/attention/test_ling_csa_paged_bf16.py
+  s_0810342c5264fb::t_fc912bb347df53 14,16-21,24,52-54
+python/sglang/srt/models/bailing_moe_v3.py
+  s_0810342c5264fb::t_fc912bb347df53 135,1814-1815,1818-1819,1850,1889-1920,2223-2229,2519-2522,2657-2674,2802-2816
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_0810342c5264fb::t_fc912bb347df53 111,318-319
+python/sglang/srt/layers/attention/ling/qsa_dcp.py
+  s_0810342c5264fb::t_fc912bb347df53 124-168,534-560,565-594,596
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_0810342c5264fb::t_fc912bb347df53 880,893,1412-1416,1426-1429
+python/sglang/srt/mem_cache/memory_pool.py
+  s_0810342c5264fb::t_fc912bb347df53 4074-4075,4087-4090,4314-4315,4344-4345,4368-4369,4381,4386
+python/sglang/srt/disaggregation/common/conn.py
+  s_0810342c5264fb::t_fc912bb347df53 607-613,621-622,626-627,666-689,848-858,1712-1713,1802-1807,1886-1899
+python/sglang/srt/observability/req_time_stats.py
+  s_0810342c5264fb::t_fc912bb347df53 169-178,196-205,634,640,762,788-797,1046-1051,1069,1076-1079,1090-1099
+  s_0810342c5264fb::t_6a43b1d0ac7661 1100
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_0810342c5264fb::t_fc912bb347df53 174-258,1157-1195,1704-1717,1963-1965,1969-1970,2209,2371-2373,2840-2881
+  s_0810342c5264fb::t_2990d41f1869a5 2882-2883
+python/sglang/srt/layers/attention/ling/qsa_dcp_output.py
+  s_0810342c5264fb::t_fc912bb347df53 13,21-23,27,44,47,58-60,64,73-74
+test/registered/unit/layers/test_ling_csa_metadata.py
+  s_0810342c5264fb::t_fc912bb347df53 55-57
+python/sglang/kernels/ops/attention/dsa/dequant_k_cache.py
+  s_0810342c5264fb::t_fc912bb347df53 201,250
+python/sglang/srt/disaggregation/base/conn.py
+  s_0810342c5264fb::t_fc912bb347df53 65
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_0810342c5264fb::t_fc912bb347df53 81,262-264,463-469,472-474,909,1076,1083,1086-1119,1148-1170,1246,2063-2124,2136-2166,2215-2216,2225-2230,2391,2450-2467,2469,2479,2504,2515-2516,2837-2838,2842,2972-2975,2977-2982,4111-4115,4117-4118,4122
+python/sglang/srt/layers/attention/ling/qsa_dcp_output_kernels.py
+  s_0810342c5264fb::t_fc912bb347df53 60,62-67,123,126-127
+test/registered/unit/models/test_bailing_moe_v3_humming_attnres.py
+  s_0810342c5264fb::t_fc912bb347df53 200,214,223,227,229,300,316-321,374-415,420
+python/sglang/srt/environ.py
+  s_0810342c5264fb::t_fc912bb347df53 1539-1540,1598-1604,1610-1611
+test/registered/unit/mem_cache/test_ling_csa_pd_state_transfer.py
+  s_0810342c5264fb::t_fc912bb347df53 12,17,21,23-29,31,69-74,76,81,205-207,211-431
+  s_0810342c5264fb::t_4981c5ce62c989 432-433
+test/registered/unit/observability/test_req_time_stats.py
+  s_0810342c5264fb::t_fc912bb347df53 43-74
+python/sglang/srt/disaggregation/prefill.py
+  s_0810342c5264fb::t_fc912bb347df53 451
+test/registered/unit/layers/test_ling_csa_attention_guards.py
+  s_0810342c5264fb::t_fc912bb347df53 43-46,195-219
+test/registered/unit/model_executor/model_runner_components/test_quantized_moe_compatibility.py
+  s_0810342c5264fb::t_fc912bb347df53 30,106-107
+python/sglang/srt/disaggregation/utils.py
+  s_0810342c5264fb::t_fc912bb347df53 231-232,1114-1116
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_0810342c5264fb::t_fc912bb347df53 978-1053,1324-1331,1385-1394,1479-1482,1820-1827,1923-1931
+  s_0810342c5264fb::t_3d4a222dd176da 1932
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_0810342c5264fb::t_fc912bb347df53 284-290,294,298,330-334,336-338,340-357,359-368,372,374-382,404-409,422-433
+test/registered/unit/disaggregation/test_register_to_bootstrap.py
+  s_0810342c5264fb::t_fc912bb347df53 8-9,11-12,191-236,330,337-396
+  s_0810342c5264fb::t_ecfda401574dae 397-398
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  s_0810342c5264fb::t_fc912bb347df53 30-97,117-119,209-221,254,257-291
+  s_0810342c5264fb::t_8f1decc81346c3 292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "54a2d7be1839fdff6a213810376f39858017fbf2",
+  "prompts": {},
+  "sessions": {
+    "s_0810342c5264fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23948-dbfe-7650-a563-cf5571351baa",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

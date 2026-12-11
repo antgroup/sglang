@@ -1,0 +1,35 @@
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_7a64d91f26e78a::t_69d09aeb5a1456 258-261,264-267,271
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_69d09aeb5a1456 1150
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_69d09aeb5a1456 1055-1058,1060-1061,1065
+  s_7a64d91f26e78a::t_b2d021bf1d1815 1062-1064
+test/registered/kernels/ops/moe/test_mega_moe_pre_dispatch.py
+  s_7a64d91f26e78a::t_22c7113446c09b 12-26,28-30,32-39
+  s_7a64d91f26e78a::t_cfa1a8c0ad1ad1 27,31
+python/sglang/srt/layers/moe/mega_moe.py
+  s_7a64d91f26e78a::t_b853019009b014 113-114,149-150
+  s_7a64d91f26e78a::t_69d09aeb5a1456 99-112,115-116,121-122,145-148,151-161
+3rdparty/deepgemm/README.md
+  s_7a64d91f26e78a::t_810222cebe9d07 23-24
+  s_7a64d91f26e78a::t_d704d3110f95aa 11
+3rdparty/deepgemm/maxvl-powlu-megamoe.patch
+  s_7a64d91f26e78a::t_d704d3110f95aa 84,96-110,128,137,163,172,188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c9621d36808a80863bfea502ae6ed188e7702eb0",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

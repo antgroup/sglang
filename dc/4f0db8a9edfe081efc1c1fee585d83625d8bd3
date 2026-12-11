@@ -1,0 +1,64 @@
+python/sglang/srt/managers/tokenizer_manager.py
+  s_0f1608240e131b::t_771ac6dbc697a7 3558-3562
+  s_0f1608240e131b::t_ff0ef5a1970aa6 212-214,3563-3564
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_0f1608240e131b::t_238336a381d04d 17
+  s_0f1608240e131b::t_381fe06c7800de 1330-1331,1335,1339
+  s_0f1608240e131b::t_ad02d3bbd3dae7 2898-2904
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_0f1608240e131b::t_238336a381d04d 16
+  s_0f1608240e131b::t_a9ee45e76da209 589-595,605,611-614,630
+test/registered/unit/disaggregation/test_nixl_backend_basic.py
+  s_0f1608240e131b::t_6b2979688fef46 229
+  s_0f1608240e131b::t_a9ee45e76da209 285-297
+  s_0f1608240e131b::t_1bb247f9a578db 230-232
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_0f1608240e131b::t_238336a381d04d 43,47-49,53,57,60
+  s_0f1608240e131b::t_c19a8040dbc69d 44-46,50-52,54-56,58-59,61,78-80,311-313,319-324,1510,1531-1533,2443-2459,2538
+python/sglang/srt/arg_groups/serving_hook.py
+  s_0f1608240e131b::t_238336a381d04d 408-410
+  s_0f1608240e131b::t_6cba29c3727816 375-378
+python/sglang/srt/multimodal/transport/feature_transport.py
+  s_0f1608240e131b::t_648a93b99d48a4 128-178
+  s_0f1608240e131b::t_1b03cca499befc 125-127
+  s_0f1608240e131b::t_205f98866e7077 179-180
+test/registered/unit/multimodal/test_cuda_ipc_transport.py
+  s_0f1608240e131b::t_c712179aa85e49 8,14,30-32,106-114,127
+python/sglang/srt/multimodal/transport/cuda_ipc.py
+  s_0f1608240e131b::t_771ac6dbc697a7 173-185
+  s_0f1608240e131b::t_20626424a7b05b 171-172
+python/sglang/srt/disaggregation/nixl/conn.py
+  s_0f1608240e131b::t_381fe06c7800de 3562,3566,3570
+test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py
+  s_0f1608240e131b::t_66267dd1b6e9e3 43-45,369,391,401-402,443,542-543,559-594,598-607,609
+  s_0f1608240e131b::t_52d94805e7267a 595-597
+  s_0f1608240e131b::t_771ac6dbc697a7 486
+  s_0f1608240e131b::t_190eed9e58a908 9,174,351-368,370-390,392-400,403-442,444-445,456,527-541,544-558,608,610-611
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dc4f0db8a9edfe081efc1c1fee585d83625d8bd3",
+  "prompts": {},
+  "sessions": {
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_238336a381d04d": 6,
+    "t_381fe06c7800de": 6,
+    "t_52d94805e7267a": 6,
+    "t_648a93b99d48a4": 6,
+    "t_66267dd1b6e9e3": 6,
+    "t_6b2979688fef46": 6,
+    "t_771ac6dbc697a7": 6,
+    "t_a9ee45e76da209": 6,
+    "t_c712179aa85e49": 6
+  }
+}
