@@ -1,0 +1,44 @@
+test/registered/kernels/ops/test_mixed_mxfp8_reload.py
+  s_bff3a807d5000f::t_139bec97eaa77b 1-23,25-47
+  s_604a110f237ced::t_a87b6db195b8e3 24
+python/sglang/srt/layers/quantization/fp8.py
+  s_604a110f237ced::t_b582b2554d9402 249,257,260,265,378,384,395
+  s_604a110f237ced::t_645e6ce1bbec03 259,383,427
+  s_bff3a807d5000f::t_a37575bc8f528d 258,261-262,428-430
+  s_604a110f237ced::t_a87b6db195b8e3 263,266
+  s_bff3a807d5000f::t_fc7412ceb05d05 432
+  s_bff3a807d5000f::t_42345266ccdb45 7,9,264,386-394,396-397,431,433
+  s_bff3a807d5000f::t_3b2693b96ac999 434
+  s_604a110f237ced::t_9c0d2762e42b94 435-442
+  s_bff3a807d5000f::t_11f290472bc689 381-382,385
+test/registered/unit/layers/quantization/test_mixed_mxfp_experts.py
+  s_604a110f237ced::t_a87b6db195b8e3 21
+  s_bff3a807d5000f::t_7c7f6447e212de 1-19,22-61,70-88
+  s_bff3a807d5000f::t_2649201524cb7d 63-64
+  s_604a110f237ced::t_05abcc932d6493 89-91
+  s_604a110f237ced::t_583bd3e46fc6f3 20,62,65-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d432b28e65c0dd314c13b2cb1345b0b2a2f801f4",
+  "prompts": {},
+  "sessions": {
+    "s_604a110f237ced": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d3c-e182-7812-a2f3-32223bf9eeb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
