@@ -16,9 +16,11 @@ python/sglang/srt/mem_cache/kv_cache_configurator.py
   s_7a64d91f26e78a::t_087e5dc6776a4b 1129-1130,1132-1133,1146-1150,1157-1159,1171-1184,1205-1206
   s_7a64d91f26e78a::t_3b51535a7e58f6 109-110
   s_7a64d91f26e78a::t_aebdbcbfc9cdf3 116
+  s_7a64d91f26e78a::t_8c1a8924996f5c 1135,1151-1156
 python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
   s_7a64d91f26e78a::t_3b51535a7e58f6 49,307
   s_7a64d91f26e78a::t_087e5dc6776a4b 301-306,308,315
+  s_7a64d91f26e78a::t_8c1a8924996f5c 296-300,309-314
 python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
   s_7a64d91f26e78a::t_087e5dc6776a4b 1631-1635
 python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
@@ -39,6 +41,7 @@ test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
   s_7a64d91f26e78a::t_b7de3ad661d587 143-148,152,205-211,213-219
   s_7a64d91f26e78a::t_6ad0ede86ae4c7 651,656-672
   s_7a64d91f26e78a::t_0d5e278fdc7431 149,220
+  s_7a64d91f26e78a::t_8c1a8924996f5c 212,221-235,652-655,673-689
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -61,6 +64,7 @@ test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
     "t_3b51535a7e58f6": 846,
     "t_5839321c9cc9ab": 846,
     "t_6ad0ede86ae4c7": 846,
+    "t_8c1a8924996f5c": 870,
     "t_ae6a22912d2e07": 846,
     "t_b7de3ad661d587": 846,
     "t_c5194a178ad0c0": 846
