@@ -1,0 +1,27 @@
+test/registered/spec/dspark/test_ling_dspark_mxfp8.py
+  s_d7d4e54c4dde3d::t_9864cdf6815080 42,48-50
+  s_d7d4e54c4dde3d::t_58835686e415ba 8,22-41,43-47,51-52
+python/sglang/srt/models/ling_v3_dspark.py
+  s_d7d4e54c4dde3d::t_9864cdf6815080 541-543
+  s_d7d4e54c4dde3d::t_58835686e415ba 524-528,537-540,544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a609b4bc1d3f9e0b0e34d3bb533dd4ff1d1a8cf",
+  "prompts": {},
+  "sessions": {
+    "s_d7d4e54c4dde3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25039-5485-7260-80df-8c191c084e5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_58835686e415ba": 49,
+    "t_9864cdf6815080": 49
+  }
+}

@@ -1,0 +1,22 @@
+python/sglang/kernels/ops/attention/ling_csa_rope_hadamard_quant.py
+  s_15f8448037f6d1::t_b964f2bf6d314d 106-108,132,135-137,140-141
+test/registered/unit/layers/test_ling_csa_rope_fusion.py
+  s_15f8448037f6d1::t_b964f2bf6d314d 1,4-5,102-106,340-418
+  s_15f8448037f6d1::t_a80e18943b1ac5 419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6942b2c3fa37ca619bcdf135ff7f19498fe6d1c9",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

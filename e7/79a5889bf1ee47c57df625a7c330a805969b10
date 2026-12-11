@@ -1,0 +1,28 @@
+python/sglang/kernels/jit/csrc/moe/ling_sp_fused.cuh
+  h_1f940cd96f2dab 102,110-114,261-268,401-466,473-477,480,487-491
+python/sglang/kernels/ops/moe/ling_sp_fused.py
+  h_1f940cd96f2dab 23,72-98
+python/sglang/kernels/ops/moe/moe_align_small_numel.py
+  h_1f940cd96f2dab 34,63-65,124,149
+python/sglang/srt/eplb/expert_location_dispatch.py
+  h_1f940cd96f2dab 44
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  h_1f940cd96f2dab 1515,1561,1570,1580,1589,1594
+python/sglang/srt/layers/moe/moe_runner/triton_utils/moe_align_block_size.py
+  h_1f940cd96f2dab 124
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  h_1f940cd96f2dab 139-165,171,263-265
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 1415-1472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e779a5889bf1ee47c57df625a7c330a805969b10",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

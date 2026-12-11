@@ -1,0 +1,39 @@
+test/registered/unit/function_call/test_qwen4_detector.py
+  s_ceb0b6914ee56e::t_acb3f8185ba7f5 1305-1308,1318-1320,1326-1330
+  s_ceb0b6914ee56e::t_792942cf24ed5f 1244-1265,1269-1281,1287,1337-1338
+  s_ceb0b6914ee56e::t_2cb9bfbc544e56 1288-1304,1309-1317,1321-1325,1331-1336
+  s_ceb0b6914ee56e::t_066dd38971c1d4 1266-1268,1282-1286
+python/sglang/srt/function_call/qwen4_detector.py
+  s_ceb0b6914ee56e::t_5de1b1997bccc5 286,288,300-304,306,311-313,324-325,330-335,337-338,340-345,347-350,352,355-356,360-366,368,372-375,506,520-523,527,763-767,865-870
+  s_ceb0b6914ee56e::t_6062cd00c3fc60 4,287,305,314-323,339,346,508,547-549,873,877
+  s_ceb0b6914ee56e::t_066dd38971c1d4 336,517-519,524-526
+  s_ceb0b6914ee56e::t_28835a08e9fb0f 289,292-293,295-296,376-377,509-512,516,528,871-872,885,895
+  s_ceb0b6914ee56e::t_2cb9bfbc544e56 290-291,294,307-310,326-329,351,353-354,367,369
+  s_ceb0b6914ee56e::t_acb3f8185ba7f5 297-299,357-359,370-371,768-770
+  s_ceb0b6914ee56e::t_99d7d53c69f0b6 507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "69f8a904ecba2c37db6cf25ae518d407c02bc106",
+  "prompts": {},
+  "sessions": {
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_066dd38971c1d4": 3,
+    "t_28835a08e9fb0f": 3,
+    "t_2cb9bfbc544e56": 3,
+    "t_5de1b1997bccc5": 3,
+    "t_6062cd00c3fc60": 3,
+    "t_792942cf24ed5f": 3,
+    "t_acb3f8185ba7f5": 3
+  }
+}

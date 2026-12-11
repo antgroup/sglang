@@ -1,0 +1,196 @@
+test/registered/unit/plugins/test_forward_hot_reload_plugin.py
+  s_0f1608240e131b::t_2f493bcd7af47b 130-131
+  s_0dd46b0183cd70::t_11648eaaa781dc 1-129,132-206
+python/sglang/srt/configs/step5.py
+  s_0f1608240e131b::t_0c651ff48102b8 99-104
+  s_0dd46b0183cd70::t_5e33fd13d58154 1-98,105-156
+test/registered/unit/model_executor/test_pool_configurator.py
+  s_0f1608240e131b::t_0c651ff48102b8 534
+  s_0f1608240e131b::t_93887af1aac764 530,535
+  s_0f1608240e131b::t_39354b44b420a5 135,507-529,548-560
+  s_0f1608240e131b::t_9c76b7e0dd6ac4 531-533,540
+  s_0f1608240e131b::t_95ecec4ee4898b 536-539,541-547
+python/sglang/srt/model_executor/pool_configurator.py
+  s_0f1608240e131b::t_39354b44b420a5 244
+  s_0dd46b0183cd70::t_294586d37af34c 24,39-43,243,245-265,1002-1005,1056,1282-1298,1302,1387-1389
+test/registered/unit/managers/test_lpm_opportunity_equivalence.py
+  s_0f1608240e131b::t_6b15299706141f 330-331
+  s_0f1608240e131b::t_72ce7c6586be7a 1,12,223-226,228,231-232,242-259,320,329,335-336,338
+docs/cookbook/autoregressive/StepFun/Step-5-Preview.mdx
+  s_0dd46b0183cd70::t_d7a90245999ba4 20,26,54
+docs/docs/advanced_features/unified_memory_design.mdx
+  s_0dd46b0183cd70::t_50199776052c3f 66,238
+docs/scripts/tests/agentx-snippets-selfcontained.test.mjs
+  s_0dd46b0183cd70::t_6dfd38ff26b5f4 1-103
+docs/src/snippets/configs/stepfun-ai/step-5-preview.jsx
+  s_0dd46b0183cd70::t_80a555d19d57b6 22,35-36,47-48,59-60,77-79,87-89,119-120,135,159,325-343
+examples/plugins/forward_hot_reload/README.md
+  s_0dd46b0183cd70::t_d7a9f4b3f314a3 1-77
+examples/plugins/forward_hot_reload/pyproject.toml
+  s_0dd46b0183cd70::t_c9e04d85e230fb 1-15
+examples/plugins/forward_hot_reload/sglang_forward_hot_reload/__init__.py
+  s_0dd46b0183cd70::t_e69a4a5d55bf46 1-134
+examples/plugins/forward_hot_reload/sglang_forward_hot_reload/custom_allreduce.py
+  s_0dd46b0183cd70::t_1513ba422835eb 1-64
+examples/plugins/forward_hot_reload/sglang_forward_hot_reload/forward_hot_reload.py
+  s_0dd46b0183cd70::t_99f113b2264d5e 1-488
+examples/plugins/forward_hot_reload/sglang_forward_hot_reload/process_state_guard.py
+  s_0dd46b0183cd70::t_db186973dde499 1-120
+examples/plugins/forward_hot_reload/tests/conftest.py
+  s_0dd46b0183cd70::t_fdce69fab14a68 1-5
+examples/plugins/forward_hot_reload/tests/test_custom_allreduce.py
+  s_0dd46b0183cd70::t_158ee64b97d9c7 1-86
+examples/plugins/forward_hot_reload/tests/test_e2e.py
+  s_0dd46b0183cd70::t_5d041806bddfad 1-264
+examples/plugins/forward_hot_reload/tests/test_forward_hot_reload.py
+  s_0dd46b0183cd70::t_9e36e09ae24d25 1-430
+examples/plugins/forward_hot_reload/tests/test_plugin.py
+  s_0dd46b0183cd70::t_2c724352e1f95a 1,3-5,7,9-55,57-82,86-91,93,95-96,98-100,102-105,107-109,111-124,126,128-132,134-149,151-168,172-185,187-190
+examples/plugins/forward_hot_reload/tests/test_process_state_guard.py
+  s_0dd46b0183cd70::t_5ca9e72cc1c693 1-127
+python/sglang/cli/_commands/stepfun-ai--Step-5-Preview.json
+  s_0dd46b0183cd70::t_2714d1ab01636e 2
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/llada_image/conditioning.py
+  s_0dd46b0183cd70::t_6cdf3208aa7d29 276-279
+python/sglang/srt/arg_groups/model_overrides/__init__.py
+  s_0dd46b0183cd70::t_d47a5fbdf527b0 53
+python/sglang/srt/arg_groups/model_overrides/step5.py
+  s_0dd46b0183cd70::t_aa8c7de77e691c 1-70
+python/sglang/srt/configs/all_configs.py
+  s_0dd46b0183cd70::t_d0fbb7a8195f68 101,193-194
+python/sglang/srt/disaggregation/decode.py
+  s_0dd46b0183cd70::t_c161551e493477 4732-4734
+python/sglang/srt/dllm/mixin/scheduler.py
+  s_0dd46b0183cd70::t_8bd99084ebc0b9 13-16,82-84
+python/sglang/srt/hardware_backend/npu/moe/activation.py
+  s_0dd46b0183cd70::t_9ea223116db7cd 116,119-123,140-155
+python/sglang/srt/hardware_backend/npu/utils.py
+  s_0dd46b0183cd70::t_b5935b7a36b0e2 368
+python/sglang/srt/hf_transformers/common.py
+  s_0dd46b0183cd70::t_3388e624308c5b 103-104,203-204
+python/sglang/srt/layers/attention/attention_registry.py
+  s_0dd46b0183cd70::t_508970044b8685 505,507
+python/sglang/srt/layers/attention/step5_backend.py
+  s_0dd46b0183cd70::t_68a53290901308 1-739
+python/sglang/srt/managers/schedule_policies/bounded_lpm.py
+  s_0dd46b0183cd70::t_9c21482c235cd6 1-157
+python/sglang/srt/managers/schedule_policies/lpm_opportunity.py
+  s_0f1608240e131b::t_08c17a53f85290 19,46-47,56
+python/sglang/srt/managers/schedule_policies/planner.py
+  s_0dd46b0183cd70::t_07147f1d399377 1-529
+python/sglang/srt/managers/schedule_policies/policy.py
+  s_0dd46b0183cd70::t_954392cd1d8eb8 1-15
+python/sglang/srt/managers/schedule_policies/rankers/base.py
+  s_0dd46b0183cd70::t_b434c916bd09e7 1-84
+python/sglang/srt/managers/schedule_policies/rankers/cache_agnostic.py
+  s_0dd46b0183cd70::t_f011dec81da585 1-121
+python/sglang/srt/managers/schedule_policies/rankers/dfs_weight.py
+  s_0dd46b0183cd70::t_19b7e6520a7d70 1-31
+python/sglang/srt/managers/schedule_policies/rankers/hrrn.py
+  s_0dd46b0183cd70::t_08c5f0a8d3fc34 1-52
+python/sglang/srt/managers/schedule_policies/rankers/lpm.py
+  s_0dd46b0183cd70::t_130260a4867321 1-44
+python/sglang/srt/managers/schedule_policies/rankers/shortest_prefill.py
+  s_0dd46b0183cd70::t_26afe0fe16ae4f 1-62
+python/sglang/srt/managers/schedule_policies/rankers/uniboost.py
+  s_0dd46b0183cd70::t_f04693a03581a2 1-102
+python/sglang/srt/managers/scheduler.py
+  s_0dd46b0183cd70::t_68b833f0157ebf 277-278,340-344,787-792,1705-1706,1721,1723,1726-1727,1759,1770,3276,3380,3382,5366,5439,5441,5443,5514,5576,5578,5585,5593,5607,5642,5673,5682
+python/sglang/srt/managers/scheduler_components/metrics_reporter.py
+  s_0dd46b0183cd70::t_5b6cf5b9654bb5 55
+python/sglang/srt/managers/scheduler_components/prefill_admission.py
+  s_0f1608240e131b::t_e4f57695320b79 20,37-39,68
+python/sglang/srt/models/step5.py
+  s_0dd46b0183cd70::t_dd772527210734 1-903
+python/sglang/srt/models/unlimited_ocr_v2_support/admission.py
+  s_0dd46b0183cd70::t_5d69876d0dce4f 3
+python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py
+  s_0dd46b0183cd70::t_d3cb3b82dca900 47,1016-1018
+python/sglang/srt/server_args.py
+  s_0dd46b0183cd70::t_e9a1a45dd7b413 369
+python/sglang/test/kits/unified_radix_cache/storage.py
+  s_0dd46b0183cd70::t_88c02ed84c364c 13
+test/registered/basic_perf/test_vlm_serving_flashinfer.py
+  s_0dd46b0183cd70::t_db5fbdc7e67985 19
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_0dd46b0183cd70::t_b14f07e95f663c 37,421-423,453
+test/registered/unit/lora/test_lora_pp.py
+  s_0dd46b0183cd70::t_d8c518386d554f 31,36,157-159,210-213,215-216,218
+test/registered/unit/managers/test_bounded_lpm.py
+  s_0dd46b0183cd70::t_85e9c76b687042 4-8,24,27-29,37-40,46-48,52-57,59-60,62-76,78-92,94-103,108
+test/registered/unit/managers/test_bounded_lpm_v2.py
+  s_0dd46b0183cd70::t_444490f0b2a1db 6-7,17-18,31,34-35,52,54,56,59-61,65,69,71,76,78,81-82,84,87,91-98,101,105-107
+test/registered/unit/managers/test_lpm_opportunity.py
+  s_0dd46b0183cd70::t_f09fbfadd37ca6 6-7,28-51,57-104,106-112,115-124
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  s_0dd46b0183cd70::t_7b90a869d8b655 28-29,337-342,348-350,366
+test/registered/unit/managers/test_prefill_adder.py
+  s_0dd46b0183cd70::t_cfebd4191bd420 7,14-15,295,324,458,511,1129
+test/registered/unit/managers/test_prefill_demand_agreement.py
+  s_0dd46b0183cd70::t_99d942b9c88725 14
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_0dd46b0183cd70::t_3ea38b0149be8c 989
+test/registered/unit/managers/test_schedule_policy.py
+  s_0dd46b0183cd70::t_727224aa8a1973 1,4,8-10,16,35-184,187,205,207,212-217,219-242,244-245,255,257,259-291,300,303-305,311-312,314,317-318,321-324,326-357,360,363-365,376-378,386,388-389,397-399,401-404,409-412,414,422,431,437-462
+test/registered/unit/managers/test_scheduler_health_check_signal.py
+  s_0dd46b0183cd70::t_28c81d585daf69 208
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_0dd46b0183cd70::t_2397d4df51bbf7 19-22,133-134,138
+test/registered/unit/managers/test_scheduler_running_reqs.py
+  s_0dd46b0183cd70::t_988fc25a8fe743 28-31,436-437
+test/registered/unit/managers/test_uniboost_policy.py
+  s_0dd46b0183cd70::t_2f98b7af2782ad 5-9,12,14,18,84-85,95-96,116,124-133,139,144-165,175-177,179,187-191,196-197,201,208-209,212-213,216-219,223,228,237,243,248,254
+test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py
+  s_0dd46b0183cd70::t_4aecaeb1662309 8,85-86,89
+test/registered/unit/mem_cache/test_prefill_memory_budget.py
+  s_0dd46b0183cd70::t_db47c8abd401e9 17-20
+test/registered/unit/mem_cache/test_unified_buffer_window_repair.py
+  s_0dd46b0183cd70::t_ea930e5ae93158 16-19
+test/registered/unit/mem_cache/test_unified_capacity_decisions.py
+  s_0dd46b0183cd70::t_2d2142717aedca 15
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py
+  s_0dd46b0183cd70::t_9a37b9437a8cf5 36-39
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_load_back.py
+  s_0dd46b0183cd70::t_a1ae27cdffe61e 15
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_storage.py
+  s_0dd46b0183cd70::t_ce35c5ea1981b2 2365-2367
+test/registered/unit/models/test_step5_load_weights.py
+  s_0dd46b0183cd70::t_7b4250d96f4c2a 1-86
+test/registered/unit/npu/test_clipped_swiglu_quant.py
+  s_0dd46b0183cd70::t_4f33f7efbf8df7 1-62
+test/registered/unit/test_model_overrides.py
+  s_0dd46b0183cd70::t_7f7565631973fd 2005-2069
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ecaf59bc36a5c72a9cd8c47d8c647cbf00c8574",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c651ff48102b8": 4,
+    "t_2f493bcd7af47b": 4,
+    "t_39354b44b420a5": 4,
+    "t_41c69906107c07": 4,
+    "t_6b15299706141f": 4,
+    "t_93887af1aac764": 4,
+    "t_9c76b7e0dd6ac4": 4
+  }
+}

@@ -1,0 +1,24 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_af66309245b35a 1-370
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_af66309245b35a 44,350-401,403,537-539,541-544,546-547,549,551,554
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  h_af66309245b35a 115-117,122-123,127-135,171,173,193,203
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 281,328,430,965
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_af66309245b35a 106-153,218
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  h_af66309245b35a 14,196-246,1023,1032,1040,1043,1047,1049,1053-1054,1057,1060-1065,1069,1072-1078,1080-1094,1114-1116,1124,1166,1169,1180-1182,1186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "521db6b427f0aa9daf2de84c0294eb40552b3be2",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

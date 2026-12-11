@@ -1,0 +1,118 @@
+python/sglang/srt/batch_overlap/two_batch_overlap.py
+  h_0eaad948cda463 454-457,772
+python/sglang/srt/configs/model_config.py
+  h_0eaad948cda463 281-284
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 728-746
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 367,450-452,461,527-531,583-586,643-709,872-875,877-885,887-890,962-994,1000-1001,1006-1021,1063-1072,1588,1603-1628,1815-1853,1866-1867
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  h_0eaad948cda463 28,46-54,237-273,296-319,334,417,440,560,569,600-605,788,807-817
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 58,62,76,183-197,348-373,571-572,679-681,843-844,1286-1290,1469-1498
+python/sglang/srt/model_executor/forward_context.py
+  h_0eaad948cda463 42-50,69
+python/sglang/srt/model_executor/model_runner.py
+  h_0eaad948cda463 191-194,529-531,1998-1999,2104-2105
+python/sglang/srt/model_executor/model_runner_components/mm_memory.py
+  h_0eaad948cda463 1-81
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_0eaad948cda463 38,40,89-93,100-103,184,282-307,345-346,349,586-632,770-774,1573-1588,1608-1610,1713-1750,2309-2315,2332-2337,2395-2411
+python/sglang/srt/model_executor/runner/eager_runner.py
+  h_0eaad948cda463 47-48,55,353-357,364-374,394-402,428-434,436-470,479-491
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_0eaad948cda463 900-965,1637-1644,1775-1786
+python/sglang/srt/model_loader/loader.py
+  h_0eaad948cda463 1735,1739-1740
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  h_0eaad948cda463 203-208,219-240,674,676,681,689,699
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_0eaad948cda463 53-55,58,777-794
+python/sglang/srt/models/deepseek_common/utils.py
+  h_0eaad948cda463 189-197
+python/sglang/srt/models/deepseek_nextn.py
+  h_0eaad948cda463 63-80,148-151,160,176-182,236-241,271,276-277,365-366,428,432-435
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 88,90-91,133,135-136,151,184,396-403,457-464,477,594-606,613,631-643,1078-1088,1119-1338,1367-1368,1374-1377,1390,1403,1418,1454-1459,1471-1476,1479,1484-1545,1555-1558,1569-1576,1590-1592,1599-1601,1608-1614,1620-1644,1672-1693,1706-1712,1728-1745,1818-1822,1836-1840,1852-1856,1863-1887,1894,1896-1898,1936-1961,1973-1980,1996-2011,2414-2575,2577,2579,2582-2628,2827-2833,2870,2948,3085,3095-3096,3639-3694,3740-3753,4136-4138,4194
+python/sglang/srt/models/glm53_draft_fp8_lm_head.py
+  h_0eaad948cda463 1-1293
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 3-4,7,16-17,20,25,29,33-38,52,75-79,101-104,140-141,149,171-183,191-324,542-548,564-570,586,590-596,612-632,643-652,683-685,692,797-799,804,825,834-1003,1058,1065-1115,1124-1168,1191-1197,1206,1209-1212,1214-1217,1219-1232,1234-1252,1265-1266,1270-1298,1300-1328,1333-1363,1365-1398,1402-1403,1413-1416,1429-1436,1448,1528-1531,1549-1557,1563-1577,1582-1602,1615,1620-1629,1686-1691,1742-1774,1784-1788,1799-1833,1843-1859,1862-1929,1957-1985,1987-1988,1992-2168,2170-2175,2222-2324,2327-2332,2346-2360,2381-2388,2397-2400,2455-2682,2753-2773,2806-2809,2885-2886,2892-2898,2959,2970-2976,3148-3164,3342-3442,3519-3522,3702-3705,3716-3794
+python/sglang/srt/models/glm5_next_nextn.py
+  h_0eaad948cda463 16,18,26-32,45,70-71,94,104,107-123
+python/sglang/srt/models/kimi_linear.py
+  h_0eaad948cda463 52,633-637
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_0eaad948cda463 11,194-196
+python/sglang/srt/speculative/dflash_info_v2.py
+  h_0eaad948cda463 199-203
+python/sglang/srt/speculative/draft_worker_common.py
+  h_0eaad948cda463 3,125-137,144-146,148-149,152
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_0eaad948cda463 410-411,732-734
+python/sglang/srt/speculative/eagle_draft_cuda_graph_runner.py
+  h_0eaad948cda463 232-249,366-372,538-542,608-615,732-736
+python/sglang/srt/speculative/eagle_draft_extend_cuda_graph_runner.py
+  h_0eaad948cda463 221,676-681
+python/sglang/srt/speculative/eagle_info.py
+  h_0eaad948cda463 384-392
+python/sglang/srt/speculative/eagle_post_verify_graphs.py
+  h_0eaad948cda463 40-42,55-56,60-69,78-156,174-177,185-190,222-259,271-273,279,284,287-290,306-307,310,320-321,338,441,490-492
+python/sglang/srt/speculative/eagle_utils.py
+  h_0eaad948cda463 171-173,182,188-192,211,214,216-217,1159-1161,1163-1173
+python/sglang/srt/speculative/eagle_worker_common.py
+  h_0eaad948cda463 127,166-204,872-963,1067-1074
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_0eaad948cda463 9-10,13,197-199,365-447,544-554,674-677,890-895,900-901,941-946,1028,1030-1047,1090-1092,1094,1108,1116-1124,1126,1134,1141,1151-1155,1159-1160,1181-1183,1190,1200-1201,1277-1303,1347,1357-1365,1381-1382,1384,1446,1459,1462,1474-1475,1484,1497-1508,1652-1659,1703-1705,1726-1742,1744-1745,1749,1753,1882-1884,1887-1889,1893-1898,1917
+python/sglang/srt/speculative/fused_verify_probs.py
+  h_0eaad948cda463 1-69
+test/registered/spec/dspark/test_dspark_dp_tier.py
+  h_0eaad948cda463 100
+test/registered/unit/model_executor/model_runner_components/test_mm_memory.py
+  h_0eaad948cda463 1-344
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  h_0eaad948cda463 478-547
+test/registered/unit/model_executor/test_cuda_graph_buffer_registry.py
+  h_0eaad948cda463 875-884
+test/registered/unit/model_executor/test_glm53_h20_shared_down.py
+  h_0eaad948cda463 1-83
+test/registered/unit/model_executor/test_glm53_small_cp_extend.py
+  h_0eaad948cda463 1-462
+test/registered/unit/model_executor/test_glm53_valid_token_count.py
+  h_0eaad948cda463 1-38
+test/registered/unit/model_executor/test_pool_configurator.py
+  h_0eaad948cda463 294,297
+test/registered/unit/model_executor/test_prefill_graph_large_buckets.py
+  h_0eaad948cda463 1-167
+test/registered/unit/models/test_deepseek_weight_loader_input_scale.py
+  h_0eaad948cda463 1-133
+test/registered/unit/models/test_glm53_mhc_boundary_h20.py
+  h_0eaad948cda463 1-157
+test/registered/unit/models/test_glm53_v10_prefill_pack1.py
+  h_0eaad948cda463 1-1387
+test/registered/unit/models/test_glm5_mhc_prewarm.py
+  h_0eaad948cda463 1-60
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  h_0eaad948cda463 1-3,5,7,14-22,24-34,36-37,39,41-42,44-46,48,50-70,102,121,226-254,307-535
+test/registered/unit/models/test_glm5_next_nextn_weight_loading.py
+  h_0eaad948cda463 1-342
+test/registered/unit/models/test_glm5_next_online_fp8.py
+  h_0eaad948cda463 1-295
+test/registered/unit/models/test_nextn_hf_to_sglang_mapper.py
+  h_0eaad948cda463 1-34
+test/registered/unit/sampling/test_sampling_batch_info.py
+  h_0eaad948cda463 8,277-294
+test/registered/unit/spec/test_eagle_worker_v2_topk1_fastpath.py
+  h_0eaad948cda463 315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d937694055204271ae8cb6c61644132b67c27ccd",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
