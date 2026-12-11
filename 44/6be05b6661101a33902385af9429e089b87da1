@@ -1,0 +1,49 @@
+python/sglang/srt/disaggregation/decode.py
+  s_0f1608240e131b::t_ab920cc36c6d92 4885
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_0f1608240e131b::t_e850654b1b721c 801-810
+  s_0f1608240e131b::t_ab920cc36c6d92 916-917,921,923-931,933-934,937-966,969-971,980-982,989,1000,1002,1005,1009-1014,1016-1023,1030-1031,1038-1040,1042,1046-1052,1061,1068-1074,1076-1077,1080-1081,1137-1140,1431-1493
+  s_0f1608240e131b::t_21c85d87cbf137 811-813,918-920
+  s_0f1608240e131b::t_94db2483511e33 31,36,54,79-82,206-215,229,233-234,266-292,294-298,339-359,440,482-489,527-529,796-797,825,845,896-915,1494-1497,1755
+python/sglang/srt/managers/scheduler.py
+  s_0f1608240e131b::t_ab920cc36c6d92 7013,7062,7169
+  s_0dd46b0183cd70::t_65250ea63aee91 2345-2352
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  s_0f1608240e131b::t_f52ce26cfd1ce2 690-701,705-728,732-741,1160,1189,1208,1221
+  s_0f1608240e131b::t_21c85d87cbf137 702-704,729-731,1164,1185
+  s_0f1608240e131b::t_4b86a404a63997 1159,1161-1163,1165-1184,1186-1188,1190-1207,1209-1220,1222
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_0dd46b0183cd70::t_357b51842dd9aa 252-262,1543
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_0dd46b0183cd70::t_e09f6144c25f21 1033-1034,1036-1039
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "446be05b6661101a33902385af9429e089b87da1",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_21c85d87cbf137": 7,
+    "t_ab920cc36c6d92": 7,
+    "t_e850654b1b721c": 7,
+    "t_f52ce26cfd1ce2": 7
+  }
+}
