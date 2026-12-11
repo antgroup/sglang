@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  s_30b5371163c17b::t_7fb93b5efdf081 73,95-97,106-108,110-112,120-122,230-232,240-245
+  s_30b5371163c17b::t_d078b083eb2f02 3-4,14,17,20-22,28-72,74-94,98-105,109,113-119,123-124,199-201,204-207,222-229,233-239,246-263,265-284,293,295,317,401,413,415-416
+python/sglang/srt/speculative/dflash_utils.py
+  s_30b5371163c17b::t_10ebd226262700 26-30,145-192,196-238
+  s_30b5371163c17b::t_7fb93b5efdf081 193-195
+  s_30b5371163c17b::t_752669b7302ae2 239-240
+python/sglang/srt/environ.py
+  s_30b5371163c17b::t_10ebd226262700 291
+test/registered/spec/dflash/test_dflash_compact_verify.py
+  s_30b5371163c17b::t_7fb93b5efdf081 34-36,65-67
+  s_30b5371163c17b::t_2f61d4f7d61635 7-14,18-19,25,28-29,37,55,59-60,68,70-71,74-77,111,173-184
+python/sglang/kernels/ops/speculative/reject_sampling.py
+  s_30b5371163c17b::t_10ebd226262700 1,297-584
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_30b5371163c17b::t_602543043f54c6 18,358-363,1149,1153-1160,1166-1171,1173-1174,1194,1200-1201
+  s_30b5371163c17b::t_7fb93b5efdf081 1161-1165,1177-1178,1181-1183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9690d734c2c110ff2efcc7a3fe5fa9bb67ae4d28",
+  "prompts": {},
+  "sessions": {
+    "s_30b5371163c17b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aef8-89cd-75a0-93b1-aa759070c0e4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10ebd226262700": 95,
+    "t_2f61d4f7d61635": 95,
+    "t_602543043f54c6": 95,
+    "t_7fb93b5efdf081": 95,
+    "t_d078b083eb2f02": 95
+  }
+}

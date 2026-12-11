@@ -1,0 +1,29 @@
+test/registered/rust/test_rust_extension.py
+  s_a1894ed33932ac::t_e4a3248b912df3 284,288,290
+  s_a1894ed33932ac::t_3532cd4f9f6c73 305-309
+  s_a1894ed33932ac::t_61bce8524c2e69 272,281-283,291-295
+docker/ant/check_rust_input_locks.py
+  s_a1894ed33932ac::t_a6e3c8a90380fa 10-20,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ed0c1ca1677d4e25439869b5b70e64018396029d",
+  "prompts": {},
+  "sessions": {
+    "s_a1894ed33932ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21670-302d-7120-b208-fc60381e470d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3532cd4f9f6c73": 20,
+    "t_61bce8524c2e69": 20,
+    "t_a6e3c8a90380fa": 20,
+    "t_e4a3248b912df3": 20
+  }
+}

@@ -1,0 +1,108 @@
+python/sglang/srt/function_call/core_types.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 7-19
+python/sglang/srt/arg_groups/model_overrides/qwen4_exp.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 20-30,62-63,86,95-98,100,106-154
+python/sglang/kernels/ops/quantization/fp4_compressed_kv.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 1-178
+python/sglang/srt/hf_transformers/config.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 33-37,181-189,258-259,341-343
+python/sglang/srt/arg_groups/kv_cache_hook.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 225-237,1119,1122
+test/registered/unit/parser/test_qwen4_content_format.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 1-51
+python/sglang/srt/function_call/qwen4_detector.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 1-1114
+python/sglang/srt/layers/attention/qsa/metadata.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 249,252-253,258,262,272,284
+python/sglang/srt/layers/moe/paged_experts/method.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 454-467,500,511-512,514,521-546,657,661-662
+python/sglang/srt/configs/qwen4_exp.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 1-3,41,85,178-225
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 46,961-967,972-979,984,1291
+python/sglang/srt/layers/attention/linear/kernels/gdn_triton.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 90-96,342-354,369
+python/sglang/srt/mem_cache/qsa_kv_pool.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 54-58,125,200-203,209-212,325
+python/sglang/srt/function_call/parser_names.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 40
+python/sglang/srt/models/qwen4_exp.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 19-24,115,119-126,1704-1726,1975,1981,1984-1986,2075-2078,2121-2124,2244-2246,2273-2275,2296-2299,2504,2571-2572,2635-2639
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 110,1016-1017,1019-1039,1284,1303,1352,1355-1356,3288-3289,3510-3517
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 24,349,352-355,675-679
+test/registered/unit/configs/test_qwen4_config.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 1-133
+python/sglang/kernels/ops/elementwise/elementwise.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 106-110
+python/sglang/srt/parser/reasoning_parser.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 623-709,2657
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 19,42,58-60,160-164,181-182,224-260,375,458,460-472,474-477,911,930,1143,1394,1404,1629-1637,1732-1737,1739-1755,1858-1861,1887-1892,1894-1895,1902-1903,2126,2157-2203,2237,2246-2247,2249-2273,2291,2299-2300,2375-2391,2424-2430,2454,2458-2461,2502,2523-2524
+python/sglang/srt/mem_cache/kv_cache_dtype.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 93
+python/sglang/srt/layers/quantization/fp4_kv_cache_quant_method.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 917-1012,1022,1109-1112,1121,1135-1136
+test/registered/unit/function_call/test_qwen4_detector.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 1-1451
+python/sglang/srt/hf_transformers/common.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 114,315-323
+python/sglang/kernels/ops/attention/dsv4/fp4_rope_fake_quant.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 11,53,100,111-112,126-130
+python/sglang/srt/layers/attention/qsa/qsa_indexer.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 297,309,366
+python/sglang/srt/parser/template_detection.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 197-205,517-526,570,619,879-893,934-935
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 98,125,138-141,387-474,551-564,586-591,712-714,1298-1299,1304-1310,2096-2097,2109-2112,2335-2340,3126-3128,3339-3356,3608,3643-3644,3799-3801,3821-3833,4155-4162
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 997,3004
+  s_b76d5b91c5b5be::t_dd9450d4077650 1613
+python/sglang/srt/arg_groups/fields/model.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 275-278
+python/sglang/srt/models/qwen3_5.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 243-244,248-253,1163,1377,1756,1763,3042
+python/sglang/srt/parser/reasoning_parser_names.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 30
+python/sglang/srt/parser/template_manager.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 204-214
+python/sglang/srt/layers/attention/qsa/graph_metadata.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 86,132,136,211,237,256,291,297,310
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 700,828-831
+python/sglang/srt/arg_groups/choices.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 85
+python/sglang/srt/environ.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 359
+python/sglang/srt/function_call/function_call_parser.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 60,114,286-300
+python/sglang/srt/layers/attention/graph_utils.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 74,153
+python/sglang/srt/layers/attention/qsa/sparse_attn.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 9-11,294-295,315,345-362,366-376,378,380-383,403-404,419,700-701,718,757-776,805-806,824,826-829,836-837,854,859-1023,1028
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 490-493,1442-1447
+python/sglang/srt/layers/moe/paged_experts/disk_tier.py
+  s_b76d5b91c5b5be::t_c3a58e84144649 62-63,147-148,151-152,156-157,159-172,175-176,178-181,183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03facc7d4a93f95d4aeae4fe91e4cff2ba02df82",
+  "prompts": {},
+  "sessions": {
+    "s_b76d5b91c5b5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f2c-6043-7692-bf9a-e05403f3d827",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c3a58e84144649": 15,
+    "t_dd9450d4077650": 15
+  }
+}

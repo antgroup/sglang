@@ -1,0 +1,45 @@
+docker/Dockerfile
+  s_8bc7f034952cf5::t_46306c496af9a2 220,232-233,774
+test/registered/kernels/ops/mamba/test_causal_conv1d_split_output.py
+  s_8bc7f034952cf5::t_a61d5535dd4c86 7,9-12,47-51,58-59,66,69
+docker/Dockerfile.community
+  s_8bc7f034952cf5::t_46306c496af9a2 215,229
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  s_8bc7f034952cf5::t_14019328da5649 18
+docker/Dockerfile.cu134
+  s_d0f01a3ac35a30::t_08189bd4524890 486-487,522
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_d0f01a3ac35a30::t_1cf07b9e0f7d09 26,358-370,372-410,412-413,415-416,418-435,437-440,442-456,458,659
+sgl-router/src/policies/scoring/argmax.rs
+  s_d0f01a3ac35a30::t_289d6bb226a6eb 55-67
+test/registered/attention/test_gdn_prefill_layout.py
+  s_d0f01a3ac35a30::t_35290ffdc78eed 18,39-40
+test/registered/layers/mamba/test_causal_conv1d.py
+  s_d0f01a3ac35a30::t_854c8d975ed7e3 334
+test/registered/unit/layers/attention/test_gdn_prefill_backend_policy.py
+  s_d0f01a3ac35a30::t_8c899523ea350a 92-94,96,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "429888974d3af182f5e97a0fd8722d3464c9fcf8",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

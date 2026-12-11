@@ -1,0 +1,26 @@
+python/sglang/kernels/jit/csrc/sampling/det_topk_renorm.cuh
+  h_1c061c07072f6a 1-404
+python/sglang/kernels/ops/sampling/det_topk_renorm.py
+  h_1c061c07072f6a 1-91
+python/sglang/srt/layers/sampler.py
+  h_1c061c07072f6a 36-37
+python/sglang/srt/layers/sampling_renorm.py
+  h_1c061c07072f6a 1-120
+python/sglang/srt/speculative/dflash_utils.py
+  h_1c061c07072f6a 48-50
+python/sglang/srt/speculative/eagle_utils.py
+  h_1c061c07072f6a 832,837-840
+test/registered/spec/dspark/test_dspark_det_renorm.py
+  h_1c061c07072f6a 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb39aa8ba63c22667917f19fb64c013143fe28e6",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}
