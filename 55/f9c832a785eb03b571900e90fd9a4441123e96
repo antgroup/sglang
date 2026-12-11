@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_1d635ecd767a49 242,561-563,569-578,580-582,584-585,587,589-592,595-603,697-710,950-951,956-963,967-974,978-996,1010-1015,1054-1055,1121-1122,1133
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 74,82-102,104-111,1440-1441,1445-1451,1649-1650,1654-1660
+python/sglang/kernels/jit/csrc/kimi_k3/comm/gemm_ag.cuh
+  h_1d635ecd767a49 280-307,318-319,542-920,1346-1347,1357-1401,1408-1409,1445-1446,1449-1455,1460-1509
+python/sglang/kernels/jit/csrc/moe/route_radix.cuh
+  h_1d635ecd767a49 331,334-339,342-351,354,356,363-364,368-385,387-390,392,394-395,397,400,402
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1356-1361,1388-1391,1413-1416
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  h_1d635ecd767a49 58,86
+python/sglang/kernels/ops/kimi_k3/gemm_ag.py
+  h_1d635ecd767a49 89,91,184-198,207,211-224,234-235,238-248,262-264,266,270-280
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1624-1629
+python/sglang/srt/layers/attention_residual.py
+  h_1d635ecd767a49 877,994
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1d635ecd767a49 60-61,119-121,123-129,436-437
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 3719-3723,4102-4174,4180-4181,4185-4189
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1d635ecd767a49 1068-1072
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "55f9c832a785eb03b571900e90fd9a4441123e96",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}
