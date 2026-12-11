@@ -1,0 +1,27 @@
+bench/bench_csa_rope_hadamard.py
+  s_15f8448037f6d1::t_ee882ce12e6074 344,355-386,436
+  s_15f8448037f6d1::t_3f65a9af772604 459-469,474-526
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_15f8448037f6d1::t_70c98ba1fb0e3c 5
+  s_15f8448037f6d1::t_31ce5df8a32988 1-4,9-17,39-40,46,73,79-80,96-100,121-122,132-133,135-217,222,230-240,242,251-254
+python/sglang/srt/model_executor/pool_configurator.py
+  s_15f8448037f6d1::t_1f1619f707d7a4 440-444,460-464
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_15f8448037f6d1::t_3fbffd1921eb61 489-493,495
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6dd8936068a6f9b0d32a7e0572945c25b3a728e3",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
