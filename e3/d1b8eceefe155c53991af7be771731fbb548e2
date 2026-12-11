@@ -1,0 +1,44 @@
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_c34399b1839882::t_e45e81340137d0 559-560
+python/sglang/srt/state_capturer/base.py
+  s_c34399b1839882::t_e399c61d032ac9 420-461,481
+python/sglang/srt/model_executor/model_runner.py
+  s_c34399b1839882::t_b00b4df88b6add 1598-1602,1728-1731
+  s_c34399b1839882::t_f25f6b2e2da5f5 1594-1597
+python/sglang/srt/state_capturer/routed_experts.py
+  s_c34399b1839882::t_11cb6b4ffa2fdc 189-197,224,394,403-407
+test/registered/unit/state_capturer/test_routed_experts_counts_bypass.py
+  s_c34399b1839882::t_5b89a253e33db7 50,71-72,74-101,104-116,120-125,132-147
+  s_c34399b1839882::t_050791fdcae076 729-791
+  s_c34399b1839882::t_baa56e3f39852a 73,102-103,117-119,126-131
+  s_c34399b1839882::t_901d7a47821909 148-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e3d1b8eceefe155c53991af7be771731fbb548e2",
+  "prompts": {},
+  "sessions": {
+    "s_c34399b1839882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2086d-382b-73d0-b1f8-53fcfbb198d8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_050791fdcae076": 68,
+    "t_11cb6b4ffa2fdc": 7,
+    "t_26dd570ccab24d": 68,
+    "t_5b89a253e33db7": 7,
+    "t_79ae2344b06f3c": 68,
+    "t_b00b4df88b6add": 68,
+    "t_baa56e3f39852a": 7,
+    "t_ddfa5319dc0490": 66,
+    "t_e399c61d032ac9": 68,
+    "t_e45e81340137d0": 68,
+    "t_f25f6b2e2da5f5": 68
+  }
+}
