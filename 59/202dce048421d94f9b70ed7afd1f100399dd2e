@@ -1,0 +1,46 @@
+python/sglang/srt/server_args.py
+  s_5e9857548475ef::t_0aab0c20c9f1d8 4210-4212
+python/sglang/srt/utils/prefill_hidden.py
+  s_5e9857548475ef::t_4f4e6352a65398 22-24,46-47,49,51-57,89-90
+  s_5e9857548475ef::t_0aab0c20c9f1d8 50,58-59,88
+python/sglang/srt/managers/io_struct.py
+  s_5e9857548475ef::t_0aab0c20c9f1d8 253-254,1053-1054
+python/sglang/srt/entrypoints/http_server.py
+  s_5e9857548475ef::t_0d6947e8ff58de 765-767,907-909
+  s_5e9857548475ef::t_0aab0c20c9f1d8 827,905-906,910-915
+python/sglang/srt/managers/tokenizer_manager.py
+  s_5e9857548475ef::t_0aab0c20c9f1d8 1609-1610,2738-2744,2748-2753
+  s_5e9857548475ef::t_0d6947e8ff58de 2745-2747
+test/registered/unit/managers/test_prefill_hidden_chunks.py
+  s_5e9857548475ef::t_0d6947e8ff58de 215-217,219-221,225-227,239-241,243-248,250-252
+  s_5e9857548475ef::t_f12959cdfd4674 5,208-214,218,222-224,228-238,242,249,253-255
+  s_5e9857548475ef::t_4b10b1c0f04243 256
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_5e9857548475ef::t_0aab0c20c9f1d8 568-570,574-575,577-578,596,598-599
+  s_5e9857548475ef::t_4f4e6352a65398 571-573,576,579-584
+python/sglang/srt/managers/scheduler.py
+  s_5e9857548475ef::t_0aab0c20c9f1d8 2547-2548
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "59202dce048421d94f9b70ed7afd1f100399dd2e",
+  "prompts": {},
+  "sessions": {
+    "s_5e9857548475ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6c-3452-7780-9bf1-98341c2e85bb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0aab0c20c9f1d8": 26,
+    "t_0d6947e8ff58de": 26,
+    "t_4f4e6352a65398": 26,
+    "t_c58d37cada488b": 26,
+    "t_f12959cdfd4674": 26
+  }
+}

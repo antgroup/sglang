@@ -1,0 +1,47 @@
+benchmark/pp_chunk_successor/README.md
+  s_e4f6b4e83692e9::t_56bf91a34b34e5 1-36
+  s_e4f6b4e83692e9::t_f019de3efa6637 37-46
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_92338fd842117e 627-628
+test/registered/unit/managers/test_pp_chunk_successor.py
+  s_e4f6b4e83692e9::t_a46a8702388c5f 19-30,34,47,55,65,100-102,111,138-147
+  s_e4f6b4e83692e9::t_3d03f81177a26f 112-114,116
+  s_e4f6b4e83692e9::t_6df3f9efdd345c 1-18,31-33,35-46,48-49,51-54,56-64,66-71,74-99,103-106,108-110,117-137,148-155
+  s_e4f6b4e83692e9::t_ffb6f354bcae19 50,72-73,107,115
+benchmark/pp_chunk_successor/compare.py
+  s_e4f6b4e83692e9::t_ccf2877ad67475 1-60,62-94
+  s_e4f6b4e83692e9::t_9c2a2071666c7c 61
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_e4f6b4e83692e9::t_e12afbae122ffd 235-237
+  s_e4f6b4e83692e9::t_3d03f81177a26f 148-149
+  s_e4f6b4e83692e9::t_5ad1fcbc8a6687 46,156-157,180,186-190
+  s_e4f6b4e83692e9::t_92338fd842117e 8,78-89,91-117,144-147,150-155,158-163,176-179,181-184,231-233,239-240,249-260,262-266,284
+  s_e4f6b4e83692e9::t_8a743cb76ee672 164,234,238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3f29b3ad2d75c22694e57981f0e9fb655f59d5d",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3d03f81177a26f": 2381,
+    "t_56bf91a34b34e5": 2383,
+    "t_5ad1fcbc8a6687": 2381,
+    "t_6df3f9efdd345c": 2381,
+    "t_8a743cb76ee672": 2381,
+    "t_92338fd842117e": 2381,
+    "t_a46a8702388c5f": 2381,
+    "t_ccf2877ad67475": 2381,
+    "t_f019de3efa6637": 2391
+  }
+}

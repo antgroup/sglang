@@ -1,0 +1,1177 @@
+rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b-json-tool-calls.json
+  s_0f1608240e131b::t_6470f05acf6eb3 1-112,120-210,214-333,341-438,446-572,580-679,687-786,794-997,1000,1002,1004-1012,1015,1018-1042,1046-1070,1075-1078
+  s_0f1608240e131b::t_773836a2befdf6 113-119,211-213,334-340,439-445,573-579,680-686,787-793,998-999,1001,1003,1013-1014,1016-1017,1043-1045,1071-1074
+rust/sglang-server/src/api_server/http/openai.rs
+  s_0f1608240e131b::t_68ee56924438d6 16,52,54-60,81-93,301-302,316,332,436-498
+  s_0f1608240e131b::t_ec438d66f82281 77,80
+  s_0f1608240e131b::t_20d720c7760dff 499
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_0f1608240e131b::t_ca43762b0f285b 11,350-351
+  s_0f1608240e131b::t_9b718b1a378990 352
+test/registered/kernels/ops/attention/qsa/test_qsa.py
+  s_0f1608240e131b::t_1d2e745613dceb 39,637-654,2295-2337,2364-2438
+  s_0f1608240e131b::t_3c87e5cabed715 2439-2440
+python/sglang/srt/managers/schedule_batch.py
+  s_0f1608240e131b::t_ca43762b0f285b 57,1212-1217,1274,1276-1279,1281,1290-1327
+  s_0f1608240e131b::t_913ec0112246eb 1328
+rust/sglang-processor/src/openai/completions.rs
+  s_0f1608240e131b::t_c9db99eec365d8 23,151,614-615,618-635
+  s_fd9648b8f9b37f::t_448b46c84c6a4d 636
+benchmark/simulator/bench_runner.py
+  s_0f1608240e131b::t_7df37cc1ce856c 10,62-66
+  s_0f1608240e131b::t_ca43762b0f285b 28-29
+rust/sglang-server/src/tokenizer_manager/to_scheduler_validation.rs
+  s_0f1608240e131b::t_b3f71801195982 53,67-77
+  s_fd9648b8f9b37f::t_00473f4978ae4e 78
+docker/rocm.Dockerfile
+  s_0f1608240e131b::t_ca43762b0f285b 498-499,501,941
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_0f1608240e131b::t_ca43762b0f285b 8206-8207,8238,8260-8261,8278
+python/sglang/srt/entrypoints/http_server.py
+  s_0f1608240e131b::t_ca43762b0f285b 253,3337-3368,3694
+python/sglang/srt/arg_groups/validation_hook.py
+  s_0f1608240e131b::t_62c9c204ce9723 983-989
+test/registered/unit/server_args/test_server_args.py
+  s_0f1608240e131b::t_62c9c204ce9723 1142-1145
+  s_0f1608240e131b::t_20edb9f86c50c5 1141
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  s_0f1608240e131b::t_ca43762b0f285b 19-22,53,69,401-431
+  s_0f1608240e131b::t_657c346ed67de5 432-433
+test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py
+  s_0f1608240e131b::t_ca43762b0f285b 1,19-20,23,25-28,320-488
+  s_0f1608240e131b::t_57658af1f551ac 489-490
+rust/sglang-processor/src/openai/chat.rs
+  s_0f1608240e131b::t_aef28b5b811074 1945
+  s_0f1608240e131b::t_63eb32563494eb 1338-1340,1411-1415,1426-1430,1499-1502
+  s_0f1608240e131b::t_c9db99eec365d8 23-24,29,31-33,382-389,473-479,481,607-623,679,858-866,877-878,1001,1123,1150-1155,1265-1275,1342,1436,1447,1480,1495,1517,1612-1626,1841-1874,1876-1879,1882-1944,1946-1950
+  s_0f1608240e131b::t_7d7f284d0ccbff 1875,1880-1881
+  s_fd9648b8f9b37f::t_4f196ab96f7303 1951
+rust/sglang-server/src/api_server/http/openai/chat.rs
+  s_0f1608240e131b::t_b3f71801195982 177-193
+  s_0f1608240e131b::t_c9db99eec365d8 44-46,54,149-153,231-235,260-263,1531-1532,1539,1739-1869
+  s_fd9648b8f9b37f::t_679a63136d6373 1870
+rust/sglang-processor/tests/openai_parity.rs
+  s_0f1608240e131b::t_68ee56924438d6 225-226,238-240
+  s_0f1608240e131b::t_ec438d66f82281 228-237
+test/registered/unit/parser/test_template_manager.py
+  s_0f1608240e131b::t_aef28b5b811074 1,8,10,68-136,477,1190
+rust/sglang-server/src/api_server/http/openai/test_utils.rs
+  s_0f1608240e131b::t_63eb32563494eb 574-578,707-710
+  s_0f1608240e131b::t_b3f71801195982 22,232,242,413-427,566-573,579-706,711-908,1007-1009,1028-1036,1045-1048,1094-1116
+test/registered/unit/hardware_backend/mlx/test_mlx_runner_pool_contract.py
+  s_0f1608240e131b::t_ca43762b0f285b 1
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_0f1608240e131b::t_ca43762b0f285b 39-42,318,324-326,335-341,513-518,520,779-781,799-805,809-815,829,1519,1555,1591,1604,1641,1648-1653,1905-1911,1913-1917,1920-1922,1926-1928,1930,1943,2025-2027,2029
+test/registered/kernels/ops/attention/qsa/test_qsa_fa3_paged_decode.py
+  s_0f1608240e131b::t_62c9c204ce9723 1-295
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  s_0f1608240e131b::t_ca43762b0f285b 2,218,220,222,225-227,230-248,250,254-255,290-312
+  s_fd9648b8f9b37f::t_022f8cb0c7de36 313
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  s_0f1608240e131b::t_62c9c204ce9723 46-50,264-269,324,327-328,369-372
+  s_0f1608240e131b::t_b3f71801195982 325-326
+  s_fd9648b8f9b37f::t_7985524c16a915 373
+python/sglang/srt/layers/attention/qsa/sparse_attn.py
+  s_0f1608240e131b::t_b69adc8dc753d3 528,1261-1337
+  s_0f1608240e131b::t_c9db99eec365d8 529-764,878,913,1018,1341,1345
+rust/sglang-server/src/tokenizer_manager/to_scheduler_tests.rs
+  s_0f1608240e131b::t_b3f71801195982 6,1072-1168,1170,1178-1179
+python/sglang/srt/environ.py
+  s_0f1608240e131b::t_ca43762b0f285b 362-365,822-827,832,834,1586-1587
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/model_runner.py
+  s_0f1608240e131b::t_ca43762b0f285b 1-3,8-15,20,47-51,56-63,67-82,84-85,95,156-157,159,185-186,188-214,216-239,241-247,249-271,274-296
+rust/sglang-server/src/api_server/http/openai/completions.rs
+  s_0f1608240e131b::t_63eb32563494eb 32-34
+  s_0f1608240e131b::t_c9db99eec365d8 24-25,226-228,248,291-294
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_0f1608240e131b::t_ca43762b0f285b 546,2684-2688,2830-2833,3174-3178,3185-3186,3929
+  s_0f1608240e131b::t_7d7f284d0ccbff 2984-2993
+test/registered/unit/managers/scheduler_components/test_request_retirer.py
+  s_0f1608240e131b::t_6470f05acf6eb3 2,55,201-221
+  s_fd9648b8f9b37f::t_4e2a00ddf7d179 222-223
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_0f1608240e131b::t_ca43762b0f285b 43,47,74,85-87,198-215,339,395-396,400,404-412,441-442,490,504-505,1136,1266,1940,1942-1977,2000,2241,2563,2582,2594-2598,2600-2633,2637,2671,2715-2776
+  s_0f1608240e131b::t_7d7f284d0ccbff 1941,2599
+  s_fd9648b8f9b37f::t_61ccfa4ceaa84e 2777-2778
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_0f1608240e131b::t_ca43762b0f285b 68,244-264,290-292,412-416,1692-1694
+python/sglang/srt/utils/process.py
+  s_0f1608240e131b::t_ca43762b0f285b 21,23,38,202-310
+  s_0f1608240e131b::t_853b4b25d8e043 311-312
+python/sglang/srt/models/qwen4_exp.py
+  s_0f1608240e131b::t_ca43762b0f285b 82-85,126,130,139-143,1552-1558,2356-2359,2447-2480,2482-2489
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  s_0f1608240e131b::t_7df37cc1ce856c 273
+test/registered/unit/disaggregation/test_prefill_complete_integration.py
+  s_0f1608240e131b::t_ca43762b0f285b 50-52,853,895-937
+  s_0f1608240e131b::t_63eb32563494eb 868-871,886-888
+  s_fd9648b8f9b37f::t_a5b1ac5a72d1e8 938
+test/registered/unit/model_loader/test_weight_utils.py
+  s_0f1608240e131b::t_ca43762b0f285b 1,14,22,251-302
+  s_0f1608240e131b::t_9e1578a9cc2039 303-304
+rust/sglang-server/src/api_server/http/openai/lowered.rs
+  s_0f1608240e131b::t_c9db99eec365d8 26,33,182-185,564-566,569-570,605-612,621-627,631-658,662-728,730,733-756,758,762-953,959-1007,1012-1022,1026,1028,1031-1052
+  s_0f1608240e131b::t_63eb32563494eb 759-761,1008-1011
+  s_0f1608240e131b::t_68ee56924438d6 324,1417,1456,1479,1526
+  s_0f1608240e131b::t_7d7f284d0ccbff 732,757
+  s_0f1608240e131b::t_ec438d66f82281 1469-1470
+  s_0f1608240e131b::t_aef28b5b811074 659-661,954-958
+python/sglang/srt/arg_groups/fields/schedule.py
+  s_0f1608240e131b::t_62c9c204ce9723 139-140,144-145
+  s_0f1608240e131b::t_63eb32563494eb 142
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_0f1608240e131b::t_ca43762b0f285b 72-75,482-499,1082-1097,3150-3228,5115-5166
+  s_0f1608240e131b::t_9afc27c202a429 5167
+python/sglang/srt/managers/tokenizer_manager.py
+  s_0f1608240e131b::t_ca43762b0f285b 247,2270-2271,5120-5122
+.agents/skills/ci-workflow-guide/SKILL.md
+  s_fd9648b8f9b37f::t_3db48a4cf2de47 169-170
+.github/actions/wait-for-jobs/action.yml
+  s_fd9648b8f9b37f::t_591c402e2d6360 150-153,155,166-169,172,174,177
+.github/workflows/_npu-single-node-test-stage.yml
+  s_fd9648b8f9b37f::t_2251b208228251 92
+.github/workflows/_pr-test-check-changes.yml
+  s_fd9648b8f9b37f::t_96f6a1fbac7d3f 46-47,86,242
+.github/workflows/_pr-test-detect-changes.yml
+  s_fd9648b8f9b37f::t_f0010dfc5c7d94 39-40,62-63,106,180-182
+.github/workflows/_pr-test-simulator-cpu.yml
+  s_fd9648b8f9b37f::t_22e881f576c3f7 25
+.github/workflows/_pr-test-stage-cpu.yml
+  s_fd9648b8f9b37f::t_243679b80f9a46 15-26,65-69,175-176,178-182,187
+.github/workflows/ci-scripts-test.yml
+  s_fd9648b8f9b37f::t_c47b49d9541420 41
+.github/workflows/nightly-pr-test-npu.yml
+  s_fd9648b8f9b37f::t_424631c96af7c6 8
+.github/workflows/nightly-test-mlu.yml
+  s_fd9648b8f9b37f::t_b3946d1927dde5 28
+.github/workflows/pr-test-npu.yml
+  s_fd9648b8f9b37f::t_354c37692270db 188-190,201,240
+.github/workflows/pr-test.yml
+  s_fd9648b8f9b37f::t_dafbf6d9fc9ef9 192-193,389-410,567
+.github/workflows/release-docker-npu-nightly.yml
+  s_fd9648b8f9b37f::t_0dadda818e83b2 86
+.github/workflows/release-docker-npu.yml
+  s_fd9648b8f9b37f::t_10680ebf9b89d3 97
+.gitignore
+  s_fd9648b8f9b37f::t_a79125c39ab506 2-4
+docker/npu.Dockerfile
+  s_fd9648b8f9b37f::t_cf255159e2bcfe 62,164-165
+docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4.mdx
+  s_fd9648b8f9b37f::t_78d52a94a4bb6c 79-105,208,226
+docs/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1.mdx
+  s_fd9648b8f9b37f::t_d067fc2c7992e6 3
+docs/cookbook/autoregressive/GLM/GLM-5.1.mdx
+  s_fd9648b8f9b37f::t_91b2aad8813daf 77
+docs/cookbook/autoregressive/GLM/GLM-5.2.mdx
+  s_fd9648b8f9b37f::t_90598150cb316f 357,406
+docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx
+  s_fd9648b8f9b37f::t_508726bf009c89 40,56,61,64,102,178,194,204,1244,1248,1517
+docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx
+  s_fd9648b8f9b37f::t_805331c1786cef 13,46-56,69-73,148-207
+docs/cookbook/autoregressive/Moonshotai/Kimi-K3.1-Pro.mdx
+  s_fd9648b8f9b37f::t_20d4ea63f46408 83
+docs/cookbook/autoregressive/Moonshotai/Kimi-K3.mdx
+  s_fd9648b8f9b37f::t_ab145bd02ba209 153-156,286
+docs/cookbook/autoregressive/Qwen/Qwen3-VL.mdx
+  s_fd9648b8f9b37f::t_8439f600f3db9d 38,85-107
+docs/cookbook/autoregressive/Qwen/Qwen3.mdx
+  s_fd9648b8f9b37f::t_46e38b4cc6dbda 77-78,90-92,95,106-107,115-118,141-142,166-168,170,258-259,419-422,439-440,454,464
+docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+  s_fd9648b8f9b37f::t_fd19fc5c14dffc 14,55-87,92,153,273-278,280
+docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx
+  s_fd9648b8f9b37f::t_7d5d117fc76978 87-88,90-139
+docs/cookbook/autoregressive/Tencent/Hy3.mdx
+  s_fd9648b8f9b37f::t_28adee007ca316 130
+docs/cookbook/diffusion/FLUX/FLUX-3-Action.mdx
+  s_fd9648b8f9b37f::t_572af99f3418c4 69-78
+docs/cookbook/diffusion/OpenPI/Pi0.5.mdx
+  s_fd9648b8f9b37f::t_29566d1dc5aa72 74-91
+docs/cookbook/diffusion/Qwen-Image/Qwen-Image-2.1.mdx
+  s_fd9648b8f9b37f::t_fd67c7f483c969 20
+docs/docs/advanced_features/server_arguments.mdx
+  s_fd9648b8f9b37f::t_7c77a3a1acbf51 2346,2352,2358
+docs/docs/advanced_features/unified_memory.mdx
+  s_fd9648b8f9b37f::t_39493ff10b7348 117
+docs/docs/hardware-platforms/ascend-npus/faq.mdx
+  s_fd9648b8f9b37f::t_fbf38408ecb29d 465-496
+docs/docs/hardware-platforms/ascend-npus/model-deployment/tutorials/deepseek_v4.1_flash.mdx
+  s_fd9648b8f9b37f::t_882eaa6220ba5c 486-487
+docs/docs/hardware-platforms/cambricon_mlu.mdx
+  s_fd9648b8f9b37f::t_685b5e429158d3 6,132,134,137-138,141-149
+docs/docs/hardware-platforms/overview.mdx
+  s_fd9648b8f9b37f::t_5743853c3bd1d2 3,14
+docs/docs/references/environment_variables.mdx
+  s_fd9648b8f9b37f::t_2202614817f4c2 851,1813,1818,1823,1852-1859
+docs/docs/sglang-diffusion/api/cli.mdx
+  s_fd9648b8f9b37f::t_1217cde5529368 742-792
+docs/docs/sglang-diffusion/api/openai_api.mdx
+  s_fd9648b8f9b37f::t_18a3894d579a75 501-525
+docs/docs/supported-models/decision_models.mdx
+  s_fd9648b8f9b37f::t_dd49ae605535c5 374
+docs/scripts/tests/deepseek-v4_1-playground.test.mjs
+  s_fd9648b8f9b37f::t_61b77dc53e9329 158-189
+docs/scripts/tests/qwen3-ascend.test.mjs
+  s_fd9648b8f9b37f::t_6abb499efcb660 40,42-44,53-54,64-66,75,77,79
+docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx
+  s_fd9648b8f9b37f::t_4cb50099301466 3,6,9,11,13,16-21,23,26,28,31,33,38
+docs/src/snippets/agentx/Qwen/qwen3.8-flash-next-mi355x.jsx
+  s_fd9648b8f9b37f::t_4fb3d605515a6c 5-8,10,12,16,21-28,38-119,136,169,171,175,180-187,196-309,326
+docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
+  s_fd9648b8f9b37f::t_0da3559cc6b4c5 3,6,9,11,13,16-21,23,26,28,31,33,38,64-67,2246,2248,2268,2270-2271,2273,2344,2357,2430,2432,2452,2454-2455,2457,2537,2539,2559,2561-2562,2564,2673,2680,2698-2699,2703,2705-2706,2716-2744,2774-2802,2889-2974,2998,3064,3071,3089-3090,3094,3096-3097,3102,3107-3113,3116,3203-3308,3317,3335-3336,3340,3342-3343,3406-3464,3518-4258
+docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1.jsx
+  s_fd9648b8f9b37f::t_1fd37974887191 3,6,9,11,13,16,18,21,23,26,28-33,38,1250,1253-1254,1570,1573-1574,1775,1778-1779,2009,2012-2013,2830,2832,2834-2835,3715,3718,3723,3725,3727-3728,4049,4052,4057,4059,4061-4062,4233,4236,4241,4243,4245-4246,4419,4422,4427,4429,4431-4432,5252-5254,5274,5276-5277,5279,5398,5469-5471,5491,5493-5494,5496
+docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
+  s_fd9648b8f9b37f::t_9c4442b33ef569 3,6,9,11,13,16-21,23,26,28,31,33,38,700,726,728,730-731,877,879,897,899-902,907,913-942,944,957,967,1006,1008,1018-1019,1027-1028,1037,1039,1049-1050,1058-1059,1070,1130,1175,1182,1184,1202,1204-1207,1212,1218-1220,1230-1233,1240-1243,1253,1294,1297,1300,1302-1303,1365,1367,1377,1380,1385,1387-1390,1403,1500,1528-1529,1563,1628-1781,1790,1792,1802,1805,1810,1812-1815,1819,1821,1828,1869,1878-1880,3085,3625
+docs/src/snippets/agentx/moonshotai/kimi-k3.1-pro.jsx
+  s_fd9648b8f9b37f::t_96ba90fdbd7703 3,6,9,11,13,16-21,23,26,28,31,33,38,192,370,666,863,1079,1310,1474
+docs/src/snippets/agentx/zai-org/glm-5.2.jsx
+  s_fd9648b8f9b37f::t_f8050796e8559c 3,6,9,11,13,16,18,21,23,26,28-33,38,3633-3635,3655,3657-3658,3660
+docs/src/snippets/agentx/zai-org/glm-5.3-flash.jsx
+  s_fd9648b8f9b37f::t_99874afa3e2de8 3,6,9,11,13,16,18,21,23,26,28-33,38,2241,2256,2259,2261-2262,2264,2423-2424,2495,2510,2513,2515-2516,2518,2627-2628,3433,3448,3451,3453-3454,3456,3641,3656,3659,3661-3662,3664,3841,3843-3844
+docs/src/snippets/agentx/zai-org/glm-5.3.jsx
+  s_fd9648b8f9b37f::t_a52c69e5aa7cca 3,6,9,11,13,16-21,23,26,28,31,33,38,82-88,191,204,359,372,499,512,782,802,1078,1098,1331,1351,1574,1594,2249-2256,2258-2259,2263-2274,2278-2280,2285,2287-2288,2290-2468,2470-2477,2479-2492,2495-2499,2501-2513,2516-2546,2548-3379,3468-3469,3471-3472,3474,3478-3482,3491-3492,3494-3495,3497,3501-3617
+docs/src/snippets/autoregressive/minimax-m25-deployment.jsx
+  s_fd9648b8f9b37f::t_1fcf2c9d933de8 21-22,139
+docs/src/snippets/autoregressive/qwen3-vl-deployment.jsx
+  s_fd9648b8f9b37f::t_dba044f4573b18 16-17,70-71,83-84,96-97,110-111,124-125,138-139,143-158,161-163,166-168,173,225-230,233-238,271,275-299
+docs/src/snippets/configs/CircleStone/anima.jsx
+  s_fd9648b8f9b37f::t_5b19011b768811 3,8,86,139
+docs/src/snippets/configs/HiDream/hidream-o1-image.jsx
+  s_fd9648b8f9b37f::t_a12137b2cc581d 3-7,34-37,42,71,76,79
+docs/src/snippets/configs/Ideogram/ideogram4.jsx
+  s_fd9648b8f9b37f::t_f0851bc3f91d25 15-17,45,49,61-62,72
+docs/src/snippets/configs/Kandinsky/kandinsky6-sr.jsx
+  s_fd9648b8f9b37f::t_9660954245e784 3,7,18,20-21,125,128,151,153,164
+docs/src/snippets/configs/LongCat/longcat-image.jsx
+  s_fd9648b8f9b37f::t_f19dba9fabfc66 10,27-31,49-53
+docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx
+  s_fd9648b8f9b37f::t_dc1d9718ea4dc7 13-14,22,30,42,49-55,119,122-130,137-139,146,157,177,208,419-469
+docs/src/snippets/configs/OpenMOSS/moss-image.jsx
+  s_fd9648b8f9b37f::t_12c47eec693944 3,7,9,18-19,48-51,58,81-82,86,89
+docs/src/snippets/configs/Qwen/qwen-image-2.1.jsx
+  s_fd9648b8f9b37f::t_7783bc94449766 5,10,15,54,57,62,74,92-97,101,114,130,135,140,145,150,155,160,165,170,202-203,242,324-327,409,412,421
+docs/src/snippets/configs/Qwen/qwen3-ascend-benchmarks.jsx
+  s_fd9648b8f9b37f::t_3c7fd5d25fd023 34
+docs/src/snippets/configs/Qwen/qwen3-ascend.jsx
+  s_fd9648b8f9b37f::t_93e34863f4dd04 1,14,58-59,74-76,433-482,491-493
+docs/src/snippets/configs/Qwen/qwen4.jsx
+  s_fd9648b8f9b37f::t_52cb57bbc71baf 16,34,40-41,44-58,92-109,119,1266,1689-1899
+docs/src/snippets/configs/SANA/sana-video.jsx
+  s_fd9648b8f9b37f::t_1c5fad84d850fa 27,31,43
+docs/src/snippets/configs/deepseek-ai/deepseek-v4.jsx
+  s_fd9648b8f9b37f::t_5e3d2d7a522f59 4-5,22,50-51,59-61,187-188,190-191,218-219,334-338,373-376,4066-4068,4071-4072,4106-4181,4184-4185,4205
+docs/src/snippets/configs/deepseek-ai/deepseek-v4_1.jsx
+  s_fd9648b8f9b37f::t_7c644dde6229ec 20,23,73,79-80,459-474,738-739,799-800
+docs/src/snippets/configs/moonshotai/kimi-k3.1-pro.jsx
+  s_fd9648b8f9b37f::t_a50203cb89fd6d 606-608,1461-1462
+docs/src/snippets/configs/moonshotai/kimi-k3.jsx
+  s_fd9648b8f9b37f::t_2580b30418b48b 1125-1129,2454-2455,2526-2527,2593-2594,2647-2649,2654-2657,2660-2661
+docs/src/snippets/configs/nvidia/cosmos3.jsx
+  s_fd9648b8f9b37f::t_39750a54f795d1 21-38,55-59,84-85,104-105
+docs/src/snippets/configs/nvidia/longlive2.jsx
+  s_fd9648b8f9b37f::t_9c166ac92481c0 29,33,53-54
+docs/src/snippets/configs/ornith-ai/ornith-1.5.jsx
+  s_fd9648b8f9b37f::t_f3c8f88ec63d7d 273-306
+docs/src/snippets/configs/perplexity-ai/pplx-decider-v1-27b.jsx
+  s_fd9648b8f9b37f::t_9db8894ab880db 18-22,62-63,109,111-112,120-123,134-135,171-182
+docs/src/snippets/configs/perplexity-ai/pplx-decider-v1.1-27b.jsx
+  s_fd9648b8f9b37f::t_3b70562db459ac 21-25,63-64,99,101-104,112-115,147-158
+docs/src/snippets/configs/poolside/laguna-m1.jsx
+  s_fd9648b8f9b37f::t_7ecb532568d15a 33-37,131,145,165,177,429-444
+docs/src/snippets/configs/poolside/laguna-s21.jsx
+  s_fd9648b8f9b37f::t_679cfee32a8b6d 23-27,120,510-541
+docs/src/snippets/configs/tencent/hy3-preview.jsx
+  s_fd9648b8f9b37f::t_5c98c393e81b26 1-141
+docs/src/snippets/configs/tencent/hy3.jsx
+  s_fd9648b8f9b37f::t_ad1b22bfdf46cc 265
+docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx
+  s_fd9648b8f9b37f::t_0c8f33d29720f0 96-97,142-143,201-202
+docs/src/snippets/configs/zai-org/glm-5.2.jsx
+  s_fd9648b8f9b37f::t_7788c0b61c86f4 292,301,1530,1539-1540,1587-1588,1635-1636
+docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+  s_fd9648b8f9b37f::t_a2b6c0f85380d2 514-515,523,1513,1521-1522,1561-1562
+docs/src/snippets/configs/zai-org/glm-5.3.jsx
+  s_fd9648b8f9b37f::t_5535e66055cb26 340-341,349,1370,1379-1380,1422-1423,1466-1467
+docs/src/snippets/cookbook/model-index.jsx
+  s_fd9648b8f9b37f::t_544358d7b813f9 20
+python/pyproject_other.toml
+  s_fd9648b8f9b37f::t_35ea08f629625b 131
+python/sglang/cli/interactive.py
+  s_fd9648b8f9b37f::t_4c38cbe8220618 17,87,196,205-206
+python/sglang/kernels/jit/csrc/hunyuan/ihc_cluster.cuh
+  s_fd9648b8f9b37f::t_723db07c4ceb75 1-651
+python/sglang/kernels/jit/csrc/minimax/msa_v1/attn/dequant.cuh
+  s_fd9648b8f9b37f::t_9214d065541e9c 33-36
+python/sglang/kernels/ops/attention/__init__.py
+  s_fd9648b8f9b37f::t_f2d98cd4659639 68-72
+python/sglang/kernels/ops/attention/beam_shared_context_split_kv.py
+  s_fd9648b8f9b37f::t_8db85787f84765 16
+python/sglang/kernels/ops/attention/beam_shared_context_variable_width.py
+  s_fd9648b8f9b37f::t_cdae9f0be9e3a9 1-658
+python/sglang/kernels/ops/attention/beam_shared_context_variable_width_stream_k.py
+  s_fd9648b8f9b37f::t_1c39e5e0ae0119 1-457
+python/sglang/kernels/ops/attention/dsa/cutedsl_fp8_paged_mqa_logits.py
+  s_fd9648b8f9b37f::t_135be37bebd3aa 911-930,940
+python/sglang/kernels/ops/attention/inkling2_decode_attention_sm90.py
+  s_fd9648b8f9b37f::t_601114943ae221 5-8,73-74,79-80,84-85,103-106,114-115,179,204-215,306-319,394,436,439-441,449-455,457-462
+python/sglang/kernels/ops/attention/minimax_sparse/prefill/_union_tile_fp8_sm90_kernels.py
+  s_fd9648b8f9b37f::t_2c0ab6e2f580b0 1-425
+python/sglang/kernels/ops/attention/minimax_sparse/prefill/union_tile_fp8_sm90.py
+  s_fd9648b8f9b37f::t_e21cd4c88bc558 1-505
+python/sglang/kernels/ops/elementwise/hc_triton.py
+  s_fd9648b8f9b37f::t_721befdf101938 1-215
+python/sglang/kernels/ops/gemm/bf16_tiled_small_m_gemm.py
+  s_fd9648b8f9b37f::t_21eba359ee5976 77-94
+python/sglang/kernels/ops/kvcache/msa_v1_compact_dequant.py
+  s_fd9648b8f9b37f::t_a24cfb99e5f1bb 22,24-27,31
+python/sglang/kernels/ops/layernorm/__init__.py
+  s_fd9648b8f9b37f::t_7d6c75c5967ec4 90-92,100-109
+python/sglang/kernels/ops/layernorm/hy4_ihc.py
+  s_fd9648b8f9b37f::t_b5e77e8312a3f6 10-13,768-770,779-784,786-848
+python/sglang/kernels/ops/layernorm/hy4_ihc_cluster.py
+  s_fd9648b8f9b37f::t_497d405f2c9e8f 1-271
+python/sglang/kernels/ops/mamba/__init__.py
+  s_fd9648b8f9b37f::t_e11d133afb30c0 40-61
+python/sglang/kernels/ops/mamba/mamba2_replayssm_spec.py
+  s_fd9648b8f9b37f::t_ac1a5c574c44e4 1-273
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_fd9648b8f9b37f::t_8aaa6a4d92c9c5 826-843
+python/sglang/kernels/ops/mamba/sconv_tracking.py
+  s_fd9648b8f9b37f::t_d5ee550bbe19fa 3-5,44,53-67,77-80
+python/sglang/kernels/plugin_kernels/nvidia/spec.py
+  s_fd9648b8f9b37f::t_7344bce350fb69 356-365
+python/sglang/multimodal_gen/configs/pipeline_configs/base.py
+  s_fd9648b8f9b37f::t_995a92f9046065 183-188,941-964
+python/sglang/multimodal_gen/configs/pipeline_configs/flux.py
+  s_fd9648b8f9b37f::t_0aa1a422239263 42,503
+python/sglang/multimodal_gen/configs/pipeline_configs/hunyuan.py
+  s_fd9648b8f9b37f::t_52364cbd6721c1 91
+python/sglang/multimodal_gen/configs/pipeline_configs/ltx_2.py
+  s_fd9648b8f9b37f::t_477bf4de847cf5 178,680-682
+python/sglang/multimodal_gen/configs/pipeline_configs/minimax_h3.py
+  s_fd9648b8f9b37f::t_de5c0700b444ba 41-42
+python/sglang/multimodal_gen/configs/pipeline_configs/wan.py
+  s_fd9648b8f9b37f::t_b04489ee259e6a 149,330
+python/sglang/multimodal_gen/configs/sample/sampling_params.py
+  s_fd9648b8f9b37f::t_044467d6d582c4 426-434,836-848,1105-1116,1594-1604
+python/sglang/multimodal_gen/runtime/distributed/device_communicators/ipc_a2a_multi.py
+  s_fd9648b8f9b37f::t_b26d43d564c567 49-52
+python/sglang/multimodal_gen/runtime/entrypoints/openai/image_api.py
+  s_fd9648b8f9b37f::t_33478fbf57f0b6 307,432,528
+python/sglang/multimodal_gen/runtime/entrypoints/openai/protocol.py
+  s_fd9648b8f9b37f::t_a04aa079144db6 123-126
+python/sglang/multimodal_gen/runtime/entrypoints/openai/stores.py
+  s_fd9648b8f9b37f::t_f0fc87caad4697 86-144
+python/sglang/multimodal_gen/runtime/entrypoints/openai/video_api.py
+  s_fd9648b8f9b37f::t_494bd03e89aaf0 21,119,123,283-284,897-905,914-925
+python/sglang/multimodal_gen/runtime/entrypoints/openai/video_progress.py
+  s_fd9648b8f9b37f::t_efe4fdbe549d78 1-2,4,12,32-53,58-61,77-93,110-114,127
+python/sglang/multimodal_gen/runtime/loader/component_loaders/vae_loader.py
+  s_fd9648b8f9b37f::t_e4fa5f42e004f9 626-636
+python/sglang/multimodal_gen/runtime/managers/progress_reporter.py
+  s_fd9648b8f9b37f::t_34c816cd48ee94 6,16-18,21-22,25-30,33-41,45-75
+python/sglang/multimodal_gen/runtime/managers/worker_bootstrap.py
+  s_fd9648b8f9b37f::t_300e1f8d2c660d 144,159
+python/sglang/multimodal_gen/runtime/models/vaes/light_decoder.py
+  s_fd9648b8f9b37f::t_f4bcd6915811d2 1-289
+python/sglang/multimodal_gen/runtime/models/vaes/tiny_autoencoder.py
+  s_fd9648b8f9b37f::t_d94d50d3c57532 1-272
+python/sglang/multimodal_gen/runtime/pipelines_core/composed_pipeline_base.py
+  s_fd9648b8f9b37f::t_82f1c67eb36fee 231,239-251
+python/sglang/multimodal_gen/runtime/pipelines_core/preview.py
+  s_fd9648b8f9b37f::t_4ef997c913c54d 1-244
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/decoding.py
+  s_fd9648b8f9b37f::t_f2005a2e6603b2 28-33,424-429,497-547
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/denoising.py
+  s_fd9648b8f9b37f::t_5b150ca1d92b1d 143-146,1855-1858,1870-1886,2282,2319-2322,2326-2327
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/ltx_2/decoding_av.py
+  s_fd9648b8f9b37f::t_ea4c295ceff4c9 80-83,219-230
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/denoise_loop.py
+  s_fd9648b8f9b37f::t_d876cd5ea1a07a 520,533-535,709-715
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/image_canvas.py
+  s_fd9648b8f9b37f::t_f3a4633d39d566 12,28,181-199,211-212,214,228,279
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/stages/decoding.py
+  s_fd9648b8f9b37f::t_5f003d63f1048a 327-330,583-588,612-615,635-642,721-744,842-859
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/stages/denoising.py
+  s_fd9648b8f9b37f::t_d9c98138afc62a 38,999-1010,1039,1775-1788,1805-1806
+python/sglang/multimodal_gen/runtime/server_args/server_args.py
+  s_fd9648b8f9b37f::t_e279f695132700 729-741
+python/sglang/multimodal_gen/runtime/utils/process.py
+  s_fd9648b8f9b37f::t_4c153448dea8c5 6,8,92-111
+python/sglang/multimodal_gen/test/single_test_file/test_ipc_a2a_multi_gpu.py
+  s_fd9648b8f9b37f::t_1234a13627a5e8 586-588,593,596,601,606-613
+python/sglang/multimodal_gen/test/unit/test_latent_preview.py
+  s_fd9648b8f9b37f::t_4b48b6d1b152c8 1-229
+python/sglang/multimodal_gen/test/unit/test_light_decoder.py
+  s_fd9648b8f9b37f::t_4a82838a5eaad4 1-355
+python/sglang/multimodal_gen/test/unit/test_minimax_h3_audio_decode_order.py
+  s_fd9648b8f9b37f::t_45ea411725c368 34,57,65
+python/sglang/multimodal_gen/test/unit/test_minimax_h3_image_resize.py
+  s_fd9648b8f9b37f::t_1e75d1094b61c5 2,4-6,10,23-30,81-85,118,130-187,189,191,196-199,201,203,207,213,215
+python/sglang/multimodal_gen/test/unit/test_wan_animate_2_parallelism.py
+  s_fd9648b8f9b37f::t_84a0a86e387150 953
+python/sglang/multimodal_gen/test/unit/test_worker_bootstrap.py
+  s_fd9648b8f9b37f::t_78358c3414b0b4 4,149-169
+python/sglang/srt/arg_groups/attention_hook.py
+  s_fd9648b8f9b37f::t_bf4aeb7154a17b 34,506-508,579-671
+python/sglang/srt/arg_groups/fields/exec_.py
+  s_fd9648b8f9b37f::t_c6ddf8d9f4bcf5 731
+python/sglang/srt/arg_groups/fields/memory.py
+  s_fd9648b8f9b37f::t_c59850a66113f7 242-246,262-263,277-278
+python/sglang/srt/arg_groups/kv_cache_hook.py
+  s_fd9648b8f9b37f::t_7508e157366479 722-732
+python/sglang/srt/arg_groups/model_overrides/nemotron_h.py
+  s_fd9648b8f9b37f::t_e3df1bb349f065 88-95,98-99
+python/sglang/srt/arg_groups/model_overrides/qwen3_moe.py
+  s_fd9648b8f9b37f::t_c325eb084dbe92 70-73,77,81-82
+python/sglang/srt/beam_search/beam_decode_cuda_graph_runner.py
+  s_fd9648b8f9b37f::t_dc120d1da7e5a3 31-34,51-53,253-255,261-264,268,296,321-328,348-351,360-362
+python/sglang/srt/beam_search/coordinator.py
+  s_fd9648b8f9b37f::t_b49fd8af3bb43d 61,91-99,106-117,136-137,140,571-575
+python/sglang/srt/beam_search/forward_inputs.py
+  s_fd9648b8f9b37f::t_48ae36a90be9c1 24,26,30-33,43-61,71-78
+python/sglang/srt/beam_search/shared_context_attention.py
+  s_fd9648b8f9b37f::t_9c451bf6e28903 18,30-32,60-84,87,164,172-177
+python/sglang/srt/beam_search/shared_context_attention_variable_width.py
+  s_fd9648b8f9b37f::t_42074b97b1529c 1-22,25,27-47,49-54,56-91,93-94,96-225,228-236,238-241,243-260
+python/sglang/srt/beam_search/shared_context_backend.py
+  s_fd9648b8f9b37f::t_462c8ed12bb2fd 19,47-62,97
+python/sglang/srt/configs/hybrid_arch.py
+  s_fd9648b8f9b37f::t_62c74305c53054 37-42
+python/sglang/srt/configs/mamba_utils.py
+  s_fd9648b8f9b37f::t_1b09deaf1b4152 114,138-149,171-175
+python/sglang/srt/configs/nemotron_h.py
+  s_fd9648b8f9b37f::t_18efa13616f50c 457-460
+python/sglang/srt/connector/utils.py
+  s_fd9648b8f9b37f::t_696d997f9fb26c 9,38,49-56
+python/sglang/srt/disaggregation/common/conn.py
+  s_fd9648b8f9b37f::t_bc92aa6779135d 564-568,3433,3439,3444,3460
+python/sglang/srt/disaggregation/decode.py
+  s_fd9648b8f9b37f::t_730427141bfc53 1984-1989,2015-2016,3162-3175,3177-3194
+python/sglang/srt/disaggregation/decode_hicache_mixin.py
+  s_fd9648b8f9b37f::t_6e273adad1d54d 256,259,268-269,272,276,278-281
+python/sglang/srt/disaggregation/prefill.py
+  s_fd9648b8f9b37f::t_6b7069e451c669 27,30,98-100,1645,1755,1763-1765,1794-1801,1813-1818
+python/sglang/srt/distributed/parallel_state.py
+  s_fd9648b8f9b37f::t_088f1367c08b0f 43,186-219,2027-2050,2055,2059,2072-2074,2079-2093,2097
+python/sglang/srt/distributed/pp_sync_window.py
+  s_fd9648b8f9b37f::t_e433458a4b5b7d 1-2,6-7,9-11,52-112
+python/sglang/srt/dllm/mixin/scheduler.py
+  s_fd9648b8f9b37f::t_ae3cef7aed37ed 5,19-21,146,163,201-209,219-221,234-239
+python/sglang/srt/entrypoints/anthropic/serving.py
+  s_fd9648b8f9b37f::t_9e69b803536c27 830,1437-1438,1467-1469
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  s_fd9648b8f9b37f::t_7ef7cb6e6b1c41 137,182
+python/sglang/srt/entrypoints/openai/kimi_k3_wire.py
+  s_fd9648b8f9b37f::t_6f0a08bffa3b0d 10-13,46-63,70-72,96
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_fd9648b8f9b37f::t_77b27c7748aae7 1071
+python/sglang/srt/function_call/ling3_detector.py
+  s_fd9648b8f9b37f::t_fefa61d3dfb6dc 3-4,28-29,35-82
+python/sglang/srt/hardware_backend/npu/attention/ascend_dsv4_backend.py
+  s_fd9648b8f9b37f::t_209bbabb7ec568 84-114
+python/sglang/srt/hardware_backend/npu/dsv4/c128_sidecar_component.py
+  s_fd9648b8f9b37f::t_d0c722cbba2b8f 182,185,206-207,213-232,474-481,507,513,515
+python/sglang/srt/hf_transformers/config.py
+  s_fd9648b8f9b37f::t_7cc4520209c21a 76,127,275-286,312-316
+python/sglang/srt/hf_transformers/processor.py
+  s_fd9648b8f9b37f::t_d8ac938eb65304 285-322,571-587
+python/sglang/srt/kernel_plugins/nvidia/dspark_runtime_binding.py
+  s_fd9648b8f9b37f::t_d63e466655e73b 1-163
+python/sglang/srt/layers/attention/aiter_backend.py
+  s_fd9648b8f9b37f::t_824e12e8f142dc 140,243-269,847-858,936-937,2862-2925,4559-4569,5136-5145
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_fd9648b8f9b37f::t_592979e07b6288 127,1916-1925,1927-1928,1931
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_fd9648b8f9b37f::t_f411e683ad90e1 2030-2035,2037-2038,2041-2042,2044-2045,2259,2265,2274,2282
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_fd9648b8f9b37f::t_e0ad43a8435582 85-88,90-91,421-425,699-714,743,767-770,865,879,889,1083,1095,1901-1924,1994,2004,2015
+python/sglang/srt/layers/attention/linear/inkling_sconv_backend.py
+  s_fd9648b8f9b37f::t_34adda2ff2b8ab 62-65,468,537-542
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_fd9648b8f9b37f::t_8c79932553cc7d 620-623,669,674,679,684,695-721,1367-1372
+python/sglang/srt/layers/attention/linear/kernels/kda_flashinfer.py
+  s_fd9648b8f9b37f::t_1240ea370fc40b 64,70,72-76,78-81,83-85,87,90-91,292-304,321-329
+python/sglang/srt/layers/attention/linear/utils.py
+  s_fd9648b8f9b37f::t_93610be78117d4 108-109
+python/sglang/srt/layers/attention/mamba/mamba.py
+  s_fd9648b8f9b37f::t_c3a2a73f099d46 7-9,716-734,796-811
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  s_fd9648b8f9b37f::t_e7b3440dc0b148 69-71
+python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py
+  s_fd9648b8f9b37f::t_c569db88483d01 22,73,76-88,90,238,259,273,287,298,410
+python/sglang/srt/layers/attention/minimax_sparse_ops/msa_plan.py
+  s_fd9648b8f9b37f::t_cf7284061d4b06 197-221,253-255
+python/sglang/srt/layers/communication/k3_sp_collective.py
+  s_fd9648b8f9b37f::t_c4285c80bac055 167-191
+python/sglang/srt/layers/communication/kda_dwdp/manager.py
+  s_fd9648b8f9b37f::t_61ac8ebc1fce40 1,10,22,36,43,55,64-67,72-196,198-202,207-226,229,232,238,244-247,250-255,257-266,268-283,285-300,352-362,376-377,399-413,415,419-428,446-454
+python/sglang/srt/layers/hyperconnection.py
+  s_fd9648b8f9b37f::t_545003e1d9009d 9-14,23,28-34,413-430,501-521
+python/sglang/srt/layers/linear.py
+  s_fd9648b8f9b37f::t_c4db56fb736d81 149
+python/sglang/srt/layers/logits_processor.py
+  s_fd9648b8f9b37f::t_43dc44d98d205d 428-430,501-504,908,914,1266-1271,1280-1283,1345-1347
+python/sglang/srt/layers/moe/moe_runner/flashinfer_trtllm.py
+  s_fd9648b8f9b37f::t_0905341e0dcd9c 1659-1663,1757-1762,1764-1767,1783-1785,1789-1791,1794,1796-1801,1803-1816
+python/sglang/srt/layers/ple_host_table.py
+  s_fd9648b8f9b37f::t_bc58c02b77cc72 8-12,43,65,67-72,260-263,520-611
+python/sglang/srt/layers/quantization/gguf.py
+  s_fd9648b8f9b37f::t_4ef7488ff8b9ee 250,252-254,256-260
+python/sglang/srt/layers/quantization/modelopt_ggml.py
+  s_fd9648b8f9b37f::t_6cd45d3ce39c0f 1-304
+python/sglang/srt/layers/quantization/modelopt_quant.py
+  s_fd9648b8f9b37f::t_283527908b2342 900-911,1141-1146,1180-1197,2492-2494,2968-2971
+python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+  s_fd9648b8f9b37f::t_199a6a0d107d88 1176-1183,1192,1194
+python/sglang/srt/layers/rotary_embedding/mrope.py
+  s_fd9648b8f9b37f::t_6d87f64b8963a7 268-279
+python/sglang/srt/lora/moe/base_gemm_provider/__init__.py
+  s_fd9648b8f9b37f::t_febc9af44e36ae 113-119
+python/sglang/srt/lora/moe/base_gemm_provider/cutedsl_w4a16.py
+  s_fd9648b8f9b37f::t_b3a4766c77bea0 1-304
+python/sglang/srt/lora/moe/configs/sm100.plans.json
+  s_fd9648b8f9b37f::t_56d3daf3fb40a6 755-822
+python/sglang/srt/lora/moe/families.py
+  s_fd9648b8f9b37f::t_464778cba4d319 39,41-54,56-62
+python/sglang/srt/lora/moe/quant_info.py
+  s_fd9648b8f9b37f::t_25abdc556f87a9 73-74,76,78,164-192,196-197,207,212-213,227,230-234,237,239,244,247-248,252,258,345-347,378-420
+python/sglang/srt/lora/moe/runner.py
+  s_fd9648b8f9b37f::t_e5ffb25943c3ab 200
+python/sglang/srt/managers/cache_controller.py
+  s_fd9648b8f9b37f::t_7b6ca8b114de35 1033,1084-1107,1139
+python/sglang/srt/managers/io_struct.py
+  s_fd9648b8f9b37f::t_e4d22a69d703e9 169-173
+python/sglang/srt/managers/min_free_slots_delayer.py
+  s_fd9648b8f9b37f::t_fda1e1a248dbad 8,14-16,22-28
+python/sglang/srt/managers/mm_utils.py
+  s_fd9648b8f9b37f::t_8f1f2cf0c1c87f 119-128,133-134,137-140,142-143
+python/sglang/srt/managers/multimodal_processor.py
+  s_fd9648b8f9b37f::t_d2ab618b996d9f 111-117
+python/sglang/srt/managers/req.py
+  s_fd9648b8f9b37f::t_3cbc0d95355a73 103-106,402-404,550-551,1208-1213,1577
+python/sglang/srt/managers/req_types.py
+  s_fd9648b8f9b37f::t_84b5114df724d9 610-612,614,619,621,627,631,771-773,841-842,920-922
+python/sglang/srt/managers/schedule_policy.py
+  s_fd9648b8f9b37f::t_2d982d9bf0f2c1 400-404,742-743,745-746,1477
+python/sglang/srt/managers/scheduler.py
+  s_fd9648b8f9b37f::t_d38f79a822dd4a 88,250,682-683,919-928,1416,1424,1571-1577,3511,3682-3684,3919-3923,4109-4113,4128-4152,5202-5217
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  s_fd9648b8f9b37f::t_5499fd1c6758df 194-195
+python/sglang/srt/managers/scheduler_components/request_retirer.py
+  s_fd9648b8f9b37f::t_baf6a7ae2b7a92 4,212-233
+python/sglang/srt/mem_cache/allocator/base.py
+  s_fd9648b8f9b37f::t_fb716f4cc05461 148,228-231,236-238,251-273
+python/sglang/srt/mem_cache/allocator/hisparse.py
+  s_fd9648b8f9b37f::t_1cf32ec6b17897 42-47
+python/sglang/srt/mem_cache/allocator/swa.py
+  s_fd9648b8f9b37f::t_19538037eb9727 239-242,259
+python/sglang/srt/mem_cache/hicache_key_scheme.py
+  s_fd9648b8f9b37f::t_3dd0f0dec83a7a 34-39,49,65-98
+python/sglang/srt/mem_cache/hicache_storage.py
+  s_fd9648b8f9b37f::t_eb8794a56e3f8c 19,55-57,110-112,976-979,1058-1076,1124,1154-1158,1165-1169,1180-1198,1219-1223,1253-1255,1263,1309-1311,1314,1319-1321,1504-1510,1521-1523
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  s_fd9648b8f9b37f::t_f7456888086182 66,603-866
+python/sglang/srt/mem_cache/kv/alloc/chain.py
+  s_fd9648b8f9b37f::t_fdcda8c063e67e 1170,1199,1226
+python/sglang/srt/mem_cache/kv/alloc/demand.py
+  s_fd9648b8f9b37f::t_146d2f48411f6d 6,8,83-153,171,184-186,256-272,274-275,368-479,487-489,533,555,578,600,634
+python/sglang/srt/mem_cache/kv/layout/state.py
+  s_fd9648b8f9b37f::t_3b685c10a8e267 235
+python/sglang/srt/mem_cache/kv/state_policy.py
+  s_fd9648b8f9b37f::t_c4230c73f571e0 34
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_fd9648b8f9b37f::t_980ba986d1daa2 214-217,1486-1599,1612,1670-1672,1681-1682,1711-1715,1719,1726-1745,1755-1770,1982-1984,2046-2048,4164-4165,4167-4176,4185-4188
+python/sglang/srt/mem_cache/layout/fused_draft.py
+  s_fd9648b8f9b37f::t_28614b8b200d06 597,605-606,616-618,682-737
+python/sglang/srt/mem_cache/memory_pool.py
+  s_fd9648b8f9b37f::t_387cfb8dd7b70b 651,670-671,678,787-823,864-866,868-869,871-873,958-973,1254,1288,1567
+python/sglang/srt/mem_cache/memory_pool_host.py
+  s_fd9648b8f9b37f::t_8dee1964d0669b 17,335,389,509,518,550,645,665,738,758,880,954,1037,1056,1161,1243,1265
+python/sglang/srt/mem_cache/pool_host/_kvcacheio.py
+  s_fd9648b8f9b37f::t_51df72058836b0 62-74
+python/sglang/srt/mem_cache/pool_host/dsa.py
+  s_fd9648b8f9b37f::t_565a9dc0625755 20,306,326,366,412,480,545,617,645
+python/sglang/srt/mem_cache/prefill_budget.py
+  s_fd9648b8f9b37f::t_59ce7e95898e42 28,42,46,333,339-340,576,721,1238,1246-1250,1252,1255-1258,1281-1288,1290-1293,1295-1306
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  s_fd9648b8f9b37f::t_db858d4e70e58d 650-654
+python/sglang/srt/mem_cache/unified_cache/components/mamba.py
+  s_fd9648b8f9b37f::t_54b6be4415fdb5 1000-1006,1121-1122,1125-1126,1329-1345,1349-1350
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  s_fd9648b8f9b37f::t_13bf1904128ff3 519-520
+python/sglang/srt/model_executor/encoder_swa_replay.py
+  s_fd9648b8f9b37f::t_363f0da87d18f7 41-42,46-48,50-52,54-58
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_fd9648b8f9b37f::t_b37c230ec05e9e 130-138,143-156
+python/sglang/srt/model_executor/model_runner.py
+  s_fd9648b8f9b37f::t_0d075afc0b1e20 478-479,1884,1888,1958-1960
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_fd9648b8f9b37f::t_0e6b8fe1adfd33 284-290,612,717-721,1538,1609,1653-1661,1804-1805,1807,1815,2123-2137
+python/sglang/srt/model_loader/loader.py
+  s_fd9648b8f9b37f::t_5c602796f50308 372-379,1827,1831-1832,2027,2056-2057,2069-2073,3312-3313,3325-3329,3331,3337-3338,3446-3455,3704,3706-3707
+python/sglang/srt/model_loader/weight_utils.py
+  s_fd9648b8f9b37f::t_d606d540873db8 1918-1920
+python/sglang/srt/models/gemma4_causal.py
+  s_fd9648b8f9b37f::t_ff5aca76516653 113-131,964,969,979,984,1414-1416
+python/sglang/srt/models/hunyuan_v4_flash.py
+  s_fd9648b8f9b37f::t_8f49b858df52a5 34-37,49-50,61-64,97,1077-1094,1148,1157-1167,1175,1178-1188,1334,1339,1357-1361,1372-1373,1393-1394,1425,1430-1431,1434,1440-1441,1454,1466,1498-1504,1519,1546-1564
+python/sglang/srt/models/kimi_k3.py
+  s_fd9648b8f9b37f::t_ddef0a79eeb6bd 625,841-848,883-907,956,1470-1481,1485,1490,1493-1499,1530-1547,1609-1613,1623,1628,1648,2957,3127-3138,3430,3446-3448,3621,3696,3698,3748,3752-3756,3789-3794
+python/sglang/srt/models/minimax_m3_vl.py
+  s_fd9648b8f9b37f::t_a41da199976bbb 94,114-128,159-160,162-164,401-405
+python/sglang/srt/models/qwen2_moe.py
+  s_fd9648b8f9b37f::t_8379f01a7ad27b 823-829,831-835
+python/sglang/srt/models/qwen3_5.py
+  s_fd9648b8f9b37f::t_f9777c7f171bef 170,180-183,889-896,3011
+python/sglang/srt/multimodal/multimodal_processor_mixin.py
+  s_fd9648b8f9b37f::t_61a662bb29b9e1 54-55,189-197,199-202
+python/sglang/srt/multimodal/processors/glm4v.py
+  s_fd9648b8f9b37f::t_fd313f71ac35f9 515,688-694
+python/sglang/srt/multimodal/processors/kimi_k3.py
+  s_fd9648b8f9b37f::t_47795c473e6394 266-269,276-278,523,677,924,1005-1006
+python/sglang/srt/multimodal/processors/minimax_m3_vl.py
+  s_fd9648b8f9b37f::t_e42e4f441cfa4b 479
+python/sglang/srt/multimodal/processors/muse_spark_omni.py
+  s_fd9648b8f9b37f::t_13d9969b74290f 687,772,1082-1086,1089-1093
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_fd9648b8f9b37f::t_12fe40ded88825 454,958-960
+python/sglang/srt/parser/template_detection.py
+  s_fd9648b8f9b37f::t_6bdb98e663f866 170-171,185-187,214-251,318-319,355,553-556,616-619,679,731
+python/sglang/srt/ray/http_server.py
+  s_fd9648b8f9b37f::t_0390670d2f6314 38,48
+python/sglang/srt/rocm_muse_spark/muse_moe_flydsl.py
+  s_fd9648b8f9b37f::t_f1313bafdedb46 53-55
+python/sglang/srt/runtime_context.py
+  s_fd9648b8f9b37f::t_7b0c674d312b62 587-590,1706,1708
+python/sglang/srt/rust_server/server.py
+  s_fd9648b8f9b37f::t_1916cc05f982aa 993-995,1025-1034
+python/sglang/srt/server_args.py
+  s_fd9648b8f9b37f::t_5023dd2af8ed7b 368
+python/sglang/srt/session/session_controller.py
+  s_fd9648b8f9b37f::t_6ec165b686d23b 20,46,49,81-90,218-227,332-349,369,376-395,415-417,419,443,536-541,543-548
+python/sglang/srt/session/streaming_session.py
+  s_fd9648b8f9b37f::t_184665c2b26928 4,15,52,60-66,165-169,247-248,250,277-279
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_fd9648b8f9b37f::t_3fee0e7848abbe 5,530,551,682,744-748,761
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_fd9648b8f9b37f::t_6c83738b86daa0 13,180,616-636,640-643,820-821,883-887
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_fd9648b8f9b37f::t_056d12bdd0d9da 8,152-155,1538-1544
+python/sglang/srt/speculative/spec_utils.py
+  s_fd9648b8f9b37f::t_e7f0dc8a128621 1108-1134
+python/sglang/test/ascend/test_npu_rl_utils.py
+  s_fd9648b8f9b37f::t_ea2352e9e5e957 11,13,28,90-102,340,343-348,350-354,468,478-482,486,525-529,797-1074
+python/sglang/test/kernels/beam_shared_context_variable_width.py
+  s_fd9648b8f9b37f::t_182a84d6fee274 1-214
+python/sglang/test/kits/streaming_session_kit.py
+  s_fd9648b8f9b37f::t_d9e56fb9fc140a 10-11,20,450-524
+python/sglang/test/mlu/test_utils.py
+  s_fd9648b8f9b37f::t_4546de5c56dd84 1-3
+python/sglang/test/scheduler_test_utils.py
+  s_fd9648b8f9b37f::t_0beda6757c7e0a 39
+rust/sglang-processor/README.md
+  s_fd9648b8f9b37f::t_4ce2da0e66cb90 351-357
+rust/sglang-processor/src/openai/chat/tools.rs
+  s_fd9648b8f9b37f::t_31ad4ac22b4ba7 1-476
+rust/sglang-processor/src/openai/mod.rs
+  s_fd9648b8f9b37f::t_9ffd3bc11bf4ea 30-32
+rust/sglang-processor/src/openai/wire.rs
+  s_fd9648b8f9b37f::t_e6b8aa92ba8833 313,317-318,320-335
+rust/sglang-server/Cargo.toml
+  s_fd9648b8f9b37f::t_902abd278e0682 33
+rust/sglang-server/src/api_server/http/native_api.rs
+  s_fd9648b8f9b37f::t_5e4f2a1e67c899 669,701-707,722,1370,1673-1675,1677-1680,1713-1716,1721,1725-1731,1764,1770-1774,1831,1838,2118-2142
+rust/sglang-server/src/lib.rs
+  s_fd9648b8f9b37f::t_4b73669099fd74 218-227
+rust/sglang-server/src/message/io_struct.rs
+  s_fd9648b8f9b37f::t_ae3b162d29393c 1247,1260,1275
+rust/sglang-server/src/message/request.rs
+  s_fd9648b8f9b37f::t_727bc92f521060 40-44,574-575,831-833,888,902-904,925,931,1150-1153,1155,1163-1165,1219-1220,1702,1717
+rust/sglang-server/src/message/sampling.rs
+  s_fd9648b8f9b37f::t_6469169ae83494 12,18-19,227,536,546-552,1179-1284
+rust/sglang-server/src/utils.rs
+  s_fd9648b8f9b37f::t_70531a3dadb1bd 16-60
+rust/sglang-server/src/utils/prometheus.rs
+  s_fd9648b8f9b37f::t_8968db89e54c70 17-18,638,640,648,650,654-655,663
+scripts/ci/npu/npu_ci_install_dependency.sh
+  s_fd9648b8f9b37f::t_9bec4c25f9fc1a 12-14,94-95
+scripts/ci/rerun_test_groups.json
+  s_fd9648b8f9b37f::t_6ecc4037756483 184-185,255,299-302
+scripts/ci/test_cli_lane.py
+  s_fd9648b8f9b37f::t_28a773ee24654c 1-64
+scripts/ci/test_vlm_routing.py
+  s_fd9648b8f9b37f::t_f33f01356fea52 94-98
+sgl-router/REFERENCE.md
+  s_fd9648b8f9b37f::t_05562427ca2f77 291-309,312
+sgl-router/src/proxy/mod.rs
+  s_fd9648b8f9b37f::t_8dc7b843b759b6 15,21,142-143,169-191,223,232-280,309-330,365,371,381-382,397-398,401,469,484-485,503,509-511,663,677,784,901,942,979,1024,1061,1134-1137,1139-1157,1161-1167,1172-1173,1180-1181,1184-1238
+sgl-router/src/server/app_context.rs
+  s_fd9648b8f9b37f::t_0c5467123359cf 135
+sgl-router/src/server/error.rs
+  s_fd9648b8f9b37f::t_ad482766a77a65 122-126,248-250,284,319,421-424,781-789
+sgl-router/src/server/metrics.rs
+  s_fd9648b8f9b37f::t_e2d5ed71cc2951 27,495,550-578,835-849,1179-1199,2034-2049
+sgl-router/src/server/routes/chat.rs
+  s_fd9648b8f9b37f::t_90a5b7b5c3f00b 43-44,137,140,190
+sgl-router/src/server/routes/chat/forward.rs
+  s_fd9648b8f9b37f::t_953137b95c89ce 16,48,170-175,177-221,229,308,375,565,576,585-590,595,644,688,1204,1223,1243
+sgl-router/src/server/routes/chat/preparation.rs
+  s_fd9648b8f9b37f::t_9d117c877e1c5e 79,112-117
+sgl-router/src/server/routes/messages.rs
+  s_fd9648b8f9b37f::t_6faeedb625af31 5,12,24-26,34,47-52
+sgl-router/tests/proxy/chat_routing.rs
+  s_fd9648b8f9b37f::t_338f9fb6fe1fdf 10,1183,1242,1295,1406,1442,1482
+sgl-router/tests/proxy/h2c_forward.rs
+  s_fd9648b8f9b37f::t_de9c9d86d4ac1d 29,71,97,166
+sgl-router/tests/proxy/retry.rs
+  s_fd9648b8f9b37f::t_b7b26334bbbb7c 344-571
+test/manual/ascend/test_npu_deterministic_inference.py
+  s_fd9648b8f9b37f::t_bb2b2c5698b504 1-178
+test/manual/beam_search/test_beam_parity.py
+  s_fd9648b8f9b37f::t_06185a64db9342 9-10,187-223
+test/registered/amd/perf/mi35x/test_qwen35_fp8_perf_mi35x.py
+  s_fd9648b8f9b37f::t_dffd04ac7b1425 19-22
+test/registered/amd/test_muse_moe_flydsl_bf16_tiles_gfx950.py
+  s_fd9648b8f9b37f::t_6ce9d510915d26 1-61
+test/registered/attention/test_aiter_mla_prefix_fused_k.py
+  s_fd9648b8f9b37f::t_2743de57dae326 1-179
+test/registered/attention/test_kda_decode_flashinfer.py
+  s_fd9648b8f9b37f::t_81fef954911d9d 31,249-282,322-382
+test/registered/attention/unittests/gdn/test_gdn_lossless_verify.py
+  s_fd9648b8f9b37f::t_6bc512014acf84 159
+test/registered/attention/unittests/gdn/test_gdn_replayssm_direct_commit.py
+  s_fd9648b8f9b37f::t_4271848ff537bd 142,158-160
+test/registered/attention/unittests/hybrid_linear/test_kda_fused_accept_indices.py
+  s_fd9648b8f9b37f::t_1ea074843cbd86 3,6-9,11-12,14,32-34,36-38,40,49,52,54-56,58,60-61,64,70,72,74,76-84,86,92,99,103,106-107,126
+test/registered/e2e/models/test_qwen3_mlu.py
+  s_fd9648b8f9b37f::t_0e33cd28137fbb 1-38
+test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py
+  s_fd9648b8f9b37f::t_1d1a2e9b354253 1-120
+test/registered/kernels/ops/attention/qsa/test_qsa_hip_splitk_decode.py
+  s_fd9648b8f9b37f::t_678d655fc64834 1-100
+test/registered/kernels/ops/attention/test_beam_shared_context_variable_width.py
+  s_fd9648b8f9b37f::t_3d5e2bd09aa2c7 1-311
+test/registered/kernels/ops/attention/test_cute_dsl_fp8_paged_mqa_logits.py
+  s_fd9648b8f9b37f::t_e1e3e17b24c937 8-9,25-38,128-215
+test/registered/kernels/ops/attention/test_dsa_prefill_fp8_indexer.py
+  s_fd9648b8f9b37f::t_66d774d1f81396 342-343,349-352
+test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py
+  s_fd9648b8f9b37f::t_e14418044eb50c 10,399-440
+test/registered/kernels/ops/attention/test_inkling2_decode_partials_sm90.py
+  s_fd9648b8f9b37f::t_e90ae9a3cbbe0d 118-151,175-202,232,236,246-249,257-260,274-275
+test/registered/kernels/ops/attention/test_inkling2_rel_verify_mxfp8_sm120.py
+  s_fd9648b8f9b37f::t_b0b3839f083151 402
+test/registered/kernels/ops/attention/test_kda_fused_verify_backend.py
+  s_fd9648b8f9b37f::t_6279bf93782592 158
+test/registered/kernels/ops/attention/test_minimax_sm90_sparse_attn.py
+  s_fd9648b8f9b37f::t_b1f937a4668f3b 1-399
+test/registered/kernels/ops/elementwise/test_hc_combine_norm_hip.py
+  s_fd9648b8f9b37f::t_7f4f3915da95f7 1-69
+test/registered/kernels/ops/kvcache/test_page_unified_host_pool.py
+  s_fd9648b8f9b37f::t_0ff68f5d37965d 15,297-383
+test/registered/kernels/ops/layernorm/test_hy4_ihc_cluster.py
+  s_fd9648b8f9b37f::t_b375415886e263 1-326
+test/registered/kernels/ops/lora/test_moe_lora_cutedsl_w4a16_provider_numerics.py
+  s_fd9648b8f9b37f::t_501870f7c85cba 1-283
+test/registered/kernels/ops/lora/test_moe_lora_cutedsl_w4a16_smoke.py
+  s_fd9648b8f9b37f::t_30268d0d93c4c6 1-106
+test/registered/kernels/ops/mamba/test_mamba2_replayssm_spec.py
+  s_fd9648b8f9b37f::t_5b6d58bcca6644 1-205
+test/registered/kernels/ops/mamba/test_sconv_tracking.py
+  s_fd9648b8f9b37f::t_7fc2ecc10b83b2 1-2,18-23,84-119
+test/registered/npu/accuracy/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_8p_gpqa.py
+  s_fd9648b8f9b37f::t_a0fc83709568a4 78,100-101
+test/registered/npu/rl/routing/test_npu_return_routed_experts.py
+  s_fd9648b8f9b37f::t_934840bc454cb9 1-331
+test/registered/npu/rl/state_transitions/test_npu_weight_version_spans.py
+  s_fd9648b8f9b37f::t_e89ee19b805739 1-261
+test/registered/npu/rl/weight_transfer/test_npu_lora_load_from_tensor.py
+  s_fd9648b8f9b37f::t_68c0182610b42d 1-142
+test/registered/npu/rl/weight_transfer/test_npu_lora_load_from_tensor_tp2.py
+  s_fd9648b8f9b37f::t_13c0bbfca5225d 1-88
+test/registered/openai_server/validation/test_malformed_requests.py
+  s_fd9648b8f9b37f::t_4bb0001792fe21 21,183-185
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_hybrid_bitexact.py
+  s_fd9648b8f9b37f::t_036ecfe67e4e15 56,58,90,559-597
+test/registered/rotary/test_mrope_1d_text_hip.py
+  s_fd9648b8f9b37f::t_00414b7b2c782a 1-55
+test/registered/sessions/test_session_control.py
+  s_fd9648b8f9b37f::t_9a899ca6f58e4b 11,29,475-476,696-697,701,705-722,785-817
+test/registered/sessions/test_streaming_session_extra.py
+  s_fd9648b8f9b37f::t_c63d8e4e7b5540 4-7,16,30
+test/registered/unit/beam_search/test_beam_decode_cuda_graph_runner.py
+  s_fd9648b8f9b37f::t_5b5909310250c3 49
+test/registered/unit/beam_search/test_fast_vocab_selection.py
+  s_fd9648b8f9b37f::t_5efff97b79dde8 1-44
+test/registered/unit/beam_search/test_launch_half_sync_free.py
+  s_fd9648b8f9b37f::t_fb3fb7c1dff289 12,71,75-90,109-112,142,165,167-170,193-212
+test/registered/unit/beam_search/test_shared_context_attention_variable_width.py
+  s_fd9648b8f9b37f::t_35ab8b36111987 1-356
+test/registered/unit/bench/test_one_batch_dp_listeners.py
+  s_fd9648b8f9b37f::t_bb1d4cdada6c8b 50-52,64,115-116,223-224,256-261,264-266,303
+test/registered/unit/cli/test_serve_backends.py
+  s_fd9648b8f9b37f::t_b4a0af5fe393d1 590,600-602,608,612,615-618,651,669,682
+test/registered/unit/configs/test_linear_state_dtype.py
+  s_fd9648b8f9b37f::t_23a7a7cf973628 1
+test/registered/unit/connector/test_connector_utils.py
+  s_fd9648b8f9b37f::t_dceb8b522fc6a1 30-41,72-104
+test/registered/unit/disaggregation/test_decode_hicache_tree_core.py
+  s_fd9648b8f9b37f::t_193edb752a000c 318,345-361,363-387,389-409,437
+test/registered/unit/disaggregation/test_decode_queue_cleanup.py
+  s_fd9648b8f9b37f::t_e7706218593e21 19,31,315-322,324-399,402-404,423-424,462-463,486-487,514,516,598-599,639,641,673,692-694,716-927
+test/registered/unit/disaggregation/test_prefill_dp_rank.py
+  s_fd9648b8f9b37f::t_a44aab5a9e48eb 1-60
+test/registered/unit/distributed/test_pp_comm_overlap.py
+  s_fd9648b8f9b37f::t_35387225153a20 351-444
+test/registered/unit/distributed/test_pp_sync_send_window.py
+  s_fd9648b8f9b37f::t_9eac1888a5179f 3-5,7,9-14,18,73-199
+test/registered/unit/entrypoints/test_tokenizer_intra_op_threads.py
+  s_fd9648b8f9b37f::t_ce4c8ea27161e2 1-60
+test/registered/unit/function_call/test_function_call_parser.py
+  s_fd9648b8f9b37f::t_0b8fff8bab95f5 4291-4368
+test/registered/unit/kernel_plugins/nvidia/_fakes.py
+  s_fd9648b8f9b37f::t_bb372922c5e604 138-148
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_runtime.py
+  s_fd9648b8f9b37f::t_99da82a8b01abf 14-18,33,581-793
+test/registered/unit/layers/attention/linear/test_kda_fused_accept_rows.py
+  s_fd9648b8f9b37f::t_4e467403eb1c53 1-193
+test/registered/unit/layers/attention/test_fused_draft_window_metadata.py
+  s_fd9648b8f9b37f::t_82718e20ff426a 16,42-47,50-51,566-572,574-575,583,627-634,637,640,645,648,653-654,662-664,681,683,688-690,720-724,726-748,755,759-795,798-830
+test/registered/unit/layers/attention/test_linear_attn_config.py
+  s_fd9648b8f9b37f::t_36bca244ff3b33 1
+test/registered/unit/layers/attention/test_linear_attn_draft_state.py
+  s_fd9648b8f9b37f::t_2225502733d97e 1
+test/registered/unit/layers/attention/test_minimax_msa_v1_qmul4_capability.py
+  s_fd9648b8f9b37f::t_0e68d754bb6923 1-92
+test/registered/unit/layers/attention/test_minimax_sparse_nvfp4_idle.py
+  s_fd9648b8f9b37f::t_770c6a96aa17ec 82-83
+test/registered/unit/layers/attention/test_qsa_paged_prefill_dispatch.py
+  s_fd9648b8f9b37f::t_d121827b7232d9 1-296
+test/registered/unit/layers/moe/paged_experts/test_paged_experts.py
+  s_fd9648b8f9b37f::t_1ad36123c3d64c 639-640,730-731
+test/registered/unit/layers/moe/test_muse_moe_tile_bounds.py
+  s_fd9648b8f9b37f::t_690e366534b0de 3-4,28,32
+test/registered/unit/layers/quantization/test_modelopt_ggml.py
+  s_fd9648b8f9b37f::t_c1234453adc8e5 1-301
+test/registered/unit/layers/quantization/test_modelopt_ggml_gpu.py
+  s_fd9648b8f9b37f::t_16ba719561bf3d 1-184
+test/registered/unit/layers/test_dsv41_hip_prefill_graph_tail.py
+  s_fd9648b8f9b37f::t_2f0fd1a370cb48 329
+test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py
+  s_fd9648b8f9b37f::t_64d850b307d86a 112-118,120-127,134-136,161-172
+test/registered/unit/layers/test_logits_in_lm_head_dtype.py
+  s_fd9648b8f9b37f::t_ebf5049852ac3d 1-60
+test/registered/unit/lora/test_lora_moe_inplace_unit.py
+  s_fd9648b8f9b37f::t_86b3d85c41c8b7 74
+test/registered/unit/lora/test_moe_lora_plan_tables.py
+  s_fd9648b8f9b37f::t_03309a62937951 65-67
+test/registered/unit/lora/test_moe_lora_w4a16_selection.py
+  s_fd9648b8f9b37f::t_2244379481c978 1-304
+test/registered/unit/managers/test_min_free_slots_delayer.py
+  s_fd9648b8f9b37f::t_b5017f909ddb79 1-65
+test/registered/unit/managers/test_mix_with_running_mamba_track.py
+  s_fd9648b8f9b37f::t_da9f6c58aa6355 11,74,294-296
+test/registered/unit/managers/test_mm_pad_input_tokens.py
+  s_fd9648b8f9b37f::t_acee6853ba6ddb 5-6,10-12,16,26-138
+test/registered/unit/managers/test_prefill_adder.py
+  s_fd9648b8f9b37f::t_37969892901c0b 1260,1647-1716,1946
+test/registered/unit/managers/test_prefill_demand_agreement.py
+  s_fd9648b8f9b37f::t_f7a77639a95e80 346
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_fd9648b8f9b37f::t_f23884b8842286 18
+test/registered/unit/managers/test_scheduler_moe_config.py
+  s_fd9648b8f9b37f::t_c02e0488113483 93
+test/registered/unit/managers/test_scheduler_sampling_mask_validation.py
+  s_fd9648b8f9b37f::t_fbfb61576d2bb9 187
+test/registered/unit/mem_cache/kv/test_declared_parts.py
+  s_fd9648b8f9b37f::t_ca438e822427db 3466-3470
+test/registered/unit/mem_cache/kv/test_forward_state_slots.py
+  s_fd9648b8f9b37f::t_9a3195a7471167 306-310,315-319,324-328,435-439
+test/registered/unit/mem_cache/kv/test_request_demand.py
+  s_fd9648b8f9b37f::t_9e2ce6b6541527 5,717-1077
+test/registered/unit/mem_cache/kv/test_request_rows.py
+  s_fd9648b8f9b37f::t_6288004f7b4fa8 92-95
+test/registered/unit/mem_cache/kv/test_running_window_pricing.py
+  s_fd9648b8f9b37f::t_1af61a4643f7b3 1-71
+test/registered/unit/mem_cache/test_dsv4_hicache_l3.py
+  s_fd9648b8f9b37f::t_e310f06351859a 24,132-220
+test/registered/unit/mem_cache/test_fused_draft_placement.py
+  s_fd9648b8f9b37f::t_3f2fd339048f62 635-638,701-702,717,719-720,747-748,764,799-1003
+test/registered/unit/mem_cache/test_hicache_unified_file_chunks.py
+  s_fd9648b8f9b37f::t_d75c2fdcfae01d 13,17,26-27,289-361
+test/registered/unit/mem_cache/test_hicache_unified_key_scheme.py
+  s_fd9648b8f9b37f::t_97b29453330606 17-19,21-25,108-211
+test/registered/unit/mem_cache/test_hybrid_cache_checkpoints_level.py
+  s_fd9648b8f9b37f::t_c77b223ac84d92 161-171
+test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
+  s_fd9648b8f9b37f::t_2b1e7d3dcaa090 546-547,619,639-640,865-921
+test/registered/unit/mem_cache/test_page_unified_layout.py
+  s_fd9648b8f9b37f::t_95c117e37ac0b8 9-10,14-19,21,26-28,30,50-351
+test/registered/unit/mem_cache/test_session_token_share_unit.py
+  s_fd9648b8f9b37f::t_947fcfe05a918f 8-9,34,36,44,55,110-149,209-257,487-529
+test/registered/unit/mem_cache/test_streaming_session_unit.py
+  s_fd9648b8f9b37f::t_9c14604471fd3c 109-110,156-171
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_load_back.py
+  s_fd9648b8f9b37f::t_147721f13236c4 4,9-14,623-624,641,644,664,674,677,697-698,707,717-726,728-729,749,758,778,781-818,825-826,832-940
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  s_fd9648b8f9b37f::t_96e5a0eade936e 403-477
+test/registered/unit/model_executor/test_deep_gemm_budget_participation.py
+  s_fd9648b8f9b37f::t_e932a5cfdcc093 55-56
+test/registered/unit/model_loader/test_default_model_loader.py
+  s_fd9648b8f9b37f::t_a340674cc9fe17 393,562-600
+test/registered/unit/models/test_inkling2.py
+  s_fd9648b8f9b37f::t_10eebd7ff13a5d 1432
+test/registered/unit/models/test_inkling2_sm90.py
+  s_fd9648b8f9b37f::t_0a48969fc2ad84 92-94
+test/registered/unit/models/test_kimi_k3_bfa_overlap.py
+  s_fd9648b8f9b37f::t_454fae62eda078 242
+test/registered/unit/models/test_minimax_m31_model.py
+  s_fd9648b8f9b37f::t_c199f685617690 403,466
+test/registered/unit/models/test_minimax_m3_vl_language_model_only.py
+  s_fd9648b8f9b37f::t_bc0791052d6eea 1-473
+test/registered/unit/models/test_qwen4_exp_packed_in_proj_gfx950.py
+  s_fd9648b8f9b37f::t_9d4d1af3b786b5 1-50
+test/registered/unit/models/test_qwen4_ple_verify.py
+  s_fd9648b8f9b37f::t_6f23bd9fdfcc9e 1-2,196-251
+test/registered/unit/models/test_shared_experts_layout_per_role.py
+  s_fd9648b8f9b37f::t_b715f18208fb13 1
+test/registered/unit/multimodal/rust/shared/test_rust_server_extension.py
+  s_fd9648b8f9b37f::t_da9a5c1a42503a 1157-1212
+test/registered/unit/multimodal/test_base_processor_bad_input.py
+  s_fd9648b8f9b37f::t_d96d2bbe37cfa4 18-19,256-314
+test/registered/unit/multimodal/test_kimi_k3_gpu_preprocess.py
+  s_fd9648b8f9b37f::t_62b93437df816b 4-5,16-20,176-234
+test/registered/unit/npu/attention/test_npu_ascend_backend_unit.py
+  s_fd9648b8f9b37f::t_237d770e3f2e41 1-1526
+test/registered/unit/npu/attention/test_npu_ascend_dsa_backend.py
+  s_fd9648b8f9b37f::t_235905dccaf22d 1-816
+test/registered/unit/npu/attention/test_npu_ascend_dsv4_backend.py
+  s_fd9648b8f9b37f::t_abbb8af702ec91 31,681-740
+test/registered/unit/npu/attention/test_npu_ascend_dsv4_backend_unit.py
+  s_fd9648b8f9b37f::t_f97bbed4ecc93e 1-4268
+test/registered/unit/npu/attention/test_npu_ascend_gdn_backend.py
+  s_fd9648b8f9b37f::t_428fd369c8a230 1-576
+test/registered/unit/npu/attention/test_npu_ascend_hybrid_linear_attn.py
+  s_fd9648b8f9b37f::t_d3817b587d544e 1-434
+test/registered/unit/npu/attention/test_npu_ascend_kda_backend.py
+  s_fd9648b8f9b37f::t_cb518239a05004 1-613
+test/registered/unit/npu/attention/test_npu_mla_preprocess_fused.py
+  s_fd9648b8f9b37f::t_cbe391d9aab5c7 1-300
+test/registered/unit/npu/batch_invariant_ops/test_npu_batch_invariant_ops.py
+  s_fd9648b8f9b37f::t_d1a547be16a0ef 1-184
+test/registered/unit/npu/disaggregation/test_npu_ascend_conn.py
+  s_fd9648b8f9b37f::t_e4e8433bab62b7 1-216
+test/registered/unit/npu/disaggregation/test_npu_ascend_transfer_engine.py
+  s_fd9648b8f9b37f::t_45bba6e64660ef 1-209
+test/registered/unit/npu/dsv4/test_npu_c128_sidecar_component.py
+  s_fd9648b8f9b37f::t_abfd695ba443cb 1-919
+test/registered/unit/npu/dsv4/test_npu_dsv4_allocator.py
+  s_fd9648b8f9b37f::t_582db302b208ab 1-660
+test/registered/unit/npu/dsv4/test_npu_dsv4_common_hooks.py
+  s_fd9648b8f9b37f::t_c66a2eb02e8f1d 1-329
+test/registered/unit/npu/dsv4/test_npu_dsv4_memory_pool.py
+  s_fd9648b8f9b37f::t_84a8a9277a5588 1-981
+test/registered/unit/npu/dsv4/test_npu_dsv4_mhc.py
+  s_fd9648b8f9b37f::t_0fd03aecd02dbc 1-36
+test/registered/unit/npu/dsv4/test_npu_dsv4_req_to_token_pool.py
+  s_fd9648b8f9b37f::t_b151e4b650d2b2 1-184
+test/registered/unit/npu/dsv4/test_npu_dsv4_rope.py
+  s_fd9648b8f9b37f::t_8eb957a1b31595 1-266
+test/registered/unit/npu/graph_runner/test_npu_cudagraph_backend_capture.py
+  s_fd9648b8f9b37f::t_2f0e782716c2dd 1-132
+test/registered/unit/npu/graph_runner/test_npu_piecewise_backend.py
+  s_fd9648b8f9b37f::t_0f8a559e87303a 1-197
+test/registered/unit/npu/graph_runner/test_npu_vit_graph_runner.py
+  s_fd9648b8f9b37f::t_19d3311024eb9b 1-113
+test/registered/unit/npu/lora/test_ascend_backend.py
+  s_fd9648b8f9b37f::t_09c20dfac94cc2 1-212
+test/registered/unit/npu/mem_cache/test_npu_host_memory.py
+  s_fd9648b8f9b37f::t_9d79542185c993 1-556
+test/registered/unit/npu/mem_cache/test_npu_memcache_meta_service.py
+  s_fd9648b8f9b37f::t_b2e34f96f429bb 1-125
+test/registered/unit/npu/mem_cache/test_npu_memcache_store.py
+  s_fd9648b8f9b37f::t_8238dee9d94dee 1-1185
+test/registered/unit/npu/modules/test_npu_deepseek_v2_attention_mla.py
+  s_fd9648b8f9b37f::t_df2d8b0ce16c56 1-816
+test/registered/unit/npu/modules/test_npu_glm46v_processor.py
+  s_fd9648b8f9b37f::t_3d1abacd2b78ea 1-109
+test/registered/unit/npu/modules/test_npu_glm5_next_processor.py
+  s_fd9648b8f9b37f::t_1c68b44dbde8b9 1-75
+test/registered/unit/npu/modules/test_npu_minimax_m3_processor.py
+  s_fd9648b8f9b37f::t_92069f7f087648 1-146
+test/registered/unit/npu/modules/test_npu_qwen_vl_processor.py
+  s_fd9648b8f9b37f::t_cb1eb1a94f1f83 1-142
+test/registered/unit/npu/moe/test_ascend_ops.py
+  s_fd9648b8f9b37f::t_339bace5a840a6 1-473
+test/registered/unit/npu/moe/test_moe_runner_ascend.py
+  s_fd9648b8f9b37f::t_9246fd7d059346 1-438
+test/registered/unit/npu/moe/test_npu_activation.py
+  s_fd9648b8f9b37f::t_4027bf8dd703ed 1-293
+test/registered/unit/npu/moe/test_npu_dispatch_quant_helpers.py
+  s_fd9648b8f9b37f::t_51763016880e6e 1-149
+test/registered/unit/npu/moe/test_npu_fuseep.py
+  s_fd9648b8f9b37f::t_0975f54413ec84 1-206
+test/registered/unit/npu/moe/test_npu_matmul.py
+  s_fd9648b8f9b37f::t_edca3826c7c18a 1-123
+test/registered/unit/npu/moe/test_npu_routing.py
+  s_fd9648b8f9b37f::t_baa2bc54c2b670 1-82
+test/registered/unit/npu/moe/test_npu_topk.py
+  s_fd9648b8f9b37f::t_0cf5c4e0b999ad 1-336
+test/registered/unit/npu/platforms/test_npu_platform.py
+  s_fd9648b8f9b37f::t_7ebda6022f8291 1-113
+test/registered/unit/npu/quantization/test_npu_awq_kernels.py
+  s_fd9648b8f9b37f::t_7aa4a6ae4dc9bc 1-175
+test/registered/unit/npu/quantization/test_npu_block_fp8_moe.py
+  s_fd9648b8f9b37f::t_f9025bf0432d9e 1-201
+test/registered/unit/npu/quantization/test_npu_dtype_utils.py
+  s_fd9648b8f9b37f::t_0d5668ce6f1fb3 1-141
+test/registered/unit/npu/quantization/test_npu_gptq_kernels.py
+  s_fd9648b8f9b37f::t_50eba198e1279a 1-263
+test/registered/unit/npu/quantization/test_npu_linear_method_npu.py
+  s_fd9648b8f9b37f::t_4f6be5bbfbae29 1-748
+test/registered/unit/npu/quantization/test_npu_linear_utils.py
+  s_fd9648b8f9b37f::t_d90e8f2f879377 1-154
+test/registered/unit/npu/quantization/test_npu_moe_methods.py
+  s_fd9648b8f9b37f::t_f731b758ba0204 1-1282
+test/registered/unit/npu/quantization/test_npu_moe_methods_w4.py
+  s_fd9648b8f9b37f::t_6403ff2c495e31 1-171
+test/registered/unit/npu/quantization/test_npu_mxfp4_configs.py
+  s_fd9648b8f9b37f::t_02a0fb0601f5a0 1-95
+test/registered/unit/npu/sparsity_driven_kv_offload/test_npu_attention.py
+  s_fd9648b8f9b37f::t_1576cd5c44a76b 1-204
+test/registered/unit/npu/sparsity_driven_kv_offload/test_npu_host_callback.py
+  s_fd9648b8f9b37f::t_054a52af9d08aa 1-218
+test/registered/unit/npu/sparsity_driven_kv_offload/test_npu_manager.py
+  s_fd9648b8f9b37f::t_c9e333ecbdfdf1 1-611
+test/registered/unit/npu/test_npu_allocator_npu.py
+  s_fd9648b8f9b37f::t_90e3ff91b84732 1-189
+test/registered/unit/npu/test_npu_cmo.py
+  s_fd9648b8f9b37f::t_b2ce28b0ee5f14 1-199
+test/registered/unit/npu/test_npu_dcp_extend_gather.py
+  s_fd9648b8f9b37f::t_da465540cd1104 1-181
+test/registered/unit/npu/test_npu_dcp_helpers.py
+  s_fd9648b8f9b37f::t_6ab8fe4cf06129 1-151
+test/registered/unit/npu/test_npu_dsa_cache_layer_split.py
+  s_fd9648b8f9b37f::t_c9c48ad300935a 1-786
+test/registered/unit/npu/test_npu_dsa_indexer_mixins.py
+  s_fd9648b8f9b37f::t_f77c60e76a25bd 1-380
+test/registered/unit/npu/test_npu_eplb.py
+  s_fd9648b8f9b37f::t_6829837f9f221d 1-386
+test/registered/unit/npu/test_npu_eplb_storage_layout.py
+  s_fd9648b8f9b37f::t_5c54a23ca77fac 1-46
+test/registered/unit/npu/test_npu_memory_pool_npu.py
+  s_fd9648b8f9b37f::t_9a9c61d89bb489 1-1442
+test/registered/unit/npu/test_npu_misc_helpers.py
+  s_fd9648b8f9b37f::t_a6a19b44305471 1-61
+test/registered/unit/npu/test_npu_utils.py
+  s_fd9648b8f9b37f::t_ef7df945016d8a 1-765
+test/registered/unit/observability/test_crash_dump.py
+  s_fd9648b8f9b37f::t_3de8dd2d7369f1 28,124-154
+test/registered/unit/server_args/test_linear_attn_state_dtype_admission.py
+  s_fd9648b8f9b37f::t_fc30dc6a958469 1-2
+test/registered/unit/server_args/test_unified_memory_spec_gate.py
+  s_fd9648b8f9b37f::t_e4607b18d1595e 33,132-179
+test/registered/unit/spec/test_draft_model_calls_scoped.py
+  s_fd9648b8f9b37f::t_37f57b3b0597a5 1
+test/registered/unit/spec/test_eagle_post_verify_graphs.py
+  s_fd9648b8f9b37f::t_283f8a28e385f6 453,494-496
+test/registered/unit/spec/test_gdn_replayssm_dflash_commit.py
+  s_fd9648b8f9b37f::t_9cd5c723dacc09 69
+test/registered/unit/spec/test_ngram_mamba_verify_update.py
+  s_fd9648b8f9b37f::t_b0f1177c267a28 25,143,245-246
+test/registered/unit/test_runtime_context.py
+  s_fd9648b8f9b37f::t_769c797bf4a208 930
+test/registered/unit/utils/test_available_cpu_count.py
+  s_fd9648b8f9b37f::t_6f1436d0e37fc4 1-98
+test/registered/unit/utils/test_hf_transformers.py
+  s_fd9648b8f9b37f::t_f91b4540c507dc 20-22,154-206,1138-1174
+test/run_suite.py
+  s_fd9648b8f9b37f::t_559424360c86ad 191-193,470
+tools/sglang-simulator/README.md
+  s_fd9648b8f9b37f::t_8ef3eec670d2a6 194-207,256-263,267-272,495-496,508-512
+tools/sglang-simulator/src/sglang_simulator/compat.py
+  s_fd9648b8f9b37f::t_ee7e6ef36a1e32 8-12,39-50,95-102
+tools/sglang-simulator/src/sglang_simulator/simulation/manager/config.py
+  s_fd9648b8f9b37f::t_8ae5432f95fc26 23-55,60
+tools/sglang-simulator/src/sglang_simulator/simulation/manager/state.py
+  s_fd9648b8f9b37f::t_a35c677b16e98e 15,60,142-150
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/cache_controller.py
+  s_fd9648b8f9b37f::t_2ae3b35ae2ec05 163,214
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/engine.py
+  s_fd9648b8f9b37f::t_ac7a84e132d173 20-32
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/forward_timing.py
+  s_fd9648b8f9b37f::t_1a098cc28b7fb7 1-121
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/hook_bootstrap.py
+  s_fd9648b8f9b37f::t_9078dbe4b96ef5 42,50-51,62-69
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/launch_server.py
+  s_fd9648b8f9b37f::t_6583185cd1baaa 12,67-68,81-82,96-99,110-113
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/mem_pool_host.py
+  s_fd9648b8f9b37f::t_993b4ae33de986 132-155,169-172,178,181-184,189,202,206-208,228-230
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/meta_layout.py
+  s_fd9648b8f9b37f::t_cc3543e6715664 1-116
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/parallel.py
+  s_fd9648b8f9b37f::t_872f3668f9c8c6 1-97
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/scheduler.py
+  s_fd9648b8f9b37f::t_dd18fe9e77b3e5 7-8,48,50-52,54,257,291,293-294,341,349-352,362,371-373,429-430,435,445,448-450,455-457,463-475,477-496,498-504,511-518,522-523,526-532,534-535,540,542,544,546-549,551-552,561,564-566,569-575,582,584-585,587,592-593,626,649,657,681-683,696-725
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/sgl_kernel_hook.py
+  s_fd9648b8f9b37f::t_01407b9366feb2 7-26
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/utils.py
+  s_fd9648b8f9b37f::t_32749bbc027c81 3,29,34,36,38
+tools/sglang-simulator/src/sglang_simulator/simulation/types.py
+  s_fd9648b8f9b37f::t_bbe9eab9c5576b 3,5,8-24,28-30,42-49,57,60-61,67-69
+tools/sglang-simulator/src/sglang_simulator/simulation/utils.py
+  s_fd9648b8f9b37f::t_3f46fdbef7d049 2
+tools/sglang-simulator/src/sglang_simulator/time_predictor/aisimulate.py
+  s_fd9648b8f9b37f::t_10663ca30e2871 115
+tools/sglang-simulator/test/conftest.py
+  s_fd9648b8f9b37f::t_cff2f4669514ca 1-12
+tools/sglang-simulator/test/test_simulation_cache_hit_ratio.py
+  s_fd9648b8f9b37f::t_8eb004f2b3420a 31-38
+tools/sglang-simulator/test/test_simulation_offline_blocking.py
+  s_fd9648b8f9b37f::t_bbdc49e617fe08 201
+tools/sglang-simulator/test/test_simulation_pd_e2e.py
+  s_fd9648b8f9b37f::t_e520f1e37235a1 88,186-188
+tools/sglang-simulator/test/test_simulation_sglang_serving.py
+  s_fd9648b8f9b37f::t_7f309bd85596d3 28-35,66,154,156-166,173-225,277,284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "91a3175d3924d045b01d3e72c4d9e3b6e62b5100",
+  "prompts": {},
+  "sessions": {
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d2e745613dceb": 1,
+    "t_62c9c204ce9723": 1,
+    "t_63eb32563494eb": 1,
+    "t_6470f05acf6eb3": 1,
+    "t_68ee56924438d6": 1,
+    "t_773836a2befdf6": 1,
+    "t_7d7f284d0ccbff": 1,
+    "t_7df37cc1ce856c": 1,
+    "t_aef28b5b811074": 1,
+    "t_b3f71801195982": 1,
+    "t_b69adc8dc753d3": 1,
+    "t_c9db99eec365d8": 1,
+    "t_ca43762b0f285b": 1,
+    "t_ec438d66f82281": 1
+  }
+}

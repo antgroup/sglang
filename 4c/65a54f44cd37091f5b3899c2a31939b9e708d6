@@ -1,0 +1,38 @@
+test/registered/unit/layers/quantization/test_ling_nvfp4_megamoe.py
+  s_7a64d91f26e78a::t_e703cafdbf7310 134-136,139-143,167,203,215
+  s_7a64d91f26e78a::t_ae94dc80de6435 4,10,14-16,35-49,93-94,102-103,123-133,137-138,144-166,168-192,196-197,201-202,214,216-257
+  s_7a64d91f26e78a::t_29764893270086 56,193-195,198-200,204-213,270-271
+  s_7a64d91f26e78a::t_abf09b2833bff3 258
+python/sglang/srt/layers/quantization/ling_nvfp4_megamoe.py
+  s_7a64d91f26e78a::t_b737d24fa0baa1 62-63,93-96,113-140,144-150,158-162
+  s_7a64d91f26e78a::t_29764893270086 48-50,55-58,141-143,151-157
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  s_7a64d91f26e78a::t_e703cafdbf7310 39,41-42
+  s_7a64d91f26e78a::t_b737d24fa0baa1 10,36-38,44-54,172,175,267,270,352,417,420
+python/sglang/srt/model_loader/loader.py
+  s_7a64d91f26e78a::t_b737d24fa0baa1 2689-2692,2700,2703-2706,2770-2771
+  s_7a64d91f26e78a::t_f52b02f790c744 2772
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c65a54f44cd37091f5b3899c2a31939b9e708d6",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_29764893270086": 768,
+    "t_32dc7a3b54f2d0": 768,
+    "t_ae94dc80de6435": 768,
+    "t_b737d24fa0baa1": 768,
+    "t_e703cafdbf7310": 768
+  }
+}
