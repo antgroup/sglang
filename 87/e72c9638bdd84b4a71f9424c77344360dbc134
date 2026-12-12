@@ -1,0 +1,79 @@
+.agents/skills/processor-mm-parity/SKILL.md
+  s_f32c46ccfbc025::t_b4279496d4f3e6 1-224
+.agents/skills/processor-model-parity/SKILL.md
+  s_f32c46ccfbc025::t_8357a2c29b2d14 16,20-22
+.claude/rules/modify-component-must-read.md
+  s_f32c46ccfbc025::t_3d42830171f58a 10
+.gitignore
+  s_fd9648b8f9b37f::t_9a7a01ad48d635 191
+python/pyproject.toml
+  s_982563a78b5037::t_d229e83f11d943 65-66
+python/pyproject_other.toml
+  s_fd9648b8f9b37f::t_07840653e3c51e 50-51
+rust/Cargo.lock
+  s_982563a78b5037::t_7c04ced07c19ba 273,384,625-633,927,1042-1057,1093,1277,1475-1480,1664,2677,3214,3236,3414,3503,3742,4036,4049,4093,4365-4373,4380-4391,4526,4561,4767,4828-4850
+rust/sglang-processor/README.md
+  s_fd9648b8f9b37f::t_266e55e3574a25 4-5,12-14,16,27,72,126-130,151-186
+rust/sglang-processor/src/mm/mod.rs
+  s_ceb0b6914ee56e::t_c358e46f64d188 1-109
+rust/sglang-processor/tests/fixtures/mm_parity/qwen3.5-0.8b.json
+  s_f32c46ccfbc025::t_cfedd03f033746 1-13
+rust/sglang-processor/tests/mm_single_thread.rs
+  s_f32c46ccfbc025::t_507655d4bc11d4 1-43
+rust/sglang-server/src/api_server/core/prefetch.rs
+  s_ceb0b6914ee56e::t_6c34d9e21ad3ba 12
+rust/sglang-server/src/api_server/http/openai.rs
+  s_0f1608240e131b::t_9c08dd8d640e68 182-184,186-194,196,198-199
+rust/sglang-server/src/api_server/http/openai/chat.rs
+  s_fd9648b8f9b37f::t_6671e2ebea531d 44-46,53-54,122-128,322-327,379-396,1134-1135,1154-1182
+rust/sglang-server/src/multi_modality/worker.rs
+  s_fd9648b8f9b37f::t_58f389ca1fe5fb 7-9,131-134,137,139-156,160,164-165,184,190-193,200,203,212-224,252-253,255-256,481-483,520-524,529-531,535,539,544,553,572,578,580,582-583,586,593
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87e72c9638bdd84b4a71f9424c77344360dbc134",
+  "prompts": {},
+  "sessions": {
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
