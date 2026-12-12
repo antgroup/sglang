@@ -1,0 +1,43 @@
+docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+  s_fd9648b8f9b37f::t_296ef0e79ad1e7 20,25-26,59,152,155,237
+docs/docs/hardware-platforms/plugin.mdx
+  s_0dd46b0183cd70::t_e74abfc0bdf0b9 589-593
+docs/src/snippets/configs/Qwen/qwen4.jsx
+  s_fd9648b8f9b37f::t_cedc2526be33ed 51-52,1586,1612
+python/pyproject_other.toml
+  s_fd9648b8f9b37f::t_fde99ebbdd4ca4 197
+python/sglang/srt/layers/moe/moe_runner/flashinfer_trtllm.py
+  s_fd9648b8f9b37f::t_8a8cc5c929f84a 7,1919-1964,2071-2088
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_0dd46b0183cd70::t_5ab3e491151886 993-994,1582-1586,1609-1613
+sgl-router/REFERENCE.md
+  s_fd9648b8f9b37f::t_59b4281dd76434 559-564
+sgl-router/src/server/routes/chat/preparation.rs
+  s_fd9648b8f9b37f::t_cf5ce030de52e2 364-371,375,388,395-400,414-415,421,847-850,1004-1005,1028-1029,1098-1105,1152-1160
+test/registered/unit/models/test_minimax_m31_model.py
+  s_fd9648b8f9b37f::t_d8473999f60c73 4,16,222-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "10828fe07aaf366fcd3dfc562ad58a9ef785841d",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
