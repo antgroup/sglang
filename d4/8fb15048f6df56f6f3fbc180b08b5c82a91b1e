@@ -1,0 +1,27 @@
+test/registered/kernels/ops/gemm/check_v24_cp4_router.py
+  s_1c0bef6c3463a3::t_50d809e0028194 1-321
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  s_1c0bef6c3463a3::t_5a571357794943 157-168,1201-1205
+test/registered/unit/models/test_v24_w2_prefill_kernels.py
+  s_1c0bef6c3463a3::t_5a571357794943 828-848
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d48fb15048f6df56f6f3fbc180b08b5c82a91b1e",
+  "prompts": {},
+  "sessions": {
+    "s_1c0bef6c3463a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2683c-0e79-7612-aaf3-bef758a4dd65",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_50d809e0028194": 15,
+    "t_5a571357794943": 15
+  }
+}
