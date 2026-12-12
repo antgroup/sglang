@@ -1,0 +1,31 @@
+python/sglang/srt/disaggregation/common/conn.py
+  s_982563a78b5037::t_f99182e2eddcfd 45-51,177-181,196-197,350-352,373,415,2340-2367,2667,2681-2683,2723-2724,4486-4488,4588-4600,4619-4621,4738-4740,4764-4772
+python/sglang/srt/hf_transformers/processor.py
+  s_fd9648b8f9b37f::t_d2beb108644425 204-251,435-441
+test/registered/unit/utils/test_hf_transformers.py
+  s_fd9648b8f9b37f::t_bb0f15f3013948 151-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e97ac3e32a03f172d82d315a803df77c343bdcf0",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

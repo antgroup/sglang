@@ -1,25 +1,39 @@
-python/sglang/srt/speculative/dflash_worker_v2.py
-  s_8bc7f034952cf5::t_d094f4be63cff2 2914-2916
-  s_8bc7f034952cf5::t_7a0cae320442fb 2911-2913
-  s_8bc7f034952cf5::t_fb5dc5a4f0e4d0 2917-2919
-test/registered/unit/spec/test_dflash_logits.py
-  s_8bc7f034952cf5::t_9a9b5d57b8c07e 804,818,822-823
-  s_8bc7f034952cf5::t_489da862c8df15 658,689,698,701,704,709,735,738,789,805-807,819-821,843,846-848
-  s_8bc7f034952cf5::t_f2db7ae9bfad55 5,9,17-19,649-657,659-688,690-697,699-700,702-703,705-708,710-734,736-737,739-788,790-803,808-817,824-842,844-845,849-854
-test/registered/kernels/ops/speculative/test_dspark_markov_walk.py
-  s_8bc7f034952cf5::t_2cdef379fbc82a 35-37
+python/sglang/kernels/jit/csrc/moe/moe_align_kernel.cu
+  s_0dd46b0183cd70::t_11c0667febe02a 557-569,571-591
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  s_fd9648b8f9b37f::t_a997e4606000d2 138-148
+test/registered/kernels/ops/moe/test_moe_align_block_size.py
+  s_0dd46b0183cd70::t_34901951fdb0d5 44,47
+test/registered/rust/test_rust_extension.py
+  s_982563a78b5037::t_1cef52fcbe1cb9 232-254
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "613a33360071714d4419cde1d82fe55760ff4a69",
   "prompts": {},
   "sessions": {
-    "s_8bc7f034952cf5": {
+    "s_0dd46b0183cd70": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
     }

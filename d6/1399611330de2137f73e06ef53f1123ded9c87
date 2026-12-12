@@ -1,0 +1,26 @@
+test/registered/kernels/ops/attention/test_qsa_mxfp8_block32.py
+  s_d14449d66badaf::t_41c7efc67e8e8f 270,316-322,329-333
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  s_d14449d66badaf::t_41c7efc67e8e8f 94-95
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_d14449d66badaf::t_41c7efc67e8e8f 168-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d61399611330de2137f73e06ef53f1123ded9c87",
+  "prompts": {},
+  "sessions": {
+    "s_d14449d66badaf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f06-c01a-75d1-8c07-d7b933e1ebcb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_41c7efc67e8e8f": 17
+  }
+}
