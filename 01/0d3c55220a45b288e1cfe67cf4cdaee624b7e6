@@ -1,26 +1,19 @@
-python/sglang/multimodal_gen/runtime/layers/attention/backends/sdpa.py
-  h_1f940cd96f2dab 470,472,485-488,529-535,568,570,572,576-578
-python/sglang/multimodal_gen/runtime/platforms/cuda.py
-  h_1f940cd96f2dab 540-541,740-741,834-844
-python/sglang/multimodal_gen/test/unit/test_cuda_attention_backend.py
-  h_1f940cd96f2dab 44-47,260-265,268-277,280-284
-python/sglang/multimodal_gen/test/unit/test_dynamic_cudnn_sdpa_routing.py
-  h_1f940cd96f2dab 44,50-54,105-109,114-151,197-212
 python/sglang/srt/multimodal/processors/kimi_k25.py
-  h_1f940cd96f2dab 29,250-278
-test/registered/unit/models/test_kimi_k25.py
-  h_1f940cd96f2dab 99-113,119,122,136,138-140
-test/registered/unit/server_args/test_server_args.py
-  h_1f940cd96f2dab 6177-6199
+  s_d62b06b9fc3e62::t_275cfe4fa0f414 29,250-278
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.8",
   "base_commit_sha": "010d3c55220a45b288e1cfe67cf4cdaee624b7e6",
   "prompts": {},
-  "humans": {
-    "h_1f940cd96f2dab": {
-      "author": "羽癫 <yudian.zy@antgroup.com>"
+  "sessions": {
+    "s_d62b06b9fc3e62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27020-48b3-7cc1-9b12-2f38ccb88738",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
     }
   }
 }
