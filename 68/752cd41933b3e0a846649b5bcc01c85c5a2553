@@ -1,0 +1,53 @@
+benchmark/kernels/flash_ag_shared/mega_fc1.py
+  s_1e91ba4ea30a16::t_49daaac5116414 1-180
+benchmark/kernels/flash_ag_shared/launch.sh
+  s_1e91ba4ea30a16::t_91ce05f5db09c0 1-14
+benchmark/kernels/flash_ag_shared/bench.py
+  s_1e91ba4ea30a16::t_da99ee403f8241 136,244-245,297-298,330-331,521,564-570,616-619,636-642
+  s_1e91ba4ea30a16::t_250878810dbc39 553-555,571-572,574
+  s_1e91ba4ea30a16::t_cb0c26b1da414f 130,133,192-193,253-254,261,271-275,550,620-621
+  s_1e91ba4ea30a16::t_78b12ca5c089a7 1-19,21-29,35-68,70-129,132,137-151,154-157,159-164,166-181,194-214,218,225-227,235-238,242-243,246-251,256-258,262,276-279,281-282,287-296,299-308,310-329,344-348,406-408,410-413,416,418,420,423-458,461-504,512-517,523,525,528,532,543-549,556-557,580-590,598-612,624-626,632-635,663-666
+  s_1e91ba4ea30a16::t_302d5c5093733b 20,131,135,215-217,219-224,229-234,239-241,309,342,349-353,421-422,511,520,534-538,551-552,614,647,652,654-660
+  s_1e91ba4ea30a16::t_ddc5cd52c0b73e 158,228,343,524,573,576-579,615
+  s_1e91ba4ea30a16::t_c56a64084fa586 522,591-595,627,661-662
+  s_1e91ba4ea30a16::t_058d62c7ca06b8 134,165,182-191,252,255,259-260,263-270,519,622-623,650-651
+  s_1e91ba4ea30a16::t_16702c4ac3b90c 30-34,69,280,283-286,332-341,354-355,357,360,362-376,380-395,397-405,526,533,541-542,596-597,629-631
+  s_1e91ba4ea30a16::t_512b5499f837c1 643-646
+  s_1e91ba4ea30a16::t_2bdf52964c9cc7 356,358-359,361,377-379,396,409,414-415,417,419,459-460,506-510,529-531,558-563,575,628,648-649
+  s_1e91ba4ea30a16::t_aeca0cce0a8d63 152-153,505,518,527,539-540,613,653
+benchmark/kernels/flash_ag_shared/fused.py
+  s_1e91ba4ea30a16::t_5403912a891617 1-39
+benchmark/kernels/flash_ag_shared/waves.py
+  s_1e91ba4ea30a16::t_d7360d5b0c34b3 1-3,7-27,29-31,42-65
+  s_1e91ba4ea30a16::t_302d5c5093733b 4-6,28,32-41
+benchmark/kernels/flash_ag_shared/mega_diag.py
+  s_1e91ba4ea30a16::t_de5df6618f95ca 1-163
+benchmark/kernels/flash_ag_shared/finalists.py
+  s_1e91ba4ea30a16::t_512b5499f837c1 12-13,16-24,48-57,112-119
+  s_1e91ba4ea30a16::t_1ff4261281f4a6 1-8,10-11,14-15,25-47,60-63,65,70-109,111,120-132
+  s_1e91ba4ea30a16::t_302d5c5093733b 9,58-59,64,66-69,110
+benchmark/kernels/flash_ag_shared/joint.py
+  s_1e91ba4ea30a16::t_2b094b2338780a 1-153
+benchmark/kernels/flash_ag_shared/prepare_bundle.py
+  s_1e91ba4ea30a16::t_bb4f3bcf65667a 1-94
+benchmark/kernels/flash_ag_shared/mega_xor.py
+  s_1e91ba4ea30a16::t_387f67bb424199 1-113
+benchmark/kernels/flash_ag_shared/replay.py
+  s_1e91ba4ea30a16::t_d13111904926d3 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "68752cd41933b3e0a846649b5bcc01c85c5a2553",
+  "prompts": {},
+  "sessions": {
+    "s_1e91ba4ea30a16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fc2-9011-7562-8db6-0ee7c6056c05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}
