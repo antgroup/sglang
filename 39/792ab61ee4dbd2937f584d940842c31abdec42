@@ -94,10 +94,12 @@ test/registered/unit/disaggregation/test_encoder_mm_meta.py
 test/registered/unit/entrypoints/openai/test_protocol.py
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 41,53-72
   s_ceb0b6914ee56e::t_d7b3b7844110ad 41,53-72
+  s_ceb0b6914ee56e::t_33947a7fdf1a70 41,53-72
 python/sglang/srt/multimodal/media_io.py
   s_d5b5ff47b07c2a::t_b9649263923122 396-399,403-422
   s_d5b5ff47b07c2a::t_ae34daa7679bee 43,155-157,386-395,400-402,423-425,442
   s_79aa68980deb8f::t_c63325d3edb904 43,155-157,386-425,442
+  s_79aa68980deb8f::t_e3436f1fad3a49 43,155-157,386-425,442
 python/sglang/srt/environ.py
   s_d5b5ff47b07c2a::t_21c51218a443eb 2216-2218
   s_d5b5ff47b07c2a::t_ae34daa7679bee 2066
@@ -137,6 +139,7 @@ test/registered/unit/managers/test_scheduler_timeouts.py
 python/sglang/srt/disaggregation/encoder/completion.py
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 1-128
   s_f32c46ccfbc025::t_c1295094ecc5f9 1-128
+  s_f32c46ccfbc025::t_43d29b5325b6ab 1-128
 python/sglang/srt/managers/io_struct.py
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 408,410,1225-1226,2288-2300,2668-2670,2679-2681
 python/sglang/srt/entrypoints/openai/protocol.py
@@ -202,6 +205,7 @@ python/sglang/srt/multimodal/processors/glm4v.py
   s_d5b5ff47b07c2a::t_fe8b586bba15e4 547-554,557-580
   s_d5b5ff47b07c2a::t_9faa4c26d0156f 555-556
   s_fd9648b8f9b37f::t_d9dff81c787a56 547-580
+  s_fd9648b8f9b37f::t_6c7d429b2a95a9 547-580
 python/sglang/srt/disaggregation/encoder/dsv41_epd.py
   s_d5b5ff47b07c2a::t_3cc2200bc06330 48
   s_d5b5ff47b07c2a::t_b9649263923122 15-16,33-34,42-47,49-51
