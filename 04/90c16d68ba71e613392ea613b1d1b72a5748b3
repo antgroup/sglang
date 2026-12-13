@@ -1,0 +1,49 @@
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  s_21d0214c38b53b::t_8022f8c363f34c 369,381-384,400-402
+  s_21d0214c38b53b::t_054fe0bc75973e 40,242-245,353-360,363-368,370-380,385-392,396,398-399,403-416,438
+test/registered/spec/dspark/test_dspark_deep_backend_contracts.py
+  s_21d0214c38b53b::t_1206c4163f41e8 955,959-960,968,1122-1143,1149-1156,1171-1182,1186,1204-1217,1225,1228,1232-1233,1241,1247
+  s_21d0214c38b53b::t_755fc1217a9090 208-211,224-226,575,588-607,609-611,616,618-620,626,636,638,640,642-650,888-893,927-944
+  s_21d0214c38b53b::t_380c5e67d26e28 945-954,956-958,961-967,969,1120,1218-1224,1226-1227,1229-1231,1234-1240,1242-1246,1248
+python/sglang/srt/speculative/dspark_components/dspark_backend_contract.py
+  s_21d0214c38b53b::t_054fe0bc75973e 52-55,57-58
+  s_21d0214c38b53b::t_8022f8c363f34c 18-19,23,27,32,49-50,56
+python/sglang/srt/speculative/dflash_utils.py
+  s_21d0214c38b53b::t_7a1ab50b2d4de7 146-149,171-175
+python/sglang/srt/layers/quantization/unquant.py
+  s_21d0214c38b53b::t_054fe0bc75973e 795-796,798-799
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_21d0214c38b53b::t_8022f8c363f34c 134-135,137-139,158-163
+  s_21d0214c38b53b::t_7a1ab50b2d4de7 3,113,136,140-157,164-175
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  s_21d0214c38b53b::t_7a1ab50b2d4de7 206-209,231-232
+test/registered/unit/model_executor/test_spec_aux_hidden_state.py
+  s_21d0214c38b53b::t_755fc1217a9090 36,39-41,66,75-78,83-84,157,199,206,258-266
+  s_21d0214c38b53b::t_b0d3d5fcfdaf2e 267-269
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_21d0214c38b53b::t_7a1ab50b2d4de7 337,340,342
+  s_21d0214c38b53b::t_baa7da0d2c767e 343-344,1010
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0490c16d68ba71e613392ea613b1d1b72a5748b3",
+  "prompts": {},
+  "sessions": {
+    "s_21d0214c38b53b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26479-c43a-7930-9ce2-6c8ffadee8fa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_054fe0bc75973e": 43,
+    "t_1206c4163f41e8": 43,
+    "t_755fc1217a9090": 43,
+    "t_7a1ab50b2d4de7": 43,
+    "t_8022f8c363f34c": 43
+  }
+}
