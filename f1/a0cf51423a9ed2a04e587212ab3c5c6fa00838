@@ -1,9 +1,13 @@
-docker/ant/aci/sglang_fast.aci.yml
-  s_aa46e01e828984::t_3bf5f192fafe54 102-104,106
-  s_982563a78b5037::t_42ce1489d27a12 101,105,107-116
 docker/ant/aci/sglang_auto.aci.yml
   s_aa46e01e828984::t_3bf5f192fafe54 569-571,573
-  s_982563a78b5037::t_8512e8333c7d86 568,572,574-583
+  s_aa46e01e828984::t_ecab258715ceea 568
+  s_aa46e01e828984::t_a2b5532b04b0da 572
+  s_aa46e01e828984::t_5744ca10c71e98 574-576
+docker/ant/aci/sglang_fast.aci.yml
+  s_aa46e01e828984::t_3bf5f192fafe54 102-104,106
+  s_aa46e01e828984::t_2bd1701ae7cb56 101
+  s_aa46e01e828984::t_e7e82a428f4ca7 105
+  s_aa46e01e828984::t_c017d7daac85fe 107-109
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -11,14 +15,6 @@ docker/ant/aci/sglang_auto.aci.yml
   "base_commit_sha": "f1a0cf51423a9ed2a04e587212ab3c5c6fa00838",
   "prompts": {},
   "sessions": {
-    "s_982563a78b5037": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "羽癫 <yudian.zy@antgroup.com>"
-    },
     "s_aa46e01e828984": {
       "agent_id": {
         "tool": "codex",
