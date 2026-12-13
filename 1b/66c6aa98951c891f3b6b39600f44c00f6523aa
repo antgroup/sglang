@@ -1,0 +1,61 @@
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_62e5d80678a7fa::t_ac892b548e8407 311-315,340-341,343,663,678-680,682-684,696
+python/sglang/srt/disaggregation/decode.py
+  s_62e5d80678a7fa::t_5fba1477cd57d8 26-27,195-219,1814-1830,1869-1873,1943-1962,2122-2123
+python/sglang/srt/layers/attention/dsa/dsa_backend_mtp_precompute.py
+  s_62e5d80678a7fa::t_8a6ece7be37c5d 9,26-29,120-175,189-192,194-207,209-231,233-253
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_62e5d80678a7fa::t_6a631ab334fa36 5,181,267-343,1120-1183,1191-1193,1266-1287,1289-1290,1295-1310,1318-1323,2460-2493,2796-2813,2820-2822,2825-2844,2846-2879,2881-2884,2886-2911,2915-2939,2941,2943-2946
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_62e5d80678a7fa::t_3a783c49cd6e6c 4,1285-1293,1301-1305
+python/sglang/srt/layers/attention/dsa/dsa_indexer_metadata.py
+  s_62e5d80678a7fa::t_d79c7879698d26 3,22-25,149-173,186,190-200,204-219
+python/sglang/srt/layers/attention/dsa/utils.py
+  s_62e5d80678a7fa::t_2c5201ab3ab5e9 2,316-319,334-342
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_62e5d80678a7fa::t_33345b388ba553 4,120,148-163,765,805-807,1643-1644,1650-1665,2157-2175,4749-4760,5299-5306,5337-5381,5407-5408,5509-5512,5514-5543,5545-5553,5564-5566,5571-5608
+python/sglang/srt/layers/cp/interleave.py
+  s_62e5d80678a7fa::t_85e9233a904580 31,33,59-66,186-198,304-335,370-405,422,433-435,450-469,548-549,559,570,583-699,720-768
+python/sglang/srt/layers/dp_attention.py
+  s_62e5d80678a7fa::t_af659c0685920c 5,984-1150,1201-1205
+python/sglang/srt/layers/moe/mega_moe.py
+  s_62e5d80678a7fa::t_cee87995a7fde0 20,53-121,355-418,424,578,650,695,737-738,849-851
+python/sglang/srt/layers/sampling_renorm.py
+  s_62e5d80678a7fa::t_4eda32ce7a807e 21,49-52,58-63
+python/sglang/srt/managers/schedule_policy.py
+  s_62e5d80678a7fa::t_b9d0617d72cd30 44,173-216,278,283-291,298-299,303-322,587-588,690-691,693-694,698-880,1949-1952,2099,2184-2186
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  s_62e5d80678a7fa::t_e7ebaf75b64b45 3,29,56,71-127,251-267,270,314,317-324,326-342,344-353,356-411,827-839,844
+python/sglang/srt/managers/scheduler_components/shm_tag_exchange.py
+  s_62e5d80678a7fa::t_5a4193a6c94596 270,273-280,283,286
+python/sglang/srt/mem_cache/dsa_cache_layer_split.py
+  s_62e5d80678a7fa::t_6d509b4af55e3a 33,63-70,156,177-193,201,206-252,254-256,259-260,262-275,277-287,290,295,352-360,380,382-383,385,391-395,445,454,461-469,486-500,503,505-506,511-518,527-548,550-565,577,633-636,639,660-695,789-790,799,801-802,804,972-1066,1079,1081-1084,1086
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_62e5d80678a7fa::t_57a5a2a7f99222 4,432-464,529-546
+python/sglang/srt/models/deepseek_common/utils.py
+  s_62e5d80678a7fa::t_5e41377c559e1b 15,165-168,172,176-183,275-353,366
+python/sglang/srt/models/deepseek_v2.py
+  s_62e5d80678a7fa::t_3e465d011a9d30 24,85,91-94,118-121,3573-3652
+python/sglang/srt/speculative/eagle_utils.py
+  s_62e5d80678a7fa::t_a235749d2dde70 5,52,68-71,1343-1353
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_62e5d80678a7fa::t_f93cb1dcd07069 3,5,90-96,1412-1614,1718-1722,1728-1745,1752-1753
+test/registered/unit/layers/attention/test_glm53_cp8_opt.py
+  s_62e5d80678a7fa::t_1b668a98293c57 1-3141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1b66c6aa98951c891f3b6b39600f44c00f6523aa",
+  "prompts": {},
+  "sessions": {
+    "s_62e5d80678a7fa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07998-7005-7833-8c3d-d143397a7663",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}
