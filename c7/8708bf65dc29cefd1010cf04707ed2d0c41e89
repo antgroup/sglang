@@ -1,0 +1,46 @@
+docs/docs/references/environment_variables.mdx
+  h_1f940cd96f2dab 944-948,1989
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_1f940cd96f2dab 36,582-741
+python/sglang/kernels/jit/csrc/distributed/push_inbox.cuh
+  h_1f940cd96f2dab 1-409
+python/sglang/kernels/jit/csrc/kimi_k3/attn_res/fused_tma.cuh
+  h_1f940cd96f2dab 318-320,329-336
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_1f940cd96f2dab 234-245,250-251
+python/sglang/srt/distributed/device_communicators/custom_all_reduce.py
+  h_1f940cd96f2dab 395-409,411,418-421,481-515
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1f940cd96f2dab 80,109-229,481-489,631-670,673-676,883-885
+python/sglang/srt/distributed/parallel_state.py
+  h_1f940cd96f2dab 1392-1396
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 1924-1925
+python/sglang/srt/layers/quantization/fp8.py
+  h_1f940cd96f2dab 1668-1729,1868-1870,1874,1888,1890,2173-2185,2203,3387-3391
+python/sglang/srt/layers/quantization/modelopt_quant.py
+  h_1f940cd96f2dab 1784,1786-1791
+test/registered/kernels/ops/attention/test_attn_res.py
+  h_1f940cd96f2dab 7-12,17,20-21,43-76,98-103,163-221
+test/registered/kernels/ops/communication/test_custom_all_reduce.py
+  h_1f940cd96f2dab 488-661
+test/registered/unit/distributed/test_custom_all_reduce_dispatch.py
+  h_1f940cd96f2dab 1-127
+test/registered/unit/kernels/test_jit_cache.py
+  h_1f940cd96f2dab 466-469,477-479,486-492,506-507
+test/registered/unit/layers/quantization/test_fp8_moe_deterministic_runner.py
+  h_1f940cd96f2dab 1-105
+test/registered/unit/layers/quantization/test_modelopt_nvfp4_moe_dispatch.py
+  h_1f940cd96f2dab 41-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c78708bf65dc29cefd1010cf04707ed2d0c41e89",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
