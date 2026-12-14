@@ -1,29 +1,21 @@
-python/pyproject.toml
-  s_982563a78b5037::t_63dd5fa130f549 25
 python/sglang/kernels/ops/activation/vision_swiglu.py
-  s_d5b5ff47b07c2a::t_1eebb91895297e 1-43
+  s_d5b5ff47b07c2a::t_5d0f089c44ba0c 1-43
 python/sglang/kernels/ops/attention/vision_rope_half.py
-  s_f32c46ccfbc025::t_fcf4b25a259c3e 1-90
+  s_f32c46ccfbc025::t_4c012cad7af54c 1-90
 python/sglang/kernels/ops/embeddings/vision_span.py
-  s_d5b5ff47b07c2a::t_a28195165f8061 1-64
-python/sglang/srt/entrypoints/engine.py
-  s_982563a78b5037::t_9eeb064e29c533 58,1271-1274,1491
-python/sglang/srt/managers/multi_tokenizer_mixin.py
-  s_982563a78b5037::t_b6c2c8cd4aa558 41-42,53,74,442-446,470-500,543-545
+  s_d5b5ff47b07c2a::t_71db73831a3f78 1-64
 python/sglang/srt/mem_cache/storage/shm/shm_embedding_store.py
-  s_f32c46ccfbc025::t_8f875d21e28002 1-378
+  s_f32c46ccfbc025::t_606cd2db8425c0 1-378
 python/sglang/srt/multimodal/deepseek_v41_mm_inputs.py
-  s_ceb0b6914ee56e::t_d5c2254707ad1d 1-319
+  s_ceb0b6914ee56e::t_3904b74eea82d4 1-319
 test/registered/kernels/ops/activation/test_vision_swiglu.py
-  s_d5b5ff47b07c2a::t_35fa36ef69c2c1 1-36
+  s_d5b5ff47b07c2a::t_e4255eb2a4ccc8 1-36
 test/registered/kernels/ops/attention/test_vision_rope.py
-  s_f32c46ccfbc025::t_a4c1857dbb15b6 1,12-13,17,63-131
+  s_f32c46ccfbc025::t_4d0c75c2849209 1,12-13,17,63-131
 test/registered/kernels/ops/embeddings/test_vision_span.py
-  s_d5b5ff47b07c2a::t_ab809f4137e11b 1-47
+  s_d5b5ff47b07c2a::t_c295c7d859a9dd 1-47
 test/registered/unit/disaggregation/test_deepseek_v41_encoder_mode.py
-  s_ceb0b6914ee56e::t_55b7237f31414d 1-551
-test/registered/unit/multimodal/test_gpu_feature_transport.py
-  s_0dd46b0183cd70::t_0c9ec954326a92 10,384
+  s_ceb0b6914ee56e::t_a458448c2680a6 1-551
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -31,22 +23,6 @@ test/registered/unit/multimodal/test_gpu_feature_transport.py
   "base_commit_sha": "2a7ecf58d798355bc8ef66e2d655679222c6234e",
   "prompts": {},
   "sessions": {
-    "s_0dd46b0183cd70": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "羽癫 <yudian.zy@antgroup.com>"
-    },
-    "s_982563a78b5037": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "羽癫 <yudian.zy@antgroup.com>"
-    },
     "s_ceb0b6914ee56e": {
       "agent_id": {
         "tool": "codex",

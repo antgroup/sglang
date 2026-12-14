@@ -1,17 +1,11 @@
 python/sglang/srt/disaggregation/encoder/completion.py
-  s_f32c46ccfbc025::t_c1295094ecc5f9 1-128
-python/sglang/srt/entrypoints/engine.py
-  s_982563a78b5037::t_8ac496534c0913 481-482,500-501,596-597,615-616
-python/sglang/srt/managers/multi_tokenizer_mixin.py
-  s_982563a78b5037::t_1999c3884277ac 45,54,59,479,576-600
+  s_f32c46ccfbc025::t_43d29b5325b6ab 1-128
 python/sglang/srt/multimodal/media_io.py
-  s_79aa68980deb8f::t_c63325d3edb904 43,155-157,386-425,442
-python/sglang/srt/multimodal/processors/base_processor.py
-  s_fd9648b8f9b37f::t_bd0ba78e90cd29 102-108,570-572
+  s_79aa68980deb8f::t_e3436f1fad3a49 43,155-157,386-425,442
 python/sglang/srt/multimodal/processors/glm4v.py
-  s_fd9648b8f9b37f::t_d9dff81c787a56 547-580
+  s_fd9648b8f9b37f::t_6c7d429b2a95a9 547-580
 test/registered/unit/entrypoints/openai/test_protocol.py
-  s_ceb0b6914ee56e::t_d7b3b7844110ad 41,53-72
+  s_ceb0b6914ee56e::t_33947a7fdf1a70 41,53-72
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -23,14 +17,6 @@ test/registered/unit/entrypoints/openai/test_protocol.py
       "agent_id": {
         "tool": "codex",
         "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "羽癫 <yudian.zy@antgroup.com>"
-    },
-    "s_982563a78b5037": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
         "model": "gpt-6.2-astra"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
