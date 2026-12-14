@@ -1,0 +1,43 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_af66309245b35a 2153-2184
+python/sglang/srt/batch_overlap/two_batch_overlap.py
+  h_af66309245b35a 692
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  h_af66309245b35a 8,16-17,25,29-30,84-85
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  h_af66309245b35a 336-338,342,1225-1324
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  h_af66309245b35a 431-543
+  h_af66309245b35a 362
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  h_af66309245b35a 45,51,67,102,107-110,114-115,125,128-139,143,149,152,161-167,174-175,206,211-222,228,244
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_af66309245b35a 149
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_af66309245b35a 13-68,410,413-421,450-454,487-488,494,612-616,620-623,625-637,639-666,673,677-681
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_af66309245b35a 416-417,826,1624-1627,1745-1746,1758-1759,1848
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 403,699-712,723,729-733,735-738,740-742,746-747,1188,1460,1471,1493,1498-1500,1503-1515,1534,1565,1567,1569-1581,1583,1585-1586,1594,1596,1669,1976
+python/sglang/kernels/ops/attention/dsa/triton_kernel.py
+  h_af66309245b35a 9
+python/sglang/srt/layers/attention/dsa/qsa_pooling.py
+  h_af66309245b35a 53-64,546
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_af66309245b35a 1621
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  h_af66309245b35a 15,23-24,62-71,109
+python/sglang/kernels/ops/attention/dsa/dcp_decode_metadata.py
+  h_af66309245b35a 7,16-18,22,24,32-33,35-46,48-49,52-53,55,59,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88dad4f65b40844829101a30f54bcd4e90282929",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

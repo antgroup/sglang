@@ -1,0 +1,26 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 149-155,161,1078-1089,1098-1099,1102,1146,1165-1166,1180-1227,1245
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_1d635ecd767a49 239,1816-1824,1831
+python/sglang/srt/model_executor/model_runner.py
+  h_1d635ecd767a49 122,813-815
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 118-133,173-175,401,442-445,475-481,485,501-584,586-587,597,601,618-620,622-645,648-651,664,688-690,699
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 2473-2475,4309
+test/registered/kernels/ops/moe/test_minimax_quant_scatter.py
+  h_1d635ecd767a49 298-301,332
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  h_1d635ecd767a49 12-13,161-162,165,179-181,186-188,192-194,220-222,225-226,228,233,237,239-240,243-245,252-254,264-266,274-275,277,307,313-360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5930c0eb4a8a235238622476988468be1c9d07d8",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

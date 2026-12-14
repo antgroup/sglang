@@ -1,0 +1,37 @@
+.github/workflows/nightly-test-amd-miles-rocm10-mi30x.yml
+  s_f32c46ccfbc025::t_c148ad39d92cab 46,51-60
+.github/workflows/nightly-test-npu.yml
+  s_0dd46b0183cd70::t_ac9c235867bd1f 321,325
+test/registered/cpu/test_binding.py
+  s_f32c46ccfbc025::t_17bbf1a3857fd8 6
+test/registered/npu/accuracy/deepseek_v4_pro/test_npu_deepseek_v4_pro_0813_w4a8_1p1d_32p_gpqa.py
+  s_0dd46b0183cd70::t_21d50383fd24ec 9-10,205,211-230
+test/registered/npu/performance/deepseek_v4_flash/expert-layout-ais-replicas16.json
+  s_f32c46ccfbc025::t_08b3a992e0f8a4 1
+test/registered/npu/performance/deepseek_v4_flash/test_npu_deepseek_v4_flash_w8a8_1p1d_16p_in128k_out1k_prefix90_20ms.py
+  s_f32c46ccfbc025::t_80d67753a43acb 2,17-19,37,39-50,53-71,73-74,78,80,83-84,101,103,105,107,109-111,125-128,130-147,150-151,164,170-171,173,177,183-199,203,205-206,208-211,213-214,217-218,220-223,229,232,235-240,243-249,251-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3d42385a99061f03e44d4fc9bd1dc9970a4969c2",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
