@@ -1,0 +1,22 @@
+python/sglang/kernels/jit/csrc/elementwise/fused_metadata_copy.cuh
+  h_f252eadf5e9832 13-14,16,22,26-27,39-41,104,110-111,113-116,122,124-125,129-229,232-233,237-238,246-247,249-251,254-255,258,260-262,265,267,272,276-277,279,284-286,289-314,319,321-325,330-331,333-339,342-348,350-357,360-366,368-369,371-377,380-386,390-422,433,477-507,581-582,589-592,598,607-713,755-773,780,787,789-815,817-917,919-922,924-925,927-928,930,932-967,972,975-977,982-984,989
+python/sglang/kernels/ops/attention/dsa/fused_metadata_copy.py
+  h_f252eadf5e9832 62-63,65-73,77,82-83,89,95-102,328-390
+python/sglang/srt/layers/attention/dsa/dsa_metadata_manager.py
+  h_f252eadf5e9832 242-243,264-267,272-273
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_f252eadf5e9832 2586-2587,2597,2603-2604,5133-5208,5220-5222,5224-5228,5230-5233,5235,5241,5245-5250,5254,5256-5257,5262-5270
+test/registered/kernels/ops/attention/test_fused_metadata_copy.py
+  h_f252eadf5e9832 663-910
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c91a7d57786a30e39a5d1373af8bd7806d359872",
+  "prompts": {},
+  "humans": {
+    "h_f252eadf5e9832": {
+      "author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

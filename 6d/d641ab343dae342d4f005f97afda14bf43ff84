@@ -1,0 +1,33 @@
+python/sglang/kernels/ops/communication/configs/sp_collective/world=8,H=7168,device_name=NVIDIA_B300_SXM6_AC.json
+  s_aa8eb15012da8d::t_cd7ef4a0571a65 19-37,57-75,79-91,100-112
+python/sglang/srt/layers/moe/moe_runner/flashinfer_trtllm.py
+  s_289f54ec3615d2::t_8e1a1da15fa08b 353,1416-1518,1877
+python/sglang/srt/layers/quantization/mxfp4.py
+  s_289f54ec3615d2::t_df96d40f96bff0 209-211,1776-1799
+python/sglang/srt/speculative/dflash_mla_ctx.py
+  s_aa8eb15012da8d::t_8372b4f3435f06 10-11,66-69,131,134,136-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6dd641ab343dae342d4f005f97afda14bf43ff84",
+  "prompts": {},
+  "sessions": {
+    "s_289f54ec3615d2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "25d6c0d5-ec44-4d23-8ca7-8ffba12845fc",
+        "model": "claude-opus-5"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_aa8eb15012da8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84ecf97d-f525-41cb-b47b-3803bf2a245f",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
