@@ -1,0 +1,41 @@
+python/sglang/srt/multimodal/cache/preprocess_cache.py
+  s_566a8b4c977925::t_71663d565f0d44 261,272-276,278,289-291
+  s_566a8b4c977925::t_b298a970238267 265
+  s_566a8b4c977925::t_1921f5b7f412d9 281-285
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_566a8b4c977925::t_71663d565f0d44 2-3,7,49,433-441,484,921-933,935-963,972,974-976,978-983,988,990-1004,1011-1012,1017,1026-1028,1030-1048,1055-1056,1136-1162,1164-1178
+  s_566a8b4c977925::t_b298a970238267 39,934,964-971,973,977,984-987,989,1005-1010,1013,1018-1025,1029,1163
+  s_566a8b4c977925::t_21d9df8a4a5ca9 1014-1016,1049-1054
+  s_566a8b4c977925::t_6d529a122aad60 1179
+python/sglang/srt/environ.py
+  s_566a8b4c977925::t_71663d565f0d44 1240-1241
+test/registered/unit/multimodal/test_qwen_url_cache.py
+  s_566a8b4c977925::t_b298a970238267 102,104-107,111-112
+  s_566a8b4c977925::t_72b128c962ba47 1-101,103,113-136
+  s_566a8b4c977925::t_21d9df8a4a5ca9 108-110
+  s_566a8b4c977925::t_cbff7cff3e16c9 137-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eae2adc20fe478214c48442670d57dc0e8668e97",
+  "prompts": {},
+  "sessions": {
+    "s_566a8b4c977925": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21b0f-1304-74f1-a8ae-c5545bb5b99c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouchong <luyizhou.lyz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1921f5b7f412d9": 5,
+    "t_21d9df8a4a5ca9": 5,
+    "t_71663d565f0d44": 5,
+    "t_72b128c962ba47": 1,
+    "t_b298a970238267": 5,
+    "t_cbff7cff3e16c9": 1
+  }
+}

@@ -1,0 +1,49 @@
+test/registered/unit/multimodal/test_lfm3_video_decode.py
+  s_bc085a8f881976::t_10f2cb74127e02 91
+python/sglang/srt/arg_groups/lora_hook.py
+  s_bc085a8f881976::t_2c72cb05dc0241 10-14,312-314,317
+python/sglang/srt/utils/video_decoder.py
+  s_bc085a8f881976::t_078727f8ec8f24 275,280
+test/registered/unit/lora/test_lora_moe_runner_default.py
+  s_bc085a8f881976::t_2587803ce459bb 191-203
+python/sglang/srt/multimodal/processors/mimo_v2.py
+  s_bc085a8f881976::t_b92b08cf1d7fe5 259
+test/registered/unit/multimodal/test_video_decoder_wrapper.py
+  s_bc085a8f881976::t_10f2cb74127e02 111,129,172,202,212
+  s_bc085a8f881976::t_91c7bee9e48312 175-177
+test/registered/unit/multimodal/test_video_decoder.py
+  s_bc085a8f881976::t_3d5119f3a4821c 16-190,194,206
+  s_bc085a8f881976::t_754997a5d3176d 1-15,191-193,195-205,207-251
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_bc085a8f881976::t_b92b08cf1d7fe5 377
+test/registered/unit/multimodal/test_qwen_video_preprocess_api.py
+  s_bc085a8f881976::t_91c7bee9e48312 54,56
+  s_bc085a8f881976::t_3d5119f3a4821c 53,57,76
+  s_bc085a8f881976::t_815c744215074d 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e0833d2eb2554d68dab5bf006e26c6ae546f9e3",
+  "prompts": {},
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_078727f8ec8f24": 5,
+    "t_10f2cb74127e02": 5,
+    "t_2587803ce459bb": 5,
+    "t_2c72cb05dc0241": 5,
+    "t_3d5119f3a4821c": 5,
+    "t_815c744215074d": 5,
+    "t_91c7bee9e48312": 5,
+    "t_b92b08cf1d7fe5": 5
+  }
+}
