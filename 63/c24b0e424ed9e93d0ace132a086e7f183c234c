@@ -1,0 +1,52 @@
+docker/ant/README.md
+  s_54b12d45788826::t_4461f630561245 45,47-52,54-58,65-88,91,134
+docker/ant/tests/test_wheel_registry.py
+  s_54b12d45788826::t_7da744a6934861 1-102
+docker/ant/aci/sglang_runtime.aci.yml
+  s_54b12d45788826::t_c27a4cc5b04219 386-397
+  s_54b12d45788826::t_7da744a6934861 90
+  s_54b12d45788826::t_06b769a31fa6e6 13,74,91-95,383-385,398-416,429,545
+docker/ant/b300/README.md
+  s_54b12d45788826::t_2ed0f6c59f1c3e 63,72
+docker/ant/b300/install_deepgemm.py
+  s_54b12d45788826::t_c27a4cc5b04219 41-44
+  s_54b12d45788826::t_d61ac211145501 1-3,7-10,13-40,45-51,56-73
+docker/ant/deepgemm-dev.md
+  s_54b12d45788826::t_4461f630561245 1,3-5,7-10,12-15,17-18
+docker/ant/tests/test_artifact_reuse.py
+  s_54b12d45788826::t_2ed0f6c59f1c3e 1-84
+docker/ant/wheel_bundle.py
+  s_54b12d45788826::t_4461f630561245 1
+  s_54b12d45788826::t_4b260686c2f15a 2-67
+docker/ant/pipeline_params.py
+  s_54b12d45788826::t_7da744a6934861 6-7,33-38,40,51-55,57,64-67
+  s_54b12d45788826::t_d57fe2da28d65a 5
+docker/Dockerfile
+  s_54b12d45788826::t_3fa5f44fda79b5 189-193,251-252
+docker/ant/tests/test_packaging.py
+  s_54b12d45788826::t_10333436098a67 23-24,40-41,43-54
+docker/ant/wheel_registry.py
+  s_54b12d45788826::t_6267cee4221804 1-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "63c24b0e424ed9e93d0ace132a086e7f183c234c",
+  "prompts": {},
+  "sessions": {
+    "s_54b12d45788826": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26487-4231-7871-84a2-a7d757e7d76b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  },
+  "trace_turns": {
+    "t_2ed0f6c59f1c3e": 7,
+    "t_4461f630561245": 8,
+    "t_7da744a6934861": 8,
+    "t_c27a4cc5b04219": 7
+  }
+}
