@@ -1,0 +1,41 @@
+python/sglang/srt/models/bailing_mm_v3.py
+  s_1f5091b2898167::t_970f56e22f74df 645,652-662
+python/sglang/srt/multimodal/image_preprocessing.py
+  s_1f5091b2898167::t_3dbefd102c88dc 5-6,11,15,33,37,77,111-118,393-395,398-409,578,585,644-645,663-668,682-684,698-699,708,710,713,715,718-719,730-740,748-755,831-849,852-854,857,862-871,874-894,897-906,909,913-916,918-923,962,990-993,995
+python/sglang/srt/multimodal/image_shm.py
+  s_1f5091b2898167::t_92aa9f991072a6 182,193-196,198-200,208-210
+python/sglang/srt/multimodal/processors/bailing_mm.py
+  s_1f5091b2898167::t_7f75bd47077cda 25,161,686-724,751,841-843,890-893
+test/registered/unit/multimodal/image_preprocess_utils/reference_processor/__init__.py
+  s_1f5091b2898167::t_1dc0ddf5abff21 89,91,96
+test/registered/unit/multimodal/test_image_base64_cache.py
+  s_1f5091b2898167::t_e3f6dfb05285cd 70,169-171,177-179,191-255,349-350,386,401,467,472-473
+test/registered/unit/multimodal/test_image_base64_entries.py
+  s_1f5091b2898167::t_018d925757dc4f 53-58,119-130,236
+test/registered/unit/multimodal/test_image_base64_transport.py
+  s_1f5091b2898167::t_34541ff0f8271a 56-59,66,71,74-75,89-93,95,98,102-110
+test/registered/unit/multimodal/test_image_checkpoint_reference.py
+  s_1f5091b2898167::t_8c56cf6f141fd0 17,149,166-180,212-216,219,223,244,273-274,300,336-360,370,379,385
+test/registered/unit/multimodal/test_image_preprocessing_cuda.py
+  s_1f5091b2898167::t_752ee9118ef740 236-238
+test/registered/unit/multimodal/test_image_preprocessing_distributed.py
+  s_1f5091b2898167::t_c8dd97baa63d9f 405,606
+test/registered/unit/multimodal/test_vision_input_cache.py
+  s_1f5091b2898167::t_6ffb52f51c0632 119-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2bfff3398c5ea63d61c747763f6a1c351ae8a3d2",
+  "prompts": {},
+  "sessions": {
+    "s_1f5091b2898167": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b46-7fd3-7743-b09c-eab62078ebeb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  }
+}

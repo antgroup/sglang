@@ -1,0 +1,42 @@
+test/registered/unit/spec/test_block_verification_args.py
+  s_30b5371163c17b::t_72672b6ebadf46 102-108
+  s_30b5371163c17b::t_80bdfa82eb255d 110-112
+  s_30b5371163c17b::t_f93af51f021c9c 88,90,97
+python/sglang/srt/speculative/multi_layer_eagle_draft_extend_cuda_graph_runner.py
+  s_30b5371163c17b::t_07dbf477ca534c 77,377,387-395
+python/sglang/srt/speculative/multi_layer_eagle_worker_v2.py
+  s_30b5371163c17b::t_07dbf477ca534c 84,673,884
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_30b5371163c17b::t_f93af51f021c9c 296,381,384,1150
+test/registered/unit/spec/test_dflash_draft_temperature.py
+  s_30b5371163c17b::t_f93af51f021c9c 103,136
+  s_30b5371163c17b::t_80bdfa82eb255d 219-226,228-239,243-251,254-256,265-270,273-288,293-296
+  s_30b5371163c17b::t_72672b6ebadf46 215-218,227,240-242,252-253,257-264,271-272,289-292,297-298
+python/sglang/srt/speculative/spec_utils.py
+  s_30b5371163c17b::t_80bdfa82eb255d 158-160,163-166
+  s_30b5371163c17b::t_07dbf477ca534c 151-157,161-162,167-168,176,179-180,190
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_30b5371163c17b::t_07dbf477ca534c 78-80,84,90
+  s_30b5371163c17b::t_80bdfa82eb255d 81-83,85-89,91-93
+python/sglang/srt/server_args.py
+  s_30b5371163c17b::t_f93af51f021c9c 2255
+  s_30b5371163c17b::t_07dbf477ca534c 2257-2258
+  s_30b5371163c17b::t_fe161949d407cc 2259-2260
+  s_30b5371163c17b::t_6036780e585f77 2256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b672db6011406798fef6efa00d36a8b57b3c1c17",
+  "prompts": {},
+  "sessions": {
+    "s_30b5371163c17b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aef8-89cd-75a0-93b1-aa759070c0e4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+python/sglang/srt/layers/moe/moe_runner/configs/humming/README.md
+  h_0eaad948cda463 1-30
+python/sglang/srt/layers/moe/moe_runner/configs/humming/glm53-h20-tp4.json
+  h_0eaad948cda463 1-897
+python/sglang/srt/layers/moe/moe_runner/configs/humming/glm53-h20-tp8-multi-m.json
+  h_0eaad948cda463 1-9199
+python/sglang/srt/layers/moe/moe_runner/configs/humming/v12/glm53-h20-tp4.json
+  h_0eaad948cda463 1-3160
+python/sglang/srt/layers/moe/moe_runner/glm53_h20_tuning.py
+  h_0eaad948cda463 1-510
+python/sglang/srt/layers/moe/moe_runner/glm53_shared_input_quant.py
+  h_0eaad948cda463 1-150
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 6,8,20-26,38-41,43,196-197,204-207,235-468,593-622,766-857,873-897,922-924,928,935-951,955-956,958-982,1005,1037-1039,1055-1068,1255-1257,1260-1262,1269,1433-1439,1446
+python/sglang/srt/layers/moe/moe_runner/humming_tuning_override.py
+  h_0eaad948cda463 1-258
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=289,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  h_0eaad948cda463 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=289,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  h_0eaad948cda463 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=289,N=256,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  h_0eaad948cda463 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=289,N=256,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  h_0eaad948cda463 1-164
+python/sglang/srt/layers/moe/moe_runner/triton_utils/moe_align_block_size.py
+  h_0eaad948cda463 32-72,156-157
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  h_0eaad948cda463 65-66
+python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py
+  h_0eaad948cda463 70-72,74,106,161-162,234-236,238-245,250-269,315-316,435-452,494-497,510,516-522,526,532,536-541,546,845,1042-1045,1056,1072-1079,1083-1085,1111-1113,1116-1120,1168,1170-1174,1217,1221,1257,1354-1362,1364-1367
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a4_mxint4_moe.py
+  h_0eaad948cda463 56-59,62,84
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a8_fp8_moe.py
+  h_0eaad948cda463 1,5,74,81,83-85,89-91,93-97
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16_moe.py
+  h_0eaad948cda463 72,75,87
+python/sglang/srt/layers/quantization/compressed_tensors/utils.py
+  h_0eaad948cda463 7,12-92,221-240,246
+python/sglang/srt/layers/quantization/fp8.py
+  h_0eaad948cda463 78,320-328,795-802
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_0eaad948cda463 41,1751-1752,1754-1763,1768-1772,1774-1781,1792,1814,1816-1847,1906-1930,2050,2088
+python/sglang/srt/layers/quantization/glm53_small_fp8_gemm.py
+  h_0eaad948cda463 1-182
+python/sglang/srt/layers/quantization/humming.py
+  h_0eaad948cda463 4,6,8,38-45,50-52,60-61,87-88,260-275,277-349,351,479-482,488-489,492,607-616,626,628-630,636-640,648,652-688,722-747,749-764,768-774,776,781-785,798-829,834-841,860-862,866-873,875-882,934,943-945,958,964-966,1021,1035,1046,1061-1066,1073-1077,1279-1392,1400-1404,1409,1416-1553
+python/sglang/srt/layers/quantization/mxfp4_humming_moe.py
+  h_0eaad948cda463 9,25,27-29,58-62,69
+python/sglang/srt/layers/quantization/w4afp8.py
+  h_0eaad948cda463 4,31,46,54-57,62-65,87-107,113,115,379
+test/registered/unit/layers/moe/test_humming_runner.py
+  h_0eaad948cda463 226-282
+test/registered/unit/layers/quantization/test_compressed_tensors_mixed_config.py
+  h_0eaad948cda463 1-731
+test/registered/unit/layers/quantization/test_fp8_blockwise_linear_backends.py
+  h_0eaad948cda463 196-239
+test/registered/unit/layers/quantization/test_humming_w4afp8_schemas.py
+  h_0eaad948cda463 12,14,20-27,41-140,142-211,242-243,294-323
+test/registered/unit/layers/quantization/test_mxfp4_humming_moe.py
+  h_0eaad948cda463 1-60
+test/registered/unit/layers/quantization/test_w4afp8_config.py
+  h_0eaad948cda463 1-116
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  h_0eaad948cda463 1-720
+test/registered/unit/models/test_glm53_moe_finalize_boundary.py
+  h_0eaad948cda463 1-342
+test/unit/test_humming_tuning_override.py
+  h_0eaad948cda463 1-485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "97a8adb91d0e8837ba76884497a9dad424c7a982",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 58-60
+python/sglang/kernels/ops/layernorm/mhc_mix_sm90.py
+  h_0eaad948cda463 44,72,75-78,82-83,85-86,90,92-94,843-845,878
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 56,173,377
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 1313,1317-1321,2129,2132
+python/sglang/srt/distributed/dsv41_shm_ipc.py
+  h_0eaad948cda463 123-134,137,140,248-250,416-417,419-420,482
+python/sglang/srt/layers/attention/dsv4/v41_indexer/scoring.py
+  h_0eaad948cda463 174-183
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 2034,2036,2051,2083-2096
+test/registered/kernels/ops/attention/dsv4/test_dsv41_v22_wave2_attn_prefill.py
+  h_0eaad948cda463 49-51,581
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "067a4e860ff03969fbcf633bc4b5c334ca83c05e",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
