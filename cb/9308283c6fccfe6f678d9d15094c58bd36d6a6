@@ -1,0 +1,39 @@
+test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
+  s_bc085a8f881976::t_a503ec1730869d 32,55-67,528,2577,3042,3434,4202,4640,5076
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_bc085a8f881976::t_a503ec1730869d 1522,1525-1529
+  s_bc085a8f881976::t_7d22beb0e00ee3 1530
+test/registered/unit/mem_cache/test_hybrid_cache_backup.py
+  s_bc085a8f881976::t_0fc204aa59baf4 20,55-57
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_bc085a8f881976::t_91f8c02de2c11f 2601-2613
+  s_bc085a8f881976::t_88581bd2f93b46 70
+  s_bc085a8f881976::t_d6fce1de38a3fd 2534-2600,2614-2624
+python/sglang/srt/mem_cache/static_kv_storage.py
+  s_bc085a8f881976::t_9e5a011c80821f 21,567-571,574-577,581-589
+rust/sglang-radix-tree/src/python_bindings.rs
+  s_bc085a8f881976::t_e4e985472161a5 15,392-414,1063,1415,1446,1587,1628,1654,2184,2337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cb9308283c6fccfe6f678d9d15094c58bd36d6a6",
+  "prompts": {},
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0fc204aa59baf4": 6,
+    "t_33029c30e81068": 6,
+    "t_88581bd2f93b46": 6,
+    "t_91f8c02de2c11f": 6,
+    "t_a503ec1730869d": 6
+  }
+}
