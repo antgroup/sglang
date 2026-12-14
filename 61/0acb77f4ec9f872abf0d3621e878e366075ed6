@@ -1,19 +1,25 @@
 python/sglang/srt/mem_cache/unified_radix_cache.py
   s_aa46e01e828984::t_d0ea36ce874b7f 2839-2841
+python/sglang/srt/disaggregation/decode.py
+  s_d62b06b9fc3e62::t_7b21d679e99643 4177-4179
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d62b06b9fc3e62::t_3a15fc6bfe914d 178
 test/registered/kernels/ops/attention/test_kda_decode_mtp.py
-  s_0dd46b0183cd70::t_1989f024012156 5
+  s_0dd46b0183cd70::t_6c1cd0bc42abc5 5
 test/registered/unit/disaggregation/test_nixl_backend_basic.py
-  s_0dd46b0183cd70::t_887fa930ffc054 13
-test/registered/unit/disaggregation/test_pd_admission_and_quarantine.py
-  s_ceb0b6914ee56e::t_cdfa75efb134ef 316
+  s_0dd46b0183cd70::t_16048ce4a205d4 13
 test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
-  s_c0281a5224b9a7::t_1c1faf69ae8731 21
+  s_c0281a5224b9a7::t_76c65d4a94d98c 21
 test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
-  s_fd9648b8f9b37f::t_17c976cedfa6d2 41-45
+  s_fd9648b8f9b37f::t_0708fa431953b9 41-45
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_d62b06b9fc3e62::t_9822d963893025 24-31,3258,3360,5560,5622
+test/registered/unit/entrypoints/openai/test_serving_completions.py
+  s_d62b06b9fc3e62::t_ff9f32194da525 18,311,407
 test/registered/unit/layers/moe/test_topk_routing_inputs.py
-  s_982563a78b5037::t_f23e2a28d35dfc 8,351-352
+  s_982563a78b5037::t_ff8f38ab200073 8,351-352
 test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
-  s_0dd46b0183cd70::t_cf7b9660ade960 146-147,3182,6173
+  s_0dd46b0183cd70::t_fe7b01b6428361 146-147,3182,6173
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -53,11 +59,11 @@ test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
     },
-    "s_ceb0b6914ee56e": {
+    "s_d62b06b9fc3e62": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
-        "model": "gpt-6.2-astra"
+        "id": "01a27020-48b3-7cc1-9b12-2f38ccb88738",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
     },
