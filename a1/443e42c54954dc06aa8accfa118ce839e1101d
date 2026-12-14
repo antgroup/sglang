@@ -1,0 +1,74 @@
+python/sglang/srt/multimodal/media_io.py
+  s_bc085a8f881976::t_b3bdafe4e8bed8 1289-1290,1292-1294
+  s_bc085a8f881976::t_aa9aca82f74b7e 1281-1288,1291
+  s_bc085a8f881976::t_d3063babd3fc72 1295
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_bc085a8f881976::t_b8f292cc4bea43 13,31,33,221-251,316-328,615,710,888-892,7750-7751,7808,7868-7982,7998-7999,8004,8008-8009,8382,8408-8410,8413-8417,8434-8437,8532-8533,8561-8565
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_load_back.py
+  s_bc085a8f881976::t_b3bdafe4e8bed8 1089,1105,1109-1110,1118,1120-1122,1125,1129-1140,1142,1486-1525
+  s_bc085a8f881976::t_25317b0f093ea0 1526
+test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
+  s_bc085a8f881976::t_69b9e22d9a6df2 1324,1335,1996,2011,2223,6240-6241,6317-6318
+test/registered/unit/multimodal/test_legacy_media_decode_device.py
+  s_bc085a8f881976::t_56b23a8a706e13 27-29,124,129,233-247,249,252-253,257
+  s_bc085a8f881976::t_05d2b47ccf8e06 1-26,30-123,125-128,130-232,248,250-251,254-256,258-459
+python/sglang/srt/multimodal/multimodal_processor_mixin.py
+  s_bc085a8f881976::t_aa9aca82f74b7e 10,69-73,117,150,310-327,333-343,401,404,407
+  s_bc085a8f881976::t_56b23a8a706e13 328-332
+test/registered/unit/multimodal/test_lfm3_video_decode.py
+  s_bc085a8f881976::t_b3bdafe4e8bed8 79-81
+  s_bc085a8f881976::t_e01b84347637d6 13-14
+python/sglang/srt/multimodal/processors/internvl.py
+  s_bc085a8f881976::t_93754949a79ccf 215-216,219
+  s_bc085a8f881976::t_b3bdafe4e8bed8 65-69
+test/registered/unit/spec/test_eagle_verify_tp_broadcast.py
+  s_bc085a8f881976::t_69b9e22d9a6df2 28,86
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_bc085a8f881976::t_aa9aca82f74b7e 10,37,72,270-273,484-528,949,1810-1811,1813-1817,1819-1834
+python/sglang/srt/multimodal/processors/embedding_gemma2.py
+  s_bc085a8f881976::t_56b23a8a706e13 120-121,131-132
+python/sglang/srt/environ.py
+  s_bc085a8f881976::t_b8f292cc4bea43 1034-1036,1611-1612,2075-2077
+test/registered/unit/mem_cache/test_hicache_pp_sync_drain.py
+  s_bc085a8f881976::t_b8f292cc4bea43 3,22,26,371-382,529-767
+  s_bc085a8f881976::t_0d7b9017ca9708 768
+test/registered/unit/mem_cache/test_unified_hicache_policy.py
+  s_bc085a8f881976::t_69b9e22d9a6df2 736,766-767
+test/registered/unit/multimodal/test_internvl_processor_metadata.py
+  s_bc085a8f881976::t_56b23a8a706e13 67-68
+  s_bc085a8f881976::t_e01b84347637d6 135,164
+  s_bc085a8f881976::t_93754949a79ccf 58-66,69
+test/registered/unit/multimodal/test_video_decoder_wrapper.py
+  s_bc085a8f881976::t_b3bdafe4e8bed8 237-240,253-254,262
+python/sglang/srt/utils/video_decoder.py
+  s_bc085a8f881976::t_b8f292cc4bea43 137-138,140-142,309-312
+python/sglang/srt/distributed/parallel_state.py
+  s_bc085a8f881976::t_e01b84347637d6 160-172,1832,2019-2021,2033-2036
+  s_bc085a8f881976::t_ed67a2bb571167 3284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a1443e42c54954dc06aa8accfa118ce839e1101d",
+  "prompts": {},
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05d2b47ccf8e06": 1,
+    "t_56b23a8a706e13": 1,
+    "t_69b9e22d9a6df2": 1,
+    "t_93754949a79ccf": 1,
+    "t_aa9aca82f74b7e": 1,
+    "t_b3bdafe4e8bed8": 1,
+    "t_b8f292cc4bea43": 1,
+    "t_e01b84347637d6": 1
+  }
+}
