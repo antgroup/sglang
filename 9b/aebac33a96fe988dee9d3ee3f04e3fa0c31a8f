@@ -1,0 +1,30 @@
+tests/test_supervalid_ppl.py
+  s_7485f1a7b10eab::t_db2898763398fa 6,8,79-95,98-106,108,110
+  s_7485f1a7b10eab::t_71b5008a79f4dc 58
+  s_7485f1a7b10eab::t_44b000f940683e 96-97,107,109
+  s_7485f1a7b10eab::t_7e1a605e6ef3e4 111-112
+examples/runtime/supervalid_router_dist.py
+  s_7485f1a7b10eab::t_71b5008a79f4dc 12,16,71-77,79-81,83-88,115,121,206-212,234,386-387
+  s_7485f1a7b10eab::t_44b000f940683e 78,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9baebac33a96fe988dee9d3ee3f04e3fa0c31a8f",
+  "prompts": {},
+  "sessions": {
+    "s_7485f1a7b10eab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2630e-7b55-76e3-8184-9e643f19ccce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_44b000f940683e": 19,
+    "t_71b5008a79f4dc": 19,
+    "t_db2898763398fa": 19
+  }
+}

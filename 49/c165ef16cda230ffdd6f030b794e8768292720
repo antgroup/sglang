@@ -1,0 +1,48 @@
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 1363,2040,2043
+python/sglang/srt/models/bailing_moe_v3.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 261-264,287-292
+  s_15f8448037f6d1::t_0147ad02da52a1 265-278
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 5,254-255
+python/sglang/srt/model_executor/pool_configurator.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 440-442,452-460
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_15f8448037f6d1::t_0147ad02da52a1 340,390-401,403,426-430,597,767-769
+  s_15f8448037f6d1::t_2eb42becc7b2ad 137-138,160-162,872-887,923,928,935,951,979,984,1005,1015-1019,1151
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 489-493
+python/sglang/srt/server_args.py
+  s_15f8448037f6d1::t_0147ad02da52a1 4395-4400,5074-5080,5098,5100-5126,6588-6594,6623-6630,6645-6649
+  s_15f8448037f6d1::t_2eb42becc7b2ad 5037-5040,5048,5053-5054,5081-5097,5099
+python/sglang/srt/layers/dcp/comm.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 437-439
+python/sglang/srt/mem_cache/memory_pool.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 4131-4135,4705,4708-4709,4739-4740,4742-4745,4751-4754
+  s_15f8448037f6d1::t_5d543a256c340c 4755
+python/sglang/srt/model_executor/runner/eager_runner.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 299
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 204-210,218-220,267,274,276-277,335
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_15f8448037f6d1::t_2eb42becc7b2ad 446,449,457,542-544,549,559,729-733,942,964-967,1034-1036,1063,1333,1391,1691,1772,1814,1912,1974,2330,2765-2769,2783,2787,2795,2813,2833-2834,2853,2881,2982-2989,2992,3007,3052,3064-3066,3071,3500,4248,4274,4377-4378
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "49c165ef16cda230ffdd6f030b794e8768292720",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_02f4d6b9f8528c": 563
+  }
+}
