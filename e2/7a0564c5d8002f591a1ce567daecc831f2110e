@@ -1,0 +1,38 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_7a64d91f26e78a::t_4eeefb3aa0c29c 4341-4342
+python/sglang/kernels/ops/attention/ling_csa_decode_plan.py
+  s_7a64d91f26e78a::t_4eeefb3aa0c29c 15-19,30-31,41-49,52-63,65-68,77-81
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_7a64d91f26e78a::t_4eeefb3aa0c29c 130-133,145-146,153-154,175,183,298,307-331,333,371-372
+  s_7a64d91f26e78a::t_f87fa58953004a 176-182
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_7a64d91f26e78a::t_4eeefb3aa0c29c 365-367,376-377,382-387
+  s_7a64d91f26e78a::t_f87fa58953004a 378-381
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_4eeefb3aa0c29c 1653-1654
+test/registered/kernels/ops/attention/test_ling_csa_decode_write_plan.py
+  s_7a64d91f26e78a::t_f87fa58953004a 11-15,25-80,84-98
+  s_7a64d91f26e78a::t_a282c3ed7a296f 81-83
+  s_7a64d91f26e78a::t_76fdaaa12b4661 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e27a0564c5d8002f591a1ce567daecc831f2110e",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4eeefb3aa0c29c": 902,
+    "t_a282c3ed7a296f": 902,
+    "t_f87fa58953004a": 902
+  }
+}

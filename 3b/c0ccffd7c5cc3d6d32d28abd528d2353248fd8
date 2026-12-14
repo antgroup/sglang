@@ -1,90 +1,149 @@
-test/registered/unit/spec/test_verify_custom_logit_processor.py
-  s_8bc7f034952cf5::t_f34a954790f0ef 6-10,21-221,225-238,244-245,247,254-258,288,293,299,301,307
-  s_8bc7f034952cf5::t_fdfef4ee605209 222-224,246,248-253
-  s_8bc7f034952cf5::t_7a21ad2a04a0da 11,239-243
-  s_8bc7f034952cf5::t_a6c7bd26df19aa 1-5,12-20,259-287,289-292,294-298,300,302-306,308-311
-python/sglang/multimodal_gen/test/unit/test_nomas.py
-  s_8bc7f034952cf5::t_6fa9f0172efd96 1476
-  s_8bc7f034952cf5::t_a928cd29274b68 5,1465-1475,1477-1479
-test/registered/unit/spec/test_dflash_tp_sync.py
-  s_8bc7f034952cf5::t_156401bbe67e1b 269-270,285-287,373-378,430,435,538-544,588,613-614,618-619,622
-test/registered/unit/disaggregation/test_deepseek_v41_encoder_mode.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 26,44
-python/sglang/srt/speculative/dfly_worker_v2.py
-  s_8bc7f034952cf5::t_fdfef4ee605209 217-219,257-259,344,352
-  s_8bc7f034952cf5::t_0998ea04c97dcd 18-216,220-256,264-325
-  s_8bc7f034952cf5::t_3a30a50672330a 1-17,260-263,326-343,345-351,353-355
-python/sglang/srt/observability/trace.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 37
-python/sglang/srt/speculative/dflash_worker_v2.py
-  s_8bc7f034952cf5::t_6fa9f0172efd96 3741-3746,3752-3753
-  s_8bc7f034952cf5::t_be2e994d1124ae 3747-3750
-  s_8bc7f034952cf5::t_0e0f58069ba7dd 3751
-  s_8bc7f034952cf5::t_e6dae15e593c79 3754
-test/registered/unit/managers/test_schedule_batch_req_time_stats.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 8
-test/registered/unit/managers/test_multimodal_abort_cleanup.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 363
-  s_8bc7f034952cf5::t_156401bbe67e1b 105
-  s_8bc7f034952cf5::t_793ec311fb643e 19
-python/sglang/srt/managers/scheduler_components/batch_result_processor.py
-  s_8bc7f034952cf5::t_6fa9f0172efd96 29
-  s_8bc7f034952cf5::t_deb324a9c72eed 35,1892-1894
-python/sglang/srt/managers/req.py
-  s_8bc7f034952cf5::t_6fa9f0172efd96 22-1694,1698,1701,1726
-  s_8bc7f034952cf5::t_6f45052f41a3d2 1-21,1695-1697,1699-1700,1702-1725
-test/registered/unit/spec/test_spec_tp_sync.py
-  s_8bc7f034952cf5::t_ee1dd48f640797 64-70
-test/registered/unit/managers/test_mm_hashes.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 26
-test/registered/unit/mem_cache/test_session_token_share_unit.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 250
-  s_8bc7f034952cf5::t_03ce06807a5888 11-12,349-363
-test/registered/unit/disaggregation/test_prefill_abort_result_cleanup.py
-  s_8bc7f034952cf5::t_6fa9f0172efd96 12
-python/sglang/srt/speculative/spec_tp_sync.py
-  s_8bc7f034952cf5::t_1366defd5015f1 4,15,41-43
-  s_8bc7f034952cf5::t_a80db4192138d1 44
-test/registered/unit/mem_cache/test_unified_loadback_readers.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 8
-test/registered/unit/multimodal/test_gpu_feature_transport.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 709,747,777,814,851,872,898,922
-  s_8bc7f034952cf5::t_97c0a58a958c07 712,722-724
-test/registered/unit/mem_cache/test_swa_evict_keep_window.py
-  s_8bc7f034952cf5::t_584c65bd0a5dd7 13
-test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
-  s_8bc7f034952cf5::t_ecd1623eb956b3 664-666
-  s_8bc7f034952cf5::t_3a08d223d2ef9f 667
-  s_8bc7f034952cf5::t_156401bbe67e1b 23,649-663,668-682
+.agents/skills/ci-workflow-guide/SKILL.md
+  s_fd9648b8f9b37f::t_968a60c8f31352 3,8,12-18,23-27,29,40,42,55,59,62-63,74,81,87,89-94,96-98,102-125,132-133,142,161,163,165,167,169,175,178,190,195-196,202,208,210
+docs/docs/sglang-diffusion/api/openai_api.mdx
+  s_fd9648b8f9b37f::t_a6d859a2b551ac 509-510,710
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/llada_image/conditioning.py
+  s_0dd46b0183cd70::t_63c11b4d909607 272
+python/sglang/srt/beam_search/coordinator.py
+  s_fd9648b8f9b37f::t_3fa34f49fb0342 62,68
 python/sglang/srt/disaggregation/common/conn.py
-  s_8bc7f034952cf5::t_6fa9f0172efd96 1273,1278,1286,1300,1306,1527,1529,1629-1630
-  s_8bc7f034952cf5::t_85671959a77a04 3663-3666,3668-3672,3715
-python/sglang/srt/managers/data_parallel_controller.py
-  s_8bc7f034952cf5::t_e49ad83717f668 60
-python/sglang/srt/managers/schedule_batch.py
-  s_8bc7f034952cf5::t_461dba10d43965 50,52,71-73,85,87,95,100,448-452,716-724,1848-1849
-python/sglang/srt/observability/metrics_collector.py
-  s_8bc7f034952cf5::t_0584c539c34467 51
-test/registered/unit/disaggregation/test_prefill_complete_integration.py
-  s_8bc7f034952cf5::t_afad58a9973b82 40,151,154-155,184-186,188-189,193,207,233-246,340-352
-test/registered/unit/managers/test_batch_result_processor_hidden_states.py
-  s_8bc7f034952cf5::t_186130cac94e30 17
+  s_d62b06b9fc3e62::t_aa62dc1819d502 1273,1278,1286,1300,1306,1527,1529,1629-1630,3663-3666,3668-3672,3715
+python/sglang/srt/disaggregation/decode.py
+  s_d62b06b9fc3e62::t_5222041f68b1a6 187
+python/sglang/srt/disaggregation/decode_hicache_mixin.py
+  s_fd9648b8f9b37f::t_7abdfbb0efce93 23
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_d62b06b9fc3e62::t_5417c35c698a50 3382
+python/sglang/srt/disaggregation/utils.py
+  s_d62b06b9fc3e62::t_bd044e2c2b8927 58
+python/sglang/srt/dllm/mixin/scheduler.py
+  s_0dd46b0183cd70::t_b04d12fc66d47d 9,11,96-98
+python/sglang/srt/hardware_backend/npu/dsv4/c128_sidecar_component.py
+  s_fd9648b8f9b37f::t_610fb981d50b84 42
+python/sglang/srt/managers/scheduler_components/logprob_result_processor.py
+  s_0f1608240e131b::t_99cb657889fd92 17
+python/sglang/srt/mem_cache/pool_host/dsa.py
+  s_fd9648b8f9b37f::t_d9cb19a944eb5e 9,15-17,202-206,388-403
+python/sglang/srt/mem_cache/unified_cache/components/mamba.py
+  s_fd9648b8f9b37f::t_f908bd02957c5c 56
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_0f1608240e131b::t_9c8652cdb1acd4 61
+python/sglang/srt/models/hunyuan_v4_flash.py
+  s_fd9648b8f9b37f::t_947767bf8476dd 42,75,87,105-112,186-193,348,476-511,621-622,634-639,641-643,722,764-767,790-805,813-819,836,1072,1099-1101,1550-1559,1566,1568-1569,1633,1644-1650,1678-1679
+python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py
+  s_0dd46b0183cd70::t_01e6e47c586bd4 45-46
+python/sglang/srt/observability/trace.py
+  s_d62b06b9fc3e62::t_c999009300c790 37
+python/sglang/srt/session/streaming_session.py
+  s_fd9648b8f9b37f::t_095a745e737605 7,18
+python/sglang/test/kits/unified_radix_cache/storage.py
+  s_0dd46b0183cd70::t_f5442687bce479 12
+test/registered/model_loading/test_weight_cache_daemon.py
+  s_ceb0b6914ee56e::t_2d8bb704f4e058 33-37,511-513
+test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_hybrid_bitexact.py
+  s_fd9648b8f9b37f::t_f0df1328160cc3 88,178-179,229,244-245,268-269,290,303,380,401,419,532
+test/registered/unit/beam_search/test_launch_half_sync_free.py
+  s_fd9648b8f9b37f::t_ff1cb4d344d52e 13
+test/registered/unit/disaggregation/test_deepseek_v41_encoder_mode.py
+  s_ceb0b6914ee56e::t_fbb9b577815984 26,44
+test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
+  s_c0281a5224b9a7::t_eb61cab91d41c3 23,649-682
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_fd9648b8f9b37f::t_faef4a8751e7a8 22
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_d62b06b9fc3e62::t_aa9ae05fea5e5d 1031,1036,1065-1086
+test/registered/unit/hardware_backend/mlx/test_max_running_requests.py
+  s_0dd46b0183cd70::t_d89fb0801f233c 24
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  s_fd9648b8f9b37f::t_8c5dcdb3c3d7aa 20-21
+test/registered/unit/managers/test_bounded_lpm_v2.py
+  s_0dd46b0183cd70::t_477cf155309ba4 5
 test/registered/unit/managers/test_flat_raw_top_logprobs.py
-  s_8bc7f034952cf5::t_4c63f048e50d15 40-43
-test/registered/unit/managers/test_req_kv_lengths.py
-  s_8bc7f034952cf5::t_9ff00a579544ac 9
+  s_0f1608240e131b::t_6a749b60a28059 40-43
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  s_0dd46b0183cd70::t_2c6791d4435e5c 19
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_0dd46b0183cd70::t_9e5d6a3f29782f 25,27
+test/registered/unit/managers/test_schedule_policy.py
+  s_0dd46b0183cd70::t_c6a4e0dc1ab946 5
+test/registered/unit/managers/test_scheduler_health_check_signal.py
+  s_0dd46b0183cd70::t_a98b6d0dad7508 25,27
+test/registered/unit/managers/test_scheduler_sampling_mask_validation.py
+  s_fd9648b8f9b37f::t_95a524360eecdc 16,42,139
+test/registered/unit/mem_cache/kv/test_request_rows.py
+  s_fd9648b8f9b37f::t_92c05d36664adc 12
+test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py
+  s_0dd46b0183cd70::t_2c66c459d87e6d 8
+test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
+  s_fd9648b8f9b37f::t_8b28ebc5187ea4 20
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_0f1608240e131b::t_9d5f3509fbd7f7 71
+test/registered/unit/mem_cache/test_streaming_session_unit.py
+  s_fd9648b8f9b37f::t_b3428c0567eede 6
+test/registered/unit/mem_cache/test_unified_buffer_window_repair.py
+  s_0dd46b0183cd70::t_d236972d9dc462 15
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  s_0f1608240e131b::t_e62c1b09b99cac 17
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py
+  s_0dd46b0183cd70::t_65bd306721d166 33
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_load_back.py
+  s_0dd46b0183cd70::t_578788c5d65293 8
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_storage.py
+  s_0dd46b0183cd70::t_811e0a77dd7365 21,92
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  s_fd9648b8f9b37f::t_5c9bdfd9d95853 281-283
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "3bc0ccffd7c5cc3d6d32d28abd528d2353248fd8",
   "prompts": {},
   "sessions": {
-    "s_8bc7f034952cf5": {
+    "s_0dd46b0183cd70": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d62b06b9fc3e62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27020-48b3-7cc1-9b12-2f38ccb88738",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
     }

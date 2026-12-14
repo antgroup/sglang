@@ -1,0 +1,72 @@
+python/sglang/kernels/ops/attention/dsa/litetopk_prefill/__init__.py
+  s_3d09a3e3306d12::t_568c492f628f3e 1
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/ptx/tcgen05.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-441
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/runtime.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-323
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_8c9c07188f0e19 1646-1655
+  s_3d09a3e3306d12::t_58061dc090d7a7 1656-1662
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/utils.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-561
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/bits.h
+  s_3d09a3e3306d12::t_568c492f628f3e 1-41
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/fp8_indexer.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-1551
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/math.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-190
+python/sglang/kernels/ops/attention/dsa/litetopk_prefill/_jit.py
+  s_3d09a3e3306d12::t_8c9c07188f0e19 1-9
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/topk_candidates_fp32.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-747
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/utils.h
+  s_3d09a3e3306d12::t_568c492f628f3e 1-206
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/vec.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-178
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/ptx/barrier.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-128
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/warp.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-316
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/topk_candidates_common.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-68
+python/sglang/kernels/ops/attention/dsa/litetopk_prefill/fp8_indexer.py
+  s_3d09a3e3306d12::t_8c9c07188f0e19 17-19
+  s_3d09a3e3306d12::t_568c492f628f3e 1-16,20-228
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/tile.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-70
+python/sglang/kernels/ops/attention/dsa/litetopk_prefill/topk_candidates.py
+  s_3d09a3e3306d12::t_568c492f628f3e 1-17,21-90
+  s_3d09a3e3306d12::t_8c9c07188f0e19 18-20
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/once.h
+  s_3d09a3e3306d12::t_568c492f628f3e 1-147
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/type.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-358
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/ptx/async.cuh
+  s_3d09a3e3306d12::t_568c492f628f3e 1-168
+python/sglang/srt/layers/attention/dsa/qsa_litetopk.py
+  s_3d09a3e3306d12::t_8c9c07188f0e19 1-123
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/upstream/sgl_kernel/tensor.h
+  s_3d09a3e3306d12::t_568c492f628f3e 1-658
+test/registered/kernels/ops/attention/test_qsa_litetopk.py
+  s_3d09a3e3306d12::t_70b0018dc748c4 1-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a2573ddd52743149df92894acf9f95053637e2cb",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_568c492f628f3e": 594,
+    "t_8c9c07188f0e19": 594
+  }
+}
