@@ -1,0 +1,60 @@
+docker/Dockerfile
+  h_1f940cd96f2dab 14,22,26,28,41-45,53-58,77,208,220,222,224-225,227-231,237-244,250-256,258,296-298,300,302-304,307-309,320-323,361-363,368,377-389,552,654-656,659-665,674,680,711-712,750-778,781-787,901-905,909,912,914,916-927,930-943
+docker/ant/Dockerfile.base
+  h_1f940cd96f2dab 1-33
+docker/ant/Dockerfile.compile
+  h_1f940cd96f2dab 2-3,10,19,83,86-87,90-96,98
+docker/ant/Dockerfile.import
+  h_1f940cd96f2dab 1-4
+docker/ant/README.md
+  h_1f940cd96f2dab 7,10,29,31,33,39,45,48-50,54,56,70,73,78,85,107-108,123,128,131,160-162,171-172,190,221-222,242
+docker/ant/aci/sglang_auto.aci.yml
+  h_1f940cd96f2dab 3,17-18,20-21,43,55,57,61,138,257-258,269,273,286,302-303,307-351,353,360,367-368,370-377,411,413,419-458,492,496-497,538,550-563,574,593,607,609,628-633,665,684,705-706,721-722,729,732-733,735-736,738-740,743,746,752,759,761-763,765,767,769,772-773,775-777,780-788
+docker/ant/aci/sglang_fast.aci.yml
+  h_1f940cd96f2dab 27,30,42,61,82-83,98-99,106,109-110,112-113,115-117,120,123,129,136,138-140,142,144,146,149-150,152-154,157-165
+docker/ant/aci/sglang_runtime.aci.yml
+  h_1f940cd96f2dab 34-38,44,70,82,84,88,119,238-239,250,254,258-296,298,308,324-325,329-330,332,339,346-347,349-356,390,392,398-437,494
+docker/ant/aci/sglang_sync_base_images.aci.yml
+  h_1f940cd96f2dab 1-87
+docker/ant/ant-base-setup.sh
+  h_1f940cd96f2dab 1-63
+docker/ant/build_kernel_wheel.py
+  h_1f940cd96f2dab 1,3,14,18-22,27-29,43-48,72-77,82-91,93,109-165
+docker/ant/build_native_wheels.sh
+  h_1f940cd96f2dab 2-4,11,14,16-21
+docker/ant/build_runtime_wheel.py
+  h_1f940cd96f2dab 11,15-16,57,69-82,93,112,126,128,147-152
+docker/ant/build_sglang_wheel.sh
+  h_1f940cd96f2dab 2-4,6-9,49,99,102,116,129,140,151,157,163,169,203,206
+docker/ant/cuda_wheel_pyproject.py
+  h_1f940cd96f2dab 1,9-15,18-23,25-26,28-44,46-47,51-74,76-100,104-107
+docker/ant/download_flashinfer_jit_cache.py
+  h_1f940cd96f2dab 1-2,4-11,14,16,19-20,23-26,30-102,105,107-109,112-114,116-118,120-136,138-193,197
+docker/ant/generate_fast_auto.py
+  h_1f940cd96f2dab 131-155,159,165,175,241
+docker/ant/requirements-build-cp312-cu134.txt
+  h_1f940cd96f2dab 1-42
+docker/ant/update_cuda_compat.sh
+  h_1f940cd96f2dab 2-6,8-21,23-34,36-47,50-100,102-126,128-140,142-172,175-177,180-187
+python/pyproject.toml
+  h_1f940cd96f2dab 56
+python/sglang/kernels/aot/Dockerfile
+  h_1f940cd96f2dab 104,107-111
+python/sglang/kernels/aot/README.md
+  h_1f940cd96f2dab 15
+python/sglang/kernels/aot/build.sh
+  h_1f940cd96f2dab 9-10,75-81,170-171
+test/registered/rust/test_rust_extension.py
+  h_1f940cd96f2dab 11,401-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5d4fba9beb0f014ffc9b3b4beb700f10bc7628fe",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
