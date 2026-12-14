@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/speculative/dspark/dspark_schedule.py
+  s_f32c46ccfbc025::t_b7331394462be6 12,23-29,243-248
+test/registered/unit/npu/attention/test_npu_ascend_dsv4_backend.py
+  s_fd9648b8f9b37f::t_fa61bde3d6415b 523,579-604,616,618,636,638-640,642
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8126c16e3061f74e47498c2d17073c0db5824e99",
+  "prompts": {},
+  "sessions": {
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
