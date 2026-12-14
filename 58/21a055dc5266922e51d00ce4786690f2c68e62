@@ -10,6 +10,10 @@ python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
   s_f5a50be0fc3a60::t_6c46ee3f759f52 14,19,71-80,167,185-187,189,206-208,222,227
 test/registered/kernels/ops/moe/test_moe_fused_mul_sum_shared.py
   s_f5a50be0fc3a60::t_6c46ee3f759f52 1-88
+python/sglang/kernels/jit/csrc/distributed/glm53_moe_finalize.cuh
+  s_f5a50be0fc3a60::t_a2ddf5c31c96e0 123
+test/registered/kernels/ops/communication/test_glm53_moe_finalize.py
+  s_f5a50be0fc3a60::t_d4d4092b5dd0d9 45
 ---
 {
   "schema_version": "authorship/3.0.0",

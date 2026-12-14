@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_0ca26086b92470::t_8992640f66a39b 5-6,8-9,843-900,916,921-922,937-965,973-1012,1014-1015
+python/sglang/srt/environ.py
+  s_0ca26086b92470::t_8f9daabd3f1975 1962-1963
+python/sglang/srt/models/glm5_next.py
+  s_0ca26086b92470::t_626bc0048200c0 1281-1297,1317
+test/registered/unit/models/test_glm5_mhc_prewarm.py
+  s_0ca26086b92470::t_3acfaee83d31f0 61-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9bdf5593bbd2d62fe422423e751d5128b992d22",
+  "prompts": {},
+  "sessions": {
+    "s_0ca26086b92470": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b71-6087-7943-b2ff-37e9d4cc13ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}
