@@ -1,0 +1,30 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 309
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 81-85,774,803,813-819,847-849,869,888,1028-1034,1094
+python/sglang/kernels/jit/csrc/occupancy/cluster_probe.cuh
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 1-57
+python/sglang/srt/layers/attention/dsa/kpool_plan.py
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 12,16,120,620,676-680,746-749,810-813
+python/sglang/kernels/jit/utils/occupancy.py
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 1-53
+python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 7,12-15,593,595-605,607-658,660-695,697-763,775,802-804,806-816
+  s_f5a50be0fc3a60::t_22cef16c795a60 817
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "377cd867fd13a51a63c2b67e95d1febdd23fd68a",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    }
+  }
+}
