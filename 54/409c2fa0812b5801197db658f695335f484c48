@@ -4,6 +4,11 @@
   "git_ai_version": "1.7.4",
   "base_commit_sha": "54409c2fa0812b5801197db658f695335f484c48",
   "prompts": {},
+  "humans": {
+    "h_a03120ac5f9110": {
+      "author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
   "sessions": {
     "s_964db4a4eef22f": {
       "agent_id": {
@@ -12,6 +17,14 @@
         "model": "gpt-6.1-sol"
       },
       "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    },
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
     }
   }
 }
