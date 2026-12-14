@@ -1,0 +1,39 @@
+test/registered/unit/managers/test_dspark_pp_refill.py
+  s_7a64d91f26e78a::t_b3628b2e95e7d9 1-6,12,15-33,41,44-48,50-64,68-80,89-101,116,124-125,140-158,164-194
+  s_7a64d91f26e78a::t_c0488c65d69cba 7-11,13,34-40,42-43,49,66-67,161,163
+  s_7a64d91f26e78a::t_c1e6eef3d8da4d 14,65,81,87-88,102-115,122-123,126-139
+  s_7a64d91f26e78a::t_3e58f883e62705 82-86,117-121
+  s_7a64d91f26e78a::t_784aa0854ae9dc 159-160,162
+test/registered/unit/managers/test_scheduler_chunked_req_gate.py
+  s_7a64d91f26e78a::t_c1e6eef3d8da4d 86
+  s_7a64d91f26e78a::t_c0488c65d69cba 85
+python/sglang/srt/managers/scheduler.py
+  s_7a64d91f26e78a::t_c1e6eef3d8da4d 3501-3502,3506-3509
+  s_7a64d91f26e78a::t_f1624535aa6933 3497-3500,3503-3505,3510,3534-3535,3546-3549
+  s_7a64d91f26e78a::t_be8b8c28715d5a 1073,1311-1325,3387-3398,3536,3550,4881-4886,4888-4889
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db102ed89113a6fa51fcbeb1b0c3b718faf9ba27",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3e58f883e62705": 1068,
+    "t_784aa0854ae9dc": 1068,
+    "t_b3628b2e95e7d9": 1068,
+    "t_be8b8c28715d5a": 1068,
+    "t_c0488c65d69cba": 1068,
+    "t_c1e6eef3d8da4d": 1068,
+    "t_f1624535aa6933": 1068
+  }
+}
