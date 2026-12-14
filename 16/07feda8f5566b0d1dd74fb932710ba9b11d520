@@ -1,9 +1,9 @@
-python/sglang/srt/multimodal/transport/cuda_ipc.py
-  s_0f1608240e131b::t_7fd5c61e3a860a 158,165-199,276-284
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d62b06b9fc3e62::t_3210b299d1bcd6 1668,1672,1713,1730,2289,2298,2528,2551-2557,2564-2565,2567,2571,2586-2589,3079-3085,3090
 test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py
-  s_0f1608240e131b::t_032af87055ef57 18,40,214-215,254,270,275-312,315-317,378-379,382,389,393-412,417,423-425,427-429,431
+  s_0f1608240e131b::t_5e96564398491d 18,40,214-215,254,270,275-312,315-317,378-379,382,389,393-412,417,423-425,427-429,431
 test/registered/unit/multimodal/test_cuda_ipc_transport.py
-  s_0f1608240e131b::t_13b15b23ccd3d2 84-115
+  s_0f1608240e131b::t_fadec54d6e2ce7 84-115
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -16,6 +16,14 @@ test/registered/unit/multimodal/test_cuda_ipc_transport.py
         "tool": "codex",
         "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d62b06b9fc3e62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27020-48b3-7cc1-9b12-2f38ccb88738",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
     }
