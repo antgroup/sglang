@@ -1,0 +1,30 @@
+test/registered/unit/layers/quantization/test_compressed_tensors_wna16_moe_gelu.py
+  s_59989ec1695445::t_6113c0e0326c5a 105-200,222
+  s_59989ec1695445::t_f98675c4cb526e 102-104
+  s_59989ec1695445::t_7e23cdb927ee16 201-203,219-221
+  s_59989ec1695445::t_c59c3a0d9ad0c4 223-225
+python/sglang/srt/debug_utils/dump_comparator.py
+  s_59989ec1695445::t_4e1124633a6749 247-249
+python/sglang/srt/debug_utils/dumper.py
+  s_59989ec1695445::t_ac594f265c511d 1252-1254
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16_moe.py
+  s_59989ec1695445::t_fde516c2bb8ffc 479-484,524
+test/registered/kernels/ops/attention/test_unlimited_ocr_dash_decode_meta.py
+  s_59989ec1695445::t_a427fe92e97570 36,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6a7c595a509254b25052e0ac20bc26aa05ba50eb",
+  "prompts": {},
+  "sessions": {
+    "s_59989ec1695445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c8-0725-7e90-b4b8-e1045a53822a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
