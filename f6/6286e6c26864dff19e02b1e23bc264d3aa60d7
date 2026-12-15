@@ -1,0 +1,37 @@
+python/sglang/srt/mem_cache/radix_cache.py
+  s_4b8d795968f58e::t_30833d1861ab1c 154-159,161-170
+  s_4b8d795968f58e::t_2b98544be496eb 160
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  s_4b8d795968f58e::t_30833d1861ab1c 542-547,1029,1088-1091,1541-1546
+  s_4b8d795968f58e::t_48c376d025d197 1547-1548
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_4b8d795968f58e::t_a9b5172116d7f0 1905-1906,1939-1940,1986-2003
+  s_4b8d795968f58e::t_bf7016994cf91f 1908-1910
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_4b8d795968f58e::t_bf7016994cf91f 1531
+  s_4b8d795968f58e::t_2b98544be496eb 1525-1530,1532-1559
+test/registered/unit/mem_cache/test_radix_cache_unit.py
+  s_4b8d795968f58e::t_2b98544be496eb 262-279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f66286e6c26864dff19e02b1e23bc264d3aa60d7",
+  "prompts": {},
+  "sessions": {
+    "s_4b8d795968f58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27373-e7c0-7080-8cd5-6d102ebc5d6b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2b98544be496eb": 17,
+    "t_30833d1861ab1c": 17,
+    "t_a9b5172116d7f0": 17,
+    "t_bf7016994cf91f": 17
+  }
+}
