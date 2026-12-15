@@ -4,8 +4,14 @@ python/sglang/srt/multimodal/processors/qwen_vl.py
   s_670fe9441e7282::t_265828cbdec9ea 275-290,292,535-539
 test/registered/unit/multimodal/test_processor_device_selection.py
   s_670fe9441e7282::t_0a2bf264f510a8 10,15-17,224-359
+  s_cdd3da25dc5c52::t_4a25ec8ad0025b 226,227,230,236,240,244,253,263,272,273,276,282,286,289,292,295,305,309,321,326,327,334,335,358-359
+  s_aa46e01e828984::t_fcbfdd0f7bb273 226,227,230,236,240,244,253,263,272,273,276,282,286,289,292,295,305,309,321,326,327,334,335
+  s_aa46e01e828984::t_af9ffd56f52f39 358-359
 test/registered/unit/multimodal/test_qwen_vl_gpu_oom.py
   s_670fe9441e7282::t_7132b87a7f0039 1-80
+python/sglang/srt/managers/mm_data_processor.py
+  s_cdd3da25dc5c52::t_964f82e7452213 280-281
+  s_aa46e01e828984::t_4d894255a0890d 280-281
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -20,6 +26,22 @@ test/registered/unit/multimodal/test_qwen_vl_gpu_oom.py
         "model": "unknown"
       },
       "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_aa46e01e828984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bbd-0d67-71d2-823a-22894980c86d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_cdd3da25dc5c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d4d-492a-7592-b0a6-945f2167302e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
     }
   }
 }
