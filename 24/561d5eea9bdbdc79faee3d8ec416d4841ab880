@@ -1,0 +1,35 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  s_cab16b7e8c64cd::t_bf33f688803a3b 856,904-906,908,910-918,920-929,932-939,941,943-953,955,957-959,961-972,974,976-978,980-993,995,997-1004,1007,1130,1145,1149,1158,1193,1258
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  s_cab16b7e8c64cd::t_c18950e05ab9ac 29,1743-1749,1751-1806,1813-1816,1819,1833,1843,1851,1862,2002,2023-2024,2079,2081-2086,2114,2125-2130,2133,2140-2159,2163,2170,2182,2188-2205,2208-2223,2238-2243,2245-2248,2336-2338
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_cab16b7e8c64cd::t_73585ea1fb9d63 270
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_cab16b7e8c64cd::t_62f4827d39ef27 93-94,117,124
+python/sglang/srt/models/bailing_moe_v3.py
+  s_cab16b7e8c64cd::t_15f0de7f871016 6,286-293,296-366,382,1965-1986,1988,1990-2006,3461-3462,3479-3481,3862-3872,3875-3876,3878,3885,3893-3895,4159-4160,4226-4227
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_cab16b7e8c64cd::t_59696e51eec3fc 1048-1050
+test/registered/kernels/ops/kimi_k3/test_bailing_fp32_gate_router_quant.py
+  s_cab16b7e8c64cd::t_be30c63dc74ab1 79
+test/registered/unit/layers/test_max_decode_switches.py
+  s_cab16b7e8c64cd::t_cba2904d7ed052 76,79
+test/registered/unit/models/test_bailing_latent_down_tp.py
+  s_cab16b7e8c64cd::t_e0b4404c71c86f 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "24561d5eea9bdbdc79faee3d8ec416d4841ab880",
+  "prompts": {},
+  "sessions": {
+    "s_cab16b7e8c64cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27862-5881-7c82-aaf8-445eb90924a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}
