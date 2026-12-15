@@ -1,0 +1,20 @@
+python/sglang/kernels/jit/csrc/sampling/fast_gumbel_sample.cuh
+  h_1d635ecd767a49 46-48,50-53,268,270,272
+python/sglang/kernels/ops/sampling/fast_gumbel_sample.py
+  h_1d635ecd767a49 58-60,66-68
+python/sglang/srt/layers/sampler.py
+  h_1d635ecd767a49 184-186,248-250,654-675
+test/registered/sampling/test_fast_gumbel_sample.py
+  h_1d635ecd767a49 205-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f0ad5b173307405cd1e20985cce980eceba1ec28",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

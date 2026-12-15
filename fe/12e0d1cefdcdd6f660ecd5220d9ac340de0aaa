@@ -1,0 +1,84 @@
+docker/ant/generate_fast_auto.py
+  s_982563a78b5037::t_cd7c0dcec1c178 139
+  s_982563a78b5037::t_ea3ee7afa9159d 131-138,140-142
+docker/ant/Dockerfile.compile
+  s_982563a78b5037::t_92bea59c582557 2
+  s_982563a78b5037::t_676f4428a0b356 86-87
+  s_982563a78b5037::t_edf90b34342df9 3,10,12,83,90
+python/sglang/kernels/aot/Dockerfile
+  s_982563a78b5037::t_edf90b34342df9 106
+docker/Dockerfile
+  s_982563a78b5037::t_2b5cb87e17c223 21,62,199,210,218,227,231-232,238,375,384,673,704-705,860
+  s_982563a78b5037::t_df5a1ade002435 61
+python/sglang/kernels/aot/README.md
+  s_982563a78b5037::t_676f4428a0b356 15
+docker/ant/cuda_wheel_pyproject.py
+  s_982563a78b5037::t_9bc1dce93a5c81 1,9,11-20,25-26,28-32,36
+  s_982563a78b5037::t_cd7c0dcec1c178 21-24,27
+docker/ant/aci/sglang_fast.aci.yml
+  s_982563a78b5037::t_92bea59c582557 26,41
+  s_982563a78b5037::t_2b5cb87e17c223 79,82,97-98,100-101,103-104,106,109,117,127
+  s_982563a78b5037::t_df5a1ade002435 102
+docker/ant/build_runtime_wheel.py
+  s_982563a78b5037::t_6977f8dbe671c1 11,15-16,57,69-79,148-150
+  s_982563a78b5037::t_cd7c0dcec1c178 80-82
+  s_982563a78b5037::t_9bc1dce93a5c81 93,112,126,128
+  s_982563a78b5037::t_604c86be0bd9a4 147,151-152
+docker/ant/aci/sglang_auto.aci.yml
+  s_982563a78b5037::t_cd7c0dcec1c178 505-507
+  s_982563a78b5037::t_92bea59c582557 17-18,51,53,57,134,291-292,296-340,342,359-360,394,396,401-402,436,440-441,482,494-504,518,537,551,553,572-577,609,647,650,665-666,668-669,671-672,674,677,685,695
+  s_982563a78b5037::t_a400e0a40e6e4c 253-254
+  s_982563a78b5037::t_df5a1ade002435 260,670
+docker/ant/build_sglang_wheel.sh
+  s_982563a78b5037::t_9bc1dce93a5c81 83,87,101,114,125
+  s_982563a78b5037::t_ea3ee7afa9159d 84
+python/sglang/kernels/aot/build.sh
+  s_982563a78b5037::t_edf90b34342df9 10,75-81,170-171
+docker/ant/requirements-build-cp312-cu134.txt
+  s_982563a78b5037::t_23af95543bb671 1-42
+test/registered/rust/test_rust_extension.py
+  s_982563a78b5037::t_fa4482b30b5967 401-408,412,421-427,432-437
+  s_982563a78b5037::t_069b2ace5e9210 409-411,413-420,428-431
+  s_982563a78b5037::t_604c86be0bd9a4 11
+docker/ant/README.md
+  s_982563a78b5037::t_92bea59c582557 33,37-44,98,149-150,210-211
+docker/ant/aci/sglang_runtime.aci.yml
+  s_982563a78b5037::t_92bea59c582557 115,394
+  s_982563a78b5037::t_89fc95dbfdc35b 234-235
+  s_982563a78b5037::t_ea3ee7afa9159d 34-35,78,80,84,272-273,277-278,280,297-298,332,334,339-340
+  s_982563a78b5037::t_3f20512f327192 241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fe12e0d1cefdcdd6f660ecd5220d9ac340de0aaa",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_069b2ace5e9210": 5,
+    "t_23af95543bb671": 5,
+    "t_2b5cb87e17c223": 5,
+    "t_3f20512f327192": 5,
+    "t_604c86be0bd9a4": 5,
+    "t_676f4428a0b356": 5,
+    "t_6977f8dbe671c1": 5,
+    "t_89fc95dbfdc35b": 5,
+    "t_92bea59c582557": 5,
+    "t_9bc1dce93a5c81": 5,
+    "t_a400e0a40e6e4c": 5,
+    "t_cd7c0dcec1c178": 5,
+    "t_df5a1ade002435": 5,
+    "t_ea3ee7afa9159d": 5,
+    "t_edf90b34342df9": 5,
+    "t_fa4482b30b5967": 5
+  }
+}

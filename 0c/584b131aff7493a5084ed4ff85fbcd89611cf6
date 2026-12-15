@@ -1,0 +1,31 @@
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_bc085a8f881976::t_c568d016f5137e 183
+  s_bc085a8f881976::t_de8cb738d52727 657-723,769
+  s_bc085a8f881976::t_6960397e0ff753 76,724-768,770-792
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_bc085a8f881976::t_edc8445b4680b4 67-68,509,561-563
+python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py
+  s_bc085a8f881976::t_119d7c1bb43321 25,92-94
+python/sglang/srt/multimodal/token_space_mm_process/serving_spec.py
+  s_bc085a8f881976::t_a9e6d46b074c16 41-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0c584b131aff7493a5084ed4ff85fbcd89611cf6",
+  "prompts": {},
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c568d016f5137e": 10,
+    "t_de8cb738d52727": 10
+  }
+}
