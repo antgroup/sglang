@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_prefill_p2p.cuh
+  h_c8fad000d9717b 1-1035
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_c8fad000d9717b 291,299,303-307,865-897
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_prefill_p2p.py
+  h_c8fad000d9717b 1-209
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  h_c8fad000d9717b 367-798
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_c8fad000d9717b 12-13,17,30-33,89-97,108-160,262,582-675,718-722,724-758,769-783,785-818,826,829,833,835,837,841,859,862,864,873-903
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_c8fad000d9717b 13,1298-1311,1338-1872,1959-1966,1971-2000,2002-2032,2034-2041,2043-2070,2085-2087,2338-2354,2377-2392
+python/sglang/srt/layers/dcp/comm.py
+  h_c8fad000d9717b 23-24,26,35,40-42,287,295,298,301,306-313,315,317-319,321-324,326-340,342-364,366-367,369-391,393-480
+python/sglang/srt/layers/dcp/metadata.py
+  h_c8fad000d9717b 41,43-49
+python/sglang/srt/layers/dcp/planner.py
+  h_c8fad000d9717b 21,123-132,142,163
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_c8fad000d9717b 2,103-121,125-135,138,148-149
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 6,10,416-418,420-481,500-513,530-531,898-905
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_c8fad000d9717b 7,330-331,523-565,567-578,580-586,589-590,592-608,616-617,624-626,710-711,785-786,798,800
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "77a0d4a3046a84976d9b8c503f7bba4dffe7db70",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}
