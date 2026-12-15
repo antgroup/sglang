@@ -1,0 +1,44 @@
+scripts/ci/cuda/ci_cleanup_venv.sh
+  s_b011c8af9b7561::t_75629e772729e9 43-46
+  s_b011c8af9b7561::t_531a7e70148de7 21-25,28-30,33-42,47-65
+python/sglang/srt/managers/tokenizer_manager.py
+  s_b011c8af9b7561::t_5d7a20347facb3 77
+  s_b011c8af9b7561::t_a948b035c5708d 770-813,1193,1494-1496,1632-1638
+python/sglang/srt/entrypoints/http_server.py
+  s_b011c8af9b7561::t_fbdf382bfa318f 865-868
+  s_b011c8af9b7561::t_763fb17d49a4a0 827-828,832,849-864,869,871-873,875,877-897,899
+test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
+  s_b011c8af9b7561::t_8988f48320700e 16,1850,1893-1897,1942-1947
+test/registered/unit/managers/test_tokenizer_manager_reserved_rid.py
+  s_b011c8af9b7561::t_fa1db171eca3c6 8-164
+  s_b011c8af9b7561::t_9ee71bbe6fbebf 1-7,165-168
+scripts/ci/cuda/ci_install_dependency.sh
+  s_b011c8af9b7561::t_75629e772729e9 671-674
+  s_b011c8af9b7561::t_88b9a106626a41 665-668,675
+test/registered/unit/mem_cache/test_minimax_m31_cache_transfer.py
+  s_b011c8af9b7561::t_4d01334bae19f5 38,412-427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c65ebaaeeb6315fe42a7b888b1de57007a889178",
+  "prompts": {},
+  "sessions": {
+    "s_b011c8af9b7561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b9-7fa0-73f0-820b-8765fd16ac18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5d7a20347facb3": 7,
+    "t_75629e772729e9": 7,
+    "t_763fb17d49a4a0": 7,
+    "t_8988f48320700e": 7,
+    "t_fa1db171eca3c6": 7,
+    "t_fbdf382bfa318f": 7
+  }
+}
