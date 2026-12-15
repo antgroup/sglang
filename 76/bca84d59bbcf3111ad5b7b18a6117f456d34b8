@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/communication/kda_interleaved_rs_pull.py
+  s_6c0549dcabc2b3::t_972411946e154f 5,9-21
+python/sglang/srt/utils/jit_manifest.py
+  s_6c0549dcabc2b3::t_35f06d4b955d99 196,735,747-766,803,864-883,1645-1647,1674,1678-1679,1888-1889,1926-1935
+  s_6c0549dcabc2b3::t_2aeb9db1693e95 802,832-840,847-863,1936-1947,1949-1956,1964-1965,1967-1969
+  s_6c0549dcabc2b3::t_2606b94e1e864a 841-846
+  s_6c0549dcabc2b3::t_4d2dc58691c284 1948,1957-1963,1966
+  s_6c0549dcabc2b3::t_9878584adc09e6 1970
+python/sglang/kernels/jit/csrc/glm53/moe_fused_mul_sum_rs.cuh
+  s_6c0549dcabc2b3::t_3cff5063ad3859 237-238
+test/registered/unit/layer_boundary/test_glm53_fused_rs.py
+  s_6c0549dcabc2b3::t_61c419f4488b2b 145-148
+  s_6c0549dcabc2b3::t_94173bcfb42224 56-66
+  s_6c0549dcabc2b3::t_91c23e91fe1b9f 31-35,45-47
+  s_6c0549dcabc2b3::t_3506efd3c46680 7-8,21-30,36-44,48-55
+python/sglang/kernels/ops/communication/moe_fused_mul_sum_rs.py
+  s_6c0549dcabc2b3::t_972411946e154f 5,9-21
+python/sglang/srt/layers/communication/glm53_fused_rs.py
+  s_6c0549dcabc2b3::t_fe21070a15aa16 250-257,334
+  s_6c0549dcabc2b3::t_9ce991ebd699fc 112-113,325-326
+test/registered/unit/utils/test_jit_manifest.py
+  s_6c0549dcabc2b3::t_597e4e180ecafd 589,596,600,605-610,613-624,634-639,663,666-669,671,677-679,681-683,688-689,724,730-737,741-745,747-748
+  s_6c0549dcabc2b3::t_2606b94e1e864a 757,763,767-769,779-785
+  s_6c0549dcabc2b3::t_4d2dc58691c284 752-756,758-762,764-766,770-778,786
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "76bca84d59bbcf3111ad5b7b18a6117f456d34b8",
+  "prompts": {},
+  "sessions": {
+    "s_6c0549dcabc2b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234e0-6f6a-77a0-a98c-b2b857ff0431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_1f011480e9fdbc 797-798,800-806,808-817,901,911,915
+  s_f5a50be0fc3a60::t_c8d357110673d4 645-648,650-652,794-796,799
+  s_f5a50be0fc3a60::t_b4e853b0717898 83-85,100,649,807,912-914,916
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  s_f5a50be0fc3a60::t_1f011480e9fdbc 1712,1714,1719,1769,1782,1788
+  s_f5a50be0fc3a60::t_c8d357110673d4 1711,1783-1785,1789
+  s_f5a50be0fc3a60::t_b4e853b0717898 1715-1718,1720,1786-1787
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_f5a50be0fc3a60::t_45f4e6abf32a90 788-789
+  s_f5a50be0fc3a60::t_1f011480e9fdbc 102,116,144,154,633,704,787,792
+  s_f5a50be0fc3a60::t_c8d357110673d4 30,790
+test/registered/kernels/ops/moe/test_humming_fp8_dispatch.py
+  s_f5a50be0fc3a60::t_b4e853b0717898 327-353
+python/sglang/srt/layers/quantization/humming.py
+  s_f5a50be0fc3a60::t_c8d357110673d4 1405-1407,1412-1414
+  s_f5a50be0fc3a60::t_45f4e6abf32a90 1382-1383
+  s_f5a50be0fc3a60::t_1f011480e9fdbc 1421,1426
+  s_f5a50be0fc3a60::t_b4e853b0717898 1408-1411,1425,1427
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_f5a50be0fc3a60::t_c8d357110673d4 16,78-79,83-85,167,204-205,227
+  s_f5a50be0fc3a60::t_b4e853b0717898 80-82,182-183,206-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "10e56681d09093cfa32af124d21763affe7df8aa",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

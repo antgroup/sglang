@@ -1,0 +1,51 @@
+test/registered/unit/model_executor/model_runner_components/test_layer_setup.py
+  s_f5a50be0fc3a60::t_db25979d47725c 43-52
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_4356877ea58f67 274-279
+  s_f5a50be0fc3a60::t_abfb9bcd770093 269-273
+python/sglang/srt/model_executor/forward_batch_deepseek_mha_mixin.py
+  s_f5a50be0fc3a60::t_abfb9bcd770093 22-25
+python/sglang/srt/layers/radix_attention.py
+  s_f5a50be0fc3a60::t_5abdb8cbbccbc9 199
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_5abdb8cbbccbc9 18-21
+  s_f5a50be0fc3a60::t_db25979d47725c 22
+  s_f5a50be0fc3a60::t_07f4740dca1783 10
+  s_f5a50be0fc3a60::t_ab29666368933b 23-24
+python/sglang/srt/model_executor/model_runner_components/layer_setup.py
+  s_f5a50be0fc3a60::t_5abdb8cbbccbc9 25-27,69-71
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_f5a50be0fc3a60::t_4356877ea58f67 1573-1575
+  s_f5a50be0fc3a60::t_5abdb8cbbccbc9 277-278
+  s_f5a50be0fc3a60::t_abfb9bcd770093 1572
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_4356877ea58f67 1191,1593-1599,1911-1913,2316
+  s_f5a50be0fc3a60::t_07f4740dca1783 59-63,1185-1189,1497
+  s_f5a50be0fc3a60::t_5abdb8cbbccbc9 348,402-405,1492-1496
+  s_f5a50be0fc3a60::t_abfb9bcd770093 1190,1590-1592,1600,1902-1903,1919-1920,1948,2314-2315,2317-2318,2566
+  s_f5a50be0fc3a60::t_95468073569ce5 1498-1499
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  s_f5a50be0fc3a60::t_07f4740dca1783 21-24,623-625,711
+  s_f5a50be0fc3a60::t_db25979d47725c 42-44
+  s_f5a50be0fc3a60::t_5abdb8cbbccbc9 558-565,709-710,712-713
+  s_f5a50be0fc3a60::t_1718f1d665a7d1 656-657
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_4356877ea58f67 645-653
+  s_f5a50be0fc3a60::t_db25979d47725c 622-644
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2d4585aed8c860f62f5c1f1501edc71f4f0237fe",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

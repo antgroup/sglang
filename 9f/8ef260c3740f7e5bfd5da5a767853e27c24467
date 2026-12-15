@@ -1,0 +1,63 @@
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_15f8448037f6d1::t_06726ea7d916ef 323-324
+  s_15f8448037f6d1::t_38b52173915af4 445-446
+  s_15f8448037f6d1::t_fed3e8e44221af 8-12,265,268-274,279-305,322,325-331,336-362,444,447-453,458-471
+  s_15f8448037f6d1::t_92a0a87639a801 14
+  s_15f8448037f6d1::t_394389f2eafed7 266-267
+  s_15f8448037f6d1::t_79ff8fea472e99 275-278
+  s_15f8448037f6d1::t_ab5618d47bf488 332-335
+  s_15f8448037f6d1::t_f559edc30ed93a 454-457
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_15f8448037f6d1::t_5b1fb7a63ad055 24,39
+  s_15f8448037f6d1::t_500a014efd274b 57-69
+  s_15f8448037f6d1::t_28eb4457d6e237 40
+python/sglang/srt/models/kimi_linear.py
+  s_15f8448037f6d1::t_87022ee40dab19 488-498,618
+  s_15f8448037f6d1::t_3a95e7ebf86ed4 53-54,450-477,480-487,499-515,601-607,609-611,623-629
+  s_15f8448037f6d1::t_219a91249d4ed1 478-479
+  s_15f8448037f6d1::t_c589162784ed7f 612-617
+  s_15f8448037f6d1::t_9c066b6c3e80ae 619-622
+python/sglang/kernels/ops/attention/ling_csa_rope_hadamard_quant.py
+  s_15f8448037f6d1::t_fed3e8e44221af 1-66,70-80,82-87,89-126,128-180,182-313,315-318,321-329
+  s_15f8448037f6d1::t_38bd8e5edd6f48 67-69
+  s_15f8448037f6d1::t_c134aa7a921b99 81
+  s_15f8448037f6d1::t_189cf025f71f97 88
+  s_15f8448037f6d1::t_8c657bf7b390bf 127
+  s_15f8448037f6d1::t_587bc67c7b2a00 181
+  s_15f8448037f6d1::t_fb5146e9f18c6d 314
+  s_15f8448037f6d1::t_27a4ee8f697e33 319-320
+python/sglang/srt/models/bailing_moe_v3.py
+  s_15f8448037f6d1::t_9212fbae4bfe7b 804
+  s_15f8448037f6d1::t_3a95e7ebf86ed4 3208-3216,3228-3229
+  s_15f8448037f6d1::t_3bcf6162463f18 599-602
+  s_56002b8dd31111::t_c1cfccd98410fe 24-25,603-615,802-803,805-835
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  s_15f8448037f6d1::t_fed3e8e44221af 198-216,219-294
+  s_15f8448037f6d1::t_ff72f29e542cdb 217-218
+python/sglang/srt/environ.py
+  s_15f8448037f6d1::t_377514951d0382 1649-1659
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9f8ef260c3740f7e5bfd5da5a767853e27c24467",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_56002b8dd31111": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "24dae4f5-7715-4710-a67d-7d4139e19f2e",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
