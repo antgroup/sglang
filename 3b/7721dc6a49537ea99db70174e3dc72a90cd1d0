@@ -1,0 +1,80 @@
+python/sglang/kernels/jit/csrc/sampling/fast_gumbel_sample.cuh
+  h_1d635ecd767a49 2,7-8,32-43,112,346,361-362,376,379,386-388,399,440-451,457-461,463-489,494-499,504,535-536,541-547,559-589,631,637-639,647,649-652,661,680-821,835-843,858,861-862,879,888,896,900-1241,1243,1249-1250,1252,1263-1264,1283-1305,1325-1330,1332-1338,1341,1352-1359,1367-1368,1370-1371,1374,1382,1386,1391-1393,1401,1403-1418,1422-1427,1429,1431,1434-1439,1441,1443
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_1d635ecd767a49 664-672
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  h_1d635ecd767a49 288,305,308-309,317,334
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_1d635ecd767a49 449,464-467
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_1d635ecd767a49 553-558,803-807,971-975,1071-1074,1088-1089,1108-1109,1114-1115,1192-1196,1219-1222,1267-1268
+python/sglang/kernels/ops/attention/fla/kda_prefill_graph_track.py
+  h_1d635ecd767a49 1-159
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_1d635ecd767a49 18-22,34,64,78-88,415,529-531,549,578,580
+python/sglang/kernels/ops/sampling/fast_gumbel_sample.py
+  h_1d635ecd767a49 12-13,16-38,55-56,79-86,125-137,141-153,171-173,175-180,182,197-198,200,211-212,229-230,236-237,240-241,246-247,260-261,271,274-275,295-296,308,310-316,329-330
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1289-1295
+python/sglang/srt/layers/attention/base_attn_backend.py
+  h_1d635ecd767a49 140-143
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_1d635ecd767a49 6,577-578,583,585,589,626,632-635,648-661
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_1d635ecd767a49 3-4,113-164,170-187
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1d635ecd767a49 30-34,37-39,993-1005,1029-1052
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1d635ecd767a49 11-12,14-18,25,364-365,406-419,437-481,483,689-703
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_1d635ecd767a49 1-366
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_1d635ecd767a49 245-246
+python/sglang/srt/layers/radix_linear_attention.py
+  h_1d635ecd767a49 91-100,108
+python/sglang/srt/layers/sampler.py
+  h_1d635ecd767a49 239,248-251,268-273,282-283,292-293
+python/sglang/srt/managers/schedule_batch.py
+  h_1d635ecd767a49 1947,2213,2539,2613,2718-2720,2724-2725,2772-2774,2836,2889,2892-2893,3345,3421
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_1d635ecd767a49 430,837
+python/sglang/srt/model_executor/model_runner.py
+  h_1d635ecd767a49 977-978,1003-1004
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 261-262,544-547,1057-1059,1104-1106,1153-1157
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 5093-5096
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1d635ecd767a49 74,136-169,355-357,479-480,588-589,722-732,838,852,855-857,862-863,953-957,1153
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 3141
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_1d635ecd767a49 1-298
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  h_1d635ecd767a49 620,631,688-733,854-868
+test/registered/kernels/test_dcp_lse_combine.py
+  h_1d635ecd767a49 548-592
+test/registered/sampling/test_fast_gumbel_sample.py
+  h_1d635ecd767a49 161-165,241-286,370-400,409-413,497-501,503,514,555-563,658-954
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  h_1d635ecd767a49 488
+test/registered/unit/mem_cache/test_mamba_path_state_cap.py
+  h_1d635ecd767a49 88,91,98-105,226-227
+test/registered/unit/model_executor/runner/test_prefill_cuda_graph_padding.py
+  h_1d635ecd767a49 56-65
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  h_1d635ecd767a49 789
+test/registered/unit/spec/test_pipeline_eagle_worker.py
+  h_1d635ecd767a49 221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3b7721dc6a49537ea99db70174e3dc72a90cd1d0",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}
