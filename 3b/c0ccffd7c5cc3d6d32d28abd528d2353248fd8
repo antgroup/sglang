@@ -1,107 +1,103 @@
 .agents/skills/ci-workflow-guide/SKILL.md
-  s_fd9648b8f9b37f::t_0b5189d8183393 3,8,12-18,23-27,29,40,42,55,59,62-63,74,81,87,89-94,96-98,102-125,132-133,142,161,163,165,167,169,175,178,190,195-196,202,208,210
+  s_fd9648b8f9b37f::t_bac9ada4abe057 3,8,12-18,23-27,29,40,42,55,59,62-63,74,81,87,89-94,96-98,102-125,132-133,142,161,163,165,167,169,175,178,190,195-196,202,208,210
 docs/docs/advanced_features/pd_disaggregation.mdx
-  s_fcabc8f6cd8435::t_9beec495f64e26 45-48
+  s_fcabc8f6cd8435::t_fb46268d8444f9 45-48
 python/sglang/kernels/ops/diffusion/__init__.py
-  s_fcabc8f6cd8435::t_908b890cbdebd5 40-43,610-621,921-922,935-936
+  s_fcabc8f6cd8435::t_b687791b5ca108 40-43,610-621,921-922,935-936
 python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/llada_image/conditioning.py
-  s_0dd46b0183cd70::t_09edffe451eca8 272
+  s_0dd46b0183cd70::t_89ac4386901b65 272
 python/sglang/srt/beam_search/coordinator.py
-  s_fd9648b8f9b37f::t_7bdfc6433a49e4 62,68
+  s_fd9648b8f9b37f::t_d4459fbaa0df56 62,68
 python/sglang/srt/disaggregation/decode_hicache_mixin.py
-  s_fd9648b8f9b37f::t_c1244980b1482b 23
-python/sglang/srt/disaggregation/encoder/receiver.py
-  s_d62b06b9fc3e62::t_981d4975c1b514 3382
+  s_fd9648b8f9b37f::t_a44de7374c2899 23
 python/sglang/srt/dllm/mixin/scheduler.py
-  s_0dd46b0183cd70::t_31f8c39177f9dc 9,11,96-98
+  s_0dd46b0183cd70::t_3408c8351b9015 9,11,96-98
 python/sglang/srt/hardware_backend/npu/dsv4/c128_sidecar_component.py
-  s_fd9648b8f9b37f::t_bbbbc85fd49810 42
-python/sglang/srt/managers/scheduler.py
-  s_486f210bd49153::t_769e24cddf43b6 148,248,1035-1037,1045-1046,1048,2380-2383,3665,3671,5648-5655,5658-5660
+  s_fd9648b8f9b37f::t_1401620309ad3c 42
 python/sglang/srt/managers/scheduler_components/logprob_result_processor.py
-  s_0f1608240e131b::t_fb33d7907dc7fb 17
+  s_0f1608240e131b::t_e32de8f8acbf48 17
 python/sglang/srt/mem_cache/kv/advance.py
-  s_bc085a8f881976::t_036c12a9716112 14
+  s_bc085a8f881976::t_6b0945bb75631b 14
 python/sglang/srt/mem_cache/pool_host/dsa.py
-  s_fd9648b8f9b37f::t_8384c5a5af03ad 9,15-17,202-206,388-403
+  s_fd9648b8f9b37f::t_00c018ce669096 9,15-17,202-206,388-403
 python/sglang/srt/mem_cache/rust_tree_core/adapter.py
-  s_486f210bd49153::t_3571bf042affe5 89
+  s_486f210bd49153::t_6c444b3fadd4bd 89
 python/sglang/srt/mem_cache/static_kv_storage.py
-  s_bc085a8f881976::t_859b42554a4d57 44-45
+  s_bc085a8f881976::t_4cafec87ac70b2 44-45
 python/sglang/srt/mem_cache/unified_cache/components/mamba.py
-  s_fd9648b8f9b37f::t_dc301c0f8bbdb1 56
+  s_fd9648b8f9b37f::t_29d4c59aeb81f4 56
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_b011c8af9b7561::t_4437b8b9c21412 61
 python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
-  s_486f210bd49153::t_309c5ff0c99281 97
+  s_486f210bd49153::t_e20d49bfe23724 97
 python/sglang/srt/mem_cache/unified_cache/unified_tree_core_interface.py
-  s_486f210bd49153::t_143a18bf3bf5c2 136
-python/sglang/srt/mem_cache/unified_radix_cache.py
-  s_bc085a8f881976::t_808daa512653a0 159
+  s_486f210bd49153::t_d4f333a2c67c1a 136
 python/sglang/srt/model_executor/model_runner.py
-  s_fcabc8f6cd8435::t_1d474c7dfd1ed1 134
+  s_fcabc8f6cd8435::t_a7b8a78ed298e3 134
 python/sglang/srt/models/hunyuan_v4_flash.py
-  s_fd9648b8f9b37f::t_48b37b7088ecad 42,75,87,105-112,186-193,348,476-511,621-622,634-639,641-643,722,764-767,790-805,813-819,836,1072,1099-1101,1550-1559,1566,1568-1569,1633,1644-1650,1678-1679
+  s_fd9648b8f9b37f::t_2eee46193e9d4d 42,75,87,105-112,186-193,348,476-511,621-622,634-639,641-643,722,764-767,790-805,813-819,836,1072,1099-1101,1550-1559,1566,1568-1569,1633,1644-1650,1678-1679
 python/sglang/srt/models/unlimited_ocr_v2_support/document_reuse.py
-  s_0dd46b0183cd70::t_578fbcb16c10b3 45-46
+  s_0dd46b0183cd70::t_448154a5555a4a 45-46
 python/sglang/srt/observability/trace.py
-  s_d62b06b9fc3e62::t_dcf333afbb6162 37
+  s_d62b06b9fc3e62::t_d9c10fed67319e 37
 python/sglang/srt/session/streaming_session.py
-  s_fd9648b8f9b37f::t_9406c8a2f2dfcb 7,18
+  s_fd9648b8f9b37f::t_42ffe80337e090 7,18
 python/sglang/test/kits/unified_radix_cache/storage.py
-  s_0dd46b0183cd70::t_2ae29e3d8689fa 12
+  s_0dd46b0183cd70::t_4687fe18f08fba 12
 test/registered/model_loading/test_weight_cache_daemon.py
-  s_ceb0b6914ee56e::t_ee159c9b25e11b 33-37,511-513
+  s_ceb0b6914ee56e::t_537065ab6cbe7f 33-37,511-513
 test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_hybrid_bitexact.py
-  s_fd9648b8f9b37f::t_771f0deb9de143 88,178-179,229,244-245,268-269,290,303,380,401,419,532
+  s_fd9648b8f9b37f::t_7596705bb1eca3 88,178-179,229,244-245,268-269,290,303,380,401,419,532
 test/registered/unit/beam_search/test_launch_half_sync_free.py
-  s_fd9648b8f9b37f::t_a6266bf36a516e 13
+  s_fd9648b8f9b37f::t_06a0117d500f17 13
 test/registered/unit/disaggregation/test_deepseek_v41_encoder_mode.py
-  s_ceb0b6914ee56e::t_468c06025b7bfd 26,44
+  s_ceb0b6914ee56e::t_0020f3b2479fd9 26,44
 test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
-  s_c0281a5224b9a7::t_6fbffc0b28ea35 23,649-682
+  s_c0281a5224b9a7::t_e692c4ef892421 23,649-682
 test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
-  s_fd9648b8f9b37f::t_72dfc6ff58dd79 22
+  s_fd9648b8f9b37f::t_90fe9c65e186ff 22
 test/registered/unit/entrypoints/openai/test_serving_chat.py
-  s_bc085a8f881976::t_8eb768828b5043 1031,1036,1065-1086
+  s_bc085a8f881976::t_45227496548236 1031,1036,1065-1086
 test/registered/unit/hardware_backend/mlx/test_max_running_requests.py
-  s_0dd46b0183cd70::t_7d1634229c08e3 24
+  s_0dd46b0183cd70::t_35710de2e26aa6 24
 test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
-  s_fd9648b8f9b37f::t_330cd7319f7ca6 20-21
+  s_fd9648b8f9b37f::t_ef977e836d09f2 20-21
 test/registered/unit/managers/test_bounded_lpm_v2.py
-  s_0dd46b0183cd70::t_7cb73ec99da92a 5
+  s_0dd46b0183cd70::t_627092dda88ed3 5
 test/registered/unit/managers/test_flat_raw_top_logprobs.py
-  s_0f1608240e131b::t_b3850605324846 40-43
+  s_0f1608240e131b::t_c055bbbe05d63c 40-43
 test/registered/unit/managers/test_mamba_checkpoint_depth.py
-  s_0dd46b0183cd70::t_7d27a91bdb1453 19
+  s_0dd46b0183cd70::t_09e282a407b762 19
 test/registered/unit/managers/test_scheduler_health_check_signal.py
-  s_0dd46b0183cd70::t_7692831bc9279c 25,27
+  s_0dd46b0183cd70::t_dc76e1fd48aac1 25,27
 test/registered/unit/managers/test_scheduler_sampling_mask_validation.py
-  s_fd9648b8f9b37f::t_d242801b9b6d98 16,42,139
+  s_fd9648b8f9b37f::t_4800e2c4c2cc6b 16,42,139
 test/registered/unit/mem_cache/kv/test_request_rows.py
-  s_fd9648b8f9b37f::t_76706e0b6b51b1 12
+  s_fd9648b8f9b37f::t_c6ec196e7e74c7 12
 test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py
-  s_0dd46b0183cd70::t_4c1fab1ddae611 8
+  s_0dd46b0183cd70::t_73bc11b0c87e0f 8
 test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
-  s_fd9648b8f9b37f::t_38cb639e7ee045 20
+  s_fd9648b8f9b37f::t_4a78fcc2ba006e 20
 test/registered/unit/mem_cache/test_page_interleave_shard.py
-  s_486f210bd49153::t_d08c0d55e65229 71
+  s_486f210bd49153::t_b473c4210e73c9 71
 test/registered/unit/mem_cache/test_rust_tree_core_integration.py
-  s_486f210bd49153::t_1b71d043ae4dc8 33
+  s_486f210bd49153::t_df3dfd40a5a277 33
 test/registered/unit/mem_cache/test_streaming_session_unit.py
-  s_fd9648b8f9b37f::t_05f2e4ee625fd2 6
+  s_fd9648b8f9b37f::t_93ca196a3b03e8 6
 test/registered/unit/mem_cache/test_swa_evict_keep_window.py
-  s_bc085a8f881976::t_b222e84a14a4d2 13
+  s_bc085a8f881976::t_da8bebcc777f29 13
 test/registered/unit/mem_cache/test_unified_buffer_window_repair.py
-  s_0dd46b0183cd70::t_a797a15dd0d782 15
+  s_0dd46b0183cd70::t_f491eaa1dc8199 15
 test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py
-  s_486f210bd49153::t_98e6ad02bbf4e1 33
+  s_486f210bd49153::t_f3a428a174fd22 33
 test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_core.py
-  s_486f210bd49153::t_38d5ea0d9dcf09 10
+  s_486f210bd49153::t_d0051f91b3783b 10
 test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_load_back.py
-  s_bc085a8f881976::t_d2275e334ef8aa 8
+  s_bc085a8f881976::t_86b04236f0429c 8
 test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_storage.py
-  s_0dd46b0183cd70::t_2f56b1d1c08e83 21,92
+  s_0dd46b0183cd70::t_52aa8f3427afb2 21,92
 tools/sglang-simulator/src/sglang_simulator/simulation/sglang/scheduler.py
-  s_fcabc8f6cd8435::t_9703905d601039 72,409
+  s_fcabc8f6cd8435::t_355fc989689332 72,409
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -129,6 +125,14 @@ tools/sglang-simulator/src/sglang_simulator/simulation/sglang/scheduler.py
       "agent_id": {
         "tool": "codex",
         "id": "01a2747d-e572-7d73-8797-b86bcec6e049",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_b011c8af9b7561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b9-7fa0-73f0-820b-8765fd16ac18",
         "model": "gpt-6.3-astra"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"

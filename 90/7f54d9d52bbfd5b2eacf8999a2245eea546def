@@ -2,11 +2,19 @@ python/sglang/srt/disaggregation/mori/conn.py
   s_d5b5ff47b07c2a::t_11e226476bb92f 1848
   s_d5b5ff47b07c2a::t_31190d1a1ef299 1851
   s_d5b5ff47b07c2a::t_3973a310e4eebe 1851
+  s_d5b5ff47b07c2a::t_75e7ace7ef116b 1851
+  s_d5b5ff47b07c2a::t_9aefc5cb422d78 1851
+  s_d5b5ff47b07c2a::t_5fd30c0137668b 1851
+  s_d5b5ff47b07c2a::t_abc43df733a935 1851
 python/sglang/srt/disaggregation/decode.py
   s_aa46e01e828984::t_63deaed7f8cbb4 3460
   s_aa46e01e828984::t_91f8bd1ca260c8 2897
   s_aa46e01e828984::t_da5d28561fcd68 3409
   s_aa46e01e828984::t_f864cc06018a9d 3409
+  s_aa46e01e828984::t_f91d3754d639d6 3409
+  s_aa46e01e828984::t_ae7b6e168b62fe 3409
+  s_aa46e01e828984::t_e61b59daa9c72f 3409
+  s_aa46e01e828984::t_a6f638bddd6208 3409
 python/sglang/srt/disaggregation/mooncake/conn.py
   s_aa46e01e828984::t_d92504925a6d4e 2971,3154,3155,3166
   s_aa46e01e828984::t_a8e3a33b91fbd6 434,2604-2605,2614-2615
@@ -14,17 +22,33 @@ test/registered/unit/disaggregation/test_disaggregation_wire.py
   s_aa46e01e828984::t_0c2c2a5e6cf0c3 274-276
   s_aa46e01e828984::t_38c2b57b7cc444 277
   s_aa46e01e828984::t_1a26daf24a48d4 277
+  s_aa46e01e828984::t_2f2e5256822cd1 277
+  s_aa46e01e828984::t_e2e4989e3e1c2e 277
+  s_aa46e01e828984::t_39750ae9deabfe 277
+  s_aa46e01e828984::t_f313cde23651f0 277
 test/registered/unit/disaggregation/test_admission_abort_not_enqueued.py
   s_aa46e01e828984::t_a8e3a33b91fbd6 334-340,342-345,346,352
   s_aa46e01e828984::t_ad2ebb1a1a4bfb 384
   s_aa46e01e828984::t_36fbc39ceb8088 384
+  s_aa46e01e828984::t_53d3317cc00613 384
+  s_aa46e01e828984::t_1c319259b26a44 384
+  s_aa46e01e828984::t_5d565a55666e19 384
+  s_aa46e01e828984::t_e6ddcf495c18ac 384
 python/sglang/srt/managers/scheduler.py
   s_aa46e01e828984::t_817eac58702726 3848,3856,3862-3863
   s_486f210bd49153::t_68b511a946a5a8 5546
   s_486f210bd49153::t_8cd253bab1ab14 5546
+  s_aa46e01e828984::t_817dbc9e20cbc1 5546
+  s_aa46e01e828984::t_e47868f8947212 5546
+  s_aa46e01e828984::t_526baf7e8580eb 5546
+  s_aa46e01e828984::t_17f8b334286e48 5546
 test/registered/unit/disaggregation/test_nixl_backend_basic.py
   s_0dd46b0183cd70::t_013f800f6f646d 327
   s_0dd46b0183cd70::t_1b33d41eed8537 327
+  s_0dd46b0183cd70::t_faa2f200bf36e4 327
+  s_0dd46b0183cd70::t_3346ba91029217 327
+  s_0dd46b0183cd70::t_3b5f36d5063be9 327
+  s_0dd46b0183cd70::t_dc0436262b63f2 327
 test/registered/unit/managers/test_load_inquirer.py
   s_aa46e01e828984::t_a6b3a9745c0b07 26,28,33,36-37
 test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
@@ -34,6 +58,10 @@ test/registered/unit/disaggregation/test_deferred_decode_kv_release.py
 test/registered/amd/disaggregation/test_mori_backend_basic.py
   s_aa46e01e828984::t_784f1aa166433a 186-187
   s_aa46e01e828984::t_b613c01c430082 186-187
+  s_aa46e01e828984::t_917d597a8f9a19 186-187
+  s_aa46e01e828984::t_6c8e0dba449ae0 186-187
+  s_aa46e01e828984::t_a3d5749afda247 186-187
+  s_aa46e01e828984::t_fa1882dfd9c347 186-187
 test/registered/unit/disaggregation/test_fake_pd_metadata.py
   s_aa46e01e828984::t_45bd79f409e322 14
   s_aa46e01e828984::t_f36f1ef16951b6 5-10,12-13,15,17,30-31,63,117-118,120,121-124
