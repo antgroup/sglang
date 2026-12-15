@@ -1,0 +1,77 @@
+docker/ant/aci/sglang_runtime.aci.yml
+  s_54b12d45788826::t_cca0d0fc8e457d 1-3,7,14,23-24,30,38,40,43-51,56-59,63,78-94,113,115-134,136-141,150-151,158-160,164,166-233,239,249,254-257,293,328-335,347-351,356-376,379,389-444,466,471,480,487,496,509
+docker/ant/deepgemm-dev.md
+  s_54b12d45788826::t_cca0d0fc8e457d 1-40
+docker/ant/pipeline_params.py
+  s_54b12d45788826::t_cca0d0fc8e457d 1-50
+docker/ant/collect_wheel.py
+  s_54b12d45788826::t_cca0d0fc8e457d 1-35
+docker/Dockerfile
+  s_54b12d45788826::t_cca0d0fc8e457d 13,247,653-657,664-665,735-737,741,744-750,859-860,865-866,999-1001,1005,1010-1014
+  s_54b12d45788826::t_87d69a1b6ea239 1015
+docker/ant/b300/install.sh
+  s_54b12d45788826::t_cca0d0fc8e457d 1-43
+docker/ant/build_sglang_python.sh
+  s_54b12d45788826::t_cca0d0fc8e457d 1-15
+docker/ant/b300/README.md
+  s_54b12d45788826::t_cca0d0fc8e457d 1-128
+docker/ant/tests/test_packaging.py
+  s_54b12d45788826::t_cca0d0fc8e457d 1-83
+docker/ant/b300/tests/test_contract.py
+  s_54b12d45788826::t_cca0d0fc8e457d 1-120
+docker/ant/README.md
+  s_54b12d45788826::t_cca0d0fc8e457d 1,3-7,9,11,15-24,27-31,33,35-39,41-43,45,47-52,54,56-61,63-67,69-70,72,74-86,88-89,91,93,95-99,101-103,105-109,111,113-118,120-123,125-126,128,130-132,134-135
+docker/ant/b300/acceptance.py
+  s_54b12d45788826::t_f4a7a6de89611d 1-134
+docker/ant/b300/archive_wheels.py
+  s_54b12d45788826::t_271c9d1b3f9870 1-70
+docker/ant/b300/contract.py
+  s_54b12d45788826::t_357e99ba79a752 1-64
+docker/ant/b300/entrypoint.sh
+  s_54b12d45788826::t_fdc7336182395f 1-6
+docker/ant/b300/fetch_provenance.py
+  s_54b12d45788826::t_6a4b1cf412faef 1-18
+docker/ant/b300/gpu_checks.py
+  s_54b12d45788826::t_54ef63515f08ae 1-68
+docker/ant/b300/historical-powlu.lock
+  s_54b12d45788826::t_bf3656d47f4669 1-41
+docker/ant/b300/inherited.requirements.txt
+  s_54b12d45788826::t_2fc963634bc008 1-5
+docker/ant/b300/replacements.json
+  s_54b12d45788826::t_b47a7b3e8d7270 1-27
+docker/ant/b300/requirements.lock
+  s_54b12d45788826::t_cd14133ea0dc93 1-36
+docker/ant/b300/runtime_env.sh
+  s_54b12d45788826::t_faaebce8dd1a10 1-37
+docker/ant/b300/server_args.json
+  s_54b12d45788826::t_59819b53226653 1-8
+docker/ant/b300/sm103a.lock
+  s_54b12d45788826::t_af785bb1420998 1
+docker/ant/b300/test_powlu_ep8.py
+  s_54b12d45788826::t_e6edc740d85f22 1-146
+docker/ant/b300/tests/test_archive.py
+  s_54b12d45788826::t_99f62f988331e0 1-31
+docker/ant/b300/verify.py
+  s_54b12d45788826::t_164f1743634191 1-66
+docker/ant/build_deepgemm_dev.sh
+  s_54b12d45788826::t_b1b1e6c9b3b687 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "944e70253d5efc43b459ccdf16aa96e21fb658f8",
+  "prompts": {},
+  "sessions": {
+    "s_54b12d45788826": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26487-4231-7871-84a2-a7d757e7d76b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  },
+  "trace_turns": {
+    "t_cca0d0fc8e457d": 3
+  }
+}
