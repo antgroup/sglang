@@ -1,0 +1,28 @@
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3d09a3e3306d12::t_1c9e50377bc1b8 168,170-172,433,460
+python/sglang/srt/layers/attention/dsa/qsa_litetopk.py
+  s_3d09a3e3306d12::t_1c9e50377bc1b8 53,55-56
+python/sglang/kernels/jit/csrc/dsa/litetopk_prefill/topk_candidates_fp32.cuh
+  s_3d09a3e3306d12::t_1c9e50377bc1b8 335-348,353,360-361,367,613-623
+test/registered/kernels/ops/attention/test_qsa_litetopk.py
+  s_3d09a3e3306d12::t_1c9e50377bc1b8 144-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09e3989626868774e3b039c6b6af4f781a9fc537",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c9e50377bc1b8": 598
+  }
+}

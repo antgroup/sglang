@@ -1,0 +1,44 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_e4f6b4e83692e9::t_c9f8e241276bc3 4,464-476,2183-2187,2189-2198
+test/registered/kernels/ops/communication/test_ling_csa_dcp_direct_prefix_gather.py
+  s_e4f6b4e83692e9::t_73adeb906a4bfd 29-32,38-41,47-51,53-58,67,98-100,104-106
+  s_e4f6b4e83692e9::t_b063654d3f98d8 1-28,33-37,42-46,52,59-66,68-97,101-103,107-120
+python/sglang/srt/layers/attention/ling/csa_dcp_direct_prefix_gather.py
+  s_e4f6b4e83692e9::t_e1261441166c9f 96-98
+  s_e4f6b4e83692e9::t_c9f8e241276bc3 49-50,54,56,107-109,130-131
+  s_e4f6b4e83692e9::t_bd10aba6ab14e6 1-48,51-53,55,57-95,99-106,110-124,132-199
+  s_e4f6b4e83692e9::t_73adeb906a4bfd 125-129
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_e4f6b4e83692e9::t_e1261441166c9f 259-263,268-279,281-283,287-308,315-323
+  s_e4f6b4e83692e9::t_c6ebfc8dcd1fa6 264-267,280,284-286,309-314
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_bd10aba6ab14e6 1613-1614
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "97dcefb5ebbfaa752344f88189affc567ba5a152",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03e3303ecff44b": 2199,
+    "t_597b304b3179dc": 2199,
+    "t_73adeb906a4bfd": 2193,
+    "t_b063654d3f98d8": 2193,
+    "t_bd10aba6ab14e6": 2193,
+    "t_bf0f8039abb87c": 2197,
+    "t_c6ebfc8dcd1fa6": 2193,
+    "t_c9f8e241276bc3": 2193,
+    "t_db4c0edb33a692": 2199,
+    "t_e1261441166c9f": 2193
+  }
+}
