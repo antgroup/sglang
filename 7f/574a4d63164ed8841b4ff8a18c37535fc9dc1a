@@ -1,0 +1,182 @@
+docs/docs/advanced_features/server_arguments.mdx
+  h_0eaad948cda463 509-532
+python/sglang/srt/arg_groups/choices.py
+  h_0eaad948cda463 266
+python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py
+  h_0eaad948cda463 82
+python/sglang/srt/arg_groups/field_order.py
+  h_0eaad948cda463 603-609
+python/sglang/srt/arg_groups/fields/mm.py
+  h_0eaad948cda463 62-69,174
+python/sglang/srt/arg_groups/fields/schedule.py
+  h_0eaad948cda463 74-93
+python/sglang/srt/arg_groups/glm5_next_hook.py
+  h_0eaad948cda463 16-47
+python/sglang/srt/arg_groups/kv_cache_hook.py
+  h_0eaad948cda463 468
+python/sglang/srt/arg_groups/model_hook.py
+  h_0eaad948cda463 264,268
+python/sglang/srt/arg_groups/pd_disaggregation_hook.py
+  h_0eaad948cda463 397-401
+python/sglang/srt/arg_groups/serving_hook.py
+  h_0eaad948cda463 151-160
+python/sglang/srt/arg_groups/validation_hook.py
+  h_0eaad948cda463 407-410,980-1001
+python/sglang/srt/disaggregation/base/conn.py
+  h_0eaad948cda463 109,164-169,189
+python/sglang/srt/disaggregation/common/conn.py
+  h_0eaad948cda463 12,27,61-67,334-335,381-382,384,389,396-397,537,582-584,793-824,931-963,1038-1145,1215,1225-1232,1295,1337,1363,1384-1386,1395-1403,1456,1923-1936,2618-2619,2733,2752,2776-2788,2822-2823,2848-2850,2931-2935,2951,2957,2993-3009,3012,3026,3433-3434,3523-3532,3534,3610-3611,3642,3909-3966,3968,3980-3988,3990
+python/sglang/srt/disaggregation/common/mm_meta.py
+  h_0eaad948cda463 1-277
+python/sglang/srt/disaggregation/common/staging_buffer.py
+  h_0eaad948cda463 74-75,93-96,98-108,124-125,148,152-155,157-199,217-218,235,239-241,244-251,304-305,307-311,348-349,369-370,739-740,754-756,765,772-775,789-790,795-796,811-812,829,919-920,945,981-984,992,999-1000,1014-1015,1030
+python/sglang/srt/disaggregation/common/staging_handler.py
+  h_0eaad948cda463 32-33,73-105,601-603,1065-1080
+python/sglang/srt/disaggregation/common/utils.py
+  h_0eaad948cda463 6,16-18,44
+python/sglang/srt/disaggregation/decode.py
+  h_0eaad948cda463 98,158,441,443,453-462,672-727,1265-1267,1500-1501,1503,1596-1602,1604-1609,2471,2543,3434-3435,3566-3571,3577,3628-3643,3650,3653,3748,3847,3867-3869,3988,4040-4043,4047-4055,4057-4067,4102,4107,4111-4117,4121-4138,4173-4183,4195-4202,4204-4205,4251-4261,4273-4278,4286-4287,4378-4380,4383-4385,4389-4392,4394-4396
+python/sglang/srt/disaggregation/decode_schedule_batch_mixin.py
+  h_0eaad948cda463 12,154
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_0eaad948cda463 30,90-98,131-139,163-164,392-395,411-413,483-486,929-931,1306-1312,1314,1367-1516,1535,1605-1617,1621,1630,1666,1679-1685,1688-1692,1717-1721,1891,1896-1904,1946,2738-2834,2841,2849-2850,3044,3251-3263,3451-3452,3480-3482,3515-3541,3571-3572,3662-3669,3716-3784,3796,3798-3801,3836-3840,3865-3879,3937-3938,3948,4155-4159,4161-4172,4206-4210,4216,4242-4266,4275-4277,4279-4320,4322-4354,4543-4554,4574,4576,4578-4609,4613-4629
+python/sglang/srt/disaggregation/mooncake/transport.py
+  h_0eaad948cda463 80,90,94-95
+python/sglang/srt/disaggregation/nixl/conn.py
+  h_0eaad948cda463 31,2106,2842-2844
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 24-25,27,30,82,107,118,142,147-309,384-409,736-746,755,798-806,960-969,1105-1115,1128-1135,1137-1138,1151-1154,1158-1159,1173-1174,1186,1199,1216-1218,1222,1227-1229,1231-1238,1244-1287,1302-1315,1336-1338,1341,1349-1352,1354-1369,1384-1409,1411-1421,1423-1424,1427-1496,1498-1501,1504,1527,1529-1536,1541-1544,1548-1549,1554-1555,1557-1560,1564-1565,1573-1609,1622-1634,1639,1670-1672,1694-1697,1699-1709,1737,1741-1744,1816-1830,1864-1869,1919-1922,1998-2005,2191-2218,2380,2382-2383,2391-2395,2397-2402,2406-2414,2440-2441,2460-2465,2502-2507,2624-2645,2647-2680,2682-2702,2752-2753
+python/sglang/srt/disaggregation/utils.py
+  h_0eaad948cda463 1282-1332,1396-1409,1428-1446,1458-1470,1972-1975
+python/sglang/srt/managers/cache_controller.py
+  h_0eaad948cda463 56,302,310,519-520,537-560,1592-1594,1752,1758-1762,1827-1829
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 19,24,48,58-61,72,130-161,163-273,275-276,280-348,356-357,362-385,388-392,409-508,576-586,637-643,762,1229-1231,1249-1250,1282-1287,1294
+python/sglang/srt/managers/io_struct.py
+  h_0eaad948cda463 396,444-447,1211-1213,1355-1360,1376-1421,2307-2313,2703-2704
+python/sglang/srt/managers/load_snapshot.py
+  h_0eaad948cda463 75-78,156-181,256-258,274-276,311-315,318-320
+python/sglang/srt/managers/req_types.py
+  h_0eaad948cda463 674-676
+python/sglang/srt/managers/schedule_batch.py
+  h_0eaad948cda463 53,94,129,143,202-217,801-806,895,1181-1186,1213,1248,1281-1282,1285,1854-1859,2549,2661-2662,2664,2667-2668,2678,2685-2693,3537-3539,3542-3545,3560-3562,3838-3859
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 83,103,105-112,114-130,207-210,278,284,311,412-414,545-550,555,561,626-670,676-682,687-699,809-813,822-823,825,851-852,856,859-862,864-866,878-879,881-882,891-907,911-915,922-923,925-931,1151,1236-1237,1249-1250,1263,1288-1297,1476-1479,1487-1516,1564-1568,1646-1647,1972,2027-2055,2093-2147,2203-2208,2396-2438,2440-2441,2538-2542,2552-2558,2561-2567,2569-2573,2605-2617,2633-2639,2737-2738
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 28,128,146,167,184,228-231,259-260,263,373,501-506,526-570,576,596-599,607-618,772-776,787,1079,1553-1565,1627-1726,1741,1752-1773,1775-1783,1899-1904,1908-1923,2158-2163,2262-2263,2427,2496-2506,2514-2521,2523-2524,2571-2581,2589-2596,2601-2602,2609-2610,2618-2619,3053-3059,3080-3082,3085-3087,3236-3249,3282-3289,3355,3621,3789-3790,3860-3863,4274-4327,4341-4342,4415-4426,4438,4486-4503,4513-4522,4524,4879,4884-4916,4959-4960,4964,5076-5077,5087-5088,5090-5092,5094,5099-5100,5110,5117,5130,5143-5144,5146-5147,5153-5196,5204-5210,5221-5228,5260,5263-5267,5270-5279,5281,5287-5294,5297,5301-5302,5334-5335,5337,5341-5342,5355-5361,5363-5366,5373-5374,5378,5410-5411,5415,5418-5431,5457-5469,5474-5486,5504,5507-5518,5524,5535,5537-5541,5548-5599,5613,5616-5625,5676,5683,5698-5703,5715-5717,5763-5781,6040-6041,6074-6079,6097-6098,6270-6275,6416,6557,6602-6606,7333-7335,7410-7423,7712-7715
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_0eaad948cda463 4,44-45,779-799,1358-1360,1370-1372,1383-1385,1461-1483
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_0eaad948cda463 3,12-16,65-71,73-76,96-115,222,224,279-286,300-315,317-324,327-349,351-381,383-420,829-833,869-871
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  h_0eaad948cda463 55-57,195,206-210,262-264
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  h_0eaad948cda463 41-44,201-203,326,373-381,407,760-773
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  h_0eaad948cda463 28,72-85,101-102,151-152,263-270,305-312,366-370
+python/sglang/srt/managers/scheduler_components/request_retirer.py
+  h_0eaad948cda463 49,58,95-96
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_0eaad948cda463 4,35,130-156,211-329,345-352,403-405,418-421,427-430,472-478,515-522,598-606,615-618,659-665,793-800
+python/sglang/srt/managers/shortest_prefill_load.py
+  h_0eaad948cda463 71-84
+python/sglang/srt/managers/tokenizer_manager.py
+  h_0eaad948cda463 66-72,94-95,113,117,121-122,173,188-194,198,239,402-407,748-750,887-889,929-940,961-962,983-988,1001,1007-1019,1069,1168-1171,1178,1182-1185,1196-1205,1212-1346,1397-1399,1414,1462,1496-1501,1603-1608,1610-1613,1660-1672,1704,1728-1740,1743,1759-1760,1764,1836-1862,1864,1873-1874,1881-1904,1911-1919,1921,1930-1934,1972,1981-1983,1988,2367-2369,2456-2458,2549,2643-2646,2675-2678,2693,2776-2779,2812-2816,2835-2837,3164,3305-3308,3593-3596,3603-3607,3646-3650,3761-3770,3938-3939,3949,3964-3973,5039-5040,5244-5247,5278-5280,5286-5291,5329,5333-5338,5459-5462,5464-5467,5469-5536,5538-5540
+python/sglang/srt/managers/utils.py
+  h_0eaad948cda463 179-184,243-248,276-287
+test/manual/glm53_compile_cache_20260929.md
+  h_0eaad948cda463 29-30,33,65-67,83-85,127-202
+test/manual/test_glm53_b4_decode_kernels.py
+  h_0eaad948cda463 1-727
+test/manual/test_glm53_b5_kernel_unlocks.py
+  h_0eaad948cda463 1-484
+test/manual/test_glm53_cp4_prefill_payloads.py
+  h_0eaad948cda463 1-195
+test/registered/unit/attention/test_dsa_flashmla_head_padding.py
+  h_0eaad948cda463 94-109
+test/registered/unit/attention/test_dsa_multistep_dedup.py
+  h_0eaad948cda463 1-29
+test/registered/unit/disaggregation/test_deferred_decode_kv_release.py
+  h_0eaad948cda463 7-8,439-440,469,475-487,567,678,683-684,688-701,712,722-725,747,792,825-836,845,978
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  h_0eaad948cda463 1523-1565
+test/registered/unit/disaggregation/test_encode_receiver.py
+  h_0eaad948cda463 3,6,8-9,13-14,16,18,21,23,26-27,93,95,100,121-220
+test/registered/unit/disaggregation/test_encoder_health.py
+  h_0eaad948cda463 1-114
+test/registered/unit/disaggregation/test_glm53_epd_metadata.py
+  h_0eaad948cda463 1-650
+test/registered/unit/disaggregation/test_kv_transfer_replica_metric.py
+  h_0eaad948cda463 14,16,18,89-136
+test/registered/unit/disaggregation/test_mooncake_deferred_kv_release.py
+  h_0eaad948cda463 10-11,26-31,119,126,178-245
+test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+  h_0eaad948cda463 129-191,823-826
+test/registered/unit/disaggregation/test_pd_admission_limits.py
+  h_0eaad948cda463 1-202
+test/registered/unit/disaggregation/test_prefill_abort_result_cleanup.py
+  h_0eaad948cda463 45-46,97-100,331
+test/registered/unit/disaggregation/test_prefill_complete_integration.py
+  h_0eaad948cda463 10,17,25,31-34,64-67,135,455,673-803
+test/registered/unit/disaggregation/test_prefill_dsa_page_payload.py
+  h_0eaad948cda463 1-246
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  h_0eaad948cda463 5,7,21-24,27,154,191,353-356,394-428,517-522,798-800,810,813-820,822-823,829,970-972,979-981,998,1001-1008,1010-1011,1016-1022,1093-1132,1137-1148,1213-1215,1224-1227,1309-1398,1571-1589,1689-1800
+test/registered/unit/disaggregation/test_unified_transfer_bookkeeping.py
+  h_0eaad948cda463 481,538-540,555-558
+test/registered/unit/kernels/test_causal_conv1d_fast_cpu.py
+  h_0eaad948cda463 1-410
+test/registered/unit/layers/deep_gemm_wrapper/test_warmup_memory.py
+  h_0eaad948cda463 1,5,14,19,92-151
+test/registered/unit/layers/test_deep_gemm_mhc_compat.py
+  h_0eaad948cda463 1-165
+test/registered/unit/layers/test_dsa_topk_v2_refresh.py
+  h_0eaad948cda463 1-71
+test/registered/unit/layers/test_kpool_planner_cpu_mirror.py
+  h_0eaad948cda463 189,212-237
+test/registered/unit/managers/scheduler_components/test_shm_tag_exchange.py
+  h_0eaad948cda463 102-134
+test/registered/unit/managers/test_load_inquirer.py
+  h_0eaad948cda463 8,300-380
+test/registered/unit/managers/test_multimodal_tokenization.py
+  h_0eaad948cda463 1-321
+test/registered/unit/managers/test_prefill_adder.py
+  h_0eaad948cda463 15,94-130,294-296,307-322,457-631
+test/registered/unit/managers/test_schedule_policy.py
+  h_0eaad948cda463 1,4-7,18,548-1071
+test/registered/unit/managers/test_scheduler_dynamic_pdi.py
+  h_0eaad948cda463 1-1932
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  h_0eaad948cda463 1-530
+test/registered/unit/observability/test_trace_fastpath.py
+  h_0eaad948cda463 1-691
+test/registered/unit/server_args/test_server_args.py
+  h_0eaad948cda463 5019-5052,5059-5121
+test/registered/unit/spec/test_glm53_v10_decode_pack.py
+  h_0eaad948cda463 1-2619
+test/registered/unit/spec/test_glm53_v11_lm_head_pack.py
+  h_0eaad948cda463 1-1365
+test/registered/unit/test_glm53_b4_decode_kernels_cpu.py
+  h_0eaad948cda463 1-1988
+test/registered/unit/test_glm53_v10_tune_pack.py
+  h_0eaad948cda463 1-1204
+test/registered/unit/test_server_args_migration.py
+  h_0eaad948cda463 17,137-167
+test/registered/unit/utils/test_compile_cache.py
+  h_0eaad948cda463 9,13,307-535
+test/registered/unit/utils/test_fastokens_packed_ids.py
+  h_0eaad948cda463 1-121
+test/registered/unit/utils/test_fastokens_thread_safety.py
+  h_0eaad948cda463 1-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7f574a4d63164ed8841b4ff8a18c37535fc9dc1a",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

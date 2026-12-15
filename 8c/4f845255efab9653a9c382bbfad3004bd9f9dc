@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_fd9648b8f9b37f::t_db3fff0af63927 1180-1185,1197
+python/sglang/kernels/ops/moe/humming_input_quant.py
+  s_fd9648b8f9b37f::t_01ea8b50f2c813 351-369
+python/sglang/kernels/ops/moe/ling_sp_fused.py
+  s_fd9648b8f9b37f::t_939142e69b4f76 29-34,144-205
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  s_fd9648b8f9b37f::t_73f2d12c89f870 326
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_fd9648b8f9b37f::t_727b0fbe8253d3 312-428
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_tp4_h20_018.json
+  s_fd9648b8f9b37f::t_e0e0e44ffd5c72 1-349
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_fd9648b8f9b37f::t_0cc21b580043fd 343,924-943
+python/sglang/srt/layers/moe/moe_runner/humming_tuning_profiles.py
+  s_fd9648b8f9b37f::t_6fcdc56233774a 183-227,236,241-246
+python/sglang/srt/models/bailing_sp_prefill.py
+  s_fd9648b8f9b37f::t_74b2fd3672562b 50-54,624-894,992-994,1005-1010,1012-1026,1030-1031,1056-1057,1072-1097,1100-1112,1114-1116,1118-1122,1129-1136,1138-1148,1162-1170,1219-1228,1230-1242,1244-1251,1258,1282-1297,1307-1311,1317-1353,1360-1361,1375-1391,1396-1402,1404-1416,1418-1452,1454-1491,1493-1501,1504-1520,1527,1530,1536-1539,1550-1554,1556-1559,1561-1562,1564-1568,1570,1584-1598,1616-1629
+test/registered/unit/layers/moe/test_humming_builtin_profiles.py
+  s_fd9648b8f9b37f::t_bc556881952ba7 13,32,76,216-231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8c4f845255efab9653a9c382bbfad3004bd9f9dc",
+  "prompts": {},
+  "sessions": {
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
