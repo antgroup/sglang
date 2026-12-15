@@ -1,0 +1,44 @@
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  h_1f940cd96f2dab 56-60,393-396,398-408,413-420,1352,1358-1371
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_1f940cd96f2dab 1011,1313-1321
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_1f940cd96f2dab 480,486-491,493-495,528,536-551,820,2301-2303,2307,2314-2316,2322-2328,2849-2850,3538,3957,4031-4037,4211-4223
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  h_1f940cd96f2dab 805
+python/sglang/srt/managers/detokenizer_manager.py
+  h_1f940cd96f2dab 467
+python/sglang/srt/managers/io_struct.py
+  h_1f940cd96f2dab 1263-1265,1907-1910,1999-2002
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  h_1f940cd96f2dab 286-288,407-409,493
+python/sglang/srt/managers/schedule_batch.py
+  h_1f940cd96f2dab 1331,1342-1343
+python/sglang/srt/managers/scheduler.py
+  h_1f940cd96f2dab 3330-3333
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  h_1f940cd96f2dab 493-494,694-707,1051-1053
+python/sglang/srt/managers/tokenizer_manager.py
+  h_1f940cd96f2dab 1196,1970,2572,2589,2683,3277-3282,3322-3327
+python/sglang/srt/models/qwen4_exp_mtp.py
+  h_1f940cd96f2dab 502-504,507
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  h_1f940cd96f2dab 100-107,135-172,689,691-709,1028,1040-1041,1076-1077,1079-1080,1090-1094,1096,1100-1138
+python/sglang/srt/parser/reasoning_parser.py
+  h_1f940cd96f2dab 107-110,2520-2523
+test/registered/kernels/ops/attention/qsa/test_qsa.py
+  h_1f940cd96f2dab 989,1000
+test/registered/unit/models/test_qwen4_h20_epd_review_fixes.py
+  h_1f940cd96f2dab 158-164,664-665,687-692,763-1140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fad06649c8e79bc2462cd72a609dca9ca9a0e1a0",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
