@@ -81,6 +81,7 @@ python/sglang/srt/mem_cache/unified_radix_cache.py
   s_aa46e01e828984::t_d0ea36ce874b7f 466,470,474,1426,2329,2330,2333,2404,2409,2410,2433,2553,2859,2869,2875,2883,2885,2890-2891
   s_bc085a8f881976::t_aff546b8bec28f 1368
   s_bc085a8f881976::t_661b207d8680b1 1368
+  s_bc085a8f881976::t_484cf3e10d8408 1368
 rust/sglang-radix-tree/src/unified_tree_core.rs
   s_cdd3da25dc5c52::t_eca801ffd6a2f6 678-679
   s_cdd3da25dc5c52::t_f2e0e8b3ee51cd 678-679
@@ -95,34 +96,46 @@ test/registered/unit/layers/moe/test_topk_routing_inputs.py
   s_cdd3da25dc5c52::t_b5718375681cb3 294,305,309,318
   s_982563a78b5037::t_a8173512cb197d 11,590-591
   s_982563a78b5037::t_83b21d3f3354bc 11,590-591
+  s_982563a78b5037::t_ef1418e26d756f 11,590-591
 test/registered/kernels/ops/attention/test_kda_decode_mtp.py
   s_0dd46b0183cd70::t_fb58f5f1afbaf7 5
   s_0dd46b0183cd70::t_46f401367a89dd 5
+  s_0dd46b0183cd70::t_3921f1f3b7e77d 5
 test/registered/unit/disaggregation/test_common_sender_lifecycle.py
   s_bc085a8f881976::t_a15af66f6cd310 9
   s_bc085a8f881976::t_7e220b947d4a81 9
+  s_bc085a8f881976::t_b5073628eed672 9
 test/registered/unit/disaggregation/test_nixl_backend_basic.py
   s_0dd46b0183cd70::t_1127151ff55901 15
   s_0dd46b0183cd70::t_6787dce60a2e01 15
+  s_0dd46b0183cd70::t_71f48826df2f23 15
 test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
   s_c0281a5224b9a7::t_eddd55934caf32 20
   s_c0281a5224b9a7::t_c96d8691f79b88 20
+  s_c0281a5224b9a7::t_397578f27602ff 20
 test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
   s_fd9648b8f9b37f::t_25dcc91bc7f7b6 40-44
   s_fd9648b8f9b37f::t_9b8e8187e4052f 40-44
+  s_fd9648b8f9b37f::t_0ecceff1568d20 40-44
 test/registered/unit/entrypoints/openai/test_serving_chat.py
   s_bc085a8f881976::t_48d3306ab9100f 25-32
   s_bc085a8f881976::t_36e44f27f546a2 25-32
+  s_bc085a8f881976::t_f1167311048db9 25-32
 test/registered/unit/entrypoints/openai/test_serving_completions.py
   s_d62b06b9fc3e62::t_4f07cc2fd0b180 19
   s_d62b06b9fc3e62::t_a99c23cd6cdee0 19
+  s_d62b06b9fc3e62::t_297a95591e697b 19
 python/sglang/srt/disaggregation/utils.py
   s_d62b06b9fc3e62::t_72f0b514d693a5 56
+  h_1f940cd96f2dab 56
 sgl-router/src/server/routes/chat/forward.rs
   s_fd9648b8f9b37f::t_420fb96f4a1dbc 347,350
   s_fd9648b8f9b37f::t_f020c2007d2cf0 347,350
+  s_fd9648b8f9b37f::t_a22d0912deb6ca 347,350
 python/sglang/srt/disaggregation/common/conn.py
   s_982563a78b5037::t_f6cb63ba130adc 2674,2681
+python/sglang/srt/disaggregation/decode.py
+  h_1f940cd96f2dab 178-179
 ---
 {
   "schema_version": "authorship/3.0.0",
