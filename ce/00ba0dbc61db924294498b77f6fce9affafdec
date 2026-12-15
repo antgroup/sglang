@@ -1,0 +1,60 @@
+test/registered/unit/model_executor/model_runner_components/test_deferred_weight_load.py
+  s_bc085a8f881976::t_dfb4aecd57de7f 24,212
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  s_bc085a8f881976::t_10fe60ff853e8d 79-81
+  s_bc085a8f881976::t_0df2177075ee54 33-37,189-192,205,207-209,217-219,227-229,244-266,349,353
+test/registered/unit/managers/test_min_free_slots_delayer.py
+  s_bc085a8f881976::t_68773adc5ea370 59-64,66-94,98
+  s_bc085a8f881976::t_230b0669d5ede2 65,95-97
+  s_bc085a8f881976::t_5ef7328c92b036 2,26,30-31,42
+python/sglang/srt/model_loader/loader.py
+  s_bc085a8f881976::t_8dec99e433f255 1210-1217
+  s_bc085a8f881976::t_2239e612cd928a 1207-1209
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_bc085a8f881976::t_10fe60ff853e8d 579
+  s_bc085a8f881976::t_263ee8e34965f7 257,557-558,562-571,586-587,589
+  s_bc085a8f881976::t_51a3f75e528b23 58,223-229,239-242,244-252,256,258-294,766-770,783,794-795,797,848,874,885,946,949-951
+test/registered/unit/models/test_zaya_native_checkpoint.py
+  s_bc085a8f881976::t_68773adc5ea370 101,115,123,157,160,166,171,211,215,232,242,245,253-269
+  s_bc085a8f881976::t_023fb2519d5bd9 1-100,102-114,116-122,124-156,158-159,161-165,167-170,172-210,212-214,216-231,233-241,243-244,246-252,270-289
+test/registered/unit/model_loader/test_default_model_loader.py
+  s_bc085a8f881976::t_230b0669d5ede2 205-224,648,651,655,661
+  s_bc085a8f881976::t_2616af5907ff8a 636-647,649-650,652-654,656-660,662-666
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  s_bc085a8f881976::t_10fe60ff853e8d 250-253,255-258,260,266-275,282
+  s_bc085a8f881976::t_38924d09dba501 288-290
+  s_bc085a8f881976::t_ec5ef8160388de 7,15,18,26,232,238-244,246,284-285,287,291-327,670-674,677,679-693
+python/sglang/srt/managers/scheduler.py
+  s_bc085a8f881976::t_adcd089aab51c0 5330
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_bc085a8f881976::t_230b0669d5ede2 230-240,250-251,277
+test/registered/unit/disaggregation/test_common_sender_lifecycle.py
+  s_bc085a8f881976::t_dfb4aecd57de7f 178-179,182-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ce00ba0dbc61db924294498b77f6fce9affafdec",
+  "prompts": {},
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10fe60ff853e8d": 3,
+    "t_230b0669d5ede2": 2,
+    "t_263ee8e34965f7": 2,
+    "t_38924d09dba501": 2,
+    "t_68773adc5ea370": 2,
+    "t_8dec99e433f255": 2,
+    "t_adcd089aab51c0": 2,
+    "t_dfb4aecd57de7f": 3,
+    "t_e239ac0484e907": 2
+  }
+}

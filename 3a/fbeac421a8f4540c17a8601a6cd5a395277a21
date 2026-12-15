@@ -1,0 +1,45 @@
+test/registered/unit/spec/test_dspark_ring_prefix_pages.py
+  s_11d085632e9a6c::t_03444ffb15d83e 404-410,413-430,432-445,448-449,451-455,457-460,462,464,495
+  s_11d085632e9a6c::t_bb15b9ae08e185 450,461,463,465-480
+  s_11d085632e9a6c::t_428d4c74853592 456
+  s_11d085632e9a6c::t_cdcc9f0a738adc 411-412,431,446-447,481-494
+python/sglang/srt/environ.py
+  s_11d085632e9a6c::t_3f79aba208e262 526-527
+python/sglang/srt/mem_cache/draft_ring_prefix.py
+  s_11d085632e9a6c::t_a963254f230c9f 425,429-432,435,466-471,473,537
+  s_11d085632e9a6c::t_d6ea6de85ba461 216,331,342,349,352,436,441-448,482,511,519-525,527-536,538-541
+  s_11d085632e9a6c::t_9539b9b1fdb257 101-103,121-127,472,474
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_11d085632e9a6c::t_c22289de852142 523,527,531-534,539-540
+  s_11d085632e9a6c::t_3f79aba208e262 517-519,524-525,535-538
+test/registered/unit/spec/test_dspark_pp_swa_prefix.py
+  s_11d085632e9a6c::t_73db0d32e808f7 102-103,105,109-110,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3afbeac421a8f4540c17a8601a6cd5a395277a21",
+  "prompts": {},
+  "sessions": {
+    "s_11d085632e9a6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273d6-0f94-72f1-8c27-12d7c89238b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03444ffb15d83e": 18,
+    "t_3f79aba208e262": 18,
+    "t_428d4c74853592": 18,
+    "t_73db0d32e808f7": 18,
+    "t_9539b9b1fdb257": 18,
+    "t_a963254f230c9f": 18,
+    "t_bb15b9ae08e185": 18,
+    "t_c22289de852142": 18,
+    "t_cdcc9f0a738adc": 18,
+    "t_d6ea6de85ba461": 18
+  }
+}
