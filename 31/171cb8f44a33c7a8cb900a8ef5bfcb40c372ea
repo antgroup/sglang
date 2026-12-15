@@ -8,12 +8,15 @@ python/sglang/srt/disaggregation/encoder/receiver.py
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 1736
   s_d62b06b9fc3e62::t_2187bff78b691a 16-17,977-982,984-990,996-1010,1449,1572-1574,1596-1619,1623,1736,1785,1790,3276
   s_d62b06b9fc3e62::t_0a2146f8d6be82 16-17,977-982,984-990,996-1010,1449,1572-1574,1596-1619,1623,1736,1785,1790,3276
+  s_d62b06b9fc3e62::t_0a3f3b6e5ddf5b 16-17,977-982,984-990,996-1010,1449,1572-1574,1596-1619,1623,1736,1785,1790,3276
 python/sglang/srt/disaggregation/encoder/http_server.py
   s_80d0a99ee9174c::t_5cd47d5e56aaf7 390,408,416-417,422,519,525-531,670,676
   s_d5b5ff47b07c2a::t_b9649263923122 527-529
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 46,408,416-417,422,519,525-526,530-531,670,676
   s_d62b06b9fc3e62::t_0bcd1224c7f013 46,408,416-417,422,519,525-531,670,676
   s_d62b06b9fc3e62::t_5850937b510e79 46,408,416-417,422,519,525-531,670,676
+  s_d62b06b9fc3e62::t_a26fea8814e40c 46,408,416-417,422,519,525-531,670,676
+  s_d62b06b9fc3e62::t_f3f173c42f77e7 46,408,416-417,422,519,525-531,670,676
 python/sglang/srt/disaggregation/encoder/mm_meta.py
   s_80d0a99ee9174c::t_dc68d9f9110e42 26-27,139-140,143-156,158-173
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 160-174
@@ -61,12 +64,16 @@ python/sglang/srt/entrypoints/openai/serving_base.py
   s_d5b5ff47b07c2a::t_5c54d2058d4f54 265
   s_d62b06b9fc3e62::t_0f1e64803e886a 265,270
   s_d62b06b9fc3e62::t_db1cee4ad083da 265,270
+  s_d62b06b9fc3e62::t_21224470d119ad 265,270
+  s_d62b06b9fc3e62::t_5f398559c0bfa6 265,270
 test/registered/unit/entrypoints/openai/test_protocol.py
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 59
   s_ceb0b6914ee56e::t_d7b3b7844110ad 59
   s_ceb0b6914ee56e::t_33947a7fdf1a70 59
   s_ceb0b6914ee56e::t_b395379b68a7bf 59
   s_ceb0b6914ee56e::t_546da5b9e71e39 59
+  s_ceb0b6914ee56e::t_f1ea7e62761098 59
+  s_ceb0b6914ee56e::t_5ef1bb181ebea7 59
 python/sglang/srt/arg_groups/pd_disaggregation_hook.py
   s_d5b5ff47b07c2a::t_3cc2200bc06330 388
 python/sglang/srt/models/qwen4_exp.py
@@ -77,6 +84,8 @@ python/sglang/srt/entrypoints/openai/protocol.py
   s_d5b5ff47b07c2a::t_36a2ca2642c2b8 355-356
   s_d62b06b9fc3e62::t_445d0c0ddb7669 355-356
   s_d62b06b9fc3e62::t_4e8f9dce531131 355-356
+  s_d62b06b9fc3e62::t_b2bc77386e33b5 355-356
+  s_d62b06b9fc3e62::t_cc92cb5ffefdd9 355-356
 python/sglang/srt/multimodal/processors/qwen_vl.py
   s_d5b5ff47b07c2a::t_c7646dd131b014 51,984-986
   s_bc085a8f881976::t_0459cf54575d57 51,984-986
@@ -86,6 +95,8 @@ python/sglang/srt/managers/tokenizer_manager.py
 python/sglang/srt/multimodal/processors/mimo_v2.py
   s_d5b5ff47b07c2a::t_c7646dd131b014 34,2139,2144,2224,2233-2235
   s_bc085a8f881976::t_ee6d11bc78f632 34,2139,2144,2224,2233-2235
+  s_bc085a8f881976::t_510e97c8ea4177 34,2139,2144,2224,2233-2235
+  s_bc085a8f881976::t_def99d0ee88e27 34,2139,2144,2224,2233-2235
 python/sglang/srt/multimodal/processors/qwen_audio.py
   s_d5b5ff47b07c2a::t_c7646dd131b014 15,131-133
 python/sglang/srt/multimodal/processors/kimi_common.py
@@ -94,15 +105,20 @@ python/sglang/srt/multimodal/processors/kimi_common.py
   s_d5b5ff47b07c2a::t_c7646dd131b014 284-286
   s_d62b06b9fc3e62::t_7b4f78e217452e 13,28-30,284-286
   s_d62b06b9fc3e62::t_5bb062ad0fa904 13,28-30,284-286
+  s_d62b06b9fc3e62::t_65d361c410b5a9 13,28-30,284-286
+  s_d62b06b9fc3e62::t_93fa977d0e587f 13,28-30,284-286
 python/sglang/srt/managers/scheduler.py
   s_d5b5ff47b07c2a::t_715fb0f9271264 4073,5151,5158,5162-5164,5165,5168
   s_d5b5ff47b07c2a::t_038e5ea81eacd8 3548
   s_486f210bd49153::t_96ebb44c53bb05 3548,4073,5151,5158,5162-5164,5165,5168
+  s_486f210bd49153::t_6d985476dda0b7 3548,4073,5151,5158,5162-5164,5165,5168
 test/registered/unit/entrypoints/openai/test_serving_chat.py
   s_d5b5ff47b07c2a::t_b7a2e413950909 4578,4625
   s_d5b5ff47b07c2a::t_5c54d2058d4f54 4618,4622
   s_d62b06b9fc3e62::t_f7e3106cf00733 4578,4618,4622,4625
   s_bc085a8f881976::t_6df651f27d919c 4578,4618,4622,4625
+  s_bc085a8f881976::t_df52bab85043b8 4578,4618,4622,4625
+  s_bc085a8f881976::t_a1f8337dd79533 4578,4618,4622,4625
 ---
 {
   "schema_version": "authorship/3.0.0",
