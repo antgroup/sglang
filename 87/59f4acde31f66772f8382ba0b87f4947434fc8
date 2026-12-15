@@ -1,0 +1,41 @@
+test/registered/unit/spec/test_dspark_ring_prefix_pages.py
+  s_cbbee6c4a46bb6::t_f7280d4f82c76a 44,405-442
+  s_25d7d177456916::t_c7b81eec938a48 443
+python/sglang/srt/managers/schedule_batch.py
+  s_cbbee6c4a46bb6::t_1844c557ad4cbe 971,1788
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_cbbee6c4a46bb6::t_1844c557ad4cbe 828-831
+python/sglang/srt/mem_cache/draft_ring_prefix.py
+  s_cbbee6c4a46bb6::t_f7280d4f82c76a 111-114,116
+  s_cbbee6c4a46bb6::t_1844c557ad4cbe 108-110
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  s_cbbee6c4a46bb6::t_f7280d4f82c76a 125-137,148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8759f4acde31f66772f8382ba0b87f4947434fc8",
+  "prompts": {},
+  "sessions": {
+    "s_25d7d177456916": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27964-a215-7ac0-8da9-5f01d5697086",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    },
+    "s_cbbee6c4a46bb6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278fb-41df-7653-94a0-bf998341bcdb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1844c557ad4cbe": 7,
+    "t_f7280d4f82c76a": 7
+  }
+}
