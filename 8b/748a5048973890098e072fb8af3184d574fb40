@@ -10,6 +10,7 @@ python/sglang/srt/environ.py
   h_7345ff9665e3ec 1187-1191
 python/sglang/srt/layers/dcp/comm.py
   h_7345ff9665e3ec 23,42,45-46,167-196,330-361,363-413,415-423,425-438
+  s_4fd08ac2584d10::t_df7526faea2533 23,42,45-46,167-196,330-361,363-413,415-423,425-438
 python/sglang/srt/model_executor/model_runner.py
   h_7345ff9665e3ec 1008-1009
 python/sglang/srt/models/bailing_moe_v3.py
@@ -25,6 +26,16 @@ test/registered/kernels/ops/test_custom_all_reduce_nvls_fused_and_dcp_nvls.py
   "humans": {
     "h_7345ff9665e3ec": {
       "author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_4fd08ac2584d10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27325-0a6b-70c2-a965-b12439eb835b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shicheng.yc <shicheng.yc@antgroup.com>"
     }
   }
 }
