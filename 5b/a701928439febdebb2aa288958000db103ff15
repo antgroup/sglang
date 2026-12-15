@@ -1,28 +1,19 @@
-python/sglang/multimodal_gen/runtime/layers/linear.py
-  h_1f940cd96f2dab 58-63,67-74,76-81,85-86,94-141
-python/sglang/multimodal_gen/test/unit/test_gfx1250_flydsl_linear.py
-  h_1f940cd96f2dab 4,13-26,29-30,34,39,42,46-149
 python/sglang/srt/distributed/parallel_state.py
-  h_1f940cd96f2dab 274-299,1331-1349,1361-1368,1370-1373,1375-1387,1541-1569,1580-1582,1585-1589,1591-1595,1640-1650
-python/sglang/srt/hardware_backend/musa/attention/flashattention_backend.py
-  h_1f940cd96f2dab 22,1622-1624,1626-1632,2055,2266-2267,2269-2274
-python/sglang/srt/managers/scheduler_components/weight_updater.py
-  h_1f940cd96f2dab 595-600
-test/registered/kernels/ops/communication/test_mlu_communicator.py
-  h_1f940cd96f2dab 1,15,30-32,56-59,89-141,143-153
-test/registered/unit/distributed/test_parallel_state.py
-  h_1f940cd96f2dab 3,41,46-47,52,476-529
-test/registered/unit/managers/test_scheduler_weight_version_tracking.py
-  h_1f940cd96f2dab 666-689,717-722,724,731-732,740
+  s_bc085a8f881976::t_a2021f1058e07d 274-299,1331-1349,1361-1368,1370-1373,1375-1387,1541-1569,1580-1582,1585-1589,1591-1595,1640-1650
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "5ba701928439febdebb2aa288958000db103ff15",
   "prompts": {},
-  "humans": {
-    "h_1f940cd96f2dab": {
-      "author": "羽癫 <yudian.zy@antgroup.com>"
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
     }
   }
 }

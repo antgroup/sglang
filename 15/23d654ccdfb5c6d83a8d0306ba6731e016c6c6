@@ -1,0 +1,46 @@
+python/sglang/srt/arg_groups/deepseek_v4_hook.py
+  h_0eaad948cda463 375-388,582-585,594-599,658
+python/sglang/srt/batch_overlap/operations_strategy.py
+  h_0eaad948cda463 176-178,181-222
+python/sglang/srt/batch_overlap/two_batch_overlap.py
+  h_0eaad948cda463 202-204,208,210,214-219,229-279,894-903
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2433-2436
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 74-77,101
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 26-31,450,470-474,508-516
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  h_0eaad948cda463 33-35,46-50,56-59,97-100
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow_masked/humming/kernel/humming.cuh
+  h_0eaad948cda463 1-325
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow_masked/humming/memory/g2s_loader/loader_b.cuh
+  h_0eaad948cda463 1-229
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow_masked/humming/memory/g2s_loader/loader_bs.cuh
+  h_0eaad948cda463 1-195
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow_masked/humming/memory/g2s_pipeline.cuh
+  h_0eaad948cda463 1-525
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow_masked/humming/mma/wgmma.cuh
+  h_0eaad948cda463 1-389
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  h_0eaad948cda463 13-16,26,34,561-583,600,804
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_0eaad948cda463 668-672,680,1351-1356,1813,1817-1818,2392-2396
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 4971-4975,4980-4984,5022-5025,5029-5067,5087-5089,5114,5117-5124,5127,5131-5134,5896,5901-5903,5907-5916,5918,5926-5931,5933-5937,5945-5949,5962-5973,5976-5978,5985-5999,6067,6070-6092,6187-6195,6230-6243
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 242-243,566-581,603,605-625,627-630,632
+test/registered/unit/layers/moe/test_v25_lane3_ep_tbo.py
+  h_0eaad948cda463 1-319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1523d654ccdfb5c6d83a8d0306ba6731e016c6c6",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
