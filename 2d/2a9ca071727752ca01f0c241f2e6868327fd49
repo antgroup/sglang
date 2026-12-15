@@ -1,54 +1,20 @@
-.github/workflows/nightly-test-npu.yml
-  s_0dd46b0183cd70::t_80744590e15d3b 28,119-121,129,470,503
-docs/src/snippets/agentx/MiniMaxAI/minimax-m3.1.jsx
-  s_fd9648b8f9b37f::t_0a28d1f52ffcc3 3,12,14,17,19,22,24,27-28,208,210-211,1759,1761-1762,2064,2066-2067,2270,2272-2273
-docs/src/snippets/agentx/Qwen/qwen3.8-flash-next.jsx
-  s_fd9648b8f9b37f::t_616b91a0d161e3 3,12,14,17,19,22,24,27-28,2657,2673,2675-2678,2891,2911,2913-2916,2921,2928
-docs/src/snippets/agentx/deepseek-ai/deepseek-v4_1.jsx
-  s_fd9648b8f9b37f::t_7d763c0edf5e78 3,12,14,17,19,22,24,27-28,180,183-184,190,192-193,478,481-482,731,734-735,896,899-900,1105,1108-1109,1115,1117-1118,1175,1244,1331,1352,1424,1427-1428,1434,1436-1437,1490,1505,1540,1561,1634,1637-1638,1644,1646-1647,1715,1739,1760,1834,1837-1838,1844,1846-1847,1919,1944,1965
-docs/src/snippets/agentx/meta-models/muse-spark-open.jsx
-  s_fd9648b8f9b37f::t_e09aedbb23c010 3,12,14,17,19,22,24,27-28,713,715-716
-docs/src/snippets/agentx/moonshotai/kimi-k3.1-pro.jsx
-  s_fd9648b8f9b37f::t_11b330f129fe5b 3,12,14,17,19,22,24,27-28
-docs/src/snippets/agentx/zai-org/glm-5.2.jsx
-  s_fd9648b8f9b37f::t_e6d9db2173d99e 3,12,14,17,19,22,24,27-28
-docs/src/snippets/agentx/zai-org/glm-5.3.jsx
-  s_fd9648b8f9b37f::t_60858131b1199e 3,12,14,17,19,22,24,27-28,152-161,167,169-170,356-365,371,373-374,493-502,508,510-511,773-782,788,790-791,936-945,951,953-954,1128-1137,1143,1145-1146,1342-1351,1357,1359-1360
 python/sglang/srt/layers/communication/k3_ar_fusion.py
-  s_982563a78b5037::t_5ec7ee8406a524 6-10,21,28,30-31,58,61-70,152,316-326,336,342,345-348,350-358,361-367,369-401,414-418,421-448,450,452-453,457-479,600,605,608-609,612-637,642,644
-python/sglang/srt/models/deepseek_v4_mhc.py
-  s_ceb0b6914ee56e::t_193519caaec81a 46,979,981-987,1020-1028,1038-1042,1048
+  s_982563a78b5037::t_5ec57b2897da78 6-10,21,28,30-31,58,61-70,152,316-326,336,342,345-348,350-358,361-367,369-401,414-418,421-448,450,452-453,457-479,600,605,608-609,612-637,642,644
 python/sglang/srt/models/gemma4_causal.py
-  s_fd9648b8f9b37f::t_fecf08171a6ec8 1102-1103
+  s_fd9648b8f9b37f::t_ce20fbcfe9295f 1102-1103
 test/registered/unit/kernel_plugins/amd/test_mono_framework.py
-  s_982563a78b5037::t_66083eef3f7a83 157,159-162,465-481
+  s_982563a78b5037::t_55ee3388cd9603 157,159-162,465-481
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "2d2a9ca071727752ca01f0c241f2e6868327fd49",
   "prompts": {},
   "sessions": {
-    "s_0dd46b0183cd70": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "羽癫 <yudian.zy@antgroup.com>"
-    },
     "s_982563a78b5037": {
       "agent_id": {
         "tool": "codex",
         "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "羽癫 <yudian.zy@antgroup.com>"
-    },
-    "s_ceb0b6914ee56e": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
         "model": "gpt-6.2-astra"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"

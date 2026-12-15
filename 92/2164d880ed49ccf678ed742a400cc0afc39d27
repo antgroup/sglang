@@ -1,0 +1,44 @@
+python/sglang/kernels/jit/csrc/distributed/verify_pull_res.cuh
+  s_025aa27f539b13::t_14aafed0d32cfb 1-45
+  s_025aa27f539b13::t_607f9922b29c5c 46-47
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  s_025aa27f539b13::t_44bdb79b7690b0 515-539
+python/sglang/srt/environ.py
+  s_025aa27f539b13::t_44bdb79b7690b0 1575-1576
+python/sglang/srt/models/bailing_moe_v3.py
+  s_025aa27f539b13::t_44bdb79b7690b0 151,206-259,2036-2048,2100,3689-3699,3973-3981,5358-5359
+  s_025aa27f539b13::t_2401e0545c39a5 4926-4942
+python/sglang/srt/runtime_context.py
+  s_025aa27f539b13::t_44bdb79b7690b0 510,512,534
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  s_025aa27f539b13::t_14aafed0d32cfb 405,410-412,432-442,477-478,498-504
+python/sglang/kernels/ops/communication/verify_pull_res.py
+  s_025aa27f539b13::t_14aafed0d32cfb 1-19
+test/registered/unit/models/test_bailing_dspark_verify.py
+  s_025aa27f539b13::t_2401e0545c39a5 72-103
+test/registered/kernels/ops/communication/test_custom_all_reduce.py
+  s_025aa27f539b13::t_c2655e3915038d 233-274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "922164d880ed49ccf678ed742a400cc0afc39d27",
+  "prompts": {},
+  "sessions": {
+    "s_025aa27f539b13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a34-c167-7471-ae40-b684d4feea88",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_14aafed0d32cfb": 87,
+    "t_2401e0545c39a5": 87,
+    "t_44bdb79b7690b0": 87,
+    "t_750cb2ec875ee6": 33,
+    "t_b346dfb00e84b0": 33
+  }
+}
