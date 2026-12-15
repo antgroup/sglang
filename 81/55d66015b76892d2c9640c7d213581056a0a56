@@ -1,0 +1,29 @@
+python/sglang/kernels/jit/csrc/moe/ling_unpack_align.cuh
+  s_964477be81bbf4::t_118ca266f39c0e 1-165
+python/sglang/kernels/ops/moe/ling_unpack_align.py
+  s_964477be81bbf4::t_030b85e4c0d50b 1-52
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_964477be81bbf4::t_832ca637b3789b 610-611,635-651,690,712-714
+python/sglang/srt/models/bailing_moe_v3.py
+  s_964477be81bbf4::t_bb66afae5bc930 1134-1136,1138
+test/registered/unit/layers/moe/test_humming_runner.py
+  s_964477be81bbf4::t_f19362e6ce37e6 207-211
+test/registered/unit/layers/moe/test_humming_runner_gpu.py
+  s_964477be81bbf4::t_3c47830e96089c 25-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8155d66015b76892d2c9640c7d213581056a0a56",
+  "prompts": {},
+  "sessions": {
+    "s_964477be81bbf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ad-73ae-7141-b0cb-37d602966db1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_dfb0b39192352d::t_4efc33b1ed2d81 122
+  s_dfb0b39192352d::t_1c71ba290014e8 7,116-121,123-135
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_dfb0b39192352d::t_02e5e9d5e4fddd 1,12-15,25,29,31-33,35-43,45
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_dfb0b39192352d::t_1c71ba290014e8 17,50-51,466,480-483,517-519
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  s_dfb0b39192352d::t_7f42ce3fb2d2f4 95,266-268
+  s_dfb0b39192352d::t_e44a45e0c8f2d8 269-270
+python/sglang/srt/layers/dcp/comm.py
+  s_dfb0b39192352d::t_3785b8f6a947d4 41,508-509,511-513,606-625
+  s_dfb0b39192352d::t_56b6f23f6774ba 626
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  s_dfb0b39192352d::t_b75dea8d61a13b 19,64,214-215,367
+  s_dfb0b39192352d::t_7f42ce3fb2d2f4 3-5,9-18,20-25,32-41,43,45-46,48-51,54-55,57-63,71-72,81-83,85-86,88-91,94-104,107-110,113-128,130,133-136,138,141-142,144-145,147,149-154,156,160-169,173-175,177-180,182-184,186-187,190,194,200-202,213,216-218,223,229,237,244-246,252,260-262,264,269,296,299,303,324-325,331-349,351-352,358-366,368-372,374
+  s_dfb0b39192352d::t_572721657b7e5a 295
+  s_dfb0b39192352d::t_4efc33b1ed2d81 26-29,65-70,73-79,92-93,155,172,185,188-189,353-357
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_dfb0b39192352d::t_1c71ba290014e8 54-57,277-288,303,394-400,404,406,411-431,437-448,471-474,478-485,496
+  s_dfb0b39192352d::t_4efc33b1ed2d81 112,119-120,432-436,475-477,1141-1142
+python/sglang/srt/layers/attention/dsa/dcp_metadata.py
+  s_dfb0b39192352d::t_1c71ba290014e8 9,20-24
+  s_dfb0b39192352d::t_d0472c0dd5f3bf 25-26
+python/sglang/srt/environ.py
+  s_dfb0b39192352d::t_02e5e9d5e4fddd 266
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_dfb0b39192352d::t_4efc33b1ed2d81 74,87
+  s_dfb0b39192352d::t_3785b8f6a947d4 15,779,820-826,829,831-848,850-853,890-893,932-935,937-938
+  s_dfb0b39192352d::t_b75dea8d61a13b 854
+python/sglang/kernels/ops/attention/dcp_a2a_lse_fast.py
+  s_dfb0b39192352d::t_02e5e9d5e4fddd 1,12-13,18,20-21,23,27-28,30-42,44-52,54-55,57-59,61-65
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  s_dfb0b39192352d::t_02e5e9d5e4fddd 28,34-38,50,75,84-85,88,92-107,110-132
+  s_dfb0b39192352d::t_4efc33b1ed2d81 56,108-109
+  s_dfb0b39192352d::t_6a1a1931747870 133-134
+python/sglang/kernels/jit/csrc/attention/dcp_a2a_lse_fast.cuh
+  s_dfb0b39192352d::t_572721657b7e5a 9-10,14,21-22,27-28,70,112,126-127,136-137,158,162-163,175-176,182,225,246-266,268-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d3a8a1471b40229bfce6b5c265a11d0eadbf6435",
+  "prompts": {},
+  "sessions": {
+    "s_dfb0b39192352d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278c3-591e-7600-96da-e1dc3b79f870",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02e5e9d5e4fddd": 3,
+    "t_1c71ba290014e8": 3,
+    "t_3785b8f6a947d4": 3,
+    "t_4efc33b1ed2d81": 3,
+    "t_572721657b7e5a": 3,
+    "t_7f42ce3fb2d2f4": 3,
+    "t_b75dea8d61a13b": 3
+  }
+}
