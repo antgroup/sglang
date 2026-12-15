@@ -1,0 +1,65 @@
+python/sglang/srt/disaggregation/encoder/http_server.py
+  s_d75c8fc577c4b1::t_77ed2e829dd156 529-535,537,539-540
+  s_d75c8fc577c4b1::t_975171435fbcf3 542
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  s_d75c8fc577c4b1::t_bd7e14a3fe5e74 29
+  s_d75c8fc577c4b1::t_82f3f5f5f49b66 383-384,395
+python/sglang/srt/disaggregation/encoder/runtime.py
+  s_d75c8fc577c4b1::t_77ed2e829dd156 24,1017-1020
+  s_d75c8fc577c4b1::t_975171435fbcf3 1032-1033,1187-1188,1197-1198,1209
+python/sglang/srt/disaggregation/encoder/server.py
+  s_d75c8fc577c4b1::t_975171435fbcf3 313-318,1093-1113,1115-1119,1121-1134,2614-2631,2634-2642,2905-2906,2908-2913
+test/registered/unit/disaggregation/test_epd_fault_injection.py
+  s_d75c8fc577c4b1::t_5bdf6f56d554dc 1
+  s_d75c8fc577c4b1::t_82f3f5f5f49b66 36,60
+  s_d75c8fc577c4b1::t_375d6cc0bac908 185-187
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_d75c8fc577c4b1::t_bd7e14a3fe5e74 3883-3884,3888,3895
+  s_d75c8fc577c4b1::t_5bdf6f56d554dc 3228-3233,3237-3238
+  s_d75c8fc577c4b1::t_975171435fbcf3 15,1126,1129,1452,1957,1962,1968,1988-1994,1996-1998,2001-2008,2010-2011,2074,2376,2404,2563,2727,2739-2740,2754,2758-2781,3234-3235,3287,3294-3300,3719,3721-3722,3732,3845-3851,3987,4207-4209,4245-4250
+  s_d75c8fc577c4b1::t_82f3f5f5f49b66 3875-3882,3886,3890,3892
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_d75c8fc577c4b1::t_975171435fbcf3 912,919
+  s_d75c8fc577c4b1::t_82f3f5f5f49b66 321
+  s_d75c8fc577c4b1::t_5bdf6f56d554dc 245
+  s_d75c8fc577c4b1::t_77ed2e829dd156 51,105-108,112-129
+  s_d75c8fc577c4b1::t_8923aeb0d198c1 109-111
+  s_d75c8fc577c4b1::t_a692cf493ae9f0 130
+python/sglang/srt/managers/data_parallel_controller.py
+  s_d75c8fc577c4b1::t_bd7e14a3fe5e74 49
+  s_d75c8fc577c4b1::t_82f3f5f5f49b66 478,480
+test/registered/unit/disaggregation/test_encoder_preload_isolation.py
+  s_d75c8fc577c4b1::t_975171435fbcf3 797-798,898-905,907-911,923
+test/registered/unit/managers/test_data_parallel_controller.py
+  s_d75c8fc577c4b1::t_82f3f5f5f49b66 1005,1019
+  s_d75c8fc577c4b1::t_bd7e14a3fe5e74 45,999-1000
+  s_d75c8fc577c4b1::t_3f966db1c65bb3 1001
+python/sglang/srt/managers/mm_utils.py
+  s_d75c8fc577c4b1::t_975171435fbcf3 1516
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "00d5a121974bcff40cabf2c599ecbc7cb24895b7",
+  "prompts": {},
+  "sessions": {
+    "s_d75c8fc577c4b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278a5-30e5-7550-9119-c9001adf3e34",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09387791b71660": 10,
+    "t_375d6cc0bac908": 10,
+    "t_5bdf6f56d554dc": 10,
+    "t_77ed2e829dd156": 10,
+    "t_82f3f5f5f49b66": 10,
+    "t_8923aeb0d198c1": 10,
+    "t_975171435fbcf3": 10,
+    "t_bd7e14a3fe5e74": 10
+  }
+}

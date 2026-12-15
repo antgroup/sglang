@@ -1,0 +1,79 @@
+test/manual/dsv41_v24_single_p.py
+  s_4d88875bdafd8c::t_882bcfec76cd7f 1-194
+python/sglang/srt/models/deepseek_v2.py
+  s_4d88875bdafd8c::t_5c044b037f8f50 889-893,1000-1001
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 2059-2061
+test/manual/dsv41_v24_replay.py
+  s_4d88875bdafd8c::t_c17bc7f9b9136d 1-182
+python/sglang/srt/layers/layer_boundary/row_transport.py
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 155-159
+python/sglang/srt/layers/moe/dsv41_q2_prefill.py
+  s_4d88875bdafd8c::t_e07b0d78fc5dce 1-168
+python/sglang/srt/model_executor/model_runner.py
+  s_4d88875bdafd8c::t_5c044b037f8f50 874-876
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 1707-1709
+test/manual/dsv41_v24_route_counterfactual.py
+  s_4d88875bdafd8c::t_aaea0d38422f70 1-163
+test/manual/dsv41_v24_samples.py
+  s_4d88875bdafd8c::t_f006b2215888de 1-12,14-61,65-83,89-112,121,123-230
+  s_4d88875bdafd8c::t_7b0d6504a31f3c 13,62-64,84-88,113-120,122
+python/sglang/srt/layers/quantization/mxfp4_humming_moe.py
+  s_4d88875bdafd8c::t_5c044b037f8f50 66-70
+test/manual/test_dsv41_v24_q2_contract.py
+  s_4d88875bdafd8c::t_7815138fcb2af7 1-93
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_4d88875bdafd8c::t_952f9fb79af118 4,872,876-877
+  s_4d88875bdafd8c::t_5c044b037f8f50 874-875
+python/sglang/srt/managers/tp_worker.py
+  s_4d88875bdafd8c::t_28f4533101e910 717
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 714-716,718-720
+python/sglang/srt/models/deepseek_v4.py
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 209,4941,4964,4969-4970
+  s_4d88875bdafd8c::t_952f9fb79af118 4921-4924,4972
+python/sglang/srt/models/deepseek_v4_q2_transport.py
+  s_4d88875bdafd8c::t_952f9fb79af118 1-61,74-79
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 62-73
+python/sglang/srt/models/deepseek_v4_boundary.py
+  s_4d88875bdafd8c::t_952f9fb79af118 445
+  s_4d88875bdafd8c::t_5c044b037f8f50 469-471
+test/manual/dsv41_v24_shared_gate.py
+  s_4d88875bdafd8c::t_28f4533101e910 33-36
+  s_4d88875bdafd8c::t_5e80511f7ec081 20-21,31-32
+  s_4d88875bdafd8c::t_a0b0f82970da1f 1-19,22-30,37-102
+python/sglang/srt/models/dsv41_v24_diagnostics.py
+  s_4d88875bdafd8c::t_d4e2cc9bfbceda 1-5,7-104
+  s_4d88875bdafd8c::t_b3424fc7b8ad97 6,105-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "47e648acda7d46a2b7b3c0509443c4a0085d36f4",
+  "prompts": {},
+  "sessions": {
+    "s_4d88875bdafd8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dea-876a-7763-bc32-3749488ec0be",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_28f4533101e910": 3,
+    "t_5c044b037f8f50": 1,
+    "t_5e80511f7ec081": 3,
+    "t_7815138fcb2af7": 1,
+    "t_7b0d6504a31f3c": 1,
+    "t_882bcfec76cd7f": 2,
+    "t_952f9fb79af118": 1,
+    "t_a0b0f82970da1f": 2,
+    "t_aaea0d38422f70": 1,
+    "t_b3424fc7b8ad97": 3,
+    "t_c17bc7f9b9136d": 1,
+    "t_d4e2cc9bfbceda": 3,
+    "t_e07b0d78fc5dce": 1,
+    "t_f006b2215888de": 1
+  }
+}
