@@ -1,29 +1,30 @@
 python/sglang/srt/mem_cache/unified_radix_cache.py
   s_aa46e01e828984::t_d0ea36ce874b7f 2839-2841
-python/sglang/srt/disaggregation/decode.py
-  s_d62b06b9fc3e62::t_7b21d679e99643 4177-4179
-python/sglang/srt/managers/tokenizer_manager.py
-  s_d62b06b9fc3e62::t_3a15fc6bfe914d 178
+  s_bc085a8f881976::t_484cf3e10d8408 1657-1659,4256
 test/registered/kernels/ops/attention/test_kda_decode_mtp.py
-  s_0dd46b0183cd70::t_6c1cd0bc42abc5 5
+  s_0dd46b0183cd70::t_3921f1f3b7e77d 5
+test/registered/unit/disaggregation/test_common_sender_lifecycle.py
+  s_bc085a8f881976::t_b5073628eed672 8
 test/registered/unit/disaggregation/test_nixl_backend_basic.py
-  s_0dd46b0183cd70::t_16048ce4a205d4 13
+  s_0dd46b0183cd70::t_71f48826df2f23 13
 test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
-  s_c0281a5224b9a7::t_76c65d4a94d98c 21
+  s_c0281a5224b9a7::t_397578f27602ff 21
 test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
-  s_fd9648b8f9b37f::t_0708fa431953b9 41-45
+  s_fd9648b8f9b37f::t_0ecceff1568d20 41-45
 test/registered/unit/entrypoints/openai/test_serving_chat.py
-  s_d62b06b9fc3e62::t_9822d963893025 24-31,3258,3360,5560,5622
+  s_bc085a8f881976::t_f1167311048db9 24-31,3258,3360,5560,5622
 test/registered/unit/entrypoints/openai/test_serving_completions.py
-  s_d62b06b9fc3e62::t_ff9f32194da525 18,311,407
+  s_d62b06b9fc3e62::t_297a95591e697b 18,311,407
 test/registered/unit/layers/moe/test_topk_routing_inputs.py
-  s_982563a78b5037::t_ff8f38ab200073 8,351-352
+  s_982563a78b5037::t_ef1418e26d756f 8,351-352
 test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
-  s_0dd46b0183cd70::t_fe7b01b6428361 146-147,3182,6173
+  s_bc085a8f881976::t_3fa7f2b0632ab8 146-147,3182,6173
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_insert_walk.py
+  s_bc085a8f881976::t_5c894fa6f5770d 9
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "610acb77f4ec9f872abf0d3621e878e366075ed6",
   "prompts": {},
   "sessions": {
@@ -48,6 +49,14 @@ test/registered/unit/mem_cache/test_unified_hicache_hybrid_retry.py
         "tool": "codex",
         "id": "01a22bbd-0d67-71d2-823a-22894980c86d",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "羽癫 <yudian.zy@antgroup.com>"
     },
