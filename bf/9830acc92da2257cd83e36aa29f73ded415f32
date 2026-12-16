@@ -1,0 +1,22 @@
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  h_972de8c55f3fd2 61-65
+python/sglang/srt/environ.py
+  h_972de8c55f3fd2 268
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_972de8c55f3fd2 168-182,190-195,322-341,369-370,373-377,1873-1876,1879-1887,1892-1893,1896-1901,1958-1961,1963-2003
+python/sglang/srt/models/bailing_moe_v3.py
+  h_972de8c55f3fd2 467-471
+test/registered/kernels/ops/attention/test_qsa_mxfp8_block32.py
+  h_972de8c55f3fd2 128-149,157-162,375,384-413,415,418,425-427,429,441-455,467,469-471
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bf9830acc92da2257cd83e36aa29f73ded415f32",
+  "prompts": {},
+  "humans": {
+    "h_972de8c55f3fd2": {
+      "author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  }
+}
