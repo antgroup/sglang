@@ -1,0 +1,30 @@
+test/registered/attention/unittests/hybrid_linear/test_flashinfer_mla_chunk_metadata.py
+  s_ddbd5b55b76b9c::t_0676688097b48c 17,119-138
+  s_ddbd5b55b76b9c::t_269eaaee5abbdf 139
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_ddbd5b55b76b9c::t_f40ef660f1ff68 10,635-639
+test/registered/unit/layers/attention/test_flashattention_verify_draft_headroom.py
+  s_ddbd5b55b76b9c::t_0676688097b48c 1-168
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_ddbd5b55b76b9c::t_f40ef660f1ff68 40,173-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "712719489d15b9990bbd2417e8324f6c8ecfd138",
+  "prompts": {},
+  "sessions": {
+    "s_ddbd5b55b76b9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d55-cc90-7860-a3cd-f76343b17d53",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0676688097b48c": 3,
+    "t_f40ef660f1ff68": 3
+  }
+}
