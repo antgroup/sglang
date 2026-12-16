@@ -1,0 +1,56 @@
+python/sglang/kernels/jit/csrc/distributed/glm53_moe_finalize.cuh
+  h_0eaad948cda463 2-4,19-20,98,100-101
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/entry.cuh
+  h_0eaad948cda463 90
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/kernel.cuh
+  h_0eaad948cda463 750-759,1205,1208,1339-1340
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/token_pack_prepare.cuh
+  h_0eaad948cda463 57,214,306,310-312,314-315
+python/sglang/kernels/jit/csrc/kda_replayssm_fold/kda_replayssm_fold.cuh
+  h_0eaad948cda463 1-2,4-18,23,28-30,34-43,59,61,63,65,77,81,87-89,94,96-120,124,127,137-142,150,160-165,173,178-181,187-276,278,281-282,284-286,318-319,324,326-345,363,370-371,380-383,385,387-388,391,393,395-396,398-403,405,410-415,417-427,430-433,435,437-439,441-444,446-468,470-476,482,484-487,489-495,569-577,579-581,583-586,588,595-605,608-609,611-616,619-621,623-625,627-629,631-632,634,636-639,641-644,646-649,651-654,656-658,660-661,663-664,666-668,670-676,678,682-691,693-738,741,743
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  h_0eaad948cda463 563,772-773,777-788,798,918,1013,1125,1136-1144
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_splitkv_sm90.py
+  h_0eaad948cda463 44,46,65,166,201,203-212,275
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 42-43
+python/sglang/kernels/ops/communication/glm53_moe_finalize.py
+  h_0eaad948cda463 20,140-141,326,331
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 14,1419
+python/sglang/kernels/ops/speculative/topk1.py
+  h_0eaad948cda463 172-181,190,214-217
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py
+  h_0eaad948cda463 273,275-276,285,287-289,292,332-333,356,358,403,419
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_cp_ag.py
+  h_0eaad948cda463 1676-1677,1691
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 977-992
+python/sglang/srt/models/glm53_draft_fp8_lm_head.py
+  h_0eaad948cda463 49-51,727-728,931-936,939-941,943-949
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 1448,1459,1761-1762,1820,1834,1839,2103-2108
+python/sglang/srt/speculative/eagle_worker_common.py
+  h_0eaad948cda463 127,167-168
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_0eaad948cda463 1847-1849
+python/sglang/srt/speculative/fused_verify_probs.py
+  h_0eaad948cda463 28-29,31-35
+test/registered/unit/distributed/test_glm53_v11_nvlink_comm.py
+  h_0eaad948cda463 1008,1551,1583
+test/registered/unit/layers/attention/test_glm53_v11_sparse_mla_fast.py
+  h_0eaad948cda463 1-2,6,8,18-20,22-24,26,28-29,32,34,36-38,40,42-46,49-50,52-56,58-62,64-68,70-74,76-81,83-87
+test/registered/unit/spec/test_glm53_v11_lm_head_pack.py
+  h_0eaad948cda463 340,797-802,806,1323-1328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "63b7482a351831a728451a8d9e6d957dfd26d86d",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

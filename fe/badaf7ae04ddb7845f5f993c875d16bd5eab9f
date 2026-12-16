@@ -1,0 +1,78 @@
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_623190b123231f 14-18,127-133,406-468,483-502,619,823-925
+python/sglang/kernels/jit/csrc/distributed/segment_a2a.cuh
+  h_623190b123231f 1-178
+python/sglang/kernels/ops/communication/__init__.py
+  h_623190b123231f 88-95,152-197
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_623190b123231f 273-316
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  h_623190b123231f 1-180
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_623190b123231f 1-238
+python/sglang/kernels/ops/communication/segment_a2a.py
+  h_623190b123231f 1-65
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_623190b123231f 298-311,315-316,322
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_623190b123231f 46,48,99,233-240,337-339,543-547,690-713,734-735,755-784,787-865,893-895
+python/sglang/srt/environ.py
+  h_623190b123231f 2484-2500
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_623190b123231f 132,1859
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_623190b123231f 1-964
+python/sglang/srt/layers/cp/cp_decode_attn_tp.py
+  h_623190b123231f 93-99,191-197,217-224,262-265,345
+python/sglang/srt/layers/cp/interleave.py
+  h_623190b123231f 32,86-210,414,416-418,423-424,441-444,446-453
+python/sglang/srt/layers/cp/padding.py
+  h_623190b123231f 24-48,59-98,103
+python/sglang/srt/layers/cp/utils.py
+  h_623190b123231f 472,474-476,478-479,481,483-486,506-507
+python/sglang/srt/layers/dp_attention.py
+  h_623190b123231f 6-7,9,35,41,309,311-322,570,796-1726,1732-1734,1745-1750,2093-2095,2137-2142,2229-2231,2239-2240,2284-2313,2334-2341,2527-2720,2726-2729,2740-2748
+python/sglang/srt/layers/dsv41_sm90.py
+  h_623190b123231f 165-172
+python/sglang/srt/models/deepseek_common/utils.py
+  h_623190b123231f 15,275-293
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_623190b123231f 1-1818
+test/manual/dsv4/check_w2_prefill_h20.py
+  h_623190b123231f 1-502
+test/registered/kernels/ops/attention/dsv4/test_dsv41_v221_cp_c2_local_compress.py
+  h_623190b123231f 1-1413
+test/registered/kernels/ops/communication/test_cp_prefill_symm.py
+  h_623190b123231f 1-545
+test/registered/kernels/ops/communication/test_custom_all_reduce.py
+  h_623190b123231f 35,109,115,692-964
+test/registered/unit/cp/test_cp_decode_attn_tp.py
+  h_623190b123231f 1-91
+test/registered/unit/layer_boundary/test_cp_pull_comm.py
+  h_623190b123231f 1-471
+test/registered/unit/layers/test_cp_interleave_gather.py
+  h_623190b123231f 1-92
+test/registered/unit/models/test_cp_two_phase_moe_pull.py
+  h_623190b123231f 1-586
+test/registered/unit/models/test_deepseek_v4_cp_prefill.py
+  h_623190b123231f 1-267
+test/registered/unit/models/test_dsv41_v23_prefill_opts.py
+  h_623190b123231f 1-642
+test/registered/unit/models/test_dsv41_w2_prefill_opts.py
+  h_623190b123231f 1-318
+test/registered/unit/models/test_v24_w1_q8kv8_v41_cp8.py
+  h_623190b123231f 1-812
+test/registered/unit/models/test_wave8_cp_prefill_moe_pull_and_shared.py
+  h_623190b123231f 1-1432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "febadaf7ae04ddb7845f5f993c875d16bd5eab9f",
+  "prompts": {},
+  "humans": {
+    "h_623190b123231f": {
+      "author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

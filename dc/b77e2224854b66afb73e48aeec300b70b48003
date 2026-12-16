@@ -1,0 +1,66 @@
+python/sglang/kernels/ops/activation/silu_mul_fp8_row_quant.py
+  h_0eaad948cda463 13-31,118-119,132
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  h_0eaad948cda463 13-14,19-20,44,46-50,164-170,183,185-186
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1234,1237-1245,1247-1248,1250,1252-1256,1260-1264,1269-1271,1305-1315,1317,1319-1366
+python/sglang/srt/environ.py
+  h_0eaad948cda463 903-911,2419,2424-2426,3120-3127
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v5.json
+  h_0eaad948cda463 1-26
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,prefill_v5.json
+  h_0eaad948cda463 1-28
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 107,112-122,175
+python/sglang/srt/managers/schedule_batch.py
+  h_0eaad948cda463 17-20,2470-2482,2518-2533,2614,2618-2643,2909-2920,2926-2947
+python/sglang/srt/mem_cache/allocation.py
+  h_0eaad948cda463 49-52,72-83,103-118,411-437,447-465,496-505
+python/sglang/srt/mem_cache/allocator/paged.py
+  h_0eaad948cda463 133-139,148-151,165,204-236,241-267,300,329-335,514-517,519-566
+python/sglang/srt/mem_cache/allocator/swa.py
+  h_0eaad948cda463 8,17-18,53-56,167,384-385,394,457-477,480-481,490,861-881,885-896
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 89,160-168,974-997,1302-1323,1485-1500,1900-1901
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_0eaad948cda463 664-667,672,677
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 4357,4889-4895
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 111,674,677-682,684-687,692
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_0eaad948cda463 17,950-957
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_0eaad948cda463 1,10,157,182,193-201,207-218,240-249,260,286,294,307-320,430,434,438,442-457,493-508,511
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 63,321,1021,1096-1097,1171,1178,1187,1253-1254,1269,1271-1273,1438-1454,1471,1537-1552,1594,1601,1610
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 690,693-707,709-719,730,747-759,1108-1114,1187,1191-1193,1198,1229,1238-1239,1495-1613,1615-1620,1641,1646-1652,1705-1725,2101,2132-2148,2579-2589,2785-2786,2788-2793,2798-2800,2804,2807,2812-2859,2949,3112
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 686-687,691,1726
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  h_0eaad948cda463 558
+python/sglang/srt/utils/pinned_staging.py
+  h_0eaad948cda463 1-284
+test/registered/kernels/ops/gemm/test_wave7_h20_swapab_split_v5.py
+  h_0eaad948cda463 156
+test/registered/unit/disaggregation/test_dsv41_wave9_prefill_host_prep.py
+  h_0eaad948cda463 1-559
+test/registered/unit/layers/moe/test_humming_sm90.py
+  h_0eaad948cda463 401
+test/registered/unit/layers/quantization/test_dsv41_wave9_h20_d1_configs.py
+  h_0eaad948cda463 1-895
+test/registered/unit/models/test_v24_w9_decode_lane_d2.py
+  h_0eaad948cda463 1-1170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dcb77e2224854b66afb73e48aeec300b70b48003",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

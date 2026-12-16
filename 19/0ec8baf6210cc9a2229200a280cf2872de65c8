@@ -1,0 +1,70 @@
+docs/src/snippets/autoregressive/gemma4-deployment.jsx
+  h_1f940cd96f2dab 28,101,448
+docs/src/snippets/autoregressive/intern-s2-preview-deployment.jsx
+  h_1f940cd96f2dab 8,68-74,79,86,93-96,137,162-167,169,175
+docs/src/snippets/autoregressive/laguna-xs2-deployment.jsx
+  h_1f940cd96f2dab 16-17,27-31,53,113-115,130,153-159,180
+docs/src/snippets/configs/IFM/jais-3.jsx
+  h_1f940cd96f2dab 13-16,98,102,128,182,194,218,327-382
+docs/src/snippets/configs/IFM/k2-horizon.jsx
+  h_1f940cd96f2dab 14-17,96,100,122,165,177,201,311-366
+docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx
+  h_1f940cd96f2dab 1023,1041-1057
+docs/src/snippets/configs/deepreinforce-ai/ornith-1.0.jsx
+  h_1f940cd96f2dab 10-14,79,206-233
+docs/src/snippets/configs/ibm-granite/granite-4.2.jsx
+  h_1f940cd96f2dab 6-10,70,72,84,97,199-246
+docs/src/snippets/configs/meta-models/muse-glimmer.jsx
+  h_1f940cd96f2dab 4,7,36,51,119,121,128,515-530
+docs/src/snippets/configs/ornith-ai/ornith-1.5.jsx
+  h_1f940cd96f2dab 6-10,75-78,245-276
+docs/src/snippets/configs/poolside/laguna-xs21.jsx
+  h_1f940cd96f2dab 57-61,161,167,605-621
+python/pyproject.toml
+  h_1f940cd96f2dab 181
+python/pyproject_other.toml
+  h_1f940cd96f2dab 126
+python/sglang/benchmark/one_batch.py
+  h_1f940cd96f2dab 514-516
+python/sglang/multimodal_gen/runtime/models/dits/nomas.py
+  h_1f940cd96f2dab 72-79,234-239,247,430-448,508,556-558
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/nomas/denoise_loop.py
+  h_1f940cd96f2dab 230-237
+python/sglang/multimodal_gen/test/unit/test_nomas.py
+  h_1f940cd96f2dab 51-54,747,1137-1172
+python/sglang/srt/hardware_backend/mlx/scheduler_mixin.py
+  h_1f940cd96f2dab 158
+python/sglang/srt/kernel_plugins/nvidia/binding.py
+  h_1f940cd96f2dab 1611-1615
+python/sglang/srt/managers/schedule_batch.py
+  h_1f940cd96f2dab 3290
+python/sglang/srt/managers/scheduler.py
+  h_1f940cd96f2dab 5558-5568,5601
+python/sglang/srt/models/glm5_next.py
+  h_1f940cd96f2dab 78,1422-1431
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_1f940cd96f2dab 84-87,89,91,96-97,99-100,102-105,115-116,118-121,123-125
+python/sglang/srt/sampling/sampling_pipeline.py
+  h_1f940cd96f2dab 18
+test/registered/unit/hardware_backend/mlx/test_attention_patching.py
+  h_1f940cd96f2dab 1177
+test/registered/unit/lora/test_lora_startup_contracts.py
+  h_1f940cd96f2dab 17,23,25,140-174
+test/registered/unit/sampling/test_custom_logit_processor.py
+  h_1f940cd96f2dab 37,133-135
+test/registered/unit/sampling/test_sampling_batch_info.py
+  h_1f940cd96f2dab 24,50-55,406,413,417,441,451,457,462-475,485,502
+test/registered/unit/sampling/test_sampling_params_pool.py
+  h_1f940cd96f2dab 205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "190ec8baf6210cc9a2229200a280cf2872de65c8",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+test/registered/unit/models/test_dsv41_wave6_p2_tail_graph.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 1-708
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_57f4dbf5f629db::t_f6a85ba59e29da 181-231
+  s_57f4dbf5f629db::t_03ba328203be29 180
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 24-25,50,52-59,70-74,94-96,105,133,222-223,245-356,365-366,373-379,381-393,436-443,655,667,685-751,765-766,776-778,786-789,814-821,824,830-836,843,851-852,854-862,864-866,871-875,879-895,898-1014,1031,1035-1047,1049,1051-1066,1072,1088,1092-1094,1097,1100-1109,1114-1129,1131-1132,1153,1299,1319,1328-1332,1335-1341,1348,1353-1359,1376,1385,1391,1410,1413-1420,1429-1435,1440-1444,1488,1507-1533
+  s_57f4dbf5f629db::t_096b493222e85c 1534-1535
+python/sglang/srt/models/deepseek_v4.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 3462-3463,5407-5408,5410-5419,5435,5585
+test/registered/unit/layers/quantization/test_dsv41_wave6_d1_m1_decode.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 664-666,714-738,759
+  s_57f4dbf5f629db::t_fcddb228c8a94d 1-663,667-713,739-758,760-1144
+python/sglang/srt/model_executor/runner/decode_bucket_hist.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 1-211
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 100-103,381,694-698,2358,2376-2377,2435-2460
+  s_57f4dbf5f629db::t_7f390c6b8c9e46 2461
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_57f4dbf5f629db::t_9169bd0402041d 106,111-119,162
+python/sglang/srt/disaggregation/prefill.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 182
+python/sglang/srt/environ.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 2379-2380,2419
+  s_57f4dbf5f629db::t_fcddb228c8a94d 2384-2394,2396-2400,2421-2425
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v4.json
+  s_57f4dbf5f629db::t_901df86cb5246a 1-26
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  s_57f4dbf5f629db::t_feb6d4399b8a98 1533-1534,1600,1603-1605
+  s_57f4dbf5f629db::t_fcddb228c8a94d 34-39,44,1110-1427,1525-1532,1535,1542-1552,1554-1558,1599,1606,1611,1615-1616
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_57f4dbf5f629db::t_fcddb228c8a94d 533-541,544-546,549-551,569
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0d7e2ba0ad25f9512045701dad60fa0661d8ded8",
+  "prompts": {},
+  "sessions": {
+    "s_57f4dbf5f629db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24706-1470-75b0-8fad-4415c90626cd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
