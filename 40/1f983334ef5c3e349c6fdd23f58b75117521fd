@@ -1,0 +1,47 @@
+python/sglang/kernels/jit/csrc/attention/dcp_a2a_lse_fast.cuh
+  s_bd4adef77dea9b::t_aea4e6436e26d2 69,71,73-74,77,89,91,101-102,153,245,257,272,275,277,280-281
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_bd4adef77dea9b::t_1329c8afc45b8c 542-545,1120,1122,1142-1146
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  s_bd4adef77dea9b::t_8f83276744bce5 19,22-27,34,59,61,144-146,148-149,151-156,159-160,172,174,189,204,221,223,229-258,280-283,286-291,316,323-331,337-338,362,364-390,395,397-399,418,430-431,448,450,460,462
+python/sglang/kernels/jit/csrc/bailing_v3/silu_lut.cuh
+  s_bd4adef77dea9b::t_6df28fe268acf8 1-34
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  s_bd4adef77dea9b::t_1e073381b3fcbe 16-17,87-88,93,234,246,262-263,286,349,857-858,862,870,979-980,1132-1133,1137,1141,1152,1161,1260,1262,1264,1266,1268,1270,1272,1274,1276,1278,1280,1282,1284,1286,1288,1290,1292,1294,1296,1298,1300,1302
+python/sglang/kernels/ops/attention/dcp_a2a_lse_fast.py
+  s_bd4adef77dea9b::t_827aad3203363e 1,17-18,29,31-32,40,48,57-58
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_bd4adef77dea9b::t_05d3e1bdb30515 1,17-22,26-27,37,39,41
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_bd4adef77dea9b::t_f7dfed190b62fc 97-101,104-105,107,113,118,122,126,128,135,202,204-205,249,281-283,383,389,412,418
+python/sglang/kernels/ops/moe/powlu.py
+  s_bd4adef77dea9b::t_f6d4d604126011 53-87
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_bd4adef77dea9b::t_6fd41b24416e8d 173
+python/sglang/srt/layers/dcp/comm.py
+  s_bd4adef77dea9b::t_dc308e04d05e1f 507
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  s_bd4adef77dea9b::t_621f320b1ed5a8 107
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_bd4adef77dea9b::t_29a7469421d88a 86-87,97,101-102,113,120-121,123
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_bd4adef77dea9b::t_5ceb034fb197ef 109-110,909-910,917-925,928-943,945-949,951-952,956-960,962-964,966-969,978-985,998-999,1017,1020-1024,1699,1701-1705
+python/sglang/srt/models/bailing_moe_v3.py
+  s_bd4adef77dea9b::t_d7092013921c02 2116,2215-2221,2237,2275-2279,2283,2352-2357,2379,2455,2457-2458,2495,2531-2535,2541-2545,2569,2814-2824,3512-3514,3518,3520,4863-4878,5114,5136-5149,5156-5161,5165,5172-5174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "401f983334ef5c3e349c6fdd23f58b75117521fd",
+  "prompts": {},
+  "sessions": {
+    "s_bd4adef77dea9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268c3-2991-7ac0-819f-8ab02612afd9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}
