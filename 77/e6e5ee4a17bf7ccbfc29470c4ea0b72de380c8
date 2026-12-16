@@ -1,0 +1,86 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8394f868e2a325::t_9502cce7dd830e 460,463
+  h_af66309245b35a 3254-3255
+python/sglang/srt/managers/scheduler.py
+  h_af66309245b35a 4702-4703
+python/sglang/srt/managers/tokenizer_manager.py
+  h_af66309245b35a 1524,1541
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_af66309245b35a 371
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  h_af66309245b35a 100,180,245-246
+python/sglang/kernels/ops/attention/dsa/qsa_paged_mqa.py
+  s_3d09a3e3306d12::t_d179f94e564e89 112-114,171,173-179,181-195
+  s_3d09a3e3306d12::t_bffb7bd234daed 289
+test/registered/kernels/ops/attention/test_qsa_paged_mqa.py
+  s_3d09a3e3306d12::t_ce7a939f80dfbe 44,69-72
+  s_3d09a3e3306d12::t_bffb7bd234daed 88-90,114-115
+  s_3d09a3e3306d12::t_343b9e6081dc57 91-95
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  s_3d09a3e3306d12::t_32a07aee681eac 450
+  s_3d09a3e3306d12::t_143bbe5aeb1028 65
+  s_3d09a3e3306d12::t_343b9e6081dc57 35-36,330-340
+  h_af66309245b35a 519-631
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_bffb7bd234daed 145-147
+  h_af66309245b35a 584-588,1389-1401,1453,1482
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_af66309245b35a 1627-1630,1748-1749,1761-1762,1851
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_af66309245b35a 185,207-210
+python/sglang/srt/batch_overlap/two_batch_overlap.py
+  h_af66309245b35a 692
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_af66309245b35a 559-562
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  s_3d09a3e3306d12::t_cc722f91b68086 302
+  s_3d09a3e3306d12::t_7ae5fe251aecd1 29-33,35-39,42-53,55-59,63-69,71,76-77
+  s_3d09a3e3306d12::t_ef42c6dab4b03c 40-41,54,60-62,70,72-75
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  h_af66309245b35a 410
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 10,16,21,39,116,118,122,132,136,142,145
+  s_3d09a3e3306d12::t_7ae5fe251aecd1 201,256,261,276,283,286
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  h_af66309245b35a 336-338,342,471-472,474-504
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 136-145,157,159,164,175,208-209,211-219,276
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 149
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 15,23-24,67-71,74-76,114
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  s_3d09a3e3306d12::t_7ae5fe251aecd1 67
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 107-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "77e6e5ee4a17bf7ccbfc29470c4ea0b72de380c8",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    },
+    "s_8394f868e2a325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-40c6-75b2-b4f4-321fb70de3b0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f6ace3e88683de": 72
+  }
+}

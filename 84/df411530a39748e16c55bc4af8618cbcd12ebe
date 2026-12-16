@@ -1,0 +1,42 @@
+python/sglang/srt/managers/scheduler.py
+  s_8394f868e2a325::t_85bb777bec3250 2457
+python/sglang/srt/managers/utils.py
+  s_8394f868e2a325::t_7cffc0bda253ff 44-61,154-156,158-160
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_8394f868e2a325::t_7c3ba1093abdb9 14,401-417,434,959
+python/sglang/srt/layers/logits_processor.py
+  s_8394f868e2a325::t_78884179b8999c 194,200-213,247
+python/sglang/srt/managers/scheduler_components/logprob_result_processor.py
+  s_8394f868e2a325::t_9914077fe1f7fc 60-63,96,254,284-287
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_8394f868e2a325::t_0df3c19cc7c419 79
+  s_8394f868e2a325::t_2119d000ebb64e 80
+test/registered/unit/managers/test_flat_raw_top_logprobs.py
+  s_8394f868e2a325::t_f960e4b9f8a773 30,61,440-472,635-636,657-666,685-763
+python/sglang/srt/managers/schedule_batch.py
+  s_8394f868e2a325::t_f7554cd09e5a52 816,865,1099
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84df411530a39748e16c55bc4af8618cbcd12ebe",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    },
+    "h_972de8c55f3fd2": {
+      "author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_8394f868e2a325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-40c6-75b2-b4f4-321fb70de3b0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  }
+}

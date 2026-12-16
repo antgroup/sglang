@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_167eaa7f8c5e08::t_d7575cd78d3cd5 20,29,35-54,168,174,285,295,350,442,459,473,516
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_167eaa7f8c5e08::t_dd10364398176f 1386-1388,1394-1395,1415-1421,1538-1545,1793-1795
+python/sglang/srt/models/bailing_moe_v3.py
+  s_167eaa7f8c5e08::t_c3318e0b60c62e 2333,2417,2475-2489,2506,2562
+test/registered/kernels/ops/moe/test_bailing_verify_router.py
+  s_167eaa7f8c5e08::t_c8a940e7d9dc6c 9,56-65,78,91-92
+test/registered/unit/layers/test_bailing_router_workspace.py
+  s_167eaa7f8c5e08::t_b45f529bbdad17 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bfd476fd20345a0951b78beb13d2190910a4abc6",
+  "prompts": {},
+  "sessions": {
+    "s_167eaa7f8c5e08": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274d0-f46f-7463-9e17-ca404bb876f5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

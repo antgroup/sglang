@@ -1,0 +1,49 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8394f868e2a325::t_9502cce7dd830e 458,460-465,467-468,470-471
+python/sglang/kernels/ops/attention/dsa/qsa_mxfp8_mqa.py
+  s_8394f868e2a325::t_522c9f1ed183b4 527-530
+  s_8394f868e2a325::t_1e85c0d54fe9b7 499
+  s_8394f868e2a325::t_5cef351a8ec5b4 540-542
+  s_8394f868e2a325::t_6440230c40014e 485-486
+  s_8394f868e2a325::t_9723901a42847f 503-505
+  s_8394f868e2a325::t_fad92d95c9af29 489-490
+  s_8394f868e2a325::t_225b3d689c8b25 520-522
+  s_8394f868e2a325::t_97ff36f2d4f440 507-508
+  s_8394f868e2a325::t_580f7ddfe33fce 525
+  s_8394f868e2a325::t_04b85cd1192ced 543-545
+  s_8394f868e2a325::t_dec2fed75c880e 533-537
+  s_8394f868e2a325::t_2e4de3fbf192a5 513-517
+  s_8394f868e2a325::t_f6ace3e88683de 1-484,487-488,491,493-498,500-502,506,509-512,518-519,524,526,531-532,538-539
+  s_8394f868e2a325::t_0ea81ea89e570d 492
+  s_8394f868e2a325::t_61a26719d537ed 523
+  s_8394f868e2a325::t_8e092b45a274a0 546-550
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  s_8394f868e2a325::t_6ba5633115966d 16,25,51-53,55-67,69-79,92,94,97-106,115,124,127-128
+python/sglang/srt/environ.py
+  s_8394f868e2a325::t_b2a20136580473 268
+python/sglang/kernels/ops/attention/dsa/qsa_cache.py
+  s_8394f868e2a325::t_ac3a10fa7864ea 31-36,38,40-42,73,77,80
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_8394f868e2a325::t_4e0cec75c92787 163-165,169-174,227-285,312-322,324-338,343-355,456,465,471,515-516,522,961-962,964,1052-1053,1295-1296,1473-1474,1632-1633,1654,1832-1838,1842-1859,1861-1867,1873-1887,1889-1890,1922-1955
+test/registered/kernels/ops/attention/test_qsa_mxfp8_block32.py
+  s_8394f868e2a325::t_e398b686087c83 1-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c5018c1b835658d5edb0dc741ce568470e046a6b",
+  "prompts": {},
+  "sessions": {
+    "s_8394f868e2a325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-40c6-75b2-b4f4-321fb70de3b0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f6ace3e88683de": 72
+  }
+}
