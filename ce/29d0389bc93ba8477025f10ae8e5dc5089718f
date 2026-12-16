@@ -1,0 +1,30 @@
+test/registered/kernels/ops/attention/test_ling_native_kda_sm90.py
+  s_eecbf7f757e981::t_a94c03f7bf9f42 127-129
+  s_eecbf7f757e981::t_39a5a5799e3e50 123,140
+python/sglang/srt/layers/attention/linear/kernels/kda_ling_sm90.py
+  s_eecbf7f757e981::t_2072e6028b053e 141
+test/registered/unit/layers/attention/test_ling_native_kda_prefill.py
+  s_eecbf7f757e981::t_a94c03f7bf9f42 289-293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ce29d0389bc93ba8477025f10ae8e5dc5089718f",
+  "prompts": {},
+  "sessions": {
+    "s_eecbf7f757e981": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26951-63aa-7782-98d0-04d81d96cbed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2072e6028b053e": 13,
+    "t_39a5a5799e3e50": 13,
+    "t_a94c03f7bf9f42": 13,
+    "t_d0dd21af157e76": 13
+  }
+}
