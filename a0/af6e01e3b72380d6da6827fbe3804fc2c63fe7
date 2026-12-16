@@ -1,0 +1,40 @@
+python/sglang/srt/mem_cache/pool_host/minimax_m3_nvfp4.py
+  s_b011c8af9b7561::t_0e03785d4eab49 25,179-182
+test/registered/unit/mem_cache/test_minimax_m31_cache_transfer.py
+  s_b011c8af9b7561::t_0e03785d4eab49 412-417,419-430,432,434-437,440-442
+  s_b011c8af9b7561::t_39056502029a52 411,418,431,433
+  s_b011c8af9b7561::t_0b701a51e886ce 438-439
+python/sglang/kernels/ops/attention/dsv4/attn_metadata_kernels.py
+  s_b011c8af9b7561::t_0e03785d4eab49 713-793
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_b011c8af9b7561::t_0e03785d4eab49 32,2735-2797,2872-2880,2892-2908,2952-2960
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  s_b011c8af9b7561::t_0e03785d4eab49 3069,3092-3097
+test/registered/unit/mem_cache/test_hybrid_pool_assembler.py
+  s_b011c8af9b7561::t_0e03785d4eab49 257-285
+test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py
+  s_b011c8af9b7561::t_0e03785d4eab49 1-96
+python/sglang/kernels/jit/include/sgl_kernel/utils.cuh
+  s_b011c8af9b7561::t_0e03785d4eab49 44,47-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a0af6e01e3b72380d6da6827fbe3804fc2c63fe7",
+  "prompts": {},
+  "sessions": {
+    "s_b011c8af9b7561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b9-7fa0-73f0-820b-8765fd16ac18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b701a51e886ce": 6,
+    "t_0e03785d4eab49": 5,
+    "t_39056502029a52": 6
+  }
+}

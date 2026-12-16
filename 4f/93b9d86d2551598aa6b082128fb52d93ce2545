@@ -1,0 +1,196 @@
+dspark/README.md
+  h_af66309245b35a 1-27
+dspark/export-integrity.md
+  h_af66309245b35a 1
+dspark/fla-numerical-policy.md
+  h_af66309245b35a 1
+dspark/hidden-state-transport.md
+  h_af66309245b35a 1
+dspark/port-max-rc2.md
+  h_af66309245b35a 1-6
+dspark/serve_flash_pair.sh
+  h_af66309245b35a 1-30
+python/sglang/benchmark/dspark_sps_profiler.py
+  h_af66309245b35a 124,176,211,301,316-319,359-360,370,377,402-406,410,425-445,451,465,518-523,551,562-565,578-581,588-589,598,1191-1193,1198,1211-1213,1232-1238,1335,1430-1437,1537-1543,1545-1552,1633,1641,1655-1656
+python/sglang/kernels/ops/attention/fla/autotune_policy.py
+  h_af66309245b35a 1-34
+python/sglang/kernels/ops/attention/fla/chunk_intra.py
+  h_af66309245b35a 8,38,790
+python/sglang/kernels/ops/attention/fla/chunk_intra_token_parallel.py
+  h_af66309245b35a 9,19
+python/sglang/kernels/ops/attention/fla/cumsum.py
+  h_af66309245b35a 11,72
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  h_af66309245b35a 305-317,399-401
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_af66309245b35a 15,216,330,650,752,927
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  h_af66309245b35a 14,94-99
+python/sglang/srt/arg_groups/speculative_hook.py
+  h_af66309245b35a 68-72,294,297-309
+python/sglang/srt/configs/cohere2_moe.py
+  h_af66309245b35a 4,8
+python/sglang/srt/disaggregation/utils.py
+  h_af66309245b35a 1294-1297
+python/sglang/srt/entrypoints/http_server.py
+  h_af66309245b35a 80,678-680,2166,2239-2240,2263-2264,2286
+python/sglang/srt/entrypoints/internal_sampling.py
+  h_af66309245b35a 1-13
+python/sglang/srt/environ.py
+  h_af66309245b35a 1711-1713
+python/sglang/srt/layers/deep_gemm_wrapper/compat.py
+  h_af66309245b35a 1-53
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_af66309245b35a 18,373-375
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  h_af66309245b35a 9-12,65-67
+python/sglang/srt/layers/logprob_processor.py
+  h_af66309245b35a 12,361-366,398-404,406-421
+python/sglang/srt/layers/moe/ep_moe/layer.py
+  h_af66309245b35a 112-120
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_af66309245b35a 285-291
+python/sglang/srt/layers/moe/moe_runner/triton.py
+  h_af66309245b35a 93-108,491,511
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  h_af66309245b35a 400-401,458-467,493-496,648-656,839,843,1195-1198,1208,1224,1235-1237
+python/sglang/srt/layers/moe/utils.py
+  h_af66309245b35a 284,290
+python/sglang/srt/layers/sampler.py
+  h_af66309245b35a 129,143-144,192-193,222-227,238-248
+python/sglang/srt/managers/io_struct.py
+  h_af66309245b35a 223-225,241-242,519-520,737-739,903,998,1402,2104-2106
+python/sglang/srt/managers/schedule_batch.py
+  h_af66309245b35a 149,155,162-163,839,1076,1099,1106-1109,1449-1453,1715-1718,1759-1760,1861-1866,1872-1876
+python/sglang/srt/managers/scheduler.py
+  h_af66309245b35a 2440,2568-2587,3969-3975,4530-4533,4555-4566
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_af66309245b35a 4,243,245-283,327-328,538-540,545-548,550-553,556-559,561-577,579-582,586-587,590-595,616-618,961-963,1075-1090
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  h_af66309245b35a 146,547,550-553
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_af66309245b35a 1125-1126,1314,1353
+python/sglang/srt/managers/tokenizer_manager.py
+  h_af66309245b35a 104,1353-1364,1504-1515,1539,2480,2482
+python/sglang/srt/managers/tokenizer_response_metadata.py
+  h_af66309245b35a 1-31
+python/sglang/srt/managers/utils.py
+  h_af66309245b35a 67-68,129-130,193
+python/sglang/srt/model_executor/model_runner.py
+  h_af66309245b35a 546
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  h_af66309245b35a 34,49,108,182,191,195-199,222
+python/sglang/srt/models/bailing_hidden_capture.py
+  h_af66309245b35a 1-21
+python/sglang/srt/models/bailing_moe_v3.py
+  h_af66309245b35a 90-93,101,142-147,1832,1837-1838,1904,1927-1928,2594-2595,2762,2764-2765,2776-2777,2826-2829,2860-2863,2934,2949-2967,3299-3314,3334-3336,3344
+python/sglang/srt/models/bailing_rope.py
+  h_af66309245b35a 1-19
+python/sglang/srt/models/dspark.py
+  h_af66309245b35a 4,19-21,341-342,430-437,439,742-759
+python/sglang/srt/models/qwen2.py
+  h_af66309245b35a 429-435
+python/sglang/srt/models/qwen3.py
+  h_af66309245b35a 717-719
+python/sglang/srt/sampling/dspark_seed_contract.py
+  h_af66309245b35a 1-30
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_af66309245b35a 78,149,219,329-331,436-438
+python/sglang/srt/sampling/speculative_distribution.py
+  h_af66309245b35a 1-119
+python/sglang/srt/server_args.py
+  h_af66309245b35a 2685-2689,10056-10058
+python/sglang/srt/speculative/dflash_utils.py
+  h_af66309245b35a 20-26,921-922,926-964,967-972,974-986,994-1002
+python/sglang/srt/speculative/dspark_components/dspark_backend_contract.py
+  h_af66309245b35a 1-72
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_af66309245b35a 73-76,150
+python/sglang/srt/speculative/dspark_components/dspark_observability.py
+  h_af66309245b35a 23-26,115-119,144-146,165-167,272-274,370-372,791-797,867,955-961
+python/sglang/srt/speculative/dspark_components/dspark_planner.py
+  h_af66309245b35a 230-233,423
+python/sglang/srt/speculative/dspark_components/dspark_sts.py
+  h_af66309245b35a 39-49
+python/sglang/srt/speculative/dspark_components/dspark_weight_contract.py
+  h_af66309245b35a 1-55
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_af66309245b35a 406-415,417-421,789
+python/sglang/srt/speculative/dspark_export.py
+  h_af66309245b35a 1-128
+python/sglang/srt/utils/hidden_state_codec.py
+  h_af66309245b35a 1-45
+python/sglang/srt/utils/prefill_hidden.py
+  h_af66309245b35a 1-74
+python/sglang/test/test_utils.py
+  h_af66309245b35a 239,243
+test/dspark_test_utils.py
+  h_af66309245b35a 1-54
+test/manual/test_kda_target_verify.py
+  h_af66309245b35a 9,21,117-141,150,162
+test/registered/kernels/ops/attention/test_kda_chain_state_rounding.py
+  h_af66309245b35a 1-143
+test/registered/kernels/ops/moe/test_deepgemm_masked_compat.py
+  h_af66309245b35a 1-66
+test/registered/layers/test_fla_autotune_policy.py
+  h_af66309245b35a 1-73
+test/registered/spec/dspark/test_bailing_compatibility.py
+  h_af66309245b35a 1-100
+test/registered/spec/dspark/test_config_registry_transformers5.py
+  h_af66309245b35a 1-27
+test/registered/spec/dspark/test_dspark_behavior_scores.py
+  h_af66309245b35a 1-291
+test/registered/spec/dspark/test_dspark_budget_control.py
+  h_af66309245b35a 1-123
+test/registered/spec/dspark/test_dspark_deep_backend_contracts.py
+  h_af66309245b35a 1-220
+test/registered/spec/dspark/test_dspark_draft_path_default.py
+  h_af66309245b35a 99,101-106,109-110,112-114,118-127
+test/registered/spec/dspark/test_dspark_model_contracts.py
+  h_af66309245b35a 1-253
+test/registered/spec/dspark/test_dspark_sampling_distribution_cuda.py
+  h_af66309245b35a 1-331
+test/registered/spec/dspark/test_dspark_sps_profiler.py
+  h_af66309245b35a 2,5,12,16,231-273,324-357
+test/registered/spec/dspark/test_dspark_sts_writer.py
+  h_af66309245b35a 1-43
+test/registered/spec/dspark/test_qwen_final_capture.py
+  h_af66309245b35a 1-80
+test/registered/spec/dspark/test_speculative_distribution.py
+  h_af66309245b35a 1-141
+test/registered/unit/entrypoints/test_internal_sampling.py
+  h_af66309245b35a 1-65
+test/registered/unit/layers/moe/test_deepep_capacity.py
+  h_af66309245b35a 142-156
+test/registered/unit/layers/test_kda_gate_shape.py
+  h_af66309245b35a 1-31
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  h_af66309245b35a 65,86,98-140
+test/registered/unit/managers/test_hidden_state_codec.py
+  h_af66309245b35a 1-94
+test/registered/unit/managers/test_hidden_state_server_mode.py
+  h_af66309245b35a 73-88
+test/registered/unit/managers/test_prefill_hidden_chunks.py
+  h_af66309245b35a 1-239
+test/registered/unit/managers/test_tokenizer_response_metadata.py
+  h_af66309245b35a 1-87
+test/registered/unit/model_executor/test_spec_aux_hidden_state.py
+  h_af66309245b35a 1-110
+test/registered/unit/models/test_bailing_moe_v3_shared_expert_fusion.py
+  h_af66309245b35a 1-90
+test/registered/unit/test_dspark_seed_contract.py
+  h_af66309245b35a 1-38
+test/registered/unit/test_environ.py
+  h_af66309245b35a 103-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f93b9d86d2551598aa6b082128fb52d93ce2545",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+examples/runtime/supervalid_router_dist.py
+  s_181c8454db8f9b::t_8ba6a1c925504a 254-259
+  s_181c8454db8f9b::t_d914c46989f53d 14,111-125,171,174-180,185,190-191,211,215,223-226,235-248,250-251,261-267,269-271,276-278,364-365,377-378,447-453,459-462,468,472
+  s_181c8454db8f9b::t_fa42c112eb2970 227-234,249,252,268,272,274-275,363,366,379-380,407
+  s_181c8454db8f9b::t_17b99225196f78 253,260,273
+  s_181c8454db8f9b::t_8dfed0f6cab03d 279-280
+  s_181c8454db8f9b::t_4f1adbf68252bb 187-189,463-467
+  s_181c8454db8f9b::t_a1966acf002a79 158,454-458
+tests/test_supervalid_ppl.py
+  s_181c8454db8f9b::t_a1966acf002a79 21-22,60-61,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "88f39a64d10e2b2fdd2a97868899da2b624489c1",
+  "prompts": {},
+  "sessions": {
+    "s_181c8454db8f9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255fe-30e3-71d3-826d-f5ba95862784",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_17b99225196f78": 74,
+    "t_2ace0fc2a73b81": 1,
+    "t_4f1adbf68252bb": 83,
+    "t_8ba6a1c925504a": 76,
+    "t_a1966acf002a79": 83,
+    "t_d914c46989f53d": 74,
+    "t_f7dfa5687dbe9d": 83,
+    "t_fa42c112eb2970": 76
+  }
+}
