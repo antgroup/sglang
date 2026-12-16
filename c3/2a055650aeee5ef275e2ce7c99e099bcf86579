@@ -1,0 +1,33 @@
+python/sglang/kernels/jit/csrc/moe/ling_align512.cuh
+  s_964477be81bbf4::t_d84e56296149c6 12-13,19,27,34-38,77-78,95-100,102-103,111-115
+python/sglang/kernels/ops/moe/ling_align512.py
+  s_964477be81bbf4::t_d649905c050add 19-22,32
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_964477be81bbf4::t_d3d59470c48c11 656-671,685-687
+python/sglang/srt/model_executor/forward_context.py
+  s_964477be81bbf4::t_9af00f71a784fc 60-61
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_964477be81bbf4::t_edbff036453279 336,1435-1474,1495-1498,1517-1519,1790-1795
+test/registered/kernels/ops/moe/test_ling_align512.py
+  s_964477be81bbf4::t_eeb4ee8317d9d4 46-69
+test/registered/unit/layers/moe/test_humming_runner_gpu.py
+  s_964477be81bbf4::t_5a63d3191f8f61 6,26-75
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  s_964477be81bbf4::t_746bbae3cb3f96 441-490
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c32a055650aeee5ef275e2ce7c99e099bcf86579",
+  "prompts": {},
+  "sessions": {
+    "s_964477be81bbf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ad-73ae-7141-b0cb-37d602966db1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}
