@@ -1,0 +1,34 @@
+scripts/bench_dcp94l_comm.py
+  s_a38f4ee67936d1::t_0e66e9b666ddfe 43-56,161,203,210-220,268-294,307-311,317,324-326
+  s_a38f4ee67936d1::t_5ca9a6d055d75a 34-42
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_a38f4ee67936d1::t_d5d870b09c0743 1538-1634,2339,2347
+  s_a38f4ee67936d1::t_a708e90b414bf9 2383-2386,2432,2436-2438,2443,2448,2452,2454-2455,2460,2462
+  s_a38f4ee67936d1::t_3abec03a4d42dc 471-478,1000-1002,1529-1537,1635-1641,2340-2346,2349,2369-2372,2377
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_a38f4ee67936d1::t_03d562f3b0607f 2802-2804
+  s_a38f4ee67936d1::t_65c12cc87f4260 558,763-772,2783,2796-2797,2801,2805-2808,2811-2814,2816,3019,3026-3027,3032-3038,3043-3047
+test/manual/test_dcp94l_comm.py
+  s_a38f4ee67936d1::t_68c7d60b83a951 31-44
+  s_a38f4ee67936d1::t_3df9909053eba8 1-30,45-49
+python/sglang/srt/environ.py
+  s_a38f4ee67936d1::t_30e5be53579f78 1618-1619
+python/sglang/srt/layers/attention/ling/qsa_dcp.py
+  s_a38f4ee67936d1::t_e75b6845916a13 26-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "65e1ee1915ca2fa6d0ced3bc2931a826b604ef9e",
+  "prompts": {},
+  "sessions": {
+    "s_a38f4ee67936d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27914-dbbe-7120-a39c-c4a281288bb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
