@@ -1,0 +1,51 @@
+test/registered/sampling/test_sampling_mask.py
+  s_d4675a12b1679f::t_54ebae2fa2997f 1,5,54,60,86-110
+  s_d4675a12b1679f::t_663c608c40e2cd 111
+python/sglang/srt/layers/logits_processor.py
+  s_d4675a12b1679f::t_8407aa8627cf65 21,123-129
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_d4675a12b1679f::t_966ab59b8ec248 1008-1016,1018-1019
+  s_d4675a12b1679f::t_89c815281e7221 1017
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_d4675a12b1679f::t_966ab59b8ec248 78,149-151,221,330-333,438-440
+python/sglang/srt/managers/schedule_batch.py
+  s_d4675a12b1679f::t_966ab59b8ec248 1076-1081,1107-1108,1112-1113
+python/sglang/srt/managers/detokenizer_manager.py
+  s_d4675a12b1679f::t_8407aa8627cf65 478-483
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_d4675a12b1679f::t_966ab59b8ec248 13,330-331,364-365,554-571,575-594,604-605,715-716
+  s_d4675a12b1679f::t_8407aa8627cf65 572-574
+python/sglang/srt/layers/sampler.py
+  s_d4675a12b1679f::t_a05a8346258f74 361,364
+  s_d4675a12b1679f::t_8765bd83dbbc29 5,338-353,355-360,362-363,365-367,412-428,437,454-461,463-489
+  s_d4675a12b1679f::t_89c815281e7221 354,462
+  s_d4675a12b1679f::t_1e217ed83854ae 429-436,438-453
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_488105f292a38d::t_36c610a224b393 250-255,373-378
+python/sglang/srt/managers/tokenizer_manager.py
+  s_488105f292a38d::t_943653a0bcaf89 302-307,412,414-415,417,421,2490-2497,2506-2518,2521-2522,2533-2536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9e2c3f4152bbddf38478433085a4f22fe9c14a5e",
+  "prompts": {},
+  "sessions": {
+    "s_488105f292a38d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aef5-facb-79a1-b149-4557e1644a7c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    },
+    "s_d4675a12b1679f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aef4-98d5-7951-9a54-4d0bc1a7bf71",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
