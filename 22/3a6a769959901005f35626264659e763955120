@@ -1,0 +1,36 @@
+docker/ant/aci/sglang_fast.aci.yml
+  h_4b260d30a53a95 183-195
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  h_4b260d30a53a95 45,96-157,266-275,340,350-352,365,368,470
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_4b260d30a53a95 4,14,176-208,1142
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2357-2360
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  h_4b260d30a53a95 26,28,33,105-128,164-185,1137-1163
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_4b260d30a53a95 361-371,439
+python/sglang/srt/managers/tokenizer_manager.py
+  h_4b260d30a53a95 896-901
+python/sglang/srt/models/glm5_next_nextn.py
+  h_4b260d30a53a95 24-30,43,68-69,92
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  h_4b260d30a53a95 19-20,501-516,769-841
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  h_4b260d30a53a95 116-209
+test/registered/unit/layers/attention/test_kpool_bounded_scratch.py
+  h_4b260d30a53a95 1-150
+test/registered/unit/models/test_glm5_next_nextn_weight_loading.py
+  h_4b260d30a53a95 1-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "223a6a769959901005f35626264659e763955120",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

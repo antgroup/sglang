@@ -1,0 +1,39 @@
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_15f8448037f6d1::t_6605e819fde1c6 155
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_15f8448037f6d1::t_3bcaea356fe9a0 5
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_15f8448037f6d1::t_0147ad02da52a1 4,353-355,444-451,492-494,556,560-561,585,1084,1251-1269,1299,1372,2446-2450,2565-2569,2575,2614-2619,2647-2651,2753-2787,2819,2825,2838-2840,2854,2866-2867,2960-2963,2967-3017,3031,3063-3065,3080,3084-3106,3472,3476-3496,3525,3557-3560,3587-3596,4378-4385,4389,4578-4593,4605-4614,4623
+python/sglang/srt/model_executor/runner/eager_runner.py
+  s_15f8448037f6d1::t_0147ad02da52a1 294-303
+python/sglang/srt/model_executor/pool_configurator.py
+  s_15f8448037f6d1::t_3bcaea356fe9a0 440
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_15f8448037f6d1::t_3bcaea356fe9a0 489
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_15f8448037f6d1::t_6605e819fde1c6 14,39,95-99,203,208-214,218-226,284-287,300-302,347-348,455-456,464,466,474-484
+python/sglang/srt/environ.py
+  s_15f8448037f6d1::t_6605e819fde1c6 1613-1638,1663-1664
+  s_15f8448037f6d1::t_3a279b196ed13f 988-989
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_15f8448037f6d1::t_6605e819fde1c6 318-328,2040-2042,2044
+  s_15f8448037f6d1::t_70c98ba1fb0e3c 2043
+python/sglang/srt/mem_cache/memory_pool.py
+  s_15f8448037f6d1::t_0147ad02da52a1 4077-4078,4090-4093,4313-4314,4331-4333,4361-4362,4385-4386,4398,4403,4697,4701-4705,4735-4738,4777-4789
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57a54da091df7b75441c978b13a8ca75fece3fae",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

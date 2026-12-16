@@ -1,0 +1,44 @@
+python/sglang/kernels/ops/attention/dsa/qsa_verify_commit.py
+  h_1c061c07072f6a 37,261
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  h_1c061c07072f6a 399-435
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  h_1c061c07072f6a 183,496,631,739,833
+python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py
+  h_1c061c07072f6a 733,866
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_1c061c07072f6a 93-128
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1c061c07072f6a 895,927
+python/sglang/srt/layers/attention/hybrid_attn_backend.py
+  h_1c061c07072f6a 245-250
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1c061c07072f6a 999-1000,1005-1018,1274-1280
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_1c061c07072f6a 137-154
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1c061c07072f6a 413-420,470-512,515-520,524-525,554-556,764,768-769,777,1334-1337,1340-1343,1345-1347,1351-1355,1526-1532,1562-1569,2947,2951-2957,2959-2961,2980-2985,3180-3185
+python/sglang/srt/speculative/dflash_info_v2.py
+  h_1c061c07072f6a 154-158,178
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1c061c07072f6a 63,455-588,775-776,940-968,1024,1026,1039-1043,1045,1049-1056,1065,1068-1073
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  h_1c061c07072f6a 9-10,12,15,27-30,96-197,206-207,209-210,239-246,262-367,369-679,690-692,699-711,722-726,744-746,776-778,802-804,817-818
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  h_1c061c07072f6a 581-765
+test/registered/unit/managers/test_pp_result_stream_order.py
+  h_1c061c07072f6a 316-729
+test/registered/unit/spec/test_pipeline_dspark_worker.py
+  h_1c061c07072f6a 108-115,119-120,167-171,183-185,200-881
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "66a89e466f8cb24a98433bd0de0875c9bced2eb7",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

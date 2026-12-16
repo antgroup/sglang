@@ -1,0 +1,40 @@
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_cp_ag.py
+  h_4b260d30a53a95 1-621
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2083-2090
+python/sglang/srt/layers/cp/interleave.py
+  h_4b260d30a53a95 32,75-125,146-153,173,343-372
+python/sglang/srt/layers/cp/utils.py
+  h_4b260d30a53a95 494-495,499-506,524-532,535-536
+python/sglang/srt/layers/layer_boundary/boundary.py
+  h_4b260d30a53a95 92,98-102
+python/sglang/srt/layers/layer_boundary/construction.py
+  h_4b260d30a53a95 291,350-354
+python/sglang/srt/layers/layer_boundary/factories.py
+  h_4b260d30a53a95 1405-1408,1451-1452
+python/sglang/srt/layers/layer_boundary/prepare.py
+  h_4b260d30a53a95 29,576,581-583,587-588
+python/sglang/srt/layers/logits_processor.py
+  h_4b260d30a53a95 337,425,861-870
+python/sglang/srt/layers/vocab_parallel_embedding.py
+  h_4b260d30a53a95 532-614
+python/sglang/srt/model_executor/runner/eager_runner.py
+  h_4b260d30a53a95 38,48,356-380,402,429-437,439-473,482-494
+python/sglang/srt/models/glm5_next.py
+  h_4b260d30a53a95 6,30,34-38,133,709,720-728,785,798,929-930,936-942,1072-1079,1096-1107,1115,1126-1132,1159-1194,1231-1232,1242
+test/registered/unit/layers/test_cp_embed_reduce_scatter.py
+  h_4b260d30a53a95 1-130
+test/registered/unit/layers/test_cp_multimem_ag.py
+  h_4b260d30a53a95 1-300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f329c1deaffef092e9a1477dd383402ebb96253d",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}
