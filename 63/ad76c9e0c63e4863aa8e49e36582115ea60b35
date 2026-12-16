@@ -1,0 +1,55 @@
+python/sglang/srt/arg_groups/model_hook.py
+  s_837874f3b2405a::t_5709a32dccfb60 148
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_837874f3b2405a::t_ac6f26c690f313 1962-1964
+python/sglang/srt/layers/attention/dsv4/cp_bcg.py
+  s_837874f3b2405a::t_2202c955f29738 16-18,26,28-33
+python/sglang/srt/layers/attention/dsv4/v41_indexer/full_topk.py
+  s_837874f3b2405a::t_9a70bc5d881077 28
+python/sglang/srt/layers/cp/padding.py
+  s_837874f3b2405a::t_f81c1dd7efc72d 24
+python/sglang/srt/layers/moe/mega_moe.py
+  s_837874f3b2405a::t_02b17329766e9f 273-274,673
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_837874f3b2405a::t_8d75ebffa32b00 72,864,1833-1838
+python/sglang/srt/models/deepseek_v2.py
+  s_837874f3b2405a::t_81330495264135 1632
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_837874f3b2405a::t_a798e9252520e5 392-394
+test/registered/kernels/ops/attention/test_dsv41_sm90_prefill.py
+  s_837874f3b2405a::t_c0fe5cadc04402 200
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  s_837874f3b2405a::t_d3c1c1bc88e7de 21
+test/registered/unit/layers/test_dsv41_c2_epilogue.py
+  s_837874f3b2405a::t_a86eee0fa7c4bf 211
+test/registered/unit/layers/test_dsv41_cp_decode_dp.py
+  s_837874f3b2405a::t_8c843ff5405acc 21
+test/registered/unit/layers/test_dsv41_cp_decode_unpadding.py
+  s_837874f3b2405a::t_ff45a06a5bb83f 12
+test/registered/unit/layers/test_dsv41_cp_tail.py
+  s_837874f3b2405a::t_680b13b3c183a2 16
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  s_837874f3b2405a::t_d143e8996a5b2f 27,232-235,255-258,283-286,308-309,324,335
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner_helpers.py
+  s_837874f3b2405a::t_a98176e13b8c6e 845-848
+test/registered/unit/models/test_deepseek_v41_cp_inputs.py
+  s_837874f3b2405a::t_68df26a43ada80 16,18
+test/registered/unit/models/test_deepseek_v4_shared_expert_fusion.py
+  s_837874f3b2405a::t_488c35973e528e 207,231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "63ad76c9e0c63e4863aa8e49e36582115ea60b35",
+  "prompts": {},
+  "sessions": {
+    "s_837874f3b2405a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eeb2-4cac-7272-b132-8d2c72ec8d1f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  }
+}
