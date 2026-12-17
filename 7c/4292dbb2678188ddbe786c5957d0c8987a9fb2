@@ -1,0 +1,37 @@
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  h_1f940cd96f2dab 1012,1014-1023
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_e5916a8aabdb5a::t_98a46afc29d12f 856
+  s_e5916a8aabdb5a::t_ca36f65cd7f14f 29,95-97,527-529,854-855,857-859,861-862,1135-1142,1218,1244-1248
+test/registered/unit/layers/attention/test_mla_kv_gather.py
+  s_e5916a8aabdb5a::t_ca36f65cd7f14f 1-177
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_e5916a8aabdb5a::t_ca36f65cd7f14f 21-25,135-138,213-218,1168-1170,1281-1311,1753-1756,1758-1772,1777,1782
+python/sglang/srt/layers/attention/mla_kv_gather.py
+  s_e5916a8aabdb5a::t_ca36f65cd7f14f 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7c4292dbb2678188ddbe786c5957d0c8987a9fb2",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_98a46afc29d12f": 53,
+    "t_ca36f65cd7f14f": 5
+  }
+}
