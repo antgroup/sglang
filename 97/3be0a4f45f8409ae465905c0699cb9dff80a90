@@ -1,0 +1,33 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  s_cab16b7e8c64cd::t_bf33f688803a3b 856,904-906,908,910-918,920-929,932-939,941,943-953,955,957-959,961-972,974,976-978,980-993,995,997-1004,1007,1130,1145,1149,1158,1193,1258
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  s_cab16b7e8c64cd::t_c18950e05ab9ac 29,1760-1766,1768-1823,1830-1833,1836,1850,1860,1868,1879,2019,2040-2041,2096,2098-2103,2131,2142-2147,2150,2157-2176,2180,2187,2199,2205-2222,2225-2240,2255-2260,2262-2265,2353-2355
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_cab16b7e8c64cd::t_73585ea1fb9d63 270
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_cab16b7e8c64cd::t_62f4827d39ef27 93-94,117,124
+python/sglang/srt/models/bailing_moe_v3.py
+  s_cab16b7e8c64cd::t_15f0de7f871016 6,286-293,296-366,382,2064-2085,2087,2089-2105,3560-3561,3578-3580,3961-3971,3974-3975,3977,3984,3992-3994,4258-4259,4325-4326
+test/registered/kernels/ops/kimi_k3/test_bailing_fp32_gate_router_quant.py
+  s_cab16b7e8c64cd::t_be30c63dc74ab1 79
+test/registered/unit/layers/test_max_decode_switches.py
+  s_cab16b7e8c64cd::t_cba2904d7ed052 76,79
+test/registered/unit/models/test_bailing_latent_down_tp.py
+  s_cab16b7e8c64cd::t_e0b4404c71c86f 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "973be0a4f45f8409ae465905c0699cb9dff80a90",
+  "prompts": {},
+  "sessions": {
+    "s_cab16b7e8c64cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27862-5881-7c82-aaf8-445eb90924a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}
