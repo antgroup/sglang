@@ -1,0 +1,91 @@
+python/sglang/kernels/ops/attention/dsa/tilelang_kernel.py
+  s_17d34898ca0204::t_4f0ed48124009e 1850,1852,1858
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_17d34898ca0204::t_a524286794dba5 75,169-172,174-185,254,259,339-350,436,477,487,496-504,611-612
+python/sglang/kernels/ops/communication/glm53_moe_finalize.py
+  s_17d34898ca0204::t_b31668476d72be 19,87-89
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_17d34898ca0204::t_1d63eb04e6d2c1 822,830,906,1413,1415-1416,1487,1509,1743,1768,1770,1777,1790,1792,1872,1898
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_17d34898ca0204::t_6fc5d13c081275 1254-1255,1274,1276-1277,1280,1284,1293,1295,1300,1306,1313,1315-1317,1321,1326,1346,1353-1354,1369-1370
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  s_17d34898ca0204::t_1643d4f2675b7f 28-30,42,45,49-64,77,80,84,93,100-101,104,174-177,202-204
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  s_17d34898ca0204::t_6ae9fd7bcb511e 99,122-124,158,180,206,259,274,282-285,293-297,301,304,326,335-338
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_17d34898ca0204::t_05cb797b553db2 18-27,42-43,47,51,68-70,79,81-84,86,89,102-103,119,124-125,129,143-150,153,155,161,176-181,193,198-199,219,221,223,228-230,273-275,277,300-302,307-308,342,350
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_17d34898ca0204::t_ec41977b3bf998 660-661,663-667
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_17d34898ca0204::t_11948599f5ecd4 1078-1086,1089,1096,1211,1276-1277
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_17d34898ca0204::t_1f7c964ca8d42e 207
+python/sglang/srt/layers/moe/moe_runner/glm53_h20_tuning.py
+  s_17d34898ca0204::t_6ff77aabfdd432 309,326-351
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_17d34898ca0204::t_c223b1bd6921fb 293-295,300-307
+python/sglang/srt/mem_cache/index_key_cache.py
+  s_17d34898ca0204::t_a36aca9a225612 9,29,32-33
+python/sglang/srt/mem_cache/memory_pool.py
+  s_17d34898ca0204::t_3c5c54476f6b1b 34,734-743,751,781-782,821
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_17d34898ca0204::t_4a4a0170e15de5 379-381,386-388
+python/sglang/srt/models/dflash.py
+  s_17d34898ca0204::t_ca46aacc3eb89b 1153-1154,1158
+python/sglang/srt/speculative/dflash_info_v2.py
+  s_17d34898ca0204::t_c3f93db387f026 9,148-150
+python/sglang/srt/speculative/dflash_tree/commit.py
+  s_17d34898ca0204::t_f66304486a864f 56-143,176
+python/sglang/srt/speculative/dflash_tree/config.py
+  s_17d34898ca0204::t_7167358e881f46 21-24
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_17d34898ca0204::t_b95d073fc49b21 401-410
+python/sglang/srt/speculative/dflash_tree/proposal12.py
+  s_17d34898ca0204::t_da2fb8c6d1c59b 1-258
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  s_17d34898ca0204::t_f44a1ec0c979a5 398-401,421,433-436,449-450,467,469-473,566-657
+python/sglang/srt/speculative/dflash_tree/sampling12.py
+  s_17d34898ca0204::t_6244a69af01e85 1-273
+python/sglang/srt/speculative/dflash_tree/verify.py
+  s_17d34898ca0204::t_60d89c5c0652ec 8-26,36-37,69,147-212,234-244,246,249-252,256,258,262-268
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_17d34898ca0204::t_33e81ec7555eae 1954-1957,2093-2098,2280-2292,2307,2312,2322,2362,2370-2374,2383-2385,2395,2408,2415,2468,2500,2505,2547,2549-2550,2552-2558
+python/sglang/srt/speculative/spec_utils.py
+  s_17d34898ca0204::t_006c4b32f8ce6e 121-125
+test/registered/kernels/ops/layernorm/test_mhc_fma_h20.py
+  s_17d34898ca0204::t_67fc9fda759b3f 1,9-10,16-19,25-26,37,57-59,64
+test/registered/kernels/test_dflash_integrated_widths.py
+  s_17d34898ca0204::t_a34a767efecb83 1-58
+test/registered/kernels/test_dflash_tree_commit12.py
+  s_17d34898ca0204::t_a88d683ecd5ba8 1-141
+test/registered/kernels/test_dflash_tree_conv.py
+  s_17d34898ca0204::t_3906d6e43c26f6 1-48
+test/registered/kernels/test_dflash_tree_geometry12.py
+  s_17d34898ca0204::t_d4dc66ee52e665 1-74
+test/registered/kernels/test_dflash_tree_packet12.py
+  s_17d34898ca0204::t_78632366254a1b 1-130
+test/registered/kernels/test_dflash_tree_pages12.py
+  s_17d34898ca0204::t_e16b957a71c929 1-158
+test/registered/kernels/test_dflash_tree_sampling12.py
+  s_17d34898ca0204::t_24d9c070af71a2 1-73
+test/registered/unit/distributed/test_glm53_moe_finalize.py
+  s_17d34898ca0204::t_522fc7f9a53a78 278,282-299
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_17d34898ca0204::t_e6c0cf44e2d4a7 401-422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "60dc2cf623e3ca08fbe1ed6ccc358f3986f2543e",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}
