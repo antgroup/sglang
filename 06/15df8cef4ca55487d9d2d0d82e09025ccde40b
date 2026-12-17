@@ -1,0 +1,181 @@
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 283-292,338-393,498-605,617
+  s_e08e9dd6d2a662::t_23acf1b03c538a 606-616,618-620
+test/registered/unit/models/test_dsv41_v23_prefill_opts.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 1-641
+test/registered/unit/layers/test_dsv41_merged_attention_metadata.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 27-29,64-65,71,114-117,151-160,162-164,178-179,181-186,204-206,208-213,218-223,225,228
+test/registered/unit/layers/test_encoder_swa_replay_tail.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 14,50,72-75,122,129-133,150
+python/sglang/srt/environ.py
+  s_e08e9dd6d2a662::t_ea90946488c241 2372-2374,2987-2994
+  s_e08e9dd6d2a662::t_3ca73b94817c3a 2369-2371
+  s_e08e9dd6d2a662::t_d2cb4da120d519 2995-2997
+python/sglang/srt/layers/cp/interleave.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 89-90,414,416-418,441-447
+test/manual/dsv4/check_dp_sharded_bf16_lm_head.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 1-104
+python/sglang/srt/layers/dp_attention.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 1781-1782,1786,1806-1828,1879,1904-1908,1913-1921,1981-1983,1985-1987
+test/registered/unit/layer_boundary/test_cp_pull_comm.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 11,13,21,126-128,144,189-315
+  s_e08e9dd6d2a662::t_06a6f671ae2950 316
+test/registered/unit/layers/moe/test_dsv41_moe_quant_overlap.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 1-180
+test/registered/unit/layers/test_dp_sharded_lm_head.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 1-60
+python/sglang/kernels/ops/attention/__init__.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 491
+test/registered/unit/layers/test_dsv41_indexer_tp_shard.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 43
+test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 727
+test/registered/unit/models/test_dsv41_prefill_graph.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 277,335-350,353,355,406-416,485-555
+  s_e08e9dd6d2a662::t_95671a958500ec 556
+test/registered/kernels/ops/speculative/test_dspark_joint_block.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 1-151
+test/registered/unit/models/test_deepseek_v41_cp_bounded_replay.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 297,373,394,411-413
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 11-12,20-21,27-32,37,42-43,86-87,89,92-107,131-298
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp8_prefill.py
+  s_e08e9dd6d2a662::t_4a5acb67927a89 15,23,182-264
+  s_e08e9dd6d2a662::t_94a1624d23d9de 265-266
+python/sglang/kernels/ops/speculative/dspark/blockwise_rejection.py
+  s_e08e9dd6d2a662::t_fc3e268e86ec8f 1-10,25-27,121-122,129-137,161-162,167,174-178,183-195,199-205,210-214,450-863,1233-1235,1238-1239,1288,1294-1322,1358-1456,1571-1624,1750-1752,1757-1758,1766-1768,1780-1784,1786-1793,1796-1799,1806-1811,1813-1826,1829,1831-1837,1839-1853
+python/sglang/kernels/ops/speculative/dspark/markov_sample.py
+  s_e08e9dd6d2a662::t_0ed50050376f92 70,97-98,115,119-137,155,176-180,260,308,315-329,473,497-530,582,606-607,620,641-645,648-653
+python/sglang/kernels/ops/speculative/dspark/sharded_accept_hip.py
+  s_e08e9dd6d2a662::t_c7a69d7a7ab1af 4,9-11,23-26,28,37,41,45,49,71,80,91-92,100-104,110-112,115-214,224-225,243,257-268,273,275-292,312-322,328-337,357-359,381-382,388,397,403-436,447-448,466,482-485
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_e08e9dd6d2a662::t_6c579e090270a9 129-137,524,4116-4121
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_e08e9dd6d2a662::t_b2c380b9a5c96d 131,165-169,1286-1307,1315-1316,1324-1325,1375-1393,1508-1510,1663-1665,1825-1865,2441-2445,2447-2456,2667-2708,2890-2891,2908-2911,2953,2980,3013-3037,4424,4431-4433,4537-4548,4683,4724-4729,4766,4783-4785,5435,5458-5459
+python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+  s_e08e9dd6d2a662::t_27e289eac121fb 304-312,322
+python/sglang/srt/layers/attention/dsv4/v41_indexer/scoring.py
+  s_e08e9dd6d2a662::t_b39684f7e55b51 638
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  s_e08e9dd6d2a662::t_548e7eb686fbb5 121
+python/sglang/srt/layers/attention/dsv4/v41_indexer/types.py
+  s_e08e9dd6d2a662::t_f4439ac2cf1eb8 90-92,139-172
+python/sglang/srt/layers/dp_sharded_lm_head.py
+  s_e08e9dd6d2a662::t_1b22525fa90d2b 1-40
+python/sglang/srt/layers/engram.py
+  s_e08e9dd6d2a662::t_73cd2e47ce8627 2103-2126,2128-2137
+python/sglang/srt/managers/cache_controller.py
+  s_e08e9dd6d2a662::t_b8c583d15ed752 42,54-59,89-91,95,97,101-112,115-130,134-135,148-150,157,159-162,170-171,312-338,582,1184,1380-1384,1407-1432,1435-1441,1445,1447
+python/sglang/srt/managers/schedule_batch.py
+  s_e08e9dd6d2a662::t_677ffdd13ba0a2 3569-3571,3574-3577
+python/sglang/srt/managers/schedule_policy.py
+  s_e08e9dd6d2a662::t_98e0155608ee5e 81,1235,1908,1973-2002,2040-2108
+python/sglang/srt/managers/scheduler.py
+  s_e08e9dd6d2a662::t_ad306d648eb841 5264-5273
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_e08e9dd6d2a662::t_00dd7db90a5ca4 549,600,634,642
+python/sglang/srt/managers/tp_worker.py
+  s_e08e9dd6d2a662::t_3c2b39ff093ab2 89-95,286,293-294,663,666,701-704,714-720
+python/sglang/srt/mem_cache/l2_transfer.py
+  s_e08e9dd6d2a662::t_44dc91461340b4 4,181-183,201-210,241-246,249-291,311-384
+python/sglang/srt/mem_cache/prefill_budget.py
+  s_e08e9dd6d2a662::t_ae00b1be4986c7 99-101,322-331,340-341,613,1234-1246
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py
+  s_e08e9dd6d2a662::t_d1573df0f6380f 601-611,656
+python/sglang/srt/mem_cache/storage/hf3fs/mini_3fs_metadata_server.py
+  s_e08e9dd6d2a662::t_9297dcb737ec3d 34,62,82,84,93,95,103,147
+python/sglang/srt/mem_cache/unified_cache/components/swa.py
+  s_e08e9dd6d2a662::t_e03ac54f8e9df7 822-832,843-846,851-864,893-913,919-920,926-930,1020-1022
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_e08e9dd6d2a662::t_342a8bd410ae56 5353-5358,5629,5631
+python/sglang/srt/model_executor/runner/row_bucket_graph_runner.py
+  s_e08e9dd6d2a662::t_9892c540e3088d 63-85,108-110,116-117,208,250,315,323-337,346-347,354-355,360-365,377-378
+python/sglang/srt/models/deepseek_v2.py
+  s_e08e9dd6d2a662::t_1b0eaf1c31b1ff 1119-1126,1324-1337,1339-1340,1347,1350,1390-1398,1464-1466,2166,2215-2219,2230-2247
+python/sglang/srt/models/deepseek_v4.py
+  s_e08e9dd6d2a662::t_3182e28eddb4e7 281,1550,1677-1685,2329,3007-3017,3019,5019,5140-5151,5303-5330,5450-5458,5543-5549,5627-5648
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  s_e08e9dd6d2a662::t_297bf5eb08f213 158-163
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  s_e08e9dd6d2a662::t_6c765ebe5a5b96 38-42,95-98,503-512,521-522,551,557-558,568,572,578-597,603-604,610,612,614,616,621,679-680,690-709,711-720,729-755,763-774,799-846,873-897,902,910-911,913-932,935-938,940-941,944-945,950-951,1002,1009-1027
+python/sglang/srt/models/deepseek_v4_replay_tail.py
+  s_e08e9dd6d2a662::t_458d2ebe0b7a25 66,155-163
+python/sglang/srt/models/deepseek_v4_v23_prefill_opts.py
+  s_e08e9dd6d2a662::t_48ff76df5544c9 1-256
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_e08e9dd6d2a662::t_3e204ace5a2413 24,371,405-406,438,469,491,506,539,554,719
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  s_e08e9dd6d2a662::t_cf138359191833 57,105,151,327,351,368,388
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  s_e08e9dd6d2a662::t_f8da26c669b3c1 353-354,467-476,601-605,714,783-784,786,933-935,937,1061-1068
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_e08e9dd6d2a662::t_55a55132889478 2069,2071,2874-2924,2950-2957,2970-2986
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e08e9dd6d2a662::t_d5dab4690d9b7d 50-52,135-148,197,460-465,467,471-479,499,510-511,535,542-543,615-619,632,678,686,725,945,1570-1574,1595,1631,1805-1806
+python/sglang/test/kernels/dspark_block_verify.py
+  s_e08e9dd6d2a662::t_a4018852eb6f5e 1-305
+rust/sglang-radix-tree/src/components/swa.rs
+  s_e08e9dd6d2a662::t_9283516b1acd7f 31,54,197-248,807-810,849
+rust/sglang-radix-tree/src/python_bindings.rs
+  s_e08e9dd6d2a662::t_97cc6a67b3da70 386,418,435,456,471
+rust/sglang-radix-tree/src/tests/components/swa.rs
+  s_e08e9dd6d2a662::t_82f4ad61a4b531 3421-3522,7240-7275
+rust/sglang-radix-tree/src/unified_tree_core.rs
+  s_e08e9dd6d2a662::t_9df70b7651d2e7 516-519,559-560,595,3008-3011
+test/registered/e2e/model_executor/test_decoder_tail_moe_bound.py
+  s_e08e9dd6d2a662::t_0222ef691e3b7c 76
+test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+  s_e08e9dd6d2a662::t_d88e4d3e1641b7 891-948,989,1055-1056
+test/registered/unit/layers/test_dsv41_decode_head_a2a_indexer.py
+  s_e08e9dd6d2a662::t_d5cddbc8b9497d 128-129
+test/registered/unit/managers/test_prefill_adder.py
+  s_e08e9dd6d2a662::t_364566933674a5 15,182,258-260,271-286,421-614
+test/registered/unit/managers/test_schedule_batch_req_pool_indices.py
+  s_e08e9dd6d2a662::t_ec2454e97be9f5 12,33-61
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_e08e9dd6d2a662::t_30f872c2986677 77,113-115,411-420
+test/registered/unit/mem_cache/test_hicache_hf3fs_backend_factory.py
+  s_e08e9dd6d2a662::t_b6553701c23988 3,5,30-58
+test/registered/unit/mem_cache/test_rust_tree_core_integration.py
+  s_e08e9dd6d2a662::t_2f407e42c35877 2802-2821
+test/registered/unit/mem_cache/test_session_unified_radix_cache.py
+  s_e08e9dd6d2a662::t_c3b318678a7ac1 26-27,30,106-175
+test/registered/unit/mem_cache/test_sharded_dsa_hicache.py
+  s_e08e9dd6d2a662::t_9a828379119736 5,9-14,19,21,96-257
+test/registered/unit/mem_cache/test_swa_evict_keep_window.py
+  s_e08e9dd6d2a662::t_a1ba05cef589e9 217-263
+test/registered/unit/mem_cache/test_unified_hicache_regressions.py
+  s_e08e9dd6d2a662::t_386208c33e879d 220-261
+test/registered/unit/model_executor/test_num_token_non_padded_localization.py
+  s_e08e9dd6d2a662::t_d904231519b3a2 294,373
+test/registered/unit/models/test_deepseek_v41_bcg_multimodal.py
+  s_e08e9dd6d2a662::t_91c4c2e4985c22 47-48
+test/registered/unit/models/test_deepseek_v41_sm90_early_sources.py
+  s_e08e9dd6d2a662::t_189a0e8f45eaeb 76,88
+test/registered/unit/models/test_dsv41_decode_projection_overlap.py
+  s_e08e9dd6d2a662::t_9dea6d60bdd958 1-235
+test/registered/unit/spec/test_dspark_block_verify_law.py
+  s_e08e9dd6d2a662::t_93e2cd8ac69a0e 1-522
+test/registered/unit/spec/test_dspark_centered_proposal.py
+  s_e08e9dd6d2a662::t_afeea07a978550 1-96
+test/registered/unit/spec/test_dspark_fast_mixed_verify.py
+  s_e08e9dd6d2a662::t_db389ba73d6594 29,376-379,398-399
+test/registered/unit/speculative/test_lane2_decode_sync_and_dp_epilogue.py
+  s_e08e9dd6d2a662::t_8b094f3af18978 304-306,342,369-370,393,395-399,438-442,473-479,487-489,645,735-744,781,801-804,827-839
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0615df8cef4ca55487d9d2d0d82e09025ccde40b",
+  "prompts": {},
+  "sessions": {
+    "s_e08e9dd6d2a662": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2424a-8507-72b1-84bc-51bd08a748bc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

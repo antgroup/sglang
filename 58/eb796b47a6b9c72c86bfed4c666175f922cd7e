@@ -1,0 +1,55 @@
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_ceb0b6914ee56e::t_e6719a635ca34a 116-117,137,179
+  s_ceb0b6914ee56e::t_d86dbeaa64e545 1283-1284
+test/registered/unit/layers/attention/test_mqa_logits_forward_budget.py
+  s_ceb0b6914ee56e::t_d86dbeaa64e545 143-163
+  s_ceb0b6914ee56e::t_e6719a635ca34a 132-133,141-142,166-167
+  s_ceb0b6914ee56e::t_30fcbedb2aaa21 28,134-140,164-165,168
+  s_ceb0b6914ee56e::t_17add0183393cf 169
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  s_ceb0b6914ee56e::t_d86dbeaa64e545 172-174,178-180,204
+  s_ceb0b6914ee56e::t_30fcbedb2aaa21 26,154,168-171
+  s_ceb0b6914ee56e::t_7e32a3232393a1 20,194-203,205-242
+test/registered/unit/layers/attention/test_aiter_verify_metadata.py
+  s_ceb0b6914ee56e::t_5f102d2d32a2fd 93,142-170,189
+  s_ceb0b6914ee56e::t_c1fc1de33654fb 1-2,171-188,190-194
+python/sglang/srt/layers/attention/aiter_backend.py
+  s_ceb0b6914ee56e::t_e6719a635ca34a 782,785,857
+  s_ceb0b6914ee56e::t_5f102d2d32a2fd 776-781,1260-1261,1274-1286,1315,1318,1341-1342,1458-1462,1469,1478,1510,1513,1617,1619,2349,2373,2470-2473,2524,2567,3260,3284,3286,3404,3448-3450,3456,3930,3936-3938,4341,4359-4361,4367,4501,4515,4517,5138,5185,5226,5252
+  s_ceb0b6914ee56e::t_e2aa7b242ee11f 187-221,1001-1013
+python/sglang/kernels/ops/attention/minimax_sparse/common/utils.py
+  s_ceb0b6914ee56e::t_d86dbeaa64e545 89-95
+  s_ceb0b6914ee56e::t_185dc77342e99d 110-117
+test/registered/unit/layers/attention/test_minimax_gluon_prefill_splits.py
+  s_ceb0b6914ee56e::t_d86dbeaa64e545 24-26,45-47
+  s_ceb0b6914ee56e::t_30fcbedb2aaa21 5,28,31-38,49
+  s_ceb0b6914ee56e::t_1107a66c8a9008 1-4,6-23,27,29-30,39-44,48,50-65
+python/sglang/srt/layers/attention/mqa_logits_utils.py
+  s_ceb0b6914ee56e::t_d86dbeaa64e545 97-99
+  s_ceb0b6914ee56e::t_30fcbedb2aaa21 20
+  s_ceb0b6914ee56e::t_07eaaac0f57fa0 66-70,72-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "58eb796b47a6b9c72c86bfed4c666175f922cd7e",
+  "prompts": {},
+  "sessions": {
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_30fcbedb2aaa21": 4,
+    "t_5f102d2d32a2fd": 4,
+    "t_c6268eb61f57d1": 23,
+    "t_d86dbeaa64e545": 4,
+    "t_e6719a635ca34a": 4,
+    "t_fe920364edfe2b": 23
+  }
+}

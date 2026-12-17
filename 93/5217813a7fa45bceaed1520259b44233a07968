@@ -1,0 +1,45 @@
+python/sglang/srt/dllm/mixin/scheduler.py
+  s_0dd46b0183cd70::t_3630cb3fe27862 98-100
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_0dd46b0183cd70::t_abc78d306ca947 1317,3467,3478,3484,3760
+python/sglang/test/unified_allocator_fixtures.py
+  s_0dd46b0183cd70::t_00c44368e7b2ea 748
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_982563a78b5037::t_f7b6957d11b6b5 3049,3106,3171
+test/registered/unit/layers/moe/test_clamped_swiglu_semantics.py
+  s_c0281a5224b9a7::t_3fabe8568a17ee 20,128,146-168,171-214
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_0dd46b0183cd70::t_c653d2f8257d83 548-550,965-968,970,997
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "935217813a7fa45bceaed1520259b44233a07968",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

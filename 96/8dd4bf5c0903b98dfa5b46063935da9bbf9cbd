@@ -1,0 +1,72 @@
+docs/docs/advanced_features/sglang_simulator.mdx
+  h_1f940cd96f2dab 42
+python/sglang/srt/arg_groups/attention_hook.py
+  h_1f940cd96f2dab 636-647
+python/sglang/srt/arg_groups/pd_disaggregation_hook.py
+  h_1f940cd96f2dab 329,426,428
+python/sglang/srt/configs/model_config.py
+  h_1f940cd96f2dab 2966-2981
+python/sglang/srt/layers/attention/dsa/dsa_dcp.py
+  h_1f940cd96f2dab 3,8,125-185
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_1f940cd96f2dab 78-79,81,132,138,473-475,925-927,1969-1990,2045,2056-2135,3009-3012,3049,3072-3076,3123-3128,5411-5418,5420-5421
+python/sglang/srt/layers/dcp/__init__.py
+  h_1f940cd96f2dab 50-53,61
+python/sglang/srt/layers/dcp/comm.py
+  h_1f940cd96f2dab 176-180
+python/sglang/srt/layers/dcp/layout.py
+  h_1f940cd96f2dab 46-58
+python/sglang/srt/layers/dcp/metadata.py
+  h_1f940cd96f2dab 38-48
+python/sglang/srt/layers/dcp/prefill_route.py
+  h_1f940cd96f2dab 1-72
+python/sglang/srt/managers/tokenizer_manager.py
+  h_1f940cd96f2dab 64-67,330-341,1153-1158,1693-1695,1724-1728,5474-5477,5532,5534-5540,5662-5664,5666-5668
+python/sglang/srt/model_executor/model_runner.py
+  h_1f940cd96f2dab 123,891-893,1344-1350
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1f940cd96f2dab 33,201-207,220,227
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py
+  h_1f940cd96f2dab 29-34,606,886-887,889,1291-1312,1314-1316
+python/sglang/srt/models/kimi_k3.py
+  h_1f940cd96f2dab 4445-4451,4486,4572-4574,4828
+python/sglang/srt/server_args.py
+  h_1f940cd96f2dab 365-366
+test/registered/unit/disaggregation/test_encode_receiver.py
+  h_1f940cd96f2dab 13,23,46,58,477-482,653-811
+test/registered/unit/disaggregation/test_encoder_registry.py
+  h_1f940cd96f2dab 143-146,175
+test/registered/unit/dsa/test_dcp_gathered_prefill.py
+  h_1f940cd96f2dab 1-238
+test/registered/unit/layers/attention/test_dsa_backend_dp_padding.py
+  h_1f940cd96f2dab 182-184
+test/registered/unit/managers/test_tokenizer_manager_audio_rejection.py
+  h_1f940cd96f2dab 65
+test/registered/unit/mem_cache/test_hicache_dcp_host_pool.py
+  h_1f940cd96f2dab 163-165,254-256
+test/registered/unit/models/test_kimi_k3_pipeline_layers.py
+  h_1f940cd96f2dab 1,5,9,101-102,112-184
+test/registered/unit/test_model_overrides.py
+  h_1f940cd96f2dab 734-750
+tools/sglang-simulator/README.md
+  h_1f940cd96f2dab 143-144
+tools/sglang-simulator/src/sglang_simulator/compat.py
+  h_1f940cd96f2dab 4,30-43,45-46,48-49
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/launch_server.py
+  h_1f940cd96f2dab 9,52
+tools/sglang-simulator/src/usercustomize.py
+  h_1f940cd96f2dab 5-21
+tools/sglang-simulator/test/test_simulation_sglang_serving.py
+  h_1f940cd96f2dab 168-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "968dd4bf5c0903b98dfa5b46063935da9bbf9cbd",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

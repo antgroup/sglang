@@ -1,0 +1,59 @@
+python/sglang/kernels/jit/utils/compile/loader.py
+  h_623190b123231f 114-136
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_623190b123231f 21,196,204,206-215,874-923
+python/sglang/srt/disaggregation/encoder/http_server.py
+  h_623190b123231f 29,61,336-340
+python/sglang/srt/disaggregation/encoder/server.py
+  h_623190b123231f 24,72,701
+python/sglang/srt/distributed/bootstrap.py
+  h_623190b123231f 32,383-384,388
+python/sglang/srt/entrypoints/engine.py
+  h_623190b123231f 55,72-76,165,1290-1298,1517-1523,1964-1969
+python/sglang/srt/entrypoints/http_server.py
+  h_623190b123231f 78,151-156,159,305-306,469-487
+python/sglang/srt/entrypoints/warmup.py
+  h_623190b123231f 3-4,6-10,13,17,19,26,44-190,196-201,204-207,209-214,307-312,317-319,321-351,365-468
+python/sglang/srt/environ.py
+  h_623190b123231f 1055-1058,1748-1750,2448,2451-2454
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_623190b123231f 25,67-71,76-85
+python/sglang/srt/layers/dsv41_sm90.py
+  h_623190b123231f 1-347
+python/sglang/srt/layers/engram.py
+  h_623190b123231f 70,75-78,837-845,850,874-883,940-944,1559-1563,1568,1577
+python/sglang/srt/managers/data_parallel_controller.py
+  h_623190b123231f 33,42,1109-1110
+python/sglang/srt/managers/scheduler.py
+  h_623190b123231f 76-77,152,457,647-648
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  h_623190b123231f 13,57,119-123
+python/sglang/srt/mem_cache/storage/mmap/mmap_allocator.py
+  h_623190b123231f 12,16,193-229,232-236,241-270
+python/sglang/srt/models/deepseek_v4.py
+  h_623190b123231f 6,107,5117,5814-5826,5834,5850-5873,5876-5881,5884-5900
+python/sglang/srt/runtime_context.py
+  h_623190b123231f 658-668,673
+python/sglang/srt/utils/jit_manifest.py
+  h_623190b123231f 1-942
+test/registered/unit/entrypoints/test_dsv41_cold_start_warmup.py
+  h_623190b123231f 1-360
+test/registered/unit/layers/test_dsv41_sm90.py
+  h_623190b123231f 1-263
+test/registered/unit/utils/test_jit_manifest.py
+  h_623190b123231f 1-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ce5a5fdfffa4d49dde3940e2891a2b790cccc71",
+  "prompts": {},
+  "humans": {
+    "h_623190b123231f": {
+      "author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4f9026b425970c": 162
+  }
+}

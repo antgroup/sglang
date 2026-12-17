@@ -1,0 +1,68 @@
+python/sglang/srt/multimodal/media_io.py
+  s_79aa68980deb8f::t_6a2ca996947532 1365-1367
+  s_79aa68980deb8f::t_e7f1cde9803c3f 1358,1364
+  s_79aa68980deb8f::t_006740318d134b 1351-1356,1363
+benchmark/simulator/bench_runner.py
+  s_79aa68980deb8f::t_d666dc396486a4 62-64
+  s_79aa68980deb8f::t_a18dfd83dba730 7,35-49,53-58,65-76,106-110,121-122,145,150,155-156,161,174,187
+test/registered/unit/parser/test_conversation.py
+  s_79aa68980deb8f::t_49504ddf560d06 667
+  s_79aa68980deb8f::t_0adeb584871ecb 698-739
+python/sglang/srt/parser/conversation.py
+  s_79aa68980deb8f::t_3fa4c01accbb5a 1181-1188,1190-1198,1246-1247
+  s_79aa68980deb8f::t_6a2ca996947532 1189
+  s_79aa68980deb8f::t_47b235cb4dc622 1178-1180
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_79aa68980deb8f::t_630d3802025836 955-974,978
+  s_79aa68980deb8f::t_fcbc3cf5a996a8 939-940,943-944,946-947,950,953,975-977
+  s_79aa68980deb8f::t_6df21f9411fcd8 916-938,941-942,945,948-949,951-952,954
+test/registered/unit/multimodal/processors/test_nano_nemotron_vl.py
+  s_79aa68980deb8f::t_dc5d5bbb2ec1c5 3,7,15-25,29,35-37,42-91,96-99,101
+  s_79aa68980deb8f::t_e7f1cde9803c3f 93-95,100,102
+  s_79aa68980deb8f::t_aafb07f6569bc7 2,5-6,9,26-28,31-34,40-41,92
+  s_79aa68980deb8f::t_d5254ddae8944d 1,4,8,10-14,30,38-39,103-106
+test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py
+  s_79aa68980deb8f::t_630d3802025836 394-396
+  s_79aa68980deb8f::t_1788ced3db7feb 19-20,53-54
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_79aa68980deb8f::t_98287a2a63f6df 2554
+  s_79aa68980deb8f::t_91b0de9a3dedaf 112,3981,3985,4001-4010,4031-4036
+  s_79aa68980deb8f::t_671820c8a2998d 2553,2555-2563,4037
+python/sglang/srt/multimodal/processors/nano_nemotron_vl.py
+  s_79aa68980deb8f::t_6a2ca996947532 61-62,67,225-228,277-278,292
+  s_79aa68980deb8f::t_006740318d134b 46-50,286-289,291
+  s_79aa68980deb8f::t_1493fb9a95f3de 279-281
+tools/sglang-simulator/bindings/python/Cargo.lock
+  s_79aa68980deb8f::t_1b23f679b7d146 1-4941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5fb80554a2d966c779e16ebad1676f7b2432a05d",
+  "prompts": {},
+  "sessions": {
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_006740318d134b": 2,
+    "t_3fa4c01accbb5a": 2,
+    "t_49504ddf560d06": 2,
+    "t_59702bf8a9f16d": 2,
+    "t_630d3802025836": 2,
+    "t_6a2ca996947532": 2,
+    "t_91b0de9a3dedaf": 2,
+    "t_98287a2a63f6df": 2,
+    "t_aafb07f6569bc7": 2,
+    "t_d666dc396486a4": 2,
+    "t_dc5d5bbb2ec1c5": 2,
+    "t_e7f1cde9803c3f": 2,
+    "t_fcbc3cf5a996a8": 2
+  }
+}
