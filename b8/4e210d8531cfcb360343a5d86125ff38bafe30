@@ -1,0 +1,68 @@
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_7a64d91f26e78a::t_5839321c9cc9ab 35-36,625,704,747-759,848-851,857-858,860-873,1224-1225,1249,1282
+  s_7a64d91f26e78a::t_2ab9a16749c907 530,532-533,535
+  s_7a64d91f26e78a::t_3b51535a7e58f6 529
+  s_7a64d91f26e78a::t_c5194a178ad0c0 1239-1243
+  s_7a64d91f26e78a::t_a47d206133e3e6 531
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 387-391
+  s_7a64d91f26e78a::t_96f4a3f2d445e3 23-25
+python/sglang/srt/speculative/dspark_components/draft_kv_ring.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 1-9,11-13,19,21-44
+  s_7a64d91f26e78a::t_3b51535a7e58f6 10,14-18,20
+python/sglang/srt/layers/dcp/comm.py
+  s_7a64d91f26e78a::t_5839321c9cc9ab 253,255-256
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 1102-1103,1105-1106,1119-1127,1139-1152,1160-1161
+  s_7a64d91f26e78a::t_3b51535a7e58f6 109-110
+  s_7a64d91f26e78a::t_aebdbcbfc9cdf3 116
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  s_7a64d91f26e78a::t_3b51535a7e58f6 49,302
+  s_7a64d91f26e78a::t_087e5dc6776a4b 296-301,303-304
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 1631-1635
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 70-76,78-79,154-158
+  s_7a64d91f26e78a::t_665475cfffe329 16-18,77
+python/sglang/srt/speculative/dflash_info.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 20,59,195-201
+  s_7a64d91f26e78a::t_3b51535a7e58f6 211-213,215
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_7a64d91f26e78a::t_087e5dc6776a4b 49,212,214-216,218-219,221,455-456,502-504
+  s_7a64d91f26e78a::t_3b51535a7e58f6 217
+  s_7a64d91f26e78a::t_29f670f8257e0e 213,220
+test/registered/spec/dspark/test_ling_dspark_swa.py
+  s_7a64d91f26e78a::t_ae6a22912d2e07 413-440,442-451
+  s_7a64d91f26e78a::t_b7de3ad661d587 20-24,53-62,64-69,71-79,159-181
+  s_7a64d91f26e78a::t_e6f8839dae3d6b 63,70,182,441
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_7a64d91f26e78a::t_b7de3ad661d587 137-142,146,199-212
+  s_7a64d91f26e78a::t_6ad0ede86ae4c7 586-604
+  s_7a64d91f26e78a::t_0d5e278fdc7431 143,213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b84e210d8531cfcb360343a5d86125ff38bafe30",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_087e5dc6776a4b": 846,
+    "t_2ab9a16749c907": 846,
+    "t_3b51535a7e58f6": 846,
+    "t_5839321c9cc9ab": 846,
+    "t_6ad0ede86ae4c7": 846,
+    "t_ae6a22912d2e07": 846,
+    "t_b7de3ad661d587": 846,
+    "t_c5194a178ad0c0": 846
+  }
+}

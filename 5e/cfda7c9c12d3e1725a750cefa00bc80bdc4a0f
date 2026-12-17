@@ -1,0 +1,39 @@
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  s_3d09a3e3306d12::t_7ae5fe251aecd1 29-38,41-52,54-58,62-68,70,75-76
+  s_3d09a3e3306d12::t_ef42c6dab4b03c 39-40,53,59-61,69,71-74
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 136-145,157,159,164,175,208-209,211-219,276
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 149,441
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 10,16,21,39,112,114,118,128,132,138,141
+  s_3d09a3e3306d12::t_7ae5fe251aecd1 197,252,257,272,279,282
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 19-29,42-43,54,57,59,69,725-726
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 15,23-24,62-69,107
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  s_3d09a3e3306d12::t_7ae5fe251aecd1 67
+  s_3d09a3e3306d12::t_b5a3a1b9b0bd86 107-110,161-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5ecfda7c9c12d3e1725a750cefa00bc80bdc4a0f",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7ae5fe251aecd1": 261,
+    "t_b5a3a1b9b0bd86": 261,
+    "t_ef42c6dab4b03c": 261
+  }
+}

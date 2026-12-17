@@ -1,0 +1,90 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 485,500,506,650,672-675,680-681,684-685,690-691,696-697,702-703,813,826,1077,1080,1142-1145,1150-1151,1154-1155,1160-1161,1166-1167
+python/sglang/kernels/jit/csrc/sampling/fast_gumbel_sample.cuh
+  h_1d635ecd767a49 1-789
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_1d635ecd767a49 449,464-467
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_1d635ecd767a49 553-558,803-807,971-975,1071-1074,1088-1089,1108-1109,1114-1115,1192-1196,1219-1222,1267-1268
+python/sglang/kernels/ops/attention/fla/kda_prefill_graph_track.py
+  h_1d635ecd767a49 1-159
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1395-1398
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 139,151,172,182
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_1d635ecd767a49 18-22,34,64,78-88,415,529-531,549,578,580
+python/sglang/kernels/ops/sampling/fast_gumbel_sample.py
+  h_1d635ecd767a49 1-250
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1d635ecd767a49 162,165-166,171-175,214,226-227,245,415-421,429-430,434-439,445,458-461,470-495,497,500,506-515
+python/sglang/srt/distributed/parallel_state.py
+  h_1d635ecd767a49 321,481-520,2016-2019
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1289-1295,1605-1606
+python/sglang/srt/layers/attention/base_attn_backend.py
+  h_1d635ecd767a49 140-143
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1d635ecd767a49 30-34,37-39,993-1005,1029-1052
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1d635ecd767a49 11-12,14-18,25,364-365,406-419,437-481,483,689-703
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_1d635ecd767a49 1-366
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_1d635ecd767a49 245-246
+python/sglang/srt/layers/radix_linear_attention.py
+  h_1d635ecd767a49 91-100,108
+python/sglang/srt/layers/sampler.py
+  h_1d635ecd767a49 150-214,232-292,693-715
+python/sglang/srt/managers/schedule_batch.py
+  h_1d635ecd767a49 1947,2213,2539,2613,2718-2720,2724-2725,2772-2774,2836,2889,2892-2893,3345,3421
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1d635ecd767a49 93,3198-3210
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_1d635ecd767a49 430,837
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 261-262,544-547,1057-1059,1104-1106,1153-1157
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 2063
+python/sglang/srt/sampling/penaltylib/orchestrator.py
+  h_1d635ecd767a49 105-114
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_1d635ecd767a49 344-364
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_1d635ecd767a49 1-298
+test/registered/kernels/ops/gemm/test_cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 54-55,91-96,99-101
+test/registered/kernels/ops/kimi_k3/test_bailing_fp32_gate_router_quant.py
+  h_1d635ecd767a49 1-188
+test/registered/kernels/ops/test_small_custom_all_gather.py
+  h_1d635ecd767a49 99,263-264,313-391
+test/registered/sampling/test_fast_gumbel_sample.py
+  h_1d635ecd767a49 1-558
+test/registered/sampling/test_score_centering_logprobs.py
+  h_1d635ecd767a49 283-290,298-305
+test/registered/unit/distributed/test_pp_tensor_group.py
+  h_1d635ecd767a49 97-244
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  h_1d635ecd767a49 488
+test/registered/unit/managers/test_pp_result_stream_order.py
+  h_1d635ecd767a49 6,10-12,21-30,98-271
+test/registered/unit/model_executor/runner/test_prefill_cuda_graph_padding.py
+  h_1d635ecd767a49 56-65
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  h_1d635ecd767a49 789
+test/registered/unit/spec/test_pipeline_eagle_worker.py
+  h_1d635ecd767a49 221
+test/registered/unit/state_capturer/test_routed_experts_pp.py
+  h_1d635ecd767a49 11,367-372,701
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a757608cb6d2bc45975b75b7739288990b395e81",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}
