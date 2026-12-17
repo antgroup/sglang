@@ -1,0 +1,35 @@
+python/sglang/srt/layers/moe/mega_moe.py
+  s_7a64d91f26e78a::t_3821401409b1bc 76,161
+3rdparty/deepgemm/maxvl-powlu-megamoe.patch
+  s_7a64d91f26e78a::t_3c7b2e215af499 2-7,9-30,32-52,60
+  s_7a64d91f26e78a::t_32d48e3c05bb65 1,53-59,61-96,98,101-108,111-117,119-152,154,156-174,184,191,193-210,212-213,215-249,251,254-256,258-277,279-287,290,438-575
+3rdparty/deepgemm/README.md
+  s_7a64d91f26e78a::t_b808c7a1a400be 3
+  s_7a64d91f26e78a::t_36f813c96b4cbb 8,15
+docker/sgl-deep-gemm.Dockerfile
+  s_7a64d91f26e78a::t_b808c7a1a400be 18
+docker/Dockerfile
+  s_7a64d91f26e78a::t_3821401409b1bc 187,243-252
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_7a64d91f26e78a::t_3821401409b1bc 59-60
+python/pyproject.toml
+  s_7a64d91f26e78a::t_3821401409b1bc 78
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_7a64d91f26e78a::t_3821401409b1bc 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0310dbf5b9faadeea2e33a87c9698d67ecab746f",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

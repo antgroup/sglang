@@ -1,0 +1,33 @@
+benchmark/kernels/flash_ag_shared/route_a.py
+  s_b3d68c3aa6e356::t_9a0909cd228234 1-50,52-222
+  s_b3d68c3aa6e356::t_69043866502bd3 51
+benchmark/kernels/flash_ag_shared/launch_fc1.sh
+  s_b3d68c3aa6e356::t_56afcd0520985e 1-18
+benchmark/kernels/flash_ag_shared/test_route_a.py
+  s_b3d68c3aa6e356::t_53d5fe8fafe03f 1-83
+benchmark/kernels/flash_ag_shared/route_a_bench.py
+  s_b3d68c3aa6e356::t_50e01926e88fa4 1-320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d7bb56393d34ee7facd51f0884c091589eeef549",
+  "prompts": {},
+  "sessions": {
+    "s_b3d68c3aa6e356": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2728e-f93a-7c92-987f-dce7d4ab3d79",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_50e01926e88fa4": 4,
+    "t_53d5fe8fafe03f": 4,
+    "t_56afcd0520985e": 4,
+    "t_69043866502bd3": 4,
+    "t_9a0909cd228234": 4
+  }
+}

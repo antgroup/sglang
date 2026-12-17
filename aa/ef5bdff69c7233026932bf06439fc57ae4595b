@@ -1,0 +1,39 @@
+recovery_assets/apply_patches.py
+  s_56002b8dd31111::t_462750d9f0a11c 1-515
+recovery_assets/patches_full.diff
+  s_56002b8dd31111::t_462750d9f0a11c 1-455
+sim_inference_test_prompt.md
+  s_56002b8dd31111::t_cf63c1adee789f 2,4-8,10-12,16,20,22-23,35-36,38,47,49-50,54-55,57-58,61-62,65,68,72-73,78,82,84,86-87,89-90,92,94-95,99-100,103,106,109-110,112,115-116,119,121-123,128-130,133
+  s_56002b8dd31111::t_05e926d139c37e 1,3,9,13-15,17-19,21,24-34,37,39-46,48,51-53,56,59-60,63-64,66-67,69-71,74-77,79-81,83,85,88,91,93,96-98,101-102,104-105,107-108,111,113-114,117-118,120,124-127,131-132,134
+recovery_assets/patches_hopper_mxfp8.diff
+  s_56002b8dd31111::t_462750d9f0a11c 1-520
+recovery_assets/mock_tp8ep1_test_report.md
+  s_56002b8dd31111::t_462750d9f0a11c 1-189
+recovery_assets/handoff_prompt.md
+  s_56002b8dd31111::t_462750d9f0a11c 1-49
+recovery_assets/setup_env.sh
+  s_56002b8dd31111::t_462750d9f0a11c 1-32
+recovery_assets/run_dual_node_8L.sh
+  s_56002b8dd31111::t_de756f7a02594c 1-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aaef5bdff69c7233026932bf06439fc57ae4595b",
+  "prompts": {},
+  "sessions": {
+    "s_56002b8dd31111": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "24dae4f5-7715-4710-a67d-7d4139e19f2e",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_05e926d139c37e": 7,
+    "t_462750d9f0a11c": 7,
+    "t_cf63c1adee789f": 6
+  }
+}

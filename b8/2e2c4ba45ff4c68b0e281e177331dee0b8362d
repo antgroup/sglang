@@ -1,0 +1,77 @@
+test/registered/unit/layers/attention/test_ling_csa_mxfp8_reference.py
+  s_e4f6b4e83692e9::t_baf7da6969b431 7-11,14,33-48,71-78,82,89
+  s_e4f6b4e83692e9::t_4f1148f6680df6 59-66,79-81,83-88
+  s_e4f6b4e83692e9::t_11d1fd924aca9d 18,118-139
+  s_e4f6b4e83692e9::t_e5f764e972bb55 49-58,67-70
+  s_e4f6b4e83692e9::t_f5e2dceb8ecfc4 140
+python/sglang/srt/configs/ling.py
+  s_e4f6b4e83692e9::t_da21dbbf3a1619 398-402
+  s_e4f6b4e83692e9::t_a303be3ef78f5e 391-393,395
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_e4f6b4e83692e9::t_783e36bff0bc23 51,63-65,86,108,128
+python/sglang/srt/layers/attention/ling/csa_mxfp8_reference.py
+  s_e4f6b4e83692e9::t_783e36bff0bc23 5-21,43-44,49-50,52-55,57-62
+  s_e4f6b4e83692e9::t_baf7da6969b431 36,41-42,48
+  s_e4f6b4e83692e9::t_4f1148f6680df6 45-47
+test/registered/unit/configs/test_ling_sparse_config.py
+  s_e4f6b4e83692e9::t_b70a4f42f40e6f 291-293,295
+  s_e4f6b4e83692e9::t_a303be3ef78f5e 276-277,296-301,308
+  s_e4f6b4e83692e9::t_c050d19a4adeb5 275,288-290
+  s_e4f6b4e83692e9::t_da21dbbf3a1619 284-287,294
+  s_e4f6b4e83692e9::t_90335a6fca1246 95-96
+  s_e4f6b4e83692e9::t_6f030b9b742e4a 278-283,302-307
+python/sglang/srt/layers/attention/ling/csa_indexer_mxfp8.py
+  s_e4f6b4e83692e9::t_f322aabf1e5f88 26-30
+  s_e4f6b4e83692e9::t_da21dbbf3a1619 35-36
+  s_e4f6b4e83692e9::t_783e36bff0bc23 13,68-69
+  s_e4f6b4e83692e9::t_53e76d36a78c0c 70
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_e4f6b4e83692e9::t_783e36bff0bc23 28,46,66,76,316
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_e4f6b4e83692e9::t_b70a4f42f40e6f 2747-2749,2751-2753,2755,2763,2794
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b82e2c4ba45ff4c68b0e281e177331dee0b8362d",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02bef71fa2f9ac": 2311,
+    "t_0ea0acc0ba0f3c": 2325,
+    "t_11d1fd924aca9d": 2323,
+    "t_1e1c44b2ebfb93": 2325,
+    "t_20409edd4fa6bc": 2313,
+    "t_3e7cac1abebe82": 2323,
+    "t_49e88091e233dd": 2323,
+    "t_5441507d1b137a": 2315,
+    "t_569912896f205c": 2325,
+    "t_56d9357f640575": 2325,
+    "t_61bf77afbf30b5": 2303,
+    "t_70973ec5931092": 2303,
+    "t_783e36bff0bc23": 2313,
+    "t_90335a6fca1246": 2315,
+    "t_97bb96a8e8d3b0": 2313,
+    "t_a303be3ef78f5e": 2315,
+    "t_b68504d930f92d": 2313,
+    "t_b70a4f42f40e6f": 2325,
+    "t_b843f5517fee64": 2325,
+    "t_baf7da6969b431": 2313,
+    "t_da21dbbf3a1619": 2325,
+    "t_e317fecc6f720d": 2311,
+    "t_e5f764e972bb55": 2313,
+    "t_ead62044b926be": 2325,
+    "t_f2512035660268": 2325,
+    "t_f322aabf1e5f88": 2323,
+    "t_f9691f20254c20": 2315
+  }
+}

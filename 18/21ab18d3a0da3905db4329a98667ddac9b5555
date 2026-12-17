@@ -1,0 +1,154 @@
+python/sglang/kernels/jit/csrc/elementwise/fused_metadata_copy.cuh
+  h_0eaad948cda463 38,727-1622
+python/sglang/kernels/jit/csrc/gemm/glm53_h20_swapab.cu
+  h_0eaad948cda463 1-42
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/entry.cuh
+  h_0eaad948cda463 1-156
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/kernel.cuh
+  h_0eaad948cda463 1-1394
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/token_pack_prepare.cuh
+  h_0eaad948cda463 1-319
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_splitkv_sm90/entry.cuh
+  h_0eaad948cda463 1-270
+python/sglang/kernels/jit/csrc/kda_replayssm_fold/kda_replayssm_fold.cuh
+  h_0eaad948cda463 1-808
+python/sglang/kernels/jit/csrc/kvcacheio/staged_write_back.cuh
+  h_0eaad948cda463 5,77-104,114-119,131,136-150,162-164,193,200-201,209-217,222-232,264,275,280-283,286-287,289,293,307,309,403-405
+python/sglang/kernels/jit/csrc/moe/align_small_h200.cuh
+  h_0eaad948cda463 1-98
+python/sglang/kernels/jit/csrc/moe/glm53_shared_act_quant.cuh
+  h_0eaad948cda463 1-51
+python/sglang/kernels/ops/attention/__init__.py
+  h_0eaad948cda463 792-800
+python/sglang/kernels/ops/attention/dsa/fused_metadata_copy.py
+  h_0eaad948cda463 28-31,45,56-57,79,90-91,100-591,621-623,664-668,674-788,852-854,892-896,900-1039,1078-1167
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  h_0eaad948cda463 1-1179
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_splitkv_sm90.py
+  h_0eaad948cda463 1-328
+python/sglang/kernels/ops/attention/dsa/h200_prepare.py
+  h_0eaad948cda463 1-152
+python/sglang/kernels/ops/attention/dsa/tilelang_kernel.py
+  h_0eaad948cda463 2-3,13,54-55,1398-1733,1743-1744,1760-1761,1763,1765-1767,1769-1813
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_0eaad948cda463 28-43,361-362,388,398-399
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_0eaad948cda463 54-56,70-74,76,79,82,118-119,130,135-136,165-167,169,180-186,188,212,217-218,236-237,248-252,274-282,326,351,371,375-379,416-417,442,455,493,499-513,528
+python/sglang/kernels/ops/attention/fla/index.py
+  h_0eaad948cda463 11-34
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_0eaad948cda463 9,24-32,41,529,563,614-627,668-677,697-701,728,1104,1114-1142,1182-1183,1208-1211,1258,1274
+python/sglang/kernels/ops/attention/fla/kda_qkv_pack.py
+  h_0eaad948cda463 1-109
+python/sglang/kernels/ops/attention/fla/l2norm.py
+  h_0eaad948cda463 63,66-69,130-298
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  h_0eaad948cda463 13-14,20-68,226-227,243,246,297,302-305,307,355-360,363-378,518-520,580-581,725,742-743,745,901-903,906-913,945-959,964-991,993-1035,1066-1067,1080,1083,1132-1136,1165-1166,1182,1185,1293-1294,1303-1306,1317-1321,1325-1327,1429-1437,1440-1447,1476-1477,1494-1495,1520,1523,1534
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 20,25,28-29,36-37,42-46,50-350,528-575,610,656-703,738
+python/sglang/kernels/ops/gemm/__init__.py
+  h_0eaad948cda463 654-661
+python/sglang/kernels/ops/gemm/glm53_h20_swapab.py
+  h_0eaad948cda463 1-69
+python/sglang/kernels/ops/gemm/glm53_h20_swapab_live.py
+  h_0eaad948cda463 1-92
+python/sglang/kernels/ops/kimi_k3/glm53_gate_bmm.py
+  h_0eaad948cda463 1-144
+python/sglang/kernels/ops/layernorm/fused_kda_output_quant.py
+  h_0eaad948cda463 26-27,31-32,34,43-51,61-62,74-159,167-169,173,175-182,186,199-203,210-218,220-226,228-275
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 5,791-793,795,797-800,818,828-832,837,885,920-926,928-931,939-942,1047-1059,1222-1231,1348-1402,1416,1425-1438
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_0eaad948cda463 23-54,102,388-521,524,526-527,529-531,533-551,553-776,778-870,872-874,891,1021-1083,1095-1188,1218,1235,1257,1260-1262,1277
+python/sglang/kernels/ops/mamba/transfer_mamba.py
+  h_0eaad948cda463 40-44
+python/sglang/kernels/ops/memory/common.py
+  h_0eaad948cda463 25,27-40
+python/sglang/kernels/ops/moe/__init__.py
+  h_0eaad948cda463 233-250
+python/sglang/kernels/ops/moe/align_small_h200.py
+  h_0eaad948cda463 1-56
+python/sglang/kernels/ops/moe/glm53_router288.py
+  h_0eaad948cda463 1-188
+python/sglang/kernels/ops/moe/glm53_shared_act_quant.py
+  h_0eaad948cda463 1-35
+python/sglang/kernels/ops/moe/moe_align_pair.py
+  h_0eaad948cda463 1-138
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  h_0eaad948cda463 14,19,81-90,177,194-195,198,216-218,232,237
+python/sglang/kernels/ops/quantization/fused_moe_activation_quant.py
+  h_0eaad948cda463 1-252
+python/sglang/kernels/ops/speculative/topk1.py
+  h_0eaad948cda463 163-477
+python/sglang/kernels/ops/speculative/verify_target_probs.py
+  h_0eaad948cda463 1-282
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_0eaad948cda463 24-25,167-168,189,196-234,244-246,298-311,317,482
+python/sglang/srt/layers/deep_gemm_wrapper/configurer.py
+  h_0eaad948cda463 64-110
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  h_0eaad948cda463 14,243,315-328
+python/sglang/srt/layers/deep_gemm_wrapper/mhc_compat.py
+  h_0eaad948cda463 1-90
+python/sglang/srt/layers/deep_gemm_wrapper/mhc_sm90/LICENSE
+  h_0eaad948cda463 1-21
+python/sglang/srt/layers/deep_gemm_wrapper/mhc_sm90/README.md
+  h_0eaad948cda463 1-22
+python/sglang/srt/layers/deep_gemm_wrapper/mhc_sm90/sm90_tf32_hc_prenorm_gemm.cuh
+  h_0eaad948cda463 1-319
+test/registered/kernels/ops/attention/test_glm53_query_sharing.py
+  h_0eaad948cda463 1-364
+test/registered/kernels/ops/attention/test_glm53_sparse_mla_q8kv8_sm90.py
+  h_0eaad948cda463 1-161
+test/registered/kernels/ops/attention/test_kda_decode_mtp.py
+  h_0eaad948cda463 403-607
+test/registered/kernels/ops/attention/test_kda_mtp_cutedsl_replayssm_ring.py
+  h_0eaad948cda463 13-15,76-77,134,148-164,168-170,261-402
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_0eaad948cda463 33,39,47-49,53-59,81,134,136-137,140-141,144,148,154-155,157-159,164,188,198-201,236-237,279-280,348-385,404-439
+test/registered/kernels/ops/attention/test_kda_prefill_prepare.py
+  h_0eaad948cda463 1-142
+test/registered/kernels/ops/attention/test_kda_qkv_pack.py
+  h_0eaad948cda463 1-104
+test/registered/kernels/ops/attention/test_kda_strided_prefill.py
+  h_0eaad948cda463 1-165
+test/registered/kernels/ops/attention/test_kpool_metadata_jit_alignment.py
+  h_0eaad948cda463 1-148
+test/registered/kernels/ops/gemm/test_glm53_h20_swapab.py
+  h_0eaad948cda463 1-218
+test/registered/kernels/ops/kvcache/test_disaggregation_staging_buffer.py
+  h_0eaad948cda463 1-453
+test/registered/kernels/ops/kvcache/test_hicache.py
+  h_0eaad948cda463 1,10,20-24,54-72,174,192,208-211,393-397,399,406,416,433-438,440,455-461,463-466,484-485,488,491,496,499,503-506,508-514,520,643,650-715
+test/registered/kernels/ops/layernorm/test_mhc_h20.py
+  h_0eaad948cda463 1-77
+test/registered/kernels/ops/mamba/test_transfer_mamba.py
+  h_0eaad948cda463 32
+test/registered/kernels/ops/moe/test_glm53_router288.py
+  h_0eaad948cda463 1-180
+test/registered/kernels/ops/moe/test_glm53_shared_act_quant.py
+  h_0eaad948cda463 1-89
+test/registered/kernels/ops/moe/test_glm53_shared_input_quant.py
+  h_0eaad948cda463 1-107
+test/registered/kernels/ops/moe/test_humming_fp8_dispatch.py
+  h_0eaad948cda463 4,9-10,14-21,279-513
+test/registered/kernels/test_glm53_gate_bmm.py
+  h_0eaad948cda463 1-84
+test/registered/kernels/test_mhc_sm90_register_lifetime.py
+  h_0eaad948cda463 1-112
+test/registered/unit/test_glm53_b5_kernel_unlocks_cpu.py
+  h_0eaad948cda463 1-999
+test/registered/unit/test_glm53_v12_lane_m1_cpu.py
+  h_0eaad948cda463 1-251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1821ab18d3a0da3905db4329a98667ddac9b5555",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

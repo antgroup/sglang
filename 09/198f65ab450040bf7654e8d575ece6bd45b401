@@ -1,0 +1,53 @@
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 807,876,887-895,897
+python/sglang/srt/model_executor/runner_utils/buffers.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 384,412-416
+test/registered/unit/managers/test_pp_topk_feedback.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 1-152
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 217-251,259,265,269,305-314,380-381,406-408,410-415,417-418,420,422-440
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 298,346,500,540,556,1010,1103
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 28,49,74,86,90-121,148,153,155
+python/sglang/srt/layers/attention/dsa/dcp_metadata.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 83
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 271-272,352,367
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 14,25,82-83,189-201
+  s_3d09a3e3306d12::t_bd85a408eccf84 357-361
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 54,352-354,376,2347,2399,2422-2423,2425
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 279,372-384
+  s_3d09a3e3306d12::t_8ecfef5f105401 385-386
+test/registered/unit/model_executor/test_cuda_graph_buffer_registry.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 1124,1140-1184,1229,1268
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 156-158,161-167,183-185,197-207,215-218,220-224,233-234
+python/sglang/srt/distributed/parallel_state.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 83,1792-1796,1802-1806,1875-1882,1885-1890
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 426-427,972-973
+test/registered/unit/utils/test_encoder_image_memory_release.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 20,255-256,265,273,275,277,607,807,809-810,812,815-829
+python/sglang/srt/managers/utils.py
+  s_3d09a3e3306d12::t_e0c82b49c0d005 13,124-130,149-170,277-318,327-331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "09198f65ab450040bf7654e8d575ece6bd45b401",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

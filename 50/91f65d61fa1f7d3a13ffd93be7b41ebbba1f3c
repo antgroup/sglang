@@ -1,0 +1,66 @@
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer.py
+  h_0eaad948cda463 577,661-665,679,700,710-711,721,757
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode.json
+  h_0eaad948cda463 60-70
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,decode.json
+  h_0eaad948cda463 45-55
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 38,485-584,597-599,601-602,611-612,641-645,651,653-657,664,736-756,816-818,822-825,843-864,873-878,884-889,915-917,919-920,929,934
+python/sglang/kernels/ops/layernorm/mhc_reduce_sinkhorn.py
+  h_0eaad948cda463 16,24-38,138-139,169-170,273,289-294,315,317
+python/sglang/srt/disaggregation/decode.py
+  h_0eaad948cda463 26,4335-4367,4421,4562-4564,4567-4569,4573-4576,4578-4580,4588-4593,4596-4607,4614-4621
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 24,82,144-150,1131,1204-1239,1345,1349-1350,1965-1969,2044-2045,2047-2050,2062,2233-2238,2338
+python/sglang/srt/disaggregation/utils.py
+  h_0eaad948cda463 36-39,587-591
+python/sglang/srt/distributed/dsv41_shm_ipc.py
+  h_0eaad948cda463 1-837
+python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+  h_0eaad948cda463 9,24,191-192,194-197,208-220
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_0eaad948cda463 16,33,158-167,187
+python/sglang/srt/layers/attention/dsv4/wo_a_fp8_block32.py
+  h_0eaad948cda463 19-20,41-53,110-111,114-115,121,123,129,134-149
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 34,524-541,576-577
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 20,26,271-275,286-314
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 206-222,296,625-669,674-680,685-697,842-853,862,872-876,882-886
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_0eaad948cda463 11-15,166-179
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 2138-2147,2157
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 641-652,1079-1127,1985-2019,2078-2091,2112,2144-2146,2851-2856,2865-2868,3039,3043-3049,3057-3060,3659-3660,3662-3673
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 49-53,115-125,130-134,313-317,546-598,613-614,618-625,640-642,644,659,662-690,693-701,713-717,721,724-736,787-788,814-855,864,874-875
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_0eaad948cda463 10,71,167-169,173-243,279,284,354,405-423,429,437,440,448,545-553,859-863,976-985
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 159,165-171,173-174,185-196,203,247-255,257-283
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 43,106-113,177,528,611-618,620-661,790-805,914,959,964,967-969,1057,1073-1074
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 129-136,511-522,600-605,614,618,620,1498-1500
+python/sglang/srt/speculative/dspark_disaggregation.py
+  h_0eaad948cda463 27-30
+test/registered/core/test_dsv41_v22_prefill_pd.py
+  h_0eaad948cda463 1-851
+test/registered/core/test_dsv41_v22_runtime_ipc.py
+  h_0eaad948cda463 1-901
+test/registered/kernels/test_dsv41_v22_sm90_kernels.py
+  h_0eaad948cda463 1-511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5091f65d61fa1f7d3a13ffd93be7b41ebbba1f3c",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
