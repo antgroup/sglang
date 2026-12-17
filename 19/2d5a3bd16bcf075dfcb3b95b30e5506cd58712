@@ -1,0 +1,35 @@
+python/sglang/srt/layers/attention/dsa/dcp_metadata.py
+  s_dfb0b39192352d::t_b7604e36bca09e 8,84-86
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_dfb0b39192352d::t_b7604e36bca09e 267-269
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_dfb0b39192352d::t_b7604e36bca09e 435-437,439-447,455-457
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_dfb0b39192352d::t_c171401e9580d6 506-510
+  s_dfb0b39192352d::t_67b54b868104b7 511
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  s_dfb0b39192352d::t_5d2b522a017332 5,27,152-170,372,387-391
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_dfb0b39192352d::t_24a5cb2fc79056 14-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "192d5a3bd16bcf075dfcb3b95b30e5506cd58712",
+  "prompts": {},
+  "sessions": {
+    "s_dfb0b39192352d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278c3-591e-7600-96da-e1dc3b79f870",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_348210607fa082": 9,
+    "t_b7604e36bca09e": 9,
+    "t_c171401e9580d6": 9
+  }
+}
