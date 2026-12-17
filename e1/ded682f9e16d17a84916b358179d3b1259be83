@@ -1,0 +1,46 @@
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_15f8448037f6d1::t_76b23b29e8263d 61
+  s_15f8448037f6d1::t_3bc1af0f7699bd 27,56,59-60,171,193,207-209,246
+scripts/bench_dcp94l_w13.py
+  s_15f8448037f6d1::t_76b23b29e8263d 200-202,370
+  s_90483f18b24ab3::t_172c23e2995bba 191-193
+  s_90483f18b24ab3::t_ea112b87d7e950 33-126,158,174,220-369,371-372
+  s_15f8448037f6d1::t_8054790b868271 1-32,127-157,159-173,175-190,194-199,203-219,373-379
+DCP94L_PLAN.md
+  s_15f8448037f6d1::t_76b23b29e8263d 674
+  s_15f8448037f6d1::t_9b54960c9dc4ce 416-650,663,676,678,681,683-684,688-689,705,707,714,718,732,735
+  s_15f8448037f6d1::t_23a11037ebb912 651-662,664-673,675,677,679-680,682,685-687,690-704,706,708-713,715-717,719-731,733-734,736-740
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_15f8448037f6d1::t_76b23b29e8263d 735-753,787
+  s_15f8448037f6d1::t_286907b3a6664e 233,788-790,922-926,932
+python/sglang/kernels/ops/moe/ling_sort_align.py
+  s_90483f18b24ab3::t_73fce16616a65f 1-67
+python/sglang/srt/environ.py
+  s_15f8448037f6d1::t_5eb3d1881ebbb1 997
+scripts/bench_dcp94l_comm.py
+  s_90483f18b24ab3::t_329abf9829bfbd 1-277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e1ded682f9e16d17a84916b358179d3b1259be83",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_90483f18b24ab3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27491-8112-73d1-a246-2d624127730e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

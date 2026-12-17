@@ -1,0 +1,34 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_c8fad000d9717b 29-365,787-789,815-861
+python/sglang/kernels/ops/attention/fla/chunk_intra.py
+  h_c8fad000d9717b 1-2,912-1307,1331-1386,1388,1391
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_c8fad000d9717b 5,174-343,548,557-565,567-581
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_c8fad000d9717b 11,929-1007,1149,1155-1189,1209-1211,1297-1303,1365-1377,1389-1391
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_c8fad000d9717b 12,1230-1644
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_c8fad000d9717b 4-5,12,420-428,456-468,715,725-727,754-785,787-823,825-827,847
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_c8fad000d9717b 31-35,51,87,97,103-104,111,126,132,145,152-156,158-162,169,199-206,213-214,248-251,335-369,378-439,454,457-460,463,474-487
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_c8fad000d9717b 239,247-249
+python/sglang/srt/model_executor/model_runner.py
+  h_c8fad000d9717b 25,1009-1018
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 9,3079-3133
+python/sglang/srt/models/kimi_linear.py
+  h_c8fad000d9717b 8-9,58-60,408-410,445-468,524-530,544-556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b06fe9bf9fca7b39a31ecf312d1e74a0a6d0ade5",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

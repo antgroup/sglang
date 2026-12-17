@@ -1,0 +1,24 @@
+trace_analysis/capture_ab.sh
+  s_15f8448037f6d1::t_4d2160c6905704 127-128,130-156
+  s_15f8448037f6d1::t_16ffa818de9ca2 39-43,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4053f1e80b9f410c2b732d1314b403a448a88413",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_16ffa818de9ca2": 490,
+    "t_4d2160c6905704": 490
+  }
+}

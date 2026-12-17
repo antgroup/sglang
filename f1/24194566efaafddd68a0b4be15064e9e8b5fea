@@ -1,0 +1,112 @@
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 30-40,47,51,64-74
+  s_447125b6fa40ac::t_a72502d2f3c9b8 29,41-46,48-50,52-63,75-78
+  s_447125b6fa40ac::t_aa2776aff958ff 28
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  s_447125b6fa40ac::t_c63c687c199bb0 762,784-795,827,1376,1380-1382,1525,1576-1577,1582-1583
+  s_447125b6fa40ac::t_5f9544764f0c6e 1386-1389,1499-1500,1600
+  s_447125b6fa40ac::t_5afa4cb974bf1c 1377-1379,1383-1385,1569,1573-1575,1598-1599
+  s_447125b6fa40ac::t_05015727ef263c 1247-1253
+  s_447125b6fa40ac::t_806423951dfc24 1049,1056,1082,1087
+  s_d3cd9ddfd410f7::t_06aea7abe7596a 41
+  s_447125b6fa40ac::t_66ffe10570ed87 1553-1560,1565-1568
+  s_d3cd9ddfd410f7::t_ebd4390bedbb1d 31-34
+  s_d3cd9ddfd410f7::t_42932dcf61fa58 1561-1564
+  s_447125b6fa40ac::t_4a55474ced7803 1048,1396-1405,1766-1767,1774,1777-1778
+  s_447125b6fa40ac::t_b1cc9695fe90cf 67,1206,1208,1210,1212-1217,1219,1224-1225,1230,1232,1254-1257,1449-1450,1641
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 822-826,829-835,1207,1220-1223,1226-1229,1570-1572,1578-1581
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 482-492
+  s_447125b6fa40ac::t_5e28d63fa638b7 473-481,493-496
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  s_447125b6fa40ac::t_e83eb7b556ceb9 588-593,605-607,2041-2045,2073-2074,2134,2142,2144
+  s_447125b6fa40ac::t_7293b6d42412f0 563,612-618,2023-2032,2035-2038,2048,2097,2114-2116,2118-2119,2121-2128,2132-2133,2140,2143
+  s_d3cd9ddfd410f7::t_5b29a56d416ab2 537-540
+  s_447125b6fa40ac::t_65a811f8f3cb48 16,334,569-577,579-582,584-587,603,608-611,619,623-625,2016-2021,2033-2034,2046-2047,2049-2072,2075-2096,2100,2106,2110-2113,2130-2131,2135-2136,2138-2139,2141,2145-2146
+  s_447125b6fa40ac::t_13d490c31f8af7 431-433,528,541-542,578,583,594-597,599-602,604,2039-2040
+  s_447125b6fa40ac::t_89c3e8be4021e6 560-562
+  s_447125b6fa40ac::t_6e1d098990172d 564-568
+  s_447125b6fa40ac::t_7497c805677a0a 598
+  s_447125b6fa40ac::t_e88dbf937b26e0 2129
+  s_d3cd9ddfd410f7::t_ee43d14db47c96 559
+python/sglang/srt/environ.py
+  s_d3cd9ddfd410f7::t_b366d70b5c01d3 1082-1083
+  s_d3cd9ddfd410f7::t_5649e0d3ef4f33 2488-2489,2491-2492
+  s_447125b6fa40ac::t_7df715c8d4620d 1084,2490,2493
+python/sglang/srt/mem_cache/hybrid_cache/dsv4_l3_read_dedup.py
+  s_447125b6fa40ac::t_85b251361c29f2 1-4,7-24,26-29,39-53,61,69-76,78-86,88-91,95-133
+  s_447125b6fa40ac::t_e83eb7b556ceb9 92-94
+  s_447125b6fa40ac::t_8c91b84dcf432a 5-6,30-34,36-38
+  s_447125b6fa40ac::t_dd1d6ccd15e02a 54-60,62-68
+  s_447125b6fa40ac::t_c11c96069a6040 25,35,77,87
+test/registered/unit/models/test_lane4_cp_prefill.py
+  s_d3cd9ddfd410f7::t_1fd417d983ae19 37-38,40
+  s_447125b6fa40ac::t_712552d8ff6de9 6,11,47-66,69,73-83,90-92,95-96,104-108
+  s_447125b6fa40ac::t_e06a9721db707d 1-5,7-10,12-30,34-36,43-46,109-131,135-136,142-161,165-167,171-172,180-186,193-200,204-215
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 31-33,39,41-42,67-68,70-72,84-89,93-94,97-103,132-134,137-141,162-164,168-170,173-179,187-192,201-203
+test/registered/unit/mem_cache/test_dsv4_mooncake_read_dedup.py
+  s_447125b6fa40ac::t_e83eb7b556ceb9 1-3,5-8,10-14,21,27,29-58,64-96,102-115,213-222,224-228,261-272
+  s_447125b6fa40ac::t_dd1d6ccd15e02a 59-63,97-101
+  s_447125b6fa40ac::t_8c91b84dcf432a 16-20,22-26,28,229
+  s_d3cd9ddfd410f7::t_4c628024c8e456 15
+  s_447125b6fa40ac::t_a716270c3fe808 178
+  s_447125b6fa40ac::t_3c7c6869d797bc 4,9,116-177,179-212,223,243
+  s_d3cd9ddfd410f7::t_3c2f2b1dc096a2 230-242,244-260
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm.cuh
+  s_447125b6fa40ac::t_61342ed3fe1b03 199
+  s_d3cd9ddfd410f7::t_657113ee281928 94-95,98,106-107,112
+  s_447125b6fa40ac::t_012c03f51c9ea7 29,47,91-93,96-97,99-105,108-111,113-114,232-241,261-270
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm.py
+  s_447125b6fa40ac::t_61342ed3fe1b03 41
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 53-61
+  s_447125b6fa40ac::t_5e7e3bb1f8a834 36-40,42-52,62-63
+  s_447125b6fa40ac::t_9ccb40992c277c 64-65
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  s_447125b6fa40ac::t_cd9efeeb1fcb7e 627-629,641-644,668-670,677-679,687-689,693-695,711-716,734-736
+test/manual/dsv4/check_w2_prefill_h20.py
+  s_d3cd9ddfd410f7::t_f944f0aa630c5a 410-411,418,421-422,432-437,440-442
+  s_447125b6fa40ac::t_8f988e8e426d5e 406-409,412-417,419-420,423-431,438-439,443-448
+python/sglang/srt/managers/cache_controller.py
+  s_447125b6fa40ac::t_65a811f8f3cb48 1534,1540,1556,1558-1561,1572
+  s_d3cd9ddfd410f7::t_fd9e4a453eae3c 1535-1539
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 1259,1270-1272,1275-1281
+  s_447125b6fa40ac::t_fffc1e318e08c2 1247,1252-1258,1260-1269,1273-1274,1282-1286
+  s_d3cd9ddfd410f7::t_f437e271a5ecd2 1287-1289
+python/sglang/kernels/ops/layernorm/mhc_post_combine.py
+  s_447125b6fa40ac::t_9ec6f56d7964eb 33-35,40-45,63-67,109-120,134-135
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 121-133
+  s_447125b6fa40ac::t_e131ff97028b22 136
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  s_447125b6fa40ac::t_c6e2fd0227cdeb 37,64-73,403-404,729-730,739,749-751,755
+  s_d3cd9ddfd410f7::t_cf8b64165c77d1 286-287
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 752-754
+  s_447125b6fa40ac::t_73e1a19ecff35a 288-289
+test/manual/dsv4/test_lane4_cp_kernels.py
+  s_447125b6fa40ac::t_e06a9721db707d 1-15,20-25,27,31-35,39-46,50,54,58,62,66-74,78-81,91-102
+  s_447125b6fa40ac::t_acb30a6c9ae8fd 16-19,26,28-30,36-38,47-49,51-53,55-57,59-61,63-65,75-77,82-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f124194566efaafddd68a0b4be15064e9e8b5fea",
+  "prompts": {},
+  "sessions": {
+    "s_447125b6fa40ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273ca-ef13-7571-b838-543bd15eb44a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_d3cd9ddfd410f7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "11ba060c-8e67-487d-8325-6187a2b85723",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

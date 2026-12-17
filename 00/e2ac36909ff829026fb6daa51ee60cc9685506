@@ -1,0 +1,29 @@
+.github/workflows/coverage-collection-npu.yml
+  s_f32c46ccfbc025::t_954a2c81abb6fc 10,18,20
+.github/workflows/pr-test-npu.yml
+  s_0dd46b0183cd70::t_9d7d36c174e372 770,833,939-940,950-957,965,984,987,990-991,1090,1103-1104,1106-1107,1113-1116,1133-1140,1155,1160-1161,1188-1192,1199,1210-1212,1215-1217,1221,1224-1230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "00e2ac36909ff829026fb6daa51ee60cc9685506",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

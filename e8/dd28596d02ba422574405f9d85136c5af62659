@@ -1,0 +1,42 @@
+test/registered/core/test_dsv41_v221_decode_verify_graph.py
+  s_d0f01a3ac35a30::t_cc8d22e28b6319 711,715-732,736,740,747,749-750,756-758,762-766
+  s_d0f01a3ac35a30::t_8b5bee80f50d07 712-714,733-735,737-739,741-746,751-755,759-761
+  s_d0f01a3ac35a30::t_a6600e061bd944 710
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_d0f01a3ac35a30::t_cc8d22e28b6319 2518-2525,2529-2534,2536-2538,2628,2791
+test/registered/unit/spec/test_dspark_fast_mixed_verify.py
+  s_d0f01a3ac35a30::t_cc8d22e28b6319 1171,1207,1211-1212
+python/sglang/srt/speculative/dflash_utils.py
+  s_d0f01a3ac35a30::t_cc8d22e28b6319 148-153,1294
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  s_d0f01a3ac35a30::t_81ca5e4b0d3633 280
+  s_d0f01a3ac35a30::t_03662989235f4e 14-18,36,46,218-279
+test/registered/unit/disaggregation/test_pd_admission_limits.py
+  s_d0f01a3ac35a30::t_5f28a5a413322b 10-14,22,26-29,34,36
+  s_d0f01a3ac35a30::t_03662989235f4e 9,113-117
+python/sglang/srt/managers/load_snapshot.py
+  s_d0f01a3ac35a30::t_03662989235f4e 75-83,258-259,295
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_d0f01a3ac35a30::t_03662989235f4e 57,272-274
+python/sglang/srt/managers/scheduler.py
+  s_d0f01a3ac35a30::t_03662989235f4e 227-230,502-507,3030-3037,3071-3079,4172
+  s_d0f01a3ac35a30::t_5f28a5a413322b 4150-4151,4154-4155
+python/sglang/srt/managers/data_parallel_controller.py
+  s_d0f01a3ac35a30::t_03662989235f4e 65-68,347,403,417-418,468-477,481,484
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e8dd28596d02ba422574405f9d85136c5af62659",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
