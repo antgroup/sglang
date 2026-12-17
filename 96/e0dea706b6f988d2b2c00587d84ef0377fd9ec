@@ -1,0 +1,42 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_cp8.cuh
+  h_0eaad948cda463 1-253
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_0eaad948cda463 473,523-526
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  h_0eaad948cda463 510-524,634,640-646,698
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 28-96
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 473-496
+python/sglang/kernels/ops/layernorm/mhc_post_combine.py
+  h_0eaad948cda463 99-192
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm.py
+  h_0eaad948cda463 36-67
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 21,29-31,77-92,345,349-361,697-755,759-763,771-774,778-780,786-787,796-823,830-866
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_0eaad948cda463 14,39-42,44-46,99-100,139-142,147
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_0eaad948cda463 82,153,184,483,491,504,605-606
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 37,64-73,104-108,110-114,120-131,135-147,191,203,224-225,227-230,320-323,352,408-412,442-450,511-546,712,744,798-859,869-872,879-880,889,899-907
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 31-34,41,67,810-814,816-821,1027-1032,1040-1041,1048,1074,1079,1169-1177,1188-1198,1217-1221,1223-1306,1308-1327,1329,1332-1333,1338-1340,1348-1358,1477-1490,1497-1506,1550-1551,1600-1601,1624-1626,1657-1665,1680-1682,1701-1704,1727,1750-1810,1913-1914,1921,1924-1925
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 1247,1252-1289
+test/registered/unit/models/test_lane4_cp_prefill.py
+  h_0eaad948cda463 1-183
+test/registered/unit/models/test_v25_p32k_cp_comm.py
+  h_0eaad948cda463 1-1571
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "96e0dea706b6f988d2b2c00587d84ef0377fd9ec",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

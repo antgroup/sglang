@@ -1,0 +1,39 @@
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_dc5f47692d0dfc::t_a0c9099a920649 17-20,828-836
+python/sglang/srt/model_executor/model_runner.py
+  s_dc5f47692d0dfc::t_168bb8e1fd44c6 31-34,1804-1817
+python/sglang/srt/speculative/dflash_tree/config.py
+  s_dc5f47692d0dfc::t_b953fdbdd178c2 42-43
+  s_dc5f47692d0dfc::t_87432f426c32f1 11-36
+python/sglang/srt/speculative/dflash_tree/target_forward_audit.py
+  s_dc5f47692d0dfc::t_5fb246c246330b 1-22
+python/sglang/srt/speculative/dflash_tree/verify.py
+  h_93c0cedf8b5841 96-97
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_93c0cedf8b5841 55,1825-1827,1834,2245-2247,2495-2497
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_dc5f47692d0dfc::t_52ff509b85ff07 327,329-332
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_962698a7f8c8c2 1444-1448,1457-1459
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "85e0c35593205db3517988c10056ca2bb73b2d2c",
+  "prompts": {},
+  "humans": {
+    "h_93c0cedf8b5841": {
+      "author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_4d59b742c2550f::t_865c903a730fb4 100,102-104,109,909-911
+  s_4d59b742c2550f::t_343e02f00b758d 101
+python/sglang/srt/arg_groups/overrides.py
+  s_4d59b742c2550f::t_bbfe909d4c6482 1396-1397,1429,1434-1447
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  s_4d59b742c2550f::t_4d7a0f76e3abcb 705-715,719-721,725,738-740
+  s_4d59b742c2550f::t_f6d63c8e9ede5b 716-718,722-724
+test/registered/unit/server_args/test_bailing_dsa.py
+  s_4d59b742c2550f::t_4d7a0f76e3abcb 23
+test/registered/unit/layers/test_bailing_dsa_dcp.py
+  s_4d59b742c2550f::t_4d7a0f76e3abcb 841,862,868-880
+  s_4d59b742c2550f::t_c65bf1a8a59d07 881
+test/registered/kernels/test_dcp_lse_combine.py
+  s_4d59b742c2550f::t_763259ae94fbd1 12,445-446,456-460,462,578-579
+  s_4d59b742c2550f::t_f6d63c8e9ede5b 575-577
+python/sglang/srt/layers/dcp/comm.py
+  s_4d59b742c2550f::t_10be2227e20d67 26,541-550,553,668
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f48682a25051d25f38b6ef980a148666c3a1acae",
+  "prompts": {},
+  "sessions": {
+    "s_4d59b742c2550f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27361-5981-7fb0-b3d8-51938e62455f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10be2227e20d67": 13,
+    "t_343e02f00b758d": 13,
+    "t_4d7a0f76e3abcb": 13,
+    "t_763259ae94fbd1": 13,
+    "t_865c903a730fb4": 13,
+    "t_bbfe909d4c6482": 13,
+    "t_f6d63c8e9ede5b": 13
+  }
+}

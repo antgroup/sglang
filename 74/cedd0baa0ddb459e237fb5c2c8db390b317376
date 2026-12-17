@@ -1,0 +1,71 @@
+test/registered/unit/constrained/test_reasoner_grammar_backend.py
+  s_296d3c86bb22a7::t_e8d6a1e7b9839c 345,357-381
+  s_296d3c86bb22a7::t_8c5bf7746dbc80 328-332
+python/sglang/srt/managers/schedule_batch.py
+  s_296d3c86bb22a7::t_d890c44e914f05 92,3059-3061,3065,3068
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  s_296d3c86bb22a7::t_8c5bf7746dbc80 97-125
+  s_296d3c86bb22a7::t_d890c44e914f05 16,31,38-41,48,67-68,70,76-81,85-96,126-128
+test/registered/unit/models/test_ling_router_dtype.py
+  s_296d3c86bb22a7::t_8c5bf7746dbc80 61-63
+  s_296d3c86bb22a7::t_c9144c2da88000 8,20,38,45-60,64-69
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_296d3c86bb22a7::t_a4f6e432c1491f 834-836,876,913,924,930,936
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_296d3c86bb22a7::t_6365b3bbb4fdb6 1285-1286,1306
+python/sglang/srt/models/bailing_moe_v3.py
+  s_296d3c86bb22a7::t_c9144c2da88000 29,968-978
+python/sglang/srt/constrained/reasoner_grammar_backend.py
+  s_296d3c86bb22a7::t_e8d6a1e7b9839c 111-112,383-387,399,410,418-422
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_296d3c86bb22a7::t_8c5bf7746dbc80 246-248
+  s_296d3c86bb22a7::t_a4f6e432c1491f 212-245,249-260
+test/registered/unit/layers/attention/test_mla_kv_gather.py
+  s_296d3c86bb22a7::t_5fcebebc468cba 168,220,222-223,225-227
+  s_296d3c86bb22a7::t_19378e8c47cd9c 14,21,48-84,94,158
+  s_296d3c86bb22a7::t_9ca050f14fba91 215-219,221,224
+  s_296d3c86bb22a7::t_f44ef25dcf01be 228-229
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_296d3c86bb22a7::t_780a10befb6221 2523,2595
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_296d3c86bb22a7::t_5cb0d7ad25826e 13,15,59-124
+  s_296d3c86bb22a7::t_634eff571071fa 125-126
+python/sglang/srt/layers/attention/mla_kv_gather.py
+  s_296d3c86bb22a7::t_6365b3bbb4fdb6 9,30-56,63-65,70,82-83,87-90
+  s_296d3c86bb22a7::t_5fcebebc468cba 79-81,86
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_296d3c86bb22a7::t_780a10befb6221 44-47,59-69,74-75,79-80,85-86,88-91,102-106,108-111,113-126,138-141,165,174-175,183,193-195,200-201,220-221,313,367
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_296d3c86bb22a7::t_5fcebebc468cba 92-93
+  s_296d3c86bb22a7::t_6365b3bbb4fdb6 29-32,1187-1188,1190-1195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "74cedd0baa0ddb459e237fb5c2c8db390b317376",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_19378e8c47cd9c": 2,
+    "t_50c5848a3d9ca7": 2,
+    "t_5cb0d7ad25826e": 2,
+    "t_5fcebebc468cba": 2,
+    "t_6365b3bbb4fdb6": 2,
+    "t_780a10befb6221": 2,
+    "t_8c5bf7746dbc80": 2,
+    "t_9ca050f14fba91": 2,
+    "t_a4f6e432c1491f": 2,
+    "t_c9144c2da88000": 2,
+    "t_d890c44e914f05": 2,
+    "t_e8d6a1e7b9839c": 2
+  }
+}

@@ -1,0 +1,32 @@
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  s_d7d4e54c4dde3d::t_2c6286a2e074de 553,557-559,792-795,797-800,828
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_d7d4e54c4dde3d::t_7d2f5a63e23e19 16,1228,1232-1234,1243,1251-1259,1267-1269,1274,1289,1304,1341,1350
+  s_d7d4e54c4dde3d::t_08b2d27c92ae29 1290-1294
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  s_d7d4e54c4dde3d::t_7d2f5a63e23e19 24-25,37-53,59-60,67-79,89-92
+  s_d7d4e54c4dde3d::t_08b2d27c92ae29 26-36,54-58,61-66,80-88
+python/sglang/srt/layers/quantization/humming_utils.py
+  s_d7d4e54c4dde3d::t_7d2f5a63e23e19 186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "669104b744725d89bca6faf5fdcbdad98ceab8fc",
+  "prompts": {},
+  "sessions": {
+    "s_d7d4e54c4dde3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25039-5485-7260-80df-8c191c084e5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08b2d27c92ae29": 101,
+    "t_2c6286a2e074de": 101,
+    "t_7d2f5a63e23e19": 101
+  }
+}

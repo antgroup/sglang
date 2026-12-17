@@ -1,0 +1,145 @@
+python/sglang/srt/environ.py
+  s_e2560f12d0beb2::t_4e060233095aae 1130
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_e2560f12d0beb2::t_4e060233095aae 444-451,481-494,1163-1170
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/README.md
+  s_e2560f12d0beb2::t_74dd206fa2a434 41-59
+python/sglang/srt/layers/moe/moe_runner/triton.py
+  s_e2560f12d0beb2::t_4e060233095aae 377-384
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe_triton_config.py
+  s_e2560f12d0beb2::t_4e060233095aae 12-13,19,276-279,289-318,379-394,400-402,406-408
+  s_e2560f12d0beb2::t_5616aaa9b57473 395-399
+  s_e2560f12d0beb2::t_f41df7197edea0 403-405
+  s_b81e34d04d50db::t_03bf430ef6f43f 409-410
+test/registered/unit/layers/moe/test_h20_fp8_moe_exact_config.py
+  s_e2560f12d0beb2::t_f41df7197edea0 23-25,72-84,88-91,94-95,99-102,125-134,148-150,154-156,161-163,190-191,193-203,215-219,279-284,291-294,297-298,302-304,307-310,313-325,327,333-338,341-346,351-359,364-367,373-375,377-379,395-397,407-416,419-421
+  s_82b3b1bb14e354::t_d74b8553777066 18,62,105,108-110,158,166-177
+  s_e2560f12d0beb2::t_e1d28fcc355f8d 7-8
+  s_e2560f12d0beb2::t_2dd63182d06385 230-240,326,376,429-433
+  s_e2560f12d0beb2::t_d4a092ae240119 1-6,9-17,19-22,26-61,63-71,85-87,92-93,96-98,103-104,106-107,111-124,135-147,151-153,157,159-160,164-165,178-189,192,204-214,220-229,241-278,285-290,295-296,299-301,305-306,311-312,328-332,339-340,347-350,360-363,368-372,380-394,398-406,417-418,422-428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3f2dc5a6e16b9a0c61a1f58214cf30da66722f0c",
+  "prompts": {},
+  "sessions": {
+    "s_82b3b1bb14e354": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b3a-3b18-7253-835c-f0cb71183394",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    },
+    "s_b81e34d04d50db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-aa96-7ff0-8d96-08881809b0c3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    },
+    "s_e2560f12d0beb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b20-626f-7de2-a32f-0ab99d706af4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02d018df992e27": 1,
+    "t_038eac8bc8d191": 1,
+    "t_10cde0435d903b": 1,
+    "t_198c94a3b3a01f": 1,
+    "t_19a595ff173a6e": 1,
+    "t_19f3d80a20db6c": 1,
+    "t_1bde0ff456e2e0": 1,
+    "t_1fdc2846ab2307": 1,
+    "t_20831ba818c70e": 1,
+    "t_2d959f991b7267": 1,
+    "t_2dd63182d06385": 1,
+    "t_37e920a7160ec0": 1,
+    "t_39896050f6966c": 1,
+    "t_3b1007584f64d0": 1,
+    "t_3befb01df380bd": 1,
+    "t_3e42309edb10a1": 1,
+    "t_40ebf9f061a9af": 1,
+    "t_4432e268350240": 1,
+    "t_45b0ecb521fdcc": 1,
+    "t_49b0b9bfb92a36": 1,
+    "t_4e060233095aae": 1,
+    "t_516ccceabbfbb3": 1,
+    "t_521a08811b8373": 1,
+    "t_5616aaa9b57473": 1,
+    "t_565c9874143a26": 1,
+    "t_5725cfe6813a00": 1,
+    "t_5b0a7b8cdb6fde": 1,
+    "t_5c7bd1c0203edf": 1,
+    "t_61c40da47f9ee0": 1,
+    "t_62d73c48915445": 1,
+    "t_6609c89458e30f": 1,
+    "t_68c88bd53c684b": 1,
+    "t_6a9f3834b77bd3": 1,
+    "t_6dc1b5f522bc48": 1,
+    "t_7091f8d2616479": 1,
+    "t_71e520e2410cd4": 1,
+    "t_74a07fdba361a2": 1,
+    "t_74dd206fa2a434": 1,
+    "t_76b832c7db784c": 1,
+    "t_77bc87273e9249": 1,
+    "t_7939ae97aaf5e9": 1,
+    "t_8068c0167087c7": 1,
+    "t_8b16559573ce70": 1,
+    "t_8de3e18cc98b27": 1,
+    "t_91a00378e5cdd5": 1,
+    "t_9234edc5cc3180": 1,
+    "t_92fc357b4f5f1b": 1,
+    "t_93faac70178425": 1,
+    "t_94c9320410e06b": 1,
+    "t_94ea9d56a509d9": 1,
+    "t_9694d7d10d217c": 1,
+    "t_9b725526555663": 1,
+    "t_a1c91b7923c8b8": 1,
+    "t_a4addb6a23ac4c": 1,
+    "t_a4d4a013a529c1": 1,
+    "t_aa17475b0a0622": 1,
+    "t_ab6766eb829556": 1,
+    "t_ad4adc20e7558f": 1,
+    "t_ae64529b0599c0": 1,
+    "t_ae94328d9f0055": 1,
+    "t_af2b7976df1f11": 1,
+    "t_b25da572ff0188": 1,
+    "t_b32bc6d750b813": 1,
+    "t_b67f9540d01770": 1,
+    "t_b73bffaf8b22bf": 1,
+    "t_c0d5dce36accdd": 1,
+    "t_c456176f5e72eb": 1,
+    "t_c5f39c283f0b27": 1,
+    "t_c658920cb88a01": 1,
+    "t_c711cf2a2a8bfc": 1,
+    "t_c9cbb392426971": 1,
+    "t_d4a092ae240119": 1,
+    "t_d610b0bfec4903": 1,
+    "t_d74b8553777066": 1,
+    "t_d7df18db401f8b": 1,
+    "t_dd6d8b0ae98e7e": 1,
+    "t_e1d28fcc355f8d": 1,
+    "t_e56a632ac8d5a4": 1,
+    "t_e75ec48e2ebfc5": 1,
+    "t_ea4a0b026e6d7a": 1,
+    "t_ec78480ff96fe1": 1,
+    "t_ed0683c77136bf": 1,
+    "t_f157a0a163d06b": 1,
+    "t_f41df7197edea0": 1,
+    "t_f43d42f7115ffa": 1,
+    "t_f4521b34ed96af": 1,
+    "t_f61acbcee00be8": 1,
+    "t_f67ea9dc5037ae": 1,
+    "t_f95c07fec30e61": 1,
+    "t_fc9a2d46d7d221": 1,
+    "t_fed6f18b004f3e": 1
+  }
+}
