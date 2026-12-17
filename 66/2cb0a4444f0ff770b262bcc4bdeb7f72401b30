@@ -1,0 +1,65 @@
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_b44044840d1c73::t_eb89feeb9dab88 402-410
+  s_b44044840d1c73::t_becd1aedb14246 414-425
+python/sglang/srt/model_executor/runner/eager_runner.py
+  s_b44044840d1c73::t_6760007f112034 31,42-46,69,218-223
+python/sglang/srt/speculative/spec_info.py
+  s_b44044840d1c73::t_820c4915c8db2c 131-137
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_b44044840d1c73::t_ab048cf20ddf99 467-470
+  s_b44044840d1c73::t_820c4915c8db2c 490-491,550
+  s_b44044840d1c73::t_c66f2fef0c933d 462-466
+python/sglang/srt/server_args.py
+  s_b44044840d1c73::t_820c4915c8db2c 10508-10509,10512-10518
+python/sglang/srt/managers/schedule_batch.py
+  s_b44044840d1c73::t_ccb7cdcdd74f44 2992,3001,3016-3023,3026-3027,3030-3035
+  s_b44044840d1c73::t_b4a781c2e93293 3028-3029
+  s_b44044840d1c73::t_9e985c036512a2 2989-2991
+  s_b44044840d1c73::t_6a18093c430622 2993-2995,2998-3000
+  s_b44044840d1c73::t_ceb2a923c95c6b 3002-3004,3013-3015
+  s_b44044840d1c73::t_ed484965506fc0 3036-3038
+test/registered/unit/managers/test_dspark_mixed_mamba_track.py
+  s_b44044840d1c73::t_b4a781c2e93293 43-51,97-99
+  s_b44044840d1c73::t_0b9db3b6f118bd 1-42,52-96,100-119
+test/registered/spec/dspark/test_ling_dspark_mixed_mrope.py
+  s_b44044840d1c73::t_8822e79b882d8f 1-10,14-126,150-152
+  s_b44044840d1c73::t_0ca2f52ff5dd86 127-149
+  s_b44044840d1c73::t_9dcbe2a8a113eb 11-13
+tests/test_dspark_mixed_result.py
+  s_b44044840d1c73::t_becd1aedb14246 72,79,85,94,140-142,144-167
+  s_b44044840d1c73::t_594ad86adb3471 1-71,73-78,80-84,86-93,95-139,143,168-171
+python/sglang/srt/managers/scheduler.py
+  s_b44044840d1c73::t_eb89feeb9dab88 3610-3612,3616-3629
+test/registered/unit/spec/test_dspark_mixed_chunk.py
+  s_b44044840d1c73::t_7918eb3a0ffb1c 514-517
+  s_b44044840d1c73::t_c4115bd9d0b539 13,53-71,197-208,350-361,365-371,381-408,548-581
+  s_b44044840d1c73::t_a7b2ac23fc0127 409-443,448-450,454-493,497-498
+  s_b44044840d1c73::t_2a33e183e607f6 1-11,14-15,17-52,72-126,130-196,256-268,272-277,281-313,317-331,338-340,348-349,582-585
+  s_b44044840d1c73::t_5e8ff84b56f548 499-513,518-547
+  s_b44044840d1c73::t_77133c74662fa6 444-447,451-453,494-496
+  s_b44044840d1c73::t_aa0f182c261d97 16,209-255,269-271,278-280,314-316,332-337,341-347,362-364,372-380
+  s_b44044840d1c73::t_ddae66826f8bf0 12
+  s_b44044840d1c73::t_031f5fcb2011ee 127-129
+python/sglang/srt/managers/overlap_utils.py
+  s_b44044840d1c73::t_ce3f8da7738d1f 96-97,272-273,459-509
+python/sglang/srt/speculative/spec_registry.py
+  s_b44044840d1c73::t_00d87896893709 71-73
+test/registered/unit/managers/test_schedule_batch_out_of_place.py
+  s_b44044840d1c73::t_5ea9d0ef1ece3c 16,26-27,76-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "662cb0a4444f0ff770b262bcc4bdeb7f72401b30",
+  "prompts": {},
+  "sessions": {
+    "s_b44044840d1c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7a0-e339-7f22-8e8b-d3a63cb00ee8",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
