@@ -1,0 +1,43 @@
+python/sglang/srt/environ.py
+  s_e5916a8aabdb5a::t_f3f11059257b9c 1089-1091
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_e5916a8aabdb5a::t_f3f11059257b9c 1214
+test/registered/kernels/ops/moe/test_router_gate_matvec_cuda.py
+  s_e5916a8aabdb5a::t_07fd8399f48269 87,91-92
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe_triton_config.py
+  s_e5916a8aabdb5a::t_3b83a49088b694 12,265-278,339-355
+python/sglang/kernels/ops/moe/router_gate_matvec_cuda.py
+  s_e5916a8aabdb5a::t_f3f11059257b9c 9,62
+test/registered/gemm/test_hopper_fp8_block_gemv.py
+  s_e5916a8aabdb5a::t_07fd8399f48269 108-109
+test/registered/unit/layers/moe/test_fused_moe_triton_config.py
+  s_e5916a8aabdb5a::t_310fa7687d5d8b 85-86
+  s_e5916a8aabdb5a::t_07fd8399f48269 9,53-84,87-88
+  s_e5916a8aabdb5a::t_3562f8329fb09a 89-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d72e7b8bc9554db2870c54101e2702995c60a0b3",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_07fd8399f48269": 42,
+    "t_310fa7687d5d8b": 42,
+    "t_3b83a49088b694": 42,
+    "t_69b7bfcb128560": 39,
+    "t_b92d9995e60b8c": 39,
+    "t_e31045a88c905a": 39,
+    "t_f3f11059257b9c": 42,
+    "t_f83a89df8d297b": 39
+  }
+}
