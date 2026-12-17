@@ -1,0 +1,54 @@
+test/registered/spec/dspine/test_dspine.py
+  s_f9b6ccef1ce03b::t_ad021dca550c4f 41
+python/sglang/srt/managers/tokenizer_manager.py
+  s_f9b6ccef1ce03b::t_a3cd7af44d7a7c 945-950,952-953,955-956,958-962,964-965,1406-1408,1418-1419
+  s_f9b6ccef1ce03b::t_9340fbdbcccb2b 5587-5591,5638
+  s_f9b6ccef1ce03b::t_6348a8fa77bb15 1420
+test/registered/unit/observability/test_prometheus_exposition.py
+  s_f9b6ccef1ce03b::t_3d60a1ee650a77 87-89
+  s_f9b6ccef1ce03b::t_164fb80841e8e6 21,83-86,90-99
+  s_f9b6ccef1ce03b::t_ddac5f7bffa0ec 100-101
+python/sglang/srt/observability/metrics_collector.py
+  s_f9b6ccef1ce03b::t_164fb80841e8e6 2328-2331
+  s_f9b6ccef1ce03b::t_634d2721cc2e22 24,2073,2078-2084,2327,2333-2336,2341-2342
+  s_f9b6ccef1ce03b::t_d48282a819f524 2332
+test/registered/unit/observability/test_stat_loggers_di.py
+  s_f9b6ccef1ce03b::t_ad021dca550c4f 491,497
+  s_f9b6ccef1ce03b::t_164fb80841e8e6 23,136-160
+  s_f9b6ccef1ce03b::t_0e9e044c5ef0c3 161-162
+python/sglang/srt/entrypoints/engine.py
+  s_f9b6ccef1ce03b::t_149f93345d0282 37,1543-1544,1552-1555,1565-1569,1584-1601
+  s_f9b6ccef1ce03b::t_9340fbdbcccb2b 1571-1583
+  s_f9b6ccef1ce03b::t_0d949c423f8ec6 227-231,233-234,274,304,1456,1540,1547
+  s_f9b6ccef1ce03b::t_d2bbfcb17954f5 1541-1542
+  s_f9b6ccef1ce03b::t_a8af0e82c4a939 1545
+python/sglang/srt/entrypoints/server_utils.py
+  s_f9b6ccef1ce03b::t_f2dca2651412eb 48-51
+test/registered/unit/observability/test_cpu_monitor.py
+  s_f9b6ccef1ce03b::t_ad021dca550c4f 3-4,12-20,49,53,56
+python/sglang/srt/observability/cpu_monitor.py
+  s_f9b6ccef1ce03b::t_971397d448cd7f 2,7-10,17-19,25,39-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8f3f4e6b84782146cf206554f3037ec25aa3066f",
+  "prompts": {},
+  "sessions": {
+    "s_f9b6ccef1ce03b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2820c-8cd0-7ee2-a409-eeb3865fca15",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_149f93345d0282": 2,
+    "t_9340fbdbcccb2b": 2,
+    "t_9e721a2b95443a": 2,
+    "t_d3683f6719c137": 2,
+    "t_eb5a38c797cedc": 2
+  }
+}

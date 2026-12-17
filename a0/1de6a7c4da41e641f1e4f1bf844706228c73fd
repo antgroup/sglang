@@ -1,0 +1,63 @@
+python/sglang/srt/managers/scheduler.py
+  s_fdce17616d4c5a::t_bb9ff1a57bae22 44,2285-2318,2340
+  s_fdce17616d4c5a::t_4c7483a74e8242 2616,2972,3011,3013-3017,3019-3020,3036,3038-3042,3044-3045,3136-3142,3179,3773-3778,3780,4860
+test/registered/unit/test_server_args_namespaces.py
+  s_fdce17616d4c5a::t_a3d70c7524b360 13,229-238
+  s_fdce17616d4c5a::t_8bb21f157e379b 239
+python/sglang/srt/server_args.py
+  s_fdce17616d4c5a::t_a3d70c7524b360 10479-10480
+  s_fdce17616d4c5a::t_a6838acbfd590e 2801-2813,10460-10478,10481
+  s_fdce17616d4c5a::t_22c7654d6de07d 10482
+test/registered/unit/managers/test_scheduler_init_req_max_new_tokens.py
+  s_fdce17616d4c5a::t_947139a68815bd 6,112-123
+  s_fdce17616d4c5a::t_2f0b75e0d4bf74 124
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_fdce17616d4c5a::t_e9c73365d70eac 4,10-11,17-18,47,330,377-378,381-388,392-401,404-416,420-433,437-444,448-483,487-516,520-525,527-537,540-557,561,566-587
+  s_fdce17616d4c5a::t_b8bbf4a64675a2 379
+  s_fdce17616d4c5a::t_8a83ca55b31804 31-33,206-208,245-247,258-260,295,368-370
+  s_fdce17616d4c5a::t_497934dbbebb83 1,12,34-41,45,51,63-65,69,92,205,209-244,248-257,261-294,300-329,331-367,371-376,380,538
+  s_fdce17616d4c5a::t_e91ff6ee20f703 296-299
+  s_fdce17616d4c5a::t_f70c31742bfef6 389-391,402-403,417-419,434-436,445-447,484-486,517-519,526,558-560,562-565,588
+  s_fdce17616d4c5a::t_aab6753100d7b6 539
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_fdce17616d4c5a::t_4c7483a74e8242 64,125-127,129,132,140-143,149,165,167-171
+  s_fdce17616d4c5a::t_bb9ff1a57bae22 3,22,25,28-29,44,108,111-124,128,130-131,133-139,144-148,150-154,158-164,166,172-177,461-463,481,1301-1305,1337
+  s_fdce17616d4c5a::t_e91ff6ee20f703 155-157
+python/sglang/srt/managers/schedule_batch.py
+  s_fdce17616d4c5a::t_a6838acbfd590e 1036-1039,2062-2066,2068-2073,2078-2086,2089-2092,3576-3578,3580,3592,3594-3595,3598-3608,3610-3614
+  s_fdce17616d4c5a::t_d14c9626e5b23c 3579
+  s_fdce17616d4c5a::t_4c7483a74e8242 69,1040,3224-3227,3256-3257,3298-3299
+  s_fdce17616d4c5a::t_e91ff6ee20f703 2087-2088,3593
+  s_fdce17616d4c5a::t_a3d70c7524b360 2067,2074-2077,3609
+  s_fdce17616d4c5a::t_b8bbf4a64675a2 3596-3597
+  s_fdce17616d4c5a::t_4b1477c52bba52 3615
+test/registered/unit/test_server_args_cli_metadata.py
+  s_fdce17616d4c5a::t_a3d70c7524b360 48-49,150-159,164-196,201-205
+  s_fdce17616d4c5a::t_8a83ca55b31804 160-163,197-200
+  s_fdce17616d4c5a::t_bbb64125e74e00 206
+test/registered/unit/utils/test_weight_versions.py
+  s_fdce17616d4c5a::t_4369c8b02b61b4 471-478,485
+test/registered/unit/managers/test_schedule_batch_prepare_for_decode.py
+  s_fdce17616d4c5a::t_8a83ca55b31804 112-116
+  s_fdce17616d4c5a::t_7f68debfcdc73e 8,152,170,176,206,226
+  s_fdce17616d4c5a::t_947139a68815bd 3-4,14-19,33-34,39,43-47,51-62,103-111,117-151,153-166,175,177-205,207-225,227-240
+  s_fdce17616d4c5a::t_b6c1ae187aa952 70-71
+  s_fdce17616d4c5a::t_b8bbf4a64675a2 167-169,171-174
+  s_fdce17616d4c5a::t_8ff70c65b3f913 241-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a01de6a7c4da41e641f1e4f1bf844706228c73fd",
+  "prompts": {},
+  "sessions": {
+    "s_fdce17616d4c5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239f0-58c0-7b91-b38b-7bbb9ce9ac57",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "清声 <fw222241@antgroup.com>"
+    }
+  }
+}

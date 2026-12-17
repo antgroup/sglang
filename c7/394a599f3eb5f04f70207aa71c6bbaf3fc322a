@@ -1,0 +1,61 @@
+docs/asystem/eplb_sequence_recorder.md
+  h_039687e733652b 95-135,138-141
+python/sglang/kernels/ops/moe/sequence_counts.py
+  h_039687e733652b 52-217
+python/sglang/srt/eplb/expert_distribution.py
+  h_039687e733652b 127-139,206-207,221-233,240,247,253-255,264-269,272-281,285-330
+python/sglang/srt/eplb/online_sequence_counts.py
+  h_039687e733652b 77-155,166-167,169-173,180-271,272-406,418,425,432,434,438,448,480,482,484-498,500-524,526-530,599,633-639
+python/sglang/srt/eplb/sequence_counts.py
+  h_039687e733652b 5,10-21,30,35-37,60-63,67,98-102,114-218,229-232,237,241-271,286-287,300-301,318,322-340,346-347,349,367,369,371-373,381-382,555,557-559,563-602,657,718,757,782-866,878,884,886-889,897-951,993-1006,1008
+python/sglang/srt/layers/moe/topk.py
+  h_039687e733652b 548,636,2014,2018
+  s_c34399b1839882::t_b44a92d77561b8 2497-2504,2528-2530,2546
+  s_c34399b1839882::t_5924c61bb22d22 2496,2518-2519
+python/sglang/srt/managers/schedule_batch.py
+  h_039687e733652b 1149,1766,2605,2608-2612,2618,2621-2639,2664-2672,3516
+python/sglang/srt/managers/scheduler.py
+  h_039687e733652b 4241-4242,4258-4259,4611,5277-5281,5286,5297-5304,5310-5317
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_039687e733652b 143,2327-2350,2354-2365,2568-2580,2598
+python/sglang/srt/model_executor/model_runner.py
+  h_039687e733652b 1408-1416,1418-1421,1425,1430-1431,1455-1457,1473,1678-1692,1697-1698
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_039687e733652b 399-400,475-490
+python/sglang/srt/speculative/eagle_worker_common.py
+  h_039687e733652b 674-683
+test/manual/eplb/test_mtp_sequence_counts.py
+  h_039687e733652b 1-955
+test/manual/eplb/test_radix_block_routes.py
+  h_039687e733652b 15-16,470-936
+python/sglang/srt/eplb/radix_block_routes.py
+  h_039687e733652b 148-156,241-325,457
+python/sglang/srt/mem_cache/radix_cache.py
+  h_039687e733652b 505-510,564-569
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_039687e733652b 742-747,838-843
+test/manual/eplb/test_sequence_routing_admission.py
+  s_c34399b1839882::t_9ab17b6277c343 31-32,52-56,74,193-206
+  s_c34399b1839882::t_3d15a7260ea36f 207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c7394a599f3eb5f04f70207aa71c6bbaf3fc322a",
+  "prompts": {},
+  "humans": {
+    "h_039687e733652b": {
+      "author": "淳肇 <syb544241@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c34399b1839882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2086d-382b-73d0-b1f8-53fcfbb198d8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

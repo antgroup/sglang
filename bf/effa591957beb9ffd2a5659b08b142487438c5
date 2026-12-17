@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  s_3d09a3e3306d12::t_ea4dbb597788d8 288,305,308-309,317,334
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_021439ac15ae24 559,564,566,570,607,613-616,642
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_3d09a3e3306d12::t_63140eca545b76 145,147,155-156
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  s_3d09a3e3306d12::t_c208884b5f511b 631,701,725-728,730-731,854-868
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bfeffa591957beb9ffd2a5659b08b142487438c5",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

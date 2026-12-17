@@ -1,0 +1,48 @@
+docker/Dockerfile
+  h_0eaad948cda463 31,450,837-850
+docker/ant/README.md
+  h_0eaad948cda463 35
+docker/ant/aci/sglang_runtime.aci.yml
+  h_0eaad948cda463 40
+python/sglang/srt/entrypoints/warmup.py
+  h_0eaad948cda463 3,5-7,27-376
+python/sglang/srt/environ.py
+  h_0eaad948cda463 45-71,97-100,102-111,134,150,155,183-184,227,241,938-939,941,996-1002,1027,1056-1058,1477-1481,1496-1497,1682-1755,1758-1807,2302-2304,2319-2328,2336-2337,2452-2454,2643-2646,2978-3073
+python/sglang/srt/managers/gpu_occupancy_tracker.py
+  h_0eaad948cda463 1-228
+python/sglang/srt/model_executor/runner/decode_bucket_hist.py
+  h_0eaad948cda463 1-250
+python/sglang/srt/observability/metrics_collector.py
+  h_0eaad948cda463 713
+python/sglang/srt/observability/pd_ttft.py
+  h_0eaad948cda463 1-212
+python/sglang/srt/observability/req_time_stats.py
+  h_0eaad948cda463 18,21,31,38,59-92,317,394-395,397-412,422,427-429,709,711,760,802-858,861,903,915-917,1000-1007,1009-1010,1047-1053,1057-1062,1083-1093,1099-1128,1142,1145-1152,1154-1155,1164-1180,1183-1186,1510-1576,1588-1590
+python/sglang/srt/utils/compile_cache.py
+  h_0eaad948cda463 2-3,6-7,36-37,253-256,291-391,415-416,418-419,434-445,449,459-472
+python/sglang/srt/utils/log_utils.py
+  h_0eaad948cda463 227-233,262,278-347
+python/sglang/srt/utils/network.py
+  h_0eaad948cda463 271-294,300-301,314-315,322-323
+python/sglang/srt/utils/sync_debug_helper.py
+  h_0eaad948cda463 1-187
+test/registered/unit/disaggregation/test_pd_ttft.py
+  h_0eaad948cda463 1-220
+test/registered/unit/test_environ.py
+  h_0eaad948cda463 13-20,286-305
+test/registered/unit/utils/test_async_file_logging_and_cp_stats.py
+  h_0eaad948cda463 1-214
+test/registered/unit/utils/test_v12_observability_enablers.py
+  h_0eaad948cda463 1-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "332dd4016bfe6a848afe8a4ab5b3d2051e362026",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
