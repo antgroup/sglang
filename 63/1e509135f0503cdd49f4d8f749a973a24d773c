@@ -1,0 +1,29 @@
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_70f332cc24f60d::t_98834b2c381c24 629-635,772,777-782
+python/sglang/kernels/ops/moe/silu_and_mul_clamp.py
+  s_70f332cc24f60d::t_98834b2c381c24 3
+python/sglang/srt/layers/quantization/fp8.py
+  s_70f332cc24f60d::t_98834b2c381c24 3005,3015-3017
+python/sglang/srt/models/bailing_moe_v3.py
+  s_70f332cc24f60d::t_98834b2c381c24 894-895,899,902-903,907-934,979-984
+test/registered/kernels/test_cutlass_gemm1_limit.py
+  s_70f332cc24f60d::t_98834b2c381c24 17
+test/registered/unit/layers/moe/test_bailing_dual_clamp_port.py
+  s_70f332cc24f60d::t_98834b2c381c24 1-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "631e509135f0503cdd49f4d8f749a973a24d773c",
+  "prompts": {},
+  "sessions": {
+    "s_70f332cc24f60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2127f-695e-7062-9de8-d304a3ea5b3c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
