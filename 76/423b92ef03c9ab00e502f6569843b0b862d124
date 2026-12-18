@@ -1,0 +1,58 @@
+test/registered/unit/layers/quantization/test_humming_pad_multiples.py
+  s_284ba2788950c7::t_2190d342fc042b 101-103,105-106,109-125
+  s_284ba2788950c7::t_5808a267b81929 126
+docs/advanced_features/ling_mxfp4_h20_optimizations.md
+  s_284ba2788950c7::t_9d929ebf0a6587 1-144
+test/manual/ling_mxfp4/test_routed_silu_quant.py
+  s_284ba2788950c7::t_2190d342fc042b 1-189
+test/manual/ling_mxfp4/test_wrapper_gemv.py
+  s_284ba2788950c7::t_2190d342fc042b 1-242
+test/registered/unit/layers/moe/test_router_input_cast.py
+  s_284ba2788950c7::t_143602488323fc 1-290
+test/manual/ling_mxfp4/test_shared_pad_quant.py
+  s_284ba2788950c7::t_2190d342fc042b 1-144
+test/manual/ling_mxfp4/README.md
+  s_284ba2788950c7::t_281cf0e44debbb 1-40
+python/sglang/kernels/ops/layernorm/router_cast_fused.py
+  s_284ba2788950c7::t_27d70ded887a0f 1-467
+python/sglang/kernels/ops/moe/exact_grouped_topk.py
+  s_284ba2788950c7::t_f4ea2205224d22 1-219
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  s_284ba2788950c7::t_0728a1d34ff315 4-8,330-339
+python/sglang/kernels/ops/moe/routed_silu_per_token_quant.py
+  s_284ba2788950c7::t_63c11aacd114af 1-93
+python/sglang/kernels/ops/moe/shared_silu_pad_quant.py
+  s_284ba2788950c7::t_efc1ed331461ab 1-69
+python/sglang/srt/layers/communicator.py
+  s_284ba2788950c7::t_45659a9e7f9324 794,806-807
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_284ba2788950c7::t_e418fd0e050221 6,235-238,373,379-400,500,589,661-670,1396
+python/sglang/srt/layers/moe/router_input_cast.py
+  s_284ba2788950c7::t_a2aa9aba9b303f 1-280
+python/sglang/srt/layers/moe/topk_shadow.py
+  s_284ba2788950c7::t_4c212aa567b610 1-103
+python/sglang/srt/layers/quantization/fp8.py
+  s_284ba2788950c7::t_0ba3e22d15ee8c 328-329,718-726,1107-1121
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_284ba2788950c7::t_31b9fb68beb5f2 1431-1444,1456-1473,1475-1493,1496
+python/sglang/srt/layers/quantization/humming_utils.py
+  s_284ba2788950c7::t_7924f7b88ec110 1,108-117
+python/sglang/srt/models/bailing_moe_v3.py
+  s_284ba2788950c7::t_98167d0f1d7649 7,101,650-664,822-839,1626,1628-1632,1650,1696-1697,1776,1785-1788,1794-1799,2556-2560,2566,2595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "76423b92ef03c9ab00e502f6569843b0b862d124",
+  "prompts": {},
+  "sessions": {
+    "s_284ba2788950c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b39-8f3a-7072-9f54-6eb58f4056dd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}
