@@ -1,0 +1,28 @@
+python/sglang/kernels/ops/speculative/dflash.py
+  h_1f940cd96f2dab 262,267-268,274-278,284,293-294,297,325
+python/sglang/kernels/ops/speculative/fused_kv_materialize.py
+  h_1f940cd96f2dab 426-442
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1f940cd96f2dab 1211-1213,1733-1734
+python/sglang/srt/models/dflash.py
+  h_1f940cd96f2dab 145-151,168-169,173
+python/sglang/srt/models/qwen4_exp.py
+  h_1f940cd96f2dab 2144,2152,2156-2158,2240-2243,2606-2609,2866-2869,2877-2879,2918-2922,3006-3010
+python/sglang/srt/models/qwen4_exp_mtp.py
+  h_1f940cd96f2dab 571
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_1f940cd96f2dab 268,2700-2703
+test/registered/unit/spec/test_dflash_logits.py
+  h_1f940cd96f2dab 11,118-119,121,137,146,181,200,218-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f41cf2c7534a553132c3c9e59f3fb787eddad57d",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

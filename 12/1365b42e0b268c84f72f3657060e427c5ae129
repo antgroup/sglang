@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/dsa/cp_split.py
+  h_4b260d30a53a95 11,16
+python/sglang/srt/entrypoints/http_server.py
+  h_4b260d30a53a95 25,39,316-445,569-585,3227,3460
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 342-353,1624-1628
+python/sglang/srt/hf_transformers/tokenizer.py
+  h_4b260d30a53a95 30,57,63,72-102,109-117,632-647
+python/sglang/srt/model_loader/loader.py
+  h_4b260d30a53a95 125,683-690,694,696-703,876-881
+python/sglang/srt/model_loader/weight_utils.py
+  h_4b260d30a53a95 1041-1130
+python/sglang/srt/utils/common.py
+  h_4b260d30a53a95 97
+python/sglang/srt/utils/compile_cache.py
+  h_4b260d30a53a95 1,3-4,6,10-11,38-40,62-66,295-458,463-471,491-497,504-506,508-515,517-540
+test/registered/unit/entrypoints/test_http_server_warmup.py
+  h_4b260d30a53a95 2,9-11,91-211
+test/registered/unit/model_loader/test_weight_utils.py
+  h_4b260d30a53a95 18,237-340
+test/registered/unit/tokenizer/test_tokenizers_backend_skip_retry.py
+  h_4b260d30a53a95 1-118
+test/registered/unit/utils/test_compile_cache.py
+  h_4b260d30a53a95 20,149,184,207,465-548
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "121365b42e0b268c84f72f3657060e427c5ae129",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

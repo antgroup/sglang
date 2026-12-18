@@ -1,0 +1,42 @@
+test/registered/unit/managers/test_disagg_idle_step_counters.py
+  s_b011c8af9b7561::t_8059fb968711d9 70,127,133,161
+test/registered/unit/managers/test_load_inquirer.py
+  s_b011c8af9b7561::t_8059fb968711d9 14,229-250,296-332
+  s_b011c8af9b7561::t_d718cf57747e17 333
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  s_b011c8af9b7561::t_8059fb968711d9 267,367-369,387-389,648-649,658-659,663-664,1142-1145
+sgl-router/tests/proxy/retry.rs
+  s_b011c8af9b7561::t_cd8bc4d2ced8d5 560-569,571-576
+test/registered/unit/managers/test_loadstat_wire.py
+  s_b011c8af9b7561::t_a85378ef41f116 3-4,9-12,16-17,40,48-59,62-65,138-143,158,251-256,274-293
+sgl-router/src/state/load_monitor/engine_reported_load.rs
+  s_b011c8af9b7561::t_a85378ef41f116 38-59,81-82,312-323,331,681-766,792,829,854-890
+  s_b011c8af9b7561::t_61da136b29027b 891-892
+python/sglang/srt/managers/load_snapshot.py
+  s_b011c8af9b7561::t_a85378ef41f116 63-67,210-218,279-284
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_b011c8af9b7561::t_eafb0139c07d9c 18,67,77,110-111,128-144,305-310,350-356
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_b011c8af9b7561::t_609de1914a834c 43,231-233,896-927
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4eedbafb6deeb31666aef9317b3bdbd7c8761a9a",
+  "prompts": {},
+  "sessions": {
+    "s_b011c8af9b7561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b9-7fa0-73f0-820b-8765fd16ac18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8059fb968711d9": 3,
+    "t_a85378ef41f116": 3,
+    "t_cd8bc4d2ced8d5": 3
+  }
+}

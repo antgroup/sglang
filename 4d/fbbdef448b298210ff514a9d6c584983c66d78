@@ -1,0 +1,65 @@
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_0eaad948cda463 48,62-65,560-561,571-575,607-612,621-634,639,647,649-655,666-667,670-681,743-750,1072-1081
+  h_0eaad948cda463 682,1082-1083
+python/sglang/srt/layers/attention/dsv4/sparse_prefill_utils.py
+  h_0eaad948cda463 163
+python/sglang/srt/models/deepseek_v4_v23_prefill_opts.py
+  h_0eaad948cda463 30,39-48,51-163,178,183-187,210-222,224-231,234-272,274-276,279-280,285-288
+  h_0eaad948cda463 49-50
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 150,153,161,171-173,182-186,256-265,288-289,301-302,305-307,547,552-556,562,759-760,762-763,765-766
+  h_0eaad948cda463 26,44-45,80-120,266-267,308,363,365,368-374,386-387,558-561,568,601,611-612,632,642-643,660-661,668-669,671,681,684,695-696,699,702-705,758,767-772,854-856,929-931
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_0eaad948cda463 10,24,39-41,45,62-63,78-81,84-91,105-125,127-130,134-181,183-204,207-236,238-248,257-258,262-265,331-333,342,363,390,393-394,396-398,405-419,421,424,426,431-435,441,448-468,478-479,482-486,495-498,629-631,642-656
+  h_0eaad948cda463 237,249,469-470
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 71-74,867,2427,2468-2481,3056,3447,3620-3690,3818,3866-3880,3958,4357,4889-4895
+  s_cf987cb95ef9e9::t_f5bda05d039e1a 3691
+python/sglang/srt/models/deepseek_v4_attn_proj.py
+  h_0eaad948cda463 30,32,195-206
+  h_0eaad948cda463 52-56,127-129,207-209
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  h_0eaad948cda463 11,17,38-41,156-161,177
+  s_cf987cb95ef9e9::t_4161cb3c020e25 12,18,36,42,162,175,178
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_0eaad948cda463 20,334,406-407,419-451,472,475-477,491-512,517,713,749,757
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  h_0eaad948cda463 19-21,285-290,299-300,328,348-360,371-374,495-496,541-554,556-619,630,632,637-638,640-641,647-664,700-702,705-712,714,726-734
+  h_0eaad948cda463 555,620-621
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 95-98,558-569,657-660
+  h_0eaad948cda463 570-571
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/kernel.cuh
+  h_0eaad948cda463 226,828
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_0eaad948cda463 19-20,30,224-228,236-237,264-270,273,278-306
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 568,570,577-606,617-618,623,630,644-648
+  h_0eaad948cda463 619
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_prefill_sm90.py
+  h_0eaad948cda463 288,397-399,468-470,558-559,605-607
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 25,34,52-58,67,111,164-171,673,676-681,683-686,691,750-757,779-793,796-808,810,822,826-828,834-852,860,864-865,867-891,894-905,917-919,936,939,943-956,959-964,966-972,974,978-980,982-988,1007-1012,1081-1082,1118,1120-1123,1128,1130-1132,1139,1142,1152-1156,1162-1167,1169-1174,1178-1181,1184-1202,1221-1223,1227-1229,1342-1353,1426,1429-1451,1485-1590,1592-1613,1628,1673-1674,1775,1780,1783,1798-1804,1806-1827,1834,1836,1838
+  h_0eaad948cda463 144-145,809,866,1066-1072,1074-1080,1106-1113,1124-1127,1129,1143-1146,1157,1159,1161,1168,1177,1182-1183,1203,1214-1216,1219-1220,1237-1243,1335-1341,1371,1419,1422-1425,1427-1428,1460-1461,1478-1484,1591,1620,1623,1626-1627,1629,1656,1672,1676-1677,1774,1778-1779,1786-1788,1793,1805,1828-1830,1837,1839,1841,1847-1849
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4dfbbdef448b298210ff514a9d6c584983c66d78",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_cf987cb95ef9e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251c6-e5a7-7db2-ae13-52a4b1b7475d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

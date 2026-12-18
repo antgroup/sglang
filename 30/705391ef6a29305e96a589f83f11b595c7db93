@@ -1,0 +1,36 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_62fa24c3215f43 548,551-558,586
+  s_f5a50be0fc3a60::t_e30ce53421eedc 428-454,458-475,482-495,520-523,978,1013,1023,1027,1150,1905-1919
+  s_f5a50be0fc3a60::t_a3db192c175f82 455-457,1125-1127
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_696a6684806bab 56,75-76
+python/sglang/srt/layers/moe/moe_runner/ling_h20_tuning.py
+  s_f5a50be0fc3a60::t_9fd575415b53ca 89-100,104-107
+  s_f5a50be0fc3a60::t_696a6684806bab 77-88,101-103,108-113,178-186
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_696a6684806bab 35
+test/registered/unit/layers/moe/test_humming_runner.py
+  s_f5a50be0fc3a60::t_9fd575415b53ca 121-126
+  s_f5a50be0fc3a60::t_696a6684806bab 118,120,127,169-171
+test/registered/unit/models/test_bailing_vl_loader.py
+  s_f5a50be0fc3a60::t_a3db192c175f82 158-159
+  s_f5a50be0fc3a60::t_88c60057a9129e 136-157,160-162
+python/sglang/srt/environ.py
+  s_f5a50be0fc3a60::t_e30ce53421eedc 1421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "30705391ef6a29305e96a589f83f11b595c7db93",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
