@@ -10,6 +10,8 @@ test/registered/unit/test_server_args_cli_metadata.py
   s_f5a50be0fc3a60::t_aae7b270361461 58
 python/sglang/srt/mem_cache/kv_cache_builder.py
   s_f5a50be0fc3a60::t_54b512e6cef8d1 472
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_b33122948828d3::t_9e6363a210e9bc 72
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -61,6 +63,14 @@ python/sglang/srt/mem_cache/kv_cache_builder.py
         "model": "gpt-6.1-sol"
       },
       "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    },
+    "s_96fd01fde03dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cd1-d180-7e43-aa4d-9159e490b90a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
     },
     "s_b14285be246c92": {
       "agent_id": {
