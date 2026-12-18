@@ -1,13 +1,17 @@
 python/sglang/srt/speculative/eagle_utils.py
   s_964db4a4eef22f::t_a64d96da2034be 882,891
 python/sglang/kernels/jit/csrc/occupancy/cluster_probe.cuh
-  s_f5a50be0fc3a60::t_cbcd9a7581e44f 1-4,5-33,36,40,43-57
+  s_f5a50be0fc3a60::t_cbcd9a7581e44f 1-4,5-33,5-24,28-32,36,40,43-57,46-51,53-57
 python/sglang/kernels/jit/utils/occupancy.py
   s_f5a50be0fc3a60::t_cbcd9a7581e44f 1-53
 python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
   s_f5a50be0fc3a60::t_cbcd9a7581e44f 11
 python/sglang/srt/mem_cache/kv_cache_builder.py
   s_f5a50be0fc3a60::t_54b512e6cef8d1 349
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_b33122948828d3::t_9e6363a210e9bc 75
+test/registered/unit/test_server_args_cli_metadata.py
+  s_f5a50be0fc3a60::t_aae7b270361461 46
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -59,6 +63,22 @@ python/sglang/srt/mem_cache/kv_cache_builder.py
         "model": "gpt-6.1-sol"
       },
       "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    },
+    "s_96fd01fde03dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cd1-d180-7e43-aa4d-9159e490b90a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    },
+    "s_980ebff05bb2ff": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_980ebff05bb2ff",
+        "model": "unknown"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
     },
     "s_b14285be246c92": {
       "agent_id": {
