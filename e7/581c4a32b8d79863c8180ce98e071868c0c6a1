@@ -1,0 +1,31 @@
+python/sglang/srt/environ.py
+  s_2e5a08ac58a11d::t_4f8013661d4aad 263
+python/sglang/srt/layers/quantization/dcp_q.py
+  s_2e5a08ac58a11d::t_4fb3e7f33ef872 1-48
+python/sglang/srt/model_executor/model_runner.py
+  s_2e5a08ac58a11d::t_535ad6325fa328 970,984-994,1002
+python/sglang/srt/models/bailing_moe_v3.py
+  s_2e5a08ac58a11d::t_e99852a5c2104f 5000-5004
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_2e5a08ac58a11d::t_1718ec9ff0f35c 136-147,324,437,533
+python/sglang/srt/models/deepseek_v2.py
+  s_2e5a08ac58a11d::t_404e837428c6bc 1921
+test/srt/models/test_dcp_mxfp8_q.py
+  s_2e5a08ac58a11d::t_d920e30fe4b3ef 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e7581c4a32b8d79863c8180ce98e071868c0c6a1",
+  "prompts": {},
+  "sessions": {
+    "s_2e5a08ac58a11d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287f2-0b51-7651-b513-7f931274b3d6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

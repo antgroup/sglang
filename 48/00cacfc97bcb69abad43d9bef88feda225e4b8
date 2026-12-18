@@ -1,0 +1,29 @@
+patches/n0_increment.patch
+  s_15f8448037f6d1::t_10eef1a8d1c2ec 1-1264
+scripts/serve_n0_bond0.sh
+  s_15f8448037f6d1::t_4c433f8a637b89 1-9
+scripts/serve_n1_bond0.sh
+  s_15f8448037f6d1::t_5fc8571b70e09e 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4800cacfc97bcb69abad43d9bef88feda225e4b8",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_13859d1bcafc80": 1,
+    "t_404f68ce4e246a": 1,
+    "t_df8b2f9a7d6044": 1,
+    "t_fcd6d11f84fd59": 1
+  }
+}
