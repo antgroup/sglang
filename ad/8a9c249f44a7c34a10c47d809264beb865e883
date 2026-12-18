@@ -1,0 +1,25 @@
+test/registered/unit/speculative/test_dsv41_v221_verify_graph.py
+  s_d0f01a3ac35a30::t_f3ce5cb98d5ed6 5-6,123,163-168,173,179-180,183,189,216-220,237-238,256-257,261-265
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  s_d0f01a3ac35a30::t_f3ce5cb98d5ed6 22-23,597-603,841-849
+test/registered/core/test_dsv41_v221_decode_verify_graph.py
+  s_d0f01a3ac35a30::t_c2565095621b96 1119-1121,1123-1128,1132-1139
+  s_d0f01a3ac35a30::t_f3ce5cb98d5ed6 1103-1118,1122,1129-1131,1140-1148
+  s_d0f01a3ac35a30::t_0b5c58fe6c174a 1102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ad8a9c249f44a7c34a10c47d809264beb865e883",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

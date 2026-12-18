@@ -1,0 +1,86 @@
+python/sglang/srt/disaggregation/decode.py
+  h_cbb782975e944c 3050-3054
+python/sglang/srt/environ.py
+  h_cbb782975e944c 1032
+python/sglang/srt/managers/schedule_batch.py
+  h_cbb782975e944c 214-215,223-226,1109,1267-1269,2239-2241,2858
+python/sglang/srt/managers/schedule_policy.py
+  h_cbb782975e944c 1529-1530
+python/sglang/srt/managers/scheduler.py
+  h_cbb782975e944c 456-458,2832-2834,2942-2950,2977,3006,3136-3138,3147,3152-3156,3390-3423,3435-3439,3446,3452-3454,3583,3622-3625,3632,3695,4144-4150,4501-4503,4887,4919,4942
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_cbb782975e944c 386-395,491-500
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  h_cbb782975e944c 78-80,110
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  h_cbb782975e944c 22,79,92,98-109,383-385
+python/sglang/srt/mem_cache/cache_init_params.py
+  h_cbb782975e944c 57
+python/sglang/srt/mem_cache/hicache_storage.py
+  h_cbb782975e944c 128-134
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  h_cbb782975e944c 5,96-133,567,570-572,587,602-605,1325-1332,1358-1369,1398-1406,1421,1434,1483-1489,1640-1646,1714-1722,2219-2231
+python/sglang/srt/mem_cache/hybrid_cache/linker_pool_assembler.py
+  h_cbb782975e944c 1-916
+python/sglang/srt/mem_cache/kv_cache_builder.py
+  h_cbb782975e944c 316-317
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_cbb782975e944c 102
+python/sglang/srt/mem_cache/mla_host_dedup.py
+  h_cbb782975e944c 1-212
+python/sglang/srt/mem_cache/registry.py
+  h_cbb782975e944c 111-113,199-222
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_direct_linker.py
+  h_cbb782975e944c 1-773
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  h_cbb782975e944c 8,24,109-128,188-193,287-292,296-324,443-447,457-461,529-533,540-560,576-577,579-580,611,838-888,896-904,909-911,998-1002,1005,1023,1029,1031-1032,1039-1043,1046-1047,1049-1050,1070
+python/sglang/srt/mem_cache/storage/umbp/umbp_direct_linker.py
+  h_cbb782975e944c 1-1011
+python/sglang/srt/mem_cache/storage/umbp/umbp_host_allocator.py
+  h_cbb782975e944c 48-50,68-79,114-119,121-126
+python/sglang/srt/mem_cache/storage/umbp/umbp_store.py
+  h_cbb782975e944c 41-42,51-52,141-144,175-176,188-190,201,252-253,255-258,266-267,282,291-296,491-512,514-515,520-523,525,528,532-556,591-594,668-669,711-756,767-785,929,932,1014,1017-1046,1050-1052,1054-1085,1087-1088,1091,1096,1101-1106,1114-1120,1122-1159,1161-1162,1165,1167,1388,1390-1393,1399-1430,1433-1434,1437,1442-1447,1455-1459,1466,1481,1486-1488,1517-1521,1523-1529,1531-1536,1550
+python/sglang/srt/mem_cache/unified_cache/components/__init__.py
+  h_cbb782975e944c 11-12,25-26
+python/sglang/srt/mem_cache/unified_cache/components/full_component.py
+  h_cbb782975e944c 10,26-27,32,431-495
+python/sglang/srt/mem_cache/unified_cache/components/mamba_component.py
+  h_cbb782975e944c 32-33,666-728
+python/sglang/srt/mem_cache/unified_cache/components/swa_component.py
+  h_cbb782975e944c 9,36-37,274,295-299,306-310,318-322,334-338,353,379-383,403,408-412,947-1039
+python/sglang/srt/mem_cache/unified_cache/components/tree_component.py
+  h_cbb782975e944c 92-101,103-104,396,413,719-749
+python/sglang/srt/mem_cache/unified_cache/linker_config.py
+  h_cbb782975e944c 1-52
+python/sglang/srt/mem_cache/unified_cache/linker_factory.py
+  h_cbb782975e944c 1-96
+python/sglang/srt/mem_cache/unified_cache/linker_mla_dedup.py
+  h_cbb782975e944c 1-85
+python/sglang/srt/mem_cache/unified_cache/session_ref_tracker.py
+  h_cbb782975e944c 54,72
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  h_cbb782975e944c 1-975
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_cbb782975e944c 124,374,398,849-854,882-889,931-934,1001-1005,1017,1031,1056-1060,1072-1073,1130,1189,1989,1996
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_cbb782975e944c 4,9,84-87,98,250,353-374,376-377,528-529,551-557,966-974,977-980,1164-1169,1175-1178,1909-1910,2130-2131,2753-2754,2787-2811,2814-2831,2892-2893,2999,3005-3007,3016-3018,3021-3023
+python/sglang/srt/observability/metrics_collector.py
+  h_cbb782975e944c 2417-2556
+python/sglang/srt/observability/ray_wrappers.py
+  h_cbb782975e944c 302
+python/sglang/srt/server_args.py
+  h_cbb782975e944c 2958-2997,3386,8586-8592
+python/sglang/srt/speculative/base_spec_worker.py
+  h_cbb782975e944c 240,273-277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ae2c2ab3df6a9a2e1ffd20b2050d36b12d2f4514",
+  "prompts": {},
+  "humans": {
+    "h_cbb782975e944c": {
+      "author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  }
+}

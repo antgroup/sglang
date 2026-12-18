@@ -1,0 +1,35 @@
+test/unit/kernels/test_linear_verify_pad_dummy_zeroing.py
+  s_4b8d795968f58e::t_a24dc3b679220b 1-289
+  s_4b8d795968f58e::t_8899e0738ec2ee 290-292
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  s_4b8d795968f58e::t_49ad9a79d130bb 74-83
+  s_4b8d795968f58e::t_66d1639d360e5b 325-330
+  s_4b8d795968f58e::t_34d3d112443aee 73
+python/sglang/kernels/ops/attention/linear/fused_kda_conv_recurrent_verify.py
+  s_4b8d795968f58e::t_66d1639d360e5b 163,165
+  s_4b8d795968f58e::t_49ad9a79d130bb 162,166,403
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_4b8d795968f58e::t_66d1639d360e5b 1238-1250,1253-1256
+  s_4b8d795968f58e::t_83a04402bcbdee 1257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "083e8a9a1bf2e983ce369833be53c109fe2c20a6",
+  "prompts": {},
+  "sessions": {
+    "s_4b8d795968f58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27373-e7c0-7080-8cd5-6d102ebc5d6b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_49ad9a79d130bb": 1,
+    "t_66d1639d360e5b": 1,
+    "t_a24dc3b679220b": 1
+  }
+}

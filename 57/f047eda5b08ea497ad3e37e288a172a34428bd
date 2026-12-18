@@ -1,0 +1,80 @@
+test/registered/unit/layers/test_dsv4_nonpaged_indexer.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 46-86
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  s_da8746d2e1146d::t_6302663d8a1a5e 168-188,360,388,439-443
+python/sglang/srt/environ.py
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 1711-1713
+test/registered/unit/eplb/test_expert_location_updater.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 1-136
+python/sglang/srt/eplb/expert_location_updater.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 232-239,427-429,478-480
+python/sglang/srt/layers/moe/mega_moe.py
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 36-39,398
+  s_da8746d2e1146d::t_9254a07cfdd43f 703
+  s_da8746d2e1146d::t_6302663d8a1a5e 188,195,381
+  s_da8746d2e1146d::t_a5c9a3a98af589 401-404,408
+python/sglang/srt/layers/moe/mega_moe_sm90.py
+  s_da8746d2e1146d::t_9254a07cfdd43f 90,108-112,136,157
+  s_da8746d2e1146d::t_6302663d8a1a5e 50,52,236,272,298,319
+  s_da8746d2e1146d::t_875ad9518bdc91 22-24
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 122-127,130-131,135
+python/sglang/srt/layers/moe/mega_moe_sm90_weight_reuse.py
+  s_da8746d2e1146d::t_a5c9a3a98af589 61-63,78-82,109-112
+  s_da8746d2e1146d::t_a6056bec0637df 88-89
+  s_da8746d2e1146d::t_7a6a4bbb315c84 90
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 1-60,64-77,83-87,91-108,113-117
+test/registered/unit/layers/moe/test_sm90_mxfp4_weight_reuse.py
+  s_da8746d2e1146d::t_8a8cc853120919 13,70,73,78-80,111,113
+  s_da8746d2e1146d::t_a5c9a3a98af589 14-15
+  s_da8746d2e1146d::t_a6056bec0637df 1-12,16-69,71-72,74-77,81-110,112,114-131
+python/sglang/benchmark/serving.py
+  s_4a96c03a17d84c::t_84a66b0601b88b 377
+  s_4a96c03a17d84c::t_ef2919f0847b00 361-368,381
+python/sglang/srt/layers/attention/dsv4/metadata.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 25,217-222
+test/registered/unit/bench/test_bench_serving_prompt_len.py
+  s_4a96c03a17d84c::t_dfb9b15538fb63 9,14,59-73,154-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57f047eda5b08ea497ad3e37e288a172a34428bd",
+  "prompts": {},
+  "sessions": {
+    "s_4a96c03a17d84c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a8f-d7e4-7041-9c79-41433b35d05a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_da8746d2e1146d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d9b-af97-7270-b8c0-7b9bf56db0dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0914d6fb0f8261": 14,
+    "t_1d43cd8e266668": 13,
+    "t_242fac0d7183f0": 13,
+    "t_61242dc4d1f800": 14,
+    "t_6302663d8a1a5e": 23,
+    "t_84a66b0601b88b": 3,
+    "t_9254a07cfdd43f": 25,
+    "t_a2802d0c27d5ef": 13,
+    "t_a2fd1b4b55ed2c": 13,
+    "t_a5c9a3a98af589": 27,
+    "t_a6056bec0637df": 25,
+    "t_b27d2ef2361fb2": 14,
+    "t_bf63990a0713e5": 13,
+    "t_ddadeb7b40a514": 25,
+    "t_f7923c2e7cbdde": 13,
+    "t_f9c68b362915ea": 13,
+    "t_fe6f4d8daadbcb": 25
+  }
+}

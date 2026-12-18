@@ -1,0 +1,43 @@
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-493
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/entry.cuh
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-117
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_splitkv_sm90/entry.cuh
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-203
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_splitkv_sm90.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-211
+python/sglang/srt/layers/attention/dsa/dsa_metadata_manager.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 102-105,197-200
+python/sglang/srt/layers/attention/dsa/dsa_backend_kpool.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 56-59,64-65
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 41-44,945-968,1907,2063-2064,2265,2649,4020-4031,5088-5093,5127,5342-5347
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 3844-3854
+python/sglang/kernels/jit/csrc/glm53_sparse_mla_q8kv8_sm90/kernel.cuh
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-1264
+test/registered/kernels/ops/attention/test_glm53_sparse_mla_q8kv8_sm90.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-174
+python/sglang/srt/layers/attention/dsa/dsa_backend_mtp_precompute.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 73-80,176,224,310,375
+test/registered/unit/layers/attention/test_glm53_sparse_mla_dispatch.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-655
+test/registered/unit/models/test_dsa_fp8_prefix_backend.py
+  s_3e4a55f3f80e4f::t_addd88ba1d7ace 1-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69b26466fd3d6078fe2330295b2cf527270e493d",
+  "prompts": {},
+  "sessions": {
+    "s_3e4a55f3f80e4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a03c24-ee4c-7c60-879b-38244e8233f3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

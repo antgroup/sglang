@@ -1,0 +1,31 @@
+benchmark/kernels/flash_ag_shared/mega_xor.py
+  s_1e91ba4ea30a16::t_57b5ca78f91b6d 74,80-87
+benchmark/kernels/flash_ag_shared/launch.sh
+  s_1e91ba4ea30a16::t_a76a52e8cf3a03 6-10,19
+benchmark/kernels/flash_ag_shared/joint.py
+  s_1e91ba4ea30a16::t_a76a52e8cf3a03 77,99-101
+benchmark/kernels/flash_ag_shared/stack.py
+  s_1e91ba4ea30a16::t_be7734ac67d87f 1-184,187-291,293-324,326-329
+  s_1e91ba4ea30a16::t_802462dfa5ee85 185-186,292,325
+benchmark/kernels/flash_ag_shared/finalists.py
+  s_1e91ba4ea30a16::t_802462dfa5ee85 16-31,72
+benchmark/kernels/flash_ag_shared/bench.py
+  s_1e91ba4ea30a16::t_802462dfa5ee85 35-58,155,160,242-245,251-253,260-261,379-381,558,590,653,693-697
+  s_1e91ba4ea30a16::t_a76a52e8cf3a03 276,278,309-310,315,329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6582166a91eee5095028fe083d55940fad4463b6",
+  "prompts": {},
+  "sessions": {
+    "s_1e91ba4ea30a16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fc2-9011-7562-8db6-0ee7c6056c05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

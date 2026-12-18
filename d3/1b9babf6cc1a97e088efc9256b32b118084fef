@@ -1,0 +1,48 @@
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 764-767
+python/sglang/srt/function_call/deepseekv32_detector_v8.py
+  h_0eaad948cda463 338-339,342,346-369,371-374
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 448-450,466-469
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 168-170
+python/sglang/srt/layers/cp/padding.py
+  h_0eaad948cda463 69-70,74-83,85-97
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 25
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 44
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 37
+python/sglang/srt/layers/sampler.py
+  h_0eaad948cda463 100
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 18,234-244
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 2249-2251,2263-2268,2273
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_0eaad948cda463 552-555
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_0eaad948cda463 114-129,173-178
+python/sglang/srt/speculative/dflash_utils.py
+  h_0eaad948cda463 54
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_0eaad948cda463 214-216
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 95,1500,1510,1515,1550,1554,1564,1573,1583,1585,1591-1596,1609,1612-1613,1639,1650-1691,1704,1719,1726,1749-1755,1762-1779,1782-1784,1786-1788,1790-1796,1811,1820,1828,1865,1874,1882,1892,1894,1901-1902,1905-1907,1909-1911,2000-2008
+python/sglang/srt/utils/common.py
+  h_0eaad948cda463 879-886
+test/registered/unit/disaggregation/test_prefill_swa_last_chunk.py
+  h_0eaad948cda463 136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d31b9babf6cc1a97e088efc9256b32b118084fef",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+test/registered/kernels/ops/sampling/test_verify_temperature_softmax.py
+  s_f5a50be0fc3a60::t_a5fb9c923b88ec 30-36
+  s_f5a50be0fc3a60::t_ef54a04b0b1570 25-26,38-43
+python/sglang/kernels/ops/sampling/verify_temperature_softmax.py
+  s_f5a50be0fc3a60::t_93cbb457940ced 85-93
+  s_f5a50be0fc3a60::t_1e9a0d42233e6a 65-68,75,83-84,94,109-111,149-158,165,175
+  s_f5a50be0fc3a60::t_6db61b546761dd 69-74,76-80,95-108,159-164,168-173,178-185
+  s_f5a50be0fc3a60::t_9bb6ed25261b3d 81-82,166-167,174,176-177,186-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3af5b7a024ecb013b1327f7e7c1acd82a474d6ad",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
