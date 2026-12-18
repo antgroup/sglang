@@ -1,0 +1,23 @@
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_6e8ba46e49d7a5::t_d2af7744446963 32-34,38-47,57,59,69-79,81-101
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_6e8ba46e49d7a5::t_bbffdbc43dcc35 348,413-419,1703,2432-2447
+test/registered/attention/test_ling_fp8_prefill.py
+  s_6e8ba46e49d7a5::t_aa9631a014f7b6 330-375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6ab8e18180e4960ac33944fafcfb350930eb07c1",
+  "prompts": {},
+  "sessions": {
+    "s_6e8ba46e49d7a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a16-e3eb-70c1-93be-82ab67f8b585",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}

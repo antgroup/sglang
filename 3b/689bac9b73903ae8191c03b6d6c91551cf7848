@@ -1,0 +1,51 @@
+python/sglang/srt/disaggregation/decode_kvcache_offload_manager.py
+  s_91774119ccce52::t_8ad804598b7ea1 24,141-143,313-318,327-330,332
+python/sglang/srt/mem_cache/events.py
+  s_91774119ccce52::t_8ad804598b7ea1 92-94,106
+python/sglang/srt/managers/cache_controller.py
+  s_91774119ccce52::t_8ad804598b7ea1 45,1167
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  s_91774119ccce52::t_8ad804598b7ea1 42-43,595
+python/sglang/srt/disaggregation/decode_hicache_mixin.py
+  s_91774119ccce52::t_8ad804598b7ea1 89-90,129-135
+python/sglang/srt/managers/scheduler.py
+  s_91774119ccce52::t_8ad804598b7ea1 2842,2878-2879
+python/sglang/srt/mem_cache/hiradix_cache.py
+  s_91774119ccce52::t_8ad804598b7ea1 1498-1499,1506,1508,1780-1781,1785,1787
+python/sglang/srt/mem_cache/radix_cache.py
+  s_91774119ccce52::t_8ad804598b7ea1 74,76
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_91774119ccce52::t_8ad804598b7ea1 54,464,688
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_91774119ccce52::t_8ad804598b7ea1 1729-1730,1732,1776-1777
+python/sglang/srt/mem_cache/utils.py
+  s_91774119ccce52::t_8ad804598b7ea1 116-145,164,170-172,180-184,190,192,194-195
+test/registered/unit/mem_cache/test_mem_cache_utils.py
+  s_91774119ccce52::t_8af74e1addad92 59-60,338
+test/registered/unit/mem_cache/test_radix_cache_unit.py
+  s_91774119ccce52::t_8af74e1addad92 51-56,63-105
+  s_91774119ccce52::t_da817b2766b8d0 106-107
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_91774119ccce52::t_53423e58882a12 309-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3b689bac9b73903ae8191c03b6d6c91551cf7848",
+  "prompts": {},
+  "sessions": {
+    "s_91774119ccce52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28310-21bf-77e0-8080-3f41b5b437a3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_53423e58882a12": 6,
+    "t_8ad804598b7ea1": 5,
+    "t_8af74e1addad92": 5
+  }
+}

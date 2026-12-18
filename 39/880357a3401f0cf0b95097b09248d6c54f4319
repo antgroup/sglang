@@ -1,0 +1,38 @@
+python/sglang/kernels/ops/speculative/dspark/dspark_entropy.py
+  s_c050a148f13520::t_7b523bbcaa8461 20-21
+  s_c050a148f13520::t_f043fcb2268e09 1-18,22-60,67-99
+  s_c050a148f13520::t_1eae0e084b4411 19,61-66
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_c050a148f13520::t_f043fcb2268e09 5,452-461
+  s_c050a148f13520::t_1eae0e084b4411 449-451
+python/sglang/srt/managers/scheduler.py
+  s_c050a148f13520::t_0d3f5f347261a0 4584-4585
+python/sglang/srt/speculative/dspark_components/dspark_planner.py
+  s_c050a148f13520::t_1eae0e084b4411 452-454
+  s_c050a148f13520::t_0d3f5f347261a0 10,93-100,145,147-150,431,450-451,455-457,459-468,484-488,512-520
+python/sglang/srt/server_args.py
+  s_c050a148f13520::t_f043fcb2268e09 2691-2697
+test/registered/unit/spec/test_dspark_entropy.py
+  s_c050a148f13520::t_7b523bbcaa8461 1-17,24-30,32-57
+  s_c050a148f13520::t_1eae0e084b4411 18-23,31
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_c050a148f13520::t_f043fcb2268e09 13,83,189,199,295-301,309
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_c050a148f13520::t_0d3f5f347261a0 245,409-411,434-435,448-449,697
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "39880357a3401f0cf0b95097b09248d6c54f4319",
+  "prompts": {},
+  "sessions": {
+    "s_c050a148f13520": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2077d-a48a-73d1-be2a-e32c8cf822e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  }
+}

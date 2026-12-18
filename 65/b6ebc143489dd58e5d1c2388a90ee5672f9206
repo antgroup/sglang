@@ -1,0 +1,84 @@
+python/sglang/kernels/ops/attention/fla/layernorm_gated.py
+  h_0eaad948cda463 106-108,210-241,293,314,317-318,348-377,407-408
+python/sglang/kernels/ops/attention/linear/fused_gdn_gating.py
+  h_0eaad948cda463 7-8,112-162,173-215
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  h_0eaad948cda463 212-215,290-325,587-627,667-671,683-696,875-876
+python/sglang/srt/disaggregation/encoder/http_server.py
+  h_0eaad948cda463 45,68,75,273-278,300-301,328,398,756-758,764,778-780,802,805
+python/sglang/srt/disaggregation/encoder/mm_meta.py
+  h_0eaad948cda463 15,50,55,58-59,62-66,71-75
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  h_0eaad948cda463 76-87,243,252,266-274,296-303,307,322,329,732-735,963-971,975-986,1184-1186
+python/sglang/srt/disaggregation/encoder/runtime.py
+  h_0eaad948cda463 36,1028,1030-1035,1061,1892-1895,1898,1900-1902,1904-1920,1922-1927
+python/sglang/srt/disaggregation/encoder/server.py
+  h_0eaad948cda463 41,89-93,137,161-178,585,681,683,706,868-914,928-934,936-938,1283-1288,1294-1299,1304-1311,1314,1318-1321,1330-1343,1496,1536,1540-1542,1579,1581-1593,2074-2091,2112-2115,2126,2130,2193-2195,2593,2651-2662,2664-2688,2724-2731,2733-2735,2737-2739
+python/sglang/srt/environ.py
+  h_0eaad948cda463 888-892,1388-1389,1393-1394,1397-1398,1400-1403,1638-1641,1651-1655,1678-1690,2052-2054,2326-2337
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_0eaad948cda463 74-77,79-81,1651-1657,1671-1685,1706-1720
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  h_0eaad948cda463 24-26,52,56,68-70,81-88,295-412,688-691,721-877,885-886,1022-1023,1054-1062,1432-1435,1447,1674,1739-1750,1767,1940
+python/sglang/srt/layers/attention/linear/kernels/gdn_triton.py
+  h_0eaad948cda463 242,245-251,273
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  h_0eaad948cda463 79-82
+python/sglang/srt/layers/attention/qsa/qsa_indexer.py
+  h_0eaad948cda463 39,152-156,159,885-893
+python/sglang/srt/layers/attention/qsa/sparse_attn.py
+  h_0eaad948cda463 40-60,62-80,145-146,148,156,602,629-632,656-665,674-682,685-686,873,876-877,879-880,886-892,901
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  h_0eaad948cda463 1796-1797,1836-1837
+python/sglang/srt/layers/attention/vision.py
+  h_0eaad948cda463 53,57-63,117-150,1590-1628
+python/sglang/srt/layers/hc_hopper.py
+  h_0eaad948cda463 7-11,14-16,24-118,159-231,453-545,646-647,651-654,663-669,672-673,676,688-697,701-702,704,710-711,715-746,748-765
+python/sglang/srt/layers/hc_prefill_tp.py
+  h_0eaad948cda463 12,22-34,73-76,178-185,188-192,207-296
+python/sglang/srt/layers/hyperconnection.py
+  h_0eaad948cda463 26,29,34,177-179,186,232-233,235,312-326,416,426-439,532-533,539-540,543-548,551,580,611-613,634,648-662
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 725-740
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 16-19,285-344,346-385
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_0eaad948cda463 4,44,702,705-756,1194-1200,1203-1204,1244-1245,1254-1261,1405,1408-1410,1412-1435,1437-1438,1450-1451,1454,1456
+python/sglang/srt/layers/quantization/qwen38_fp8_proj.py
+  h_0eaad948cda463 13-17,23,30,38,45-47,49-50,57-61,63-65,83-84,98-161,183,187-229,231-232,241-245,252-256,260,265-288,291,306,308,314,318-332,346,367-369,382
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 44,49,141-307,418,580-765,770-802,805-856,858-864,866-869,871-873,875,880-883,887-890
+python/sglang/srt/models/qwen2_moe.py
+  h_0eaad948cda463 860-864,891-903
+python/sglang/srt/models/qwen3_5.py
+  h_0eaad948cda463 339-374,1168-1195
+python/sglang/srt/models/qwen3_vl.py
+  h_0eaad948cda463 20,38,96,102,120,162-167,172,190-212,453-456,535-548,552-570,572-574,580-581,1045-1072,1267-1277
+python/sglang/srt/models/qwen4_exp.py
+  h_0eaad948cda463 1714-1717,1738-1742,2004-2008,2014-2016,2034-2040,2042,2064-2067,2081-2094,3268-3276
+python/sglang/srt/models/qwen4_exp_mtp.py
+  h_0eaad948cda463 110,158-162,184-188,482-494,496-499,501-511,513-519
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  h_0eaad948cda463 7,404,416,446-449,518-561,1363
+test/registered/unit/disaggregation/test_qwen_encoder_async_isolation.py
+  h_0eaad948cda463 1-1047
+test/srt/models/test_qwen38_decode_fp8_gdn.py
+  h_0eaad948cda463 1-374
+test/srt/models/test_qwen38_gdn_qsa_prefill.py
+  h_0eaad948cda463 1-749
+test/srt/models/test_qwen38_hc_wave78.py
+  h_0eaad948cda463 1-372
+test/srt/models/test_qwen38_swapab_sched_vision.py
+  h_0eaad948cda463 1-937
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "65b6ebc143489dd58e5d1c2388a90ee5672f9206",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

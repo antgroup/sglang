@@ -1,0 +1,36 @@
+python/sglang/kernels/kda_kernels/csrc/attention/kda_prefill_gfx950.cu
+  h_1f940cd96f2dab 5-7,146-164,1290,1295,1299,1337,1340,1418,1421,1439,1444,1448,1480,1483,1493,1496,1704,1709,1713,1751-1757,1760,1789-1797,1800,2304,2314,2318,2363,2366-2367,2419,2422-2423,2455,2459,2463,2473-2476,2481,2485,2489,2497-2500,2503,2507,2511,2524-2529,2582-2631,2680,2689,2705,2714,2789,2791,2793,2801,2806,2810,2831,2886-2887,2933-2961
+python/sglang/kernels/ops/attention/fla/fused_recurrent.py
+  h_1f940cd96f2dab 639-659
+python/sglang/kernels/ops/attention/fla/kda_packed_decode_rowstream.py
+  h_1f940cd96f2dab 1-232
+python/sglang/kernels/ops/attention/linear/fused_kda_conv_recurrent_verify.py
+  h_1f940cd96f2dab 40-43,432-436,521-533,588-640
+python/sglang/kernels/ops/attention/linear/kda_gfx950_prefill.py
+  h_1f940cd96f2dab 75
+python/sglang/kernels/ops/attention/linear/kda_verify_gfx950_flydsl/__init__.py
+  h_1f940cd96f2dab 1-182
+python/sglang/kernels/ops/attention/linear/kda_verify_gfx950_flydsl/kernel.py
+  h_1f940cd96f2dab 1-445
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1f940cd96f2dab 8-10,513-516,1381,1400-1441,1623-1647,1657,1694-1698,1702,1784-1830
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_1f940cd96f2dab 8-15,41
+test/registered/kernels/ops/attention/test_fused_kda_conv_recurrent_verify.py
+  h_1f940cd96f2dab 7,14-16,20,65,242,330-535
+test/registered/kernels/ops/attention/test_kda_gfx950_prefill.py
+  h_1f940cd96f2dab 52-63,356-441
+test/registered/kernels/ops/attention/test_kda_packed_decode_rowstream.py
+  h_1f940cd96f2dab 1-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dad63f4dba6af85d8f1e83e7d8509654b274c92b",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

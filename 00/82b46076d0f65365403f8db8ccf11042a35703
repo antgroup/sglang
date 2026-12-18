@@ -1,0 +1,30 @@
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_82d93497b0546a::t_8336078557fb12 152-154,163-165
+  s_82d93497b0546a::t_c1e3980e672e4f 166
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  s_82d93497b0546a::t_8336078557fb12 328,330,332-340
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_82d93497b0546a::t_3e944695ff8ae4 789-806
+  s_82d93497b0546a::t_7b8736bea035d1 781,784-786,788,807-813
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0082b46076d0f65365403f8db8ccf11042a35703",
+  "prompts": {},
+  "sessions": {
+    "s_82d93497b0546a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268e4-d4a1-7c43-a54a-354aeb5eed1a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3e944695ff8ae4": 19,
+    "t_7b8736bea035d1": 19,
+    "t_8336078557fb12": 19
+  }
+}

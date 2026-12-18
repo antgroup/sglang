@@ -1,0 +1,31 @@
+test/manual/q38p/bench_gdn_graph_io.py
+  s_0b0ee2176077bc::t_80d4e153927888 1-14,18-34,36,38,40,43-46,50-53,56-57,59-67,69-71,73-79,81-84,87,90-91,93-94,96,98-100,112-114,117
+  s_0b0ee2176077bc::t_be88a2958cba2b 15-17,35,37,39,41-42,47,49,54-55,58,68,72,80,85-86,88-89,92,95,97,101-111,115-116,118-119
+  s_0b0ee2176077bc::t_fdea0a2a6a4ff2 48
+test/manual/q38p/check_gdn_padding.py
+  s_0b0ee2176077bc::t_6b2ef2db36e11b 8,16-20,99-125,130-136,144,147-149,162-179,183-186,190-198,200,202-205,207-209,211-213,216,226-227,229,235,237-240
+  s_0b0ee2176077bc::t_26251784fa5c52 126-129,137-143,145-146,150-161,180-182,187-189,199,201,206,228,230-234,236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ad80090ba0041f77d3cfcccb2df47b6ef1cc0de",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_26251784fa5c52": 3,
+    "t_6b2ef2db36e11b": 3,
+    "t_80d4e153927888": 3,
+    "t_be88a2958cba2b": 3,
+    "t_fdea0a2a6a4ff2": 3
+  }
+}

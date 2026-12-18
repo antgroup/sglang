@@ -1,0 +1,34 @@
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_e5916a8aabdb5a::t_9893a1d822b0d9 43-44,133-134,140,146,194-195,215
+python/sglang/srt/models/kimi_linear.py
+  s_e5916a8aabdb5a::t_9893a1d822b0d9 524-526
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e5916a8aabdb5a::t_9893a1d822b0d9 625,646,667
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_e5916a8aabdb5a::t_c6c416d1a8c738 157-167,418-419,607-608,634-635,671,691,826-829,831,1001-1002,1023-1024,1026,1029-1030,1033-1034,1036-1038,1041,1113-1114,1230-1231
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_e5916a8aabdb5a::t_913ab63d12450f 1,10,90-91,116,289-314,328-331,349-376
+  s_e5916a8aabdb5a::t_c04d332e675e32 315-327,332-348
+  s_e5916a8aabdb5a::t_65ae74d5226030 377-378
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fc727e3332ec84936958e8ff2c233e946a9105da",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_913ab63d12450f": 72,
+    "t_9893a1d822b0d9": 72,
+    "t_c6c416d1a8c738": 72
+  }
+}

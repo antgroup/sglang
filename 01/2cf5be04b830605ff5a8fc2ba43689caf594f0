@@ -1,0 +1,100 @@
+python/sglang/kernels/jit/csrc/kda_prefill/PROVENANCE.json
+  s_eecbf7f757e981::t_024afe098406b8 18-20
+  s_eecbf7f757e981::t_39f37fa1ef204d 1-17,21
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_launch.cu
+  s_eecbf7f757e981::t_b35dfd94c94692 1-395
+python/sglang/srt/models/bailing_moe_v3.py
+  s_eecbf7f757e981::t_c40220bc8cc6fb 2034-2042
+  s_eecbf7f757e981::t_26922b89c78c60 2043
+test/registered/kernels/ops/attention/test_ling_native_kda_sm90.py
+  s_eecbf7f757e981::t_418b8e64f58415 1-12,16-20,24-45,61,63-65,70-75,81-93,104-110,112-118,122,153-156,160-161,165,169-172
+  s_eecbf7f757e981::t_c8e402ff1c7e0f 13-15,21-23,46-60,62,66-69,76-80,94-103,111,119-121,123-152,157-159,162-164,166-168
+test/registered/unit/layers/attention/test_ling_native_kda_prefill.py
+  s_eecbf7f757e981::t_c36986237e7fab 307-319
+  s_eecbf7f757e981::t_fae61f69acd36a 10,306,320-321,327-331,342,353-354,359,363-365,372-378,393-395,438,442,445-451,458-470,486-492
+  s_eecbf7f757e981::t_c8e402ff1c7e0f 28-32,45-59,61-70,73-76,79-83,87-90,92-94,100-109,115-120,122-128,263-274,276,278-285,303-305,322-326,332-341,343-344,346-352,355-358,360-362,366-371,379-392,396-428,430-437,439-441,452-457,471-485,500-507,509-512,517-524,526-536,547-549,573-595,607-631,633-655,658-673
+  s_eecbf7f757e981::t_03c6d64d838262 4,134-137,148,168,179-182,191,210,215-217,224-227,244-247
+  s_eecbf7f757e981::t_4b53271bb33ef9 43-44,60,71-72,77-78,84-86,91,95-99,110-114,121,129-133,251-262,275,286-289
+  s_eecbf7f757e981::t_ed8cbc30ef3683 429,443-444,508,525
+  s_eecbf7f757e981::t_06f74f3beba1c8 138-147,150-162,164-166,169-178,183-190,192-209,211-214,218-223,228-243,248-250
+  s_eecbf7f757e981::t_08599efb72c150 1-3,5-9,11-27,33-42,290-302,493-499,513-516,537-546,550-572,596-606,632,656-657,674-679
+  s_eecbf7f757e981::t_870a77b7a16a00 149,163,167,345
+  s_eecbf7f757e981::t_735ace90139dc6 277
+python/sglang/srt/layers/attention/linear/kernels/kda_ling_sm90.py
+  s_eecbf7f757e981::t_735ace90139dc6 101-102,185-188
+  s_eecbf7f757e981::t_7073cda17906dc 82-89,93-96,190-191,204,220
+  s_eecbf7f757e981::t_c40220bc8cc6fb 1-21,26-81,98-100,103-107,112-115,131-133,140-141,144,147-150,168-169,172,177-178,180-184,189,192-196,201-203,205-206,227-228
+  s_eecbf7f757e981::t_c8e402ff1c7e0f 22-25,90-92,97,108-111,116-130,134-139,142-143,145-146,151-167,170-171,173-176,197-200,207-219,221-226
+  s_eecbf7f757e981::t_024afe098406b8 179
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_eecbf7f757e981::t_c40220bc8cc6fb 473-491,522-523,526-530,532-539,548-552,561,569
+  s_eecbf7f757e981::t_c8e402ff1c7e0f 524-525,540-547,555-556,559-560,959-961
+  s_eecbf7f757e981::t_26922b89c78c60 941-942
+  s_eecbf7f757e981::t_7073cda17906dc 553-554,557-558
+  s_eecbf7f757e981::t_06f74f3beba1c8 562-568
+  s_eecbf7f757e981::t_024afe098406b8 531
+python/sglang/kernels/jit/csrc/kda_prefill/fwd.h
+  s_eecbf7f757e981::t_0042ba3fbb3978 1-105
+python/sglang/kernels/jit/csrc/kda_prefill/entry.cuh
+  s_eecbf7f757e981::t_77f87c7e8f9b38 1-146
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel2.cuh
+  s_eecbf7f757e981::t_3e8fcde91307fb 1-958
+python/sglang/kernels/ops/attention/kda_fused_prefill.py
+  s_eecbf7f757e981::t_c1a1631acb1a67 1-119
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_eecbf7f757e981::t_c40220bc8cc6fb 26-27,238-239,254-256,258-260
+  s_eecbf7f757e981::t_26922b89c78c60 234,251,257
+  s_eecbf7f757e981::t_c8e402ff1c7e0f 240-250,252-253
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/utils.cuh
+  s_eecbf7f757e981::t_c1ac61c9db6536 1-442
+python/sglang/srt/environ.py
+  s_eecbf7f757e981::t_c40220bc8cc6fb 1594
+python/sglang/kernels/jit/csrc/kda_prefill/LICENSE
+  s_eecbf7f757e981::t_b65c922baa208d 1-21
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel1.cuh
+  s_eecbf7f757e981::t_7b9f29e158d008 1-558
+python/sglang/srt/models/bailing_mm_v3.py
+  s_eecbf7f757e981::t_024afe098406b8 28,107-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "012cf5be04b830605ff5a8fc2ba43689caf594f0",
+  "prompts": {},
+  "sessions": {
+    "s_eecbf7f757e981": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26951-63aa-7782-98d0-04d81d96cbed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0042ba3fbb3978": 11,
+    "t_024afe098406b8": 11,
+    "t_03c6d64d838262": 11,
+    "t_06f74f3beba1c8": 11,
+    "t_08599efb72c150": 11,
+    "t_26922b89c78c60": 11,
+    "t_39f37fa1ef204d": 11,
+    "t_3e8fcde91307fb": 11,
+    "t_418b8e64f58415": 11,
+    "t_4b53271bb33ef9": 11,
+    "t_7073cda17906dc": 11,
+    "t_735ace90139dc6": 11,
+    "t_77f87c7e8f9b38": 11,
+    "t_7b9f29e158d008": 11,
+    "t_870a77b7a16a00": 11,
+    "t_b35dfd94c94692": 11,
+    "t_b65c922baa208d": 11,
+    "t_c1a1631acb1a67": 11,
+    "t_c1ac61c9db6536": 11,
+    "t_c36986237e7fab": 11,
+    "t_c40220bc8cc6fb": 11,
+    "t_c8e402ff1c7e0f": 11,
+    "t_ed8cbc30ef3683": 11,
+    "t_fae61f69acd36a": 11
+  }
+}

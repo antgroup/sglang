@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/attention/kda_fused_prefill.py
+  s_f5a50be0fc3a60::t_dd91d66f3c1069 19
+test/registered/kernels/ops/attention/test_ling_sm90_kda_prefill.py
+  s_f5a50be0fc3a60::t_d4c5e8dedc7634 16,149-150,195,206
+  s_f5a50be0fc3a60::t_80697d7883a028 17,19-20,197
+python/sglang/kernels/jit/csrc/kda_prefill/entry.cuh
+  s_f5a50be0fc3a60::t_dd91d66f3c1069 19,22,57
+python/sglang/srt/layers/attention/linear/kernels/kda_ling_sm90.py
+  s_f5a50be0fc3a60::t_dd91d66f3c1069 34
+  s_f5a50be0fc3a60::t_a3263c157e1c41 39
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_f5a50be0fc3a60::t_a3263c157e1c41 799
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "926426ace9f66875990a1c71bf0baea6cce340a5",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

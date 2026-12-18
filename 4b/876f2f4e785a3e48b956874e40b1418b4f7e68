@@ -1,0 +1,51 @@
+python/sglang/srt/environ.py
+  s_486f210bd49153::t_a390b583cb5733 2365-2366
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_486f210bd49153::t_66dade81adeaae 466
+  s_486f210bd49153::t_6d8ee75dac9ba5 469,471
+  s_486f210bd49153::t_98f3291009c345 2249-2250,2284,2286,2294-2301,2303-2313
+  s_486f210bd49153::t_a4ea6ad55f54ab 467-468,470,472-475
+  s_486f210bd49153::t_7ca73bfcd8b7ef 2291-2292
+python/sglang/srt/entrypoints/openai/chat_encoding.py
+  s_486f210bd49153::t_a390b583cb5733 10,14,70-92,183,199,201,203-204
+python/sglang/srt/entrypoints/openai/encoding_dsv41.py
+  s_486f210bd49153::t_5c7890bf44f1c3 267-268,393-394,408-410,432-436,486-489,494-496
+  s_486f210bd49153::t_be70f976322f2f 392,399-407,411-431,440-443,445,448,457-469,473,476-477,479,484-485,491-493,497-520,522,769-770,776-778,794-795,814-815,824-825,843
+  s_486f210bd49153::t_7ca73bfcd8b7ef 181-186,192,196,217,279,309,396,449,803
+  s_486f210bd49153::t_fccfc439c808c8 12,14,123-128,130-140,142-180,187-188,252-256,261-266,270-272,275-278,282-308,310-324
+  s_486f210bd49153::t_98f3291009c345 13,141,189-191,193-195,197-216,218-251
+test/registered/unit/entrypoints/openai/test_encoding_dsv41.py
+  s_486f210bd49153::t_76f0587209fa28 321-332,356-359,377-385,391-394,406-415,420-422,429-431
+  s_486f210bd49153::t_a4ea6ad55f54ab 364-374,427-428
+  s_486f210bd49153::t_028a32e69c9f38 11-14,16,19,21,316-320,333-355,360-363,375-376,386-390,395-405,416-419,423-426
+  s_486f210bd49153::t_f7475f712acdc6 432-433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b876f2f4e785a3e48b956874e40b1418b4f7e68",
+  "prompts": {},
+  "sessions": {
+    "s_486f210bd49153": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2747d-e572-7d73-8797-b86bcec6e049",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_028a32e69c9f38": 4,
+    "t_5c7890bf44f1c3": 4,
+    "t_66dade81adeaae": 4,
+    "t_6d8ee75dac9ba5": 4,
+    "t_76f0587209fa28": 4,
+    "t_7ca73bfcd8b7ef": 4,
+    "t_98f3291009c345": 4,
+    "t_a390b583cb5733": 4,
+    "t_a4ea6ad55f54ab": 4,
+    "t_be70f976322f2f": 4,
+    "t_fccfc439c808c8": 4
+  }
+}

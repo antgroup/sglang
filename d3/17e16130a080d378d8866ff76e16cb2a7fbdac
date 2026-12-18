@@ -1,0 +1,35 @@
+docker/ant/README.md
+  s_982563a78b5037::t_21590c902b84d4 39,43-48
+  s_982563a78b5037::t_bf5a3a2383fcce 54
+docker/ant/build_deepep_wheel.py
+  s_982563a78b5037::t_fa1d1b94eaf89c 125-126,128
+python/sglang/kernels/aot/Dockerfile
+  s_982563a78b5037::t_ec68c7b5cfb123 52-53,55
+docker/ant/build_sglang_wheel.sh
+  s_982563a78b5037::t_d9ae591d3e6554 2-3,10-21,148-152,156-178,199-204
+docker/ant/Dockerfile.compile
+  s_982563a78b5037::t_ec68c7b5cfb123 31-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d317e16130a080d378d8866ff76e16cb2a7fbdac",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_21590c902b84d4": 15,
+    "t_bf5a3a2383fcce": 16,
+    "t_d9ae591d3e6554": 15,
+    "t_ec68c7b5cfb123": 16,
+    "t_fa1d1b94eaf89c": 16
+  }
+}
