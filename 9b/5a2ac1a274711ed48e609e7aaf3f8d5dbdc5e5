@@ -1,0 +1,36 @@
+python/sglang/srt/managers/scheduler.py
+  s_33da90d75267aa::t_1a2c42242b360d 3113-3114
+  s_33da90d75267aa::t_5588f0fa363d5c 2490-2493,3111-3112,3648-3651
+test/registered/unit/multimodal/test_image_shm_parallel_dispatch.py
+  s_33da90d75267aa::t_5588f0fa363d5c 180,186-188
+test/registered/unit/managers/test_pp_micro_batch.py
+  s_33da90d75267aa::t_1a2c42242b360d 1013-1040,1042-1055,1057-1067,1069,1075,1080
+  s_33da90d75267aa::t_c0bcffe1928cd7 996-1012,1041,1056,1068,1070-1074,1076-1079
+python/sglang/srt/multimodal/image_shm.py
+  s_33da90d75267aa::t_5588f0fa363d5c 984-985
+python/sglang/srt/multimodal/transport/image_rdma.py
+  s_33da90d75267aa::t_07fc0fcc127c6e 28,423,428,437-454,519,538,776-779,782,1262-1267
+test/registered/unit/multimodal/test_image_rdma_release_lifecycle.py
+  s_33da90d75267aa::t_e4b9b215613395 11,23-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9b5a2ac1a274711ed48e609e7aaf3f8d5dbdc5e5",
+  "prompts": {},
+  "sessions": {
+    "s_33da90d75267aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ed6-f53c-7f42-88e2-fbef47b4c5de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a2c42242b360d": 4,
+    "t_5588f0fa363d5c": 4,
+    "t_c0bcffe1928cd7": 4
+  }
+}
