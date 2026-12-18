@@ -1,0 +1,36 @@
+test/manual/q38p/check_epd.py
+  s_0b0ee2176077bc::t_3d9d5b14061c63 35,111,128
+test/manual/q38p/check_epd_prefix.py
+  s_0b0ee2176077bc::t_2c2715cd8e16d1 7,16-22,35,46-51,56-62,72,78,84,86-90,92-103,106-112,114-144,148-156
+  s_0b0ee2176077bc::t_bc7e1738a10937 66,157
+  s_0b0ee2176077bc::t_e2ec25708a1a37 1-6,8-15,23-34,36-45,52-55,63-65,67-71,73-77,79-83,85,91,104-105,113,145-147
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_0b0ee2176077bc::t_3d9d5b14061c63 1284,1296
+test/registered/unit/disaggregation/test_qwen_hicache_early_send.py
+  s_0b0ee2176077bc::t_6c65a4a7dd533c 199-200,207-208,211,216-219,224
+  s_0b0ee2176077bc::t_6a4a3a1c9f1db5 201-206,209-210,212-215,220-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "40cf04d3dc1d904b9de792d5b894ba15314e1ccb",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c2715cd8e16d1": 3,
+    "t_3d9d5b14061c63": 3,
+    "t_6a4a3a1c9f1db5": 3,
+    "t_6c65a4a7dd533c": 3,
+    "t_bc7e1738a10937": 3,
+    "t_e2ec25708a1a37": 3
+  }
+}
