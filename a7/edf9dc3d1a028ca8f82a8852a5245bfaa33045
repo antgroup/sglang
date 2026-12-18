@@ -1,0 +1,55 @@
+python/sglang/srt/environ.py
+  s_d6e7bb870fdc2a::t_650302f62b7439 354
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 17,93,174
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 162-163,165-166,209-216,240,245-247,249-250
+  s_d6e7bb870fdc2a::t_cc2a64187b2431 7,10-16,34-44,159-161,167-173,175-190,194,217-222,248
+  s_d6e7bb870fdc2a::t_8424d65cb3e3d7 85-92,151-153,164,251
+  s_d6e7bb870fdc2a::t_d4750e90ca9e4a 45-55
+test/registered/attention/test_ling_csa_prefill_cp_sm100.py
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 77-79,151-153
+  s_d6e7bb870fdc2a::t_f143973372b781 1-16,19-24,26-76,80,82-150,155-300
+  s_d6e7bb870fdc2a::t_cc2a64187b2431 17-18,25,81,154
+test/registered/unit/distributed/test_parallel_state.py
+  s_d6e7bb870fdc2a::t_650302f62b7439 94,114-116,118,131,142
+  s_d6e7bb870fdc2a::t_cc2a64187b2431 113,117,119
+  s_d6e7bb870fdc2a::t_f143973372b781 79-93,95-112,120-130,132-141,143-161
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_d6e7bb870fdc2a::t_f143973372b781 1-326
+test/registered/unit/distributed/test_pynccl_lifecycle.py
+  s_d6e7bb870fdc2a::t_f143973372b781 1-100,104-112
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 101-103
+python/sglang/srt/distributed/parallel_state.py
+  s_d6e7bb870fdc2a::t_f143973372b781 399,422,580-587,595
+  s_d6e7bb870fdc2a::t_d4750e90ca9e4a 588-594
+  s_d6e7bb870fdc2a::t_a50b3542a1da4b 2343-2345,2424,2454,2965-2969,3097
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_d6e7bb870fdc2a::t_f143973372b781 1-134,139-145,153-165
+  s_d6e7bb870fdc2a::t_d4750e90ca9e4a 135-138,146-152
+python/sglang/srt/distributed/device_communicators/pynccl.py
+  s_d6e7bb870fdc2a::t_f143973372b781 38,52,56,132-133,138,337-338,344-347,369-371,373-411
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 120-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a7edf9dc3d1a028ca8f82a8852a5245bfaa33045",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_650302f62b7439": 17,
+    "t_9045c9d12603c5": 18,
+    "t_cc2a64187b2431": 18,
+    "t_d4750e90ca9e4a": 18,
+    "t_f143973372b781": 17
+  }
+}
