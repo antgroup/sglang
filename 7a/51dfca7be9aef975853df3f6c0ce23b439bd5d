@@ -1,0 +1,29 @@
+python/sglang/srt/arg_groups/overrides.py
+  s_d6e7bb870fdc2a::t_38a22b8b1904e1 1954
+  s_d6e7bb870fdc2a::t_f8cfc254e0a490 1955
+python/sglang/srt/layers/quantization/fp8.py
+  s_d6e7bb870fdc2a::t_1c4ed41d036c15 346-348,853-861,1639-1650,1865-1870
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_82005700f55afb 2618-2627
+test/registered/unit/layers/quantization/test_mixed_mxfp8_mxfp4.py
+  s_d6e7bb870fdc2a::t_59bed415aaad73 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7a51dfca7be9aef975853df3f6c0ce23b439bd5d",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_38a22b8b1904e1": 3
+  }
+}

@@ -1,0 +1,30 @@
+python/sglang/kernels/jit/csrc/distributed/glm53_trt_finalize_all_reduce.cuh
+  h_a106f9ff26c4f1 21,48-51,53-65,68-70,166,179-210,212-223
+python/sglang/kernels/jit/csrc/layernorm/glm53_mhc_split.cuh
+  h_a106f9ff26c4f1 1-232
+python/sglang/kernels/ops/communication/glm53_trt_finalize_all_reduce.py
+  h_a106f9ff26c4f1 18
+python/sglang/kernels/ops/layernorm/glm53_mhc_split.py
+  h_a106f9ff26c4f1 1-166
+python/sglang/srt/environ.py
+  h_a106f9ff26c4f1 1329-1330
+python/sglang/srt/layers/layer_boundary/residual/mhc.py
+  h_a106f9ff26c4f1 88-94
+python/sglang/srt/models/deepseek_common/glm53_attn_post.py
+  h_a106f9ff26c4f1 1-158
+python/sglang/srt/models/glm5_next.py
+  h_a106f9ff26c4f1 813-830,845-857,906-911,1015-1017,1038-1040,1089-1090,1102-1103
+test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py
+  h_a106f9ff26c4f1 41-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c12d318c2db3f23cd7fd022904d75a144648efe0",
+  "prompts": {},
+  "humans": {
+    "h_a106f9ff26c4f1": {
+      "author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}

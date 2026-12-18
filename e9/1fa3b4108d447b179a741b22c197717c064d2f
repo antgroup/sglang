@@ -1,0 +1,35 @@
+test/registered/unit/layers/moe/test_ling_deepgemm_owner_route.py
+  s_7a64d91f26e78a::t_956f611c3d7210 11,15-17,27-33,35-37,41-44,46-62,66-67,71-78,80-123
+  s_7a64d91f26e78a::t_31b8890f716357 34,45,79
+  s_7a64d91f26e78a::t_75c410c897cc05 38-40,63-65,68-70,149-151
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_75c410c897cc05 3030-3032
+  s_7a64d91f26e78a::t_d0ab6c50859414 81-82,84-85,1704,1726,1777,1892-1896,2910,3714,3716,3727-3730,3737,3743,3796
+  s_7a64d91f26e78a::t_31b8890f716357 83,3732-3736,3738-3742
+python/sglang/srt/layers/moe/ling_deepgemm_owner_route.py
+  s_7a64d91f26e78a::t_d0ab6c50859414 1,3,9-13,20,22,24-27,34-50,52-53,98,105-114,127,158-161,198-200,252
+  s_7a64d91f26e78a::t_31b8890f716357 14-19,21,23,28-33,51,88,90,94
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_31b8890f716357 1623-1624
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e91fa3b4108d447b179a741b22c197717c064d2f",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_31b8890f716357": 1189,
+    "t_956f611c3d7210": 1188,
+    "t_d0ab6c50859414": 1188
+  }
+}
