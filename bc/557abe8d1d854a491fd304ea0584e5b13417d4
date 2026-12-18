@@ -6,6 +6,10 @@ python/sglang/kernels/jit/utils/occupancy.py
   s_f5a50be0fc3a60::t_cbcd9a7581e44f 1-53
 python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
   s_f5a50be0fc3a60::t_cbcd9a7581e44f 15
+test/registered/unit/test_server_args_cli_metadata.py
+  s_f5a50be0fc3a60::t_aae7b270361461 58
+python/sglang/srt/mem_cache/kv_cache_builder.py
+  s_f5a50be0fc3a60::t_54b512e6cef8d1 472
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -57,6 +61,14 @@ python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
         "model": "gpt-6.1-sol"
       },
       "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    },
+    "s_b14285be246c92": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "s_b14285be246c92",
+        "model": "unknown"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
     },
     "s_b33122948828d3": {
       "agent_id": {
