@@ -1,0 +1,24 @@
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_d859b76f6c6cda 1245-1256
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  h_d859b76f6c6cda 20,177-224,227-309
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_d859b76f6c6cda 235-240,246
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_d859b76f6c6cda 2478,2480-2498,2506,2514-2516,2518-2522,2530,2540-2542,2548,2556-2558,3114-3132,3303-3304,3387-3390,3398-3401,3407-3408,3410,3412-3442,3467-3471,3488-3650,3652-3656,3658-3675,3677
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  h_d859b76f6c6cda 24-25,29,31,33-34,38,40,42-43,71,73,75-76,114,122,130,138-154
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  h_d859b76f6c6cda 24,33,35,41-42,44,120,123,125,129,132,138,141,181-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "080b9655cce09ea143df55c0457c41b90e7b1f3f",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}
