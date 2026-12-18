@@ -6,6 +6,8 @@ python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
   s_f5a50be0fc3a60::t_cbcd9a7581e44f 15
 python/sglang/srt/speculative/eagle_utils.py
   s_964db4a4eef22f::t_a64d96da2034be 968,977
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_b33122948828d3::t_9e6363a210e9bc 71
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -57,6 +59,14 @@ python/sglang/srt/speculative/eagle_utils.py
         "model": "gpt-6.1-sol"
       },
       "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    },
+    "s_96fd01fde03dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cd1-d180-7e43-aa4d-9159e490b90a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
     },
     "s_b33122948828d3": {
       "agent_id": {
