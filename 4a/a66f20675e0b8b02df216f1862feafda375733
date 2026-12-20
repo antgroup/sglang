@@ -1,0 +1,33 @@
+python/sglang/srt/entrypoints/openai/encoding_dsv41.py
+  s_907bf771064a6b::t_fe9662471f4c07 559-562,656,961,996-997,1011,1022-1023,1045-1057,1067,1070-1073
+python/sglang/srt/parser/reasoning_parser.py
+  s_907bf771064a6b::t_1906c8c99d61dc 2586-2593
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_907bf771064a6b::t_5a4252074cb089 2459-2464,2466-2469
+test/registered/unit/entrypoints/openai/test_encoding_dsv41.py
+  s_907bf771064a6b::t_3ce13e0b49a25f 1788-1790,1802
+  s_907bf771064a6b::t_36159fa2b16d99 1744-1787,1791-1801,1803-1851
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4aa66f20675e0b8b02df216f1862feafda375733",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1906c8c99d61dc": 464,
+    "t_36159fa2b16d99": 464,
+    "t_3ce13e0b49a25f": 464,
+    "t_5a4252074cb089": 464,
+    "t_fe9662471f4c07": 464
+  }
+}

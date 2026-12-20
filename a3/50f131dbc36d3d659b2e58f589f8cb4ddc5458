@@ -1,0 +1,46 @@
+megatron/core/models/gpt/fine_grained_callables.py
+  h_3a4b0b9da4f93f 27,490-492
+megatron/core/models/gpt/gpt_model.py
+  h_3a4b0b9da4f93f 68,1155,1157-1172,1182-1188,1524-1528,1674-1680,1702-1710
+megatron/core/transformer/moe/moe_layer.py
+  h_3a4b0b9da4f93f 36,1751
+megatron/core/transformer/moe/moe_utils.py
+  h_3a4b0b9da4f93f 5,233-236,396-474,1153-1154,1240-1242,1258-1261
+megatron/core/transformer/moe/router.py
+  h_3a4b0b9da4f93f 36,428-429,436-444,456,1381-1388,1392-1398,1402,1470-1480,1792-1799,1863,1872-1873,1952,1954,1958,1960-1968,1990-1994,2018,2020-2021,2036,2040-2041
+megatron/core/transformer/multi_token_prediction.py
+  h_3a4b0b9da4f93f 30,2218
+megatron/core/transformer/transformer_block.py
+  h_3a4b0b9da4f93f 21,584,789
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 43-50,481-487,701-703,705,927,1402-1405,1780-1781,1904,1916-1934
+megatron/training/training.py
+  h_3a4b0b9da4f93f 1407-1411,1454,1460-1461,1577-1578
+tests/test_dsa_padding_mask.py
+  h_3a4b0b9da4f93f 65
+tests/unit_tests/models/test_gpt_model_aux_scale_sideband.py
+  h_3a4b0b9da4f93f 1,4,7,13-14,103-163
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  h_3a4b0b9da4f93f 123-125,131-132,156,158,200,203-204,225,227,232,415-420,422,424-427
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  h_3a4b0b9da4f93f 461
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  h_3a4b0b9da4f93f 8-9,17,66-70,84-85,88,96-97,101,113,133,227-362,568,578,594,604-681,699-700,714,738
+tests/unit_tests/transformer/moe/test_router_aux_loss_token_scale_source.py
+  h_3a4b0b9da4f93f 105,109,111-114
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  h_3a4b0b9da4f93f 24-27,32,113,178,393,399-403,405-406,408-409,519,523,544-545,566,584-627
+tests/unit_tests/transformer/test_transformer_block.py
+  h_3a4b0b9da4f93f 6-7,189-208,235-238,240-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a350f131dbc36d3d659b2e58f589f8cb4ddc5458",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

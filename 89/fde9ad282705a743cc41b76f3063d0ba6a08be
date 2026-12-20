@@ -1,0 +1,39 @@
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_1c978fa7eefc8e::t_c9e1b9479baf87 392-396
+  s_1c978fa7eefc8e::t_91926e3863f8b0 483
+  s_1c978fa7eefc8e::t_e0b7859a190601 432-482,484-520
+  s_1c978fa7eefc8e::t_287c2f4aa229c8 1-2,8-9,12-13
+  s_1c978fa7eefc8e::t_8077556e192911 391,397-408
+  s_1c978fa7eefc8e::t_236f6a7575a7be 14
+  s_1c978fa7eefc8e::t_530d9b9bfe5936 521-523
+python/sglang/kernels/jit/csrc/moe/moe_fused_mul_sum_scatter.cuh
+  s_1c978fa7eefc8e::t_4cf71d47f84c93 1-178,180-255
+  s_1c978fa7eefc8e::t_a9264b8096f9e4 179
+  s_1c978fa7eefc8e::t_6e9e4a92a3545d 256-258
+test/registered/kernels/ops/moe/test_moe_fused_mul_sum_scatter_cuda.py
+  s_1c978fa7eefc8e::t_ce83f50f7cd167 148-150,153-155
+  s_1c978fa7eefc8e::t_7d0c1cd7446b4f 1-147,151-152,156-280
+python/sglang/srt/environ.py
+  s_1c978fa7eefc8e::t_36b8f06ef6b6da 2358-2360
+test/manual/kernels/bench_moe_fused_mul_sum_scatter.py
+  s_1c978fa7eefc8e::t_97f9ad0e42a74d 1-19,22-50,52-71,74-79
+  s_1c978fa7eefc8e::t_a8290d84a48054 72-73
+  s_1c978fa7eefc8e::t_34e0fa9b1c3002 20-21
+  s_1c978fa7eefc8e::t_390627932234a1 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "89fde9ad282705a743cc41b76f3063d0ba6a08be",
+  "prompts": {},
+  "sessions": {
+    "s_1c978fa7eefc8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7bd68fdf-16cb-4e1d-982d-6e29705646b5",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

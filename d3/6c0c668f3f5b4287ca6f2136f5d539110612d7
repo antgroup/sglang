@@ -1,0 +1,27 @@
+tests/unit_tests/transformer/moe/test_dt_target_moonep.py
+  s_4be100bc007cb8::t_0a42263279aa60 64,68,70-71,418-426
+  s_4be100bc007cb8::t_5d4a7ee994adc1 5,65-66,69,72-84,344-345,441-443
+megatron/training/initialize.py
+  s_4be100bc007cb8::t_c5f7c68ac96ae1 658-662
+megatron/core/parallel_state.py
+  s_4be100bc007cb8::t_5d4a7ee994adc1 1372
+  s_4be100bc007cb8::t_c5f7c68ac96ae1 531,659-661,716-720,1378-1379,1493-1495
+megatron/core/transformer/moe/dt_target_moonep.py
+  s_4be100bc007cb8::t_c5f7c68ac96ae1 258,277-280,301-302,306-317,331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d36c0c668f3f5b4287ca6f2136f5d539110612d7",
+  "prompts": {},
+  "sessions": {
+    "s_4be100bc007cb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21fea-213b-7092-a5c3-bd62881a1275",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

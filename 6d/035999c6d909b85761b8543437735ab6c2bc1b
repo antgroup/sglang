@@ -1,0 +1,42 @@
+tests/unit_tests/extensions/test_dsa_fp32_kv_writeback.py
+  s_2f27b98ed4e99b::t_f3d9b9965723fa 5,18-21,46-47,53,59
+tests/unit_tests/aci_pipeline/test_gpu_scheduler.py
+  s_2f27b98ed4e99b::t_f3d9b9965723fa 9,63-85
+  s_2f27b98ed4e99b::t_fb74570e78b617 86-87
+aci_pipeline/config.yaml
+  s_2f27b98ed4e99b::t_76a648dad86fd0 134-144
+aci_pipeline/gpu_scheduler.py
+  s_2f27b98ed4e99b::t_76a648dad86fd0 526-527
+aci_pipeline/prepare_dsa_cudnn.sh
+  s_2f27b98ed4e99b::t_76a648dad86fd0 1-12
+aci_pipeline/run_cmd.sh
+  s_2f27b98ed4e99b::t_76a648dad86fd0 46-49
+aci_pipeline/submit_megatron_ut_task.py
+  s_2f27b98ed4e99b::t_76a648dad86fd0 52-58,96,119
+aci_pipeline/run_ut_init_a8.sh
+  s_2f27b98ed4e99b::t_76a648dad86fd0 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6d035999c6d909b85761b8543437735ab6c2bc1b",
+  "prompts": {},
+  "sessions": {
+    "s_2f27b98ed4e99b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27357-4d72-7430-b704-b89e29ce48e0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e32a6581090a8": 17,
+    "t_4975dfd6e38942": 17,
+    "t_6ae1c40f5c0d1b": 17,
+    "t_76a648dad86fd0": 17,
+    "t_8d8d8b29823229": 17,
+    "t_f3d9b9965723fa": 17
+  }
+}

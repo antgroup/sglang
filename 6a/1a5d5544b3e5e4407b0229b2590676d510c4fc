@@ -1,0 +1,29 @@
+components/antllm/antllm/data/Makefile
+  s_5914e55bf33101::t_1abdc4f6f331b3 8-9
+components/antllm/antllm/data/blending_indices.h
+  s_5914e55bf33101::t_3c0ed8f4a7f8b4 1-416
+components/antllm/antllm/data/blending_simd_kernel.inl
+  s_5914e55bf33101::t_4ca59dcbc6feb4 1-138
+components/antllm/antllm/data/helpers.cpp
+  s_5914e55bf33101::t_496f29e7fffed6 22,36-37,57,66-74,76,78-87,92
+components/antllm/tests/antllm/data/dataset/fixtures/blending_indices_reference.cpp
+  s_5914e55bf33101::t_5044f1d07f34da 1-105
+components/antllm/tests/antllm/data/dataset/test_blending_indices_equivalence.py
+  s_5914e55bf33101::t_0cec9cf412d503 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a1a5d5544b3e5e4407b0229b2590676d510c4fc",
+  "prompts": {},
+  "sessions": {
+    "s_5914e55bf33101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af1-c00f-7dd2-8036-ffcef4609d3c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  }
+}

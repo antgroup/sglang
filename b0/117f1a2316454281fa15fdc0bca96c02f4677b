@@ -1,0 +1,37 @@
+test/registered/unit/mem_cache/test_mooncake_tenant_config.py
+  s_907bf771064a6b::t_de823e5809b700 1,94-112,117-122,126-129,136-137,142-156,161-164
+  s_907bf771064a6b::t_e241dd2d4f08f8 113-116,123-125,130-135,138-141,157-160
+  s_907bf771064a6b::t_1e95480eeab125 165-166
+test/registered/unit/mem_cache/test_mooncake_hybrid_storage_keys.py
+  s_907bf771064a6b::t_7d7728399ae82f 15-16,55-64
+  s_907bf771064a6b::t_1e738d0aeb203b 65
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  s_907bf771064a6b::t_37950dd01e5ecd 121-144,148-152,669-670,675,683-687,691-695,777-787,1467,1482-1483
+  s_907bf771064a6b::t_8458dfd7ee6f90 145-147,671-672,676-682,688-690,2173-2175
+  s_907bf771064a6b::t_2eb89b0f640831 597-600,674,2137-2138,2154-2155,2159-2172,2176-2200
+  s_907bf771064a6b::t_81fca29c57ffc5 673
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b0117f1a2316454281fa15fdc0bca96c02f4677b",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2eb89b0f640831": 464,
+    "t_37950dd01e5ecd": 464,
+    "t_7d7728399ae82f": 464,
+    "t_8458dfd7ee6f90": 464,
+    "t_de823e5809b700": 464,
+    "t_e241dd2d4f08f8": 464
+  }
+}

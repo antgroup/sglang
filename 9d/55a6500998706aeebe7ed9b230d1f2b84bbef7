@@ -1,0 +1,80 @@
+python/sglang/srt/environ.py
+  s_be1db62cd409ad::t_ca76bf4daacf58 1604-1607
+python/sglang/srt/layers/attention/ling/tp4_projection.py
+  s_be1db62cd409ad::t_8fb463a768890a 71-93,95-99,105-148,150-151,153-155,157-162,168-172,185-190,192-201,203-236
+  s_be1db62cd409ad::t_0c311139208060 1-3,6-70
+  s_be1db62cd409ad::t_076f16a592cde7 94,100-104,149,156,164-167
+  s_be1db62cd409ad::t_f187fb65d5999b 4-5,163,173-184,191,202
+  s_be1db62cd409ad::t_eef9c171a07551 152
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  s_be1db62cd409ad::t_3cd8ed21cdc55c 163-169
+test/registered/unit/layers/attention/test_ling_tp4_projection.py
+  s_be1db62cd409ad::t_64f354b3745eda 1-86
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_be1db62cd409ad::t_fe1817885cf758 3-5,297-382,400,471-474,483,510,514-516
+  s_be1db62cd409ad::t_68851dd3a57c3e 511-513
+benchmark/kernels/bench_ling_tp4_projection.py
+  s_be1db62cd409ad::t_e7bce927d7c663 1-22,24-65,67,69-88,90-91,93-96,111-115,117-130,132-176,178-181,198-200,203-228,230-233
+  s_be1db62cd409ad::t_20713a8b93f56d 23,182-191,193-195,201-202
+  s_be1db62cd409ad::t_ffb0e16580902b 116,192,196-197
+  s_be1db62cd409ad::t_bed4ebdda6148a 66,68,89,92,97-110,131,177,229
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  s_be1db62cd409ad::t_5cb4655f98b3c2 137-139,144-152,179-182,185-195,202
+  s_bc16101dd95bd6::t_9b2e1f7bbcfe2e 183-184
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_be1db62cd409ad::t_3cd8ed21cdc55c 326,332-338,348-355
+python/sglang/srt/models/bailing_moe_v3.py
+  s_be1db62cd409ad::t_3cd8ed21cdc55c 2644-2651,2653,2656-2658,2775-2784,2792,2794-2800
+  s_be1db62cd409ad::t_fe1817885cf758 2652,2654-2655
+python/sglang/srt/models/kimi_linear.py
+  s_be1db62cd409ad::t_3cd8ed21cdc55c 629,788-790
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9d55a6500998706aeebe7ed9b230d1f2b84bbef7",
+  "prompts": {},
+  "sessions": {
+    "s_bc16101dd95bd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d90-0027-7c00-8ce6-8ce0ad62aff8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_076f16a592cde7": 218,
+    "t_0c311139208060": 218,
+    "t_20713a8b93f56d": 218,
+    "t_3cd8ed21cdc55c": 218,
+    "t_49a017a6bbc38a": 222,
+    "t_5642af5b0f1aef": 185,
+    "t_5cb4655f98b3c2": 218,
+    "t_64f354b3745eda": 218,
+    "t_71f6f23b82a33f": 11,
+    "t_7a0cf0b80c4a35": 222,
+    "t_8b953430ee4f9b": 182,
+    "t_8fb463a768890a": 218,
+    "t_91b684d895cecf": 185,
+    "t_91b93253b38c83": 182,
+    "t_b431915945819c": 182,
+    "t_c15232ca8fcaad": 185,
+    "t_c91265b9af1a59": 185,
+    "t_ca76bf4daacf58": 218,
+    "t_dbb92e606adc39": 181,
+    "t_e7bce927d7c663": 218,
+    "t_f187fb65d5999b": 218,
+    "t_fe1817885cf758": 218,
+    "t_ffb0e16580902b": 218
+  }
+}

@@ -1,0 +1,30 @@
+docs/forward_order_param_prefetch.md
+  h_b538d7179643b0 1-62
+megatron/core/distributed/distributed_data_parallel.py
+  h_b538d7179643b0 125,555,557,739-749,779,922
+megatron/core/distributed/distributed_data_parallel_config.py
+  h_b538d7179643b0 49-54
+megatron/core/distributed/param_and_grad_buffer.py
+  h_b538d7179643b0 456-462,502,568,593,631,722,769
+megatron/core/optimizer/vision_dp_owner.py
+  h_b538d7179643b0 242-249
+megatron/training/arguments.py
+  h_b538d7179643b0 3440-3443
+tests/unit_tests/distributed/test_param_gather_dispatch_order.py
+  h_b538d7179643b0 1-205
+tests/unit_tests/distributed/test_separated_encoder_param_sync.py
+  h_b538d7179643b0 59
+tests/unit_tests/distributed/test_vision_first_dp_owner.py
+  h_b538d7179643b0 131,155-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02803c39f94484ed3cb452cfe8a7933680d80e9d",
+  "prompts": {},
+  "humans": {
+    "h_b538d7179643b0": {
+      "author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

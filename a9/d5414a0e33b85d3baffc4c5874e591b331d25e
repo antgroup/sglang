@@ -1,0 +1,23 @@
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order.py
+  s_c17a1ef0cb2088::t_813a449cedd2f5 230
+  s_c17a1ef0cb2088::t_49799c0262b727 9,212-229,231-287
+megatron/core/transformer/moe/experts.py
+  s_c17a1ef0cb2088::t_49a5017eec2dba 3212-3228,3412-3452
+  s_c17a1ef0cb2088::t_e0208591a76afb 3453
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a9d5414a0e33b85d3baffc4c5874e591b331d25e",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

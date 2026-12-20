@@ -1,0 +1,27 @@
+benchmark/kernels/ling_csa/bench_dosa_prefill.py
+  s_d57a58068f90b2::t_05b31b589123db 16,428-457,482-485,579-583,585-587,632-641
+  s_d57a58068f90b2::t_ba2f0a9de02419 642-649,823
+test/manual/attention/test_ling_csa_dosa_prefill.py
+  s_d57a58068f90b2::t_c3689c29566b57 19-56
+  s_d57a58068f90b2::t_d5b7c80dcf53fe 57-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "2df0803f61b7ff1144d5cac9f1b86bb2ed56ea9f",
+  "prompts": {},
+  "sessions": {
+    "s_d57a58068f90b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2936d-43a7-7b61-9b72-5c766eac765e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05b31b589123db": 22,
+    "t_c3689c29566b57": 22
+  }
+}
