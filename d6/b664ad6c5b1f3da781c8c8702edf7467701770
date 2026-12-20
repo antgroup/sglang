@@ -1,0 +1,98 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/flashmla_sparse_sched.cuh
+  h_623190b123231f 1-504
+python/sglang/kernels/jit/csrc/deepseek_v4/fp4_indexer_rope.cuh
+  h_623190b123231f 41-42,249-251,271-272,274,277-278,280-281,360-361,363,368-369,524-526,565,569-573,599-607,610,626-631,642-646
+python/sglang/kernels/jit/csrc/deepseek_v4/topk_v2.cuh
+  h_623190b123231f 683-685
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/kernel.cuh
+  h_623190b123231f 231-232,834
+python/sglang/kernels/ops/attention/__init__.py
+  h_623190b123231f 525-549
+python/sglang/kernels/ops/attention/dsv4/attn_metadata_kernels.py
+  h_623190b123231f 24-29,33,55,57,67-81,95,103-104,191,197-199,205,232-341,351-352,366-401,404-410,416,426
+python/sglang/kernels/ops/attention/dsv4/candidate_blocks.py
+  h_623190b123231f 201-203
+python/sglang/kernels/ops/attention/dsv4/flashmla_sparse_sched.py
+  h_623190b123231f 1-260
+python/sglang/kernels/ops/attention/dsv4/fp4_indexer_rope.py
+  h_623190b123231f 104-106,118-135
+python/sglang/kernels/ops/attention/dsv4/fp4_rope_fake_quant.py
+  h_623190b123231f 63,77-79,82,85,87,113-117,124-130,134,137,147,150-151
+python/sglang/kernels/ops/attention/dsv4/sm90_candidate.py
+  h_623190b123231f 1-259
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer.py
+  h_623190b123231f 1-804
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_623190b123231f 1-1237
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_623190b123231f 1-784
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  h_623190b123231f 1-738
+python/sglang/kernels/ops/attention/dsv4/sparse_prefill_kernels.py
+  h_623190b123231f 174,184,232-234
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  h_623190b123231f 143-150
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_prefill_sm90.py
+  h_623190b123231f 216,242-244,266-268,330-331,377-379
+python/sglang/srt/environ.py
+  h_623190b123231f 2470-2483
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_623190b123231f 5,7,9,53,87-93,134,137,142-145,161-165,180,376-381,385-393,461-558,643-650,673-676,743-764,779,785,791,826-830,921,927,930,972,1002,1138,1223-1225,1239-1259,1269-1394,1504-1508,1523-1527,1552-1554,1586-1588,1664-1666,1677,1705-1715,1784-1790,1792-1864,1948-1957,1974-1981,1984-1985,1992,2002,2008,2126,2205,2214-2215,2217-2218,2229-2230,2232-2234,2237-2239,2428,2433-2437,2439-2463,2527,2529-2534,2558-2559,2627,2635-2867,2871,2874,2878-2963,2966-2967,2971-2973,2975,2978,2982,2984-2985,2988-2993,3011-3035,3041-3043,3070,3090-3092,3241,3311,3364-3366,3406-3407,3442,3449,3451-3452,3474-3476,3486,3494-3498,3501-3502,3863,3872-3875,3885,3891-3910,3959-3960,3968,3980-3982,4000-4012,4020,4029-4030,4146-4148,4165-4173,4178-4183,4364-4370,4410-4411,4445-4447,4451-4458,4475,4478,4508-4511,4522-4531,4562-4593,4627-4717,4729-4739,4741-4828,4832-4845,4859-4865,4868-4871,4943-4959,5002,5010,5014-5023,5027-5030,5055-5063,5071,5078,5089,5110,5137-5283,5285-5293,5295-5302,5305,5307-5323,5328,5340,5395,5398-5407,5437-5438,5452-5486,5498-5499,5501-5502,5520,5522-5523,5532,5550-5553,5572-5573,5576,5585-5604,5616,5618-5619,5760-5765,5784-5789,5802-5821,5824-5828,5842-5843,5846-5848,5903-5904,5939-5955,5978-5980,6014-6016,6085-6097,6221,6231,6279,6281-6286,6293,6298,6301,6303-6311,6314-6330,6332-6336,6338-6349,6351-6353,6418,6420,6422,6424,6438-6440,6442-6457,6461-6467,6469-6497,6503,6505,6508-6511,6515,6522,6537-6538,6549,6551,6607-6608,6641-6660,6671-6672,6676-6677,6881-6892
+python/sglang/srt/layers/attention/dsa/utils.py
+  h_623190b123231f 669-670,672-676
+python/sglang/srt/layers/attention/dsv4/dsv41_sparse.py
+  h_623190b123231f 9-10,24-25,143,193-194,196-199,210-222,287-292,295-304,308,313-318,334-337
+python/sglang/srt/layers/attention/dsv4/indexer.py
+  h_623190b123231f 1070-1074
+python/sglang/srt/layers/attention/dsv4/metadata.py
+  h_623190b123231f 434,449-453
+python/sglang/srt/layers/attention/dsv4/sm90_decode.py
+  h_623190b123231f 1-175
+python/sglang/srt/layers/attention/dsv4/sparse_prefill_utils.py
+  h_623190b123231f 42,49-51,61-74,138-140,163-165,211-212,214,222-223,241-244,247,257-264,305,326,348-349,363-401,403,405-412,467,511,560,578-595,598,606,608-609,624,626-633
+python/sglang/srt/layers/attention/dsv4/v41_indexer/__init__.py
+  h_623190b123231f 101-102,115-118,137,142-144,147
+python/sglang/srt/layers/attention/dsv4/v41_indexer/full_topk.py
+  h_623190b123231f 213
+python/sglang/srt/layers/attention/dsv4/v41_indexer/scoring.py
+  h_623190b123231f 174-185,607
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_623190b123231f 1-144
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_623190b123231f 1-231
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_623190b123231f 1-656
+python/sglang/srt/layers/attention/dsv4/v41_indexer/types.py
+  h_623190b123231f 10,91-93,139-213,217-222
+python/sglang/srt/layers/dsv41_sm90.py
+  h_623190b123231f 152-164
+python/sglang/srt/mem_cache/dsv41_swa_storage.py
+  h_623190b123231f 1-246
+python/sglang/srt/models/deepseek_v4_v23_prefill_opts.py
+  h_623190b123231f 1-432
+test/registered/kernels/ops/attention/dsv4/test_dsv41_sm90_decode.py
+  h_623190b123231f 1-319
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp4_indexer.py
+  h_623190b123231f 1-1133
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp8_prefill.py
+  h_623190b123231f 1-471
+test/registered/kernels/ops/attention/test_dsv41_shared_prefill_kv.py
+  h_623190b123231f 217,238
+test/registered/kernels/ops/attention/test_q8kv8_sparse_prefill_backend.py
+  h_623190b123231f 396,426,536,538,546
+test/registered/kernels/ops/attention/test_v203_fp4_indexer_early_exit.py
+  h_623190b123231f 1-381
+test/registered/unit/layers/attention/test_dsv41_sm90_indexer.py
+  h_623190b123231f 1-587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d6b664ad6c5b1f3da781c8c8702edf7467701770",
+  "prompts": {},
+  "humans": {
+    "h_623190b123231f": {
+      "author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

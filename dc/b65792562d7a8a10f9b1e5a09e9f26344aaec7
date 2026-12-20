@@ -1,0 +1,46 @@
+python/sglang/srt/layers/attention_residual_parallel.py
+  s_7a64d91f26e78a::t_bcc86e7cab84f3 44
+test/registered/unit/layers/attention/test_ling_prefill_latent_rows.py
+  s_7a64d91f26e78a::t_58c44a2161039d 58,66,71,97
+  s_7a64d91f26e78a::t_1a3d06495f7e73 59
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_a95a4326eb36a8 1498-1502,1505-1511,1524-1525,1527-1528,2232-2233,2571,2573,2578,2586-2590,2601,2608,2612,2681,2684,2687-2690
+  s_7a64d91f26e78a::t_aaa319872e2bfd 1503-1504,1523,1526,2691
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_7a64d91f26e78a::t_1a3d06495f7e73 687-690,698-703,707,724,728
+  s_7a64d91f26e78a::t_bcc86e7cab84f3 657-667,681-686,691-697
+python/sglang/srt/layers/moe/ling_owner_route.py
+  s_7a64d91f26e78a::t_a95a4326eb36a8 83-99,101-111,137-142,144-148,155-157
+  s_7a64d91f26e78a::t_1a3d06495f7e73 100
+  s_7a64d91f26e78a::t_a0d8880d05008c 143
+  s_7a64d91f26e78a::t_b88859c4429c30 149-154
+  s_7a64d91f26e78a::t_796e09a4e9a2ec 158-159
+test/registered/kernels/ops/gemm/test_ling_shared_fp8_gather.py
+  s_7a64d91f26e78a::t_db9e8f1d45d300 44-46,49-51,58-63
+  s_7a64d91f26e78a::t_58c44a2161039d 1-43,47-48,52-57,64-67
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_bcc86e7cab84f3 1512-1513
+test/registered/unit/models/test_bailing_moe_v3_humming_attnres.py
+  s_7a64d91f26e78a::t_1a3d06495f7e73 612
+  s_7a64d91f26e78a::t_3db8a29ec368d3 556-563,569-585,589-597,601
+  s_7a64d91f26e78a::t_db9e8f1d45d300 564-568,586-588,598-600
+python/sglang/srt/layers/moe/ling_latent_down.py
+  s_7a64d91f26e78a::t_b88859c4429c30 18-23
+  s_7a64d91f26e78a::t_bcc86e7cab84f3 24,26,44-49,57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dcb65792562d7a8a10f9b1e5a09e9f26344aaec7",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

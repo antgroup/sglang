@@ -1,0 +1,32 @@
+docs/rht16-e0m3-qat.md
+  h_3a4b0b9da4f93f 121-140,229-231
+megatron/core/fusions/fused_fp4_expert.py
+  h_3a4b0b9da4f93f 20,34,48-49,55,78,85,95-99
+megatron/core/transformer/custom_fp4.py
+  h_3a4b0b9da4f93f 47-48,1056-1093,1176-1177,1287-1288,1302-1330,1332-1333,1416-1419,1487-1490,1566-1567,2014-2016,2018-2033,2081-2084,2087-2088,2090-2105,2110-2111
+megatron/core/transformer/mlp.py
+  h_3a4b0b9da4f93f 375-385,507-512,521-542
+megatron/core/transformer/moe/experts.py
+  h_3a4b0b9da4f93f 1014-1028,1046-1051,1295-1301,1316-1318
+megatron/core/transformer/moe/shared_experts.py
+  h_3a4b0b9da4f93f 142,244-245
+megatron/core/transformer/qat.py
+  h_3a4b0b9da4f93f 169-178
+tests/unit_tests/determinism/kernels/test_fp4_expert_activation.py
+  h_3a4b0b9da4f93f 64-89
+tests/unit_tests/transformer/test_qat_fp4_deferred_wgrad.py
+  h_3a4b0b9da4f93f 1-142
+tests/unit_tests/transformer/test_qat_high_precision_backward.py
+  h_3a4b0b9da4f93f 438-504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5c23e736d50ea0df1eed4328496e5943e7cf418b",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

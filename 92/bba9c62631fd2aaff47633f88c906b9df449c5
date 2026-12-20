@@ -1,0 +1,38 @@
+megatron/core/models/vision/qwen3_vit_model.py
+  s_15f4fb425c9eb6::t_b5ce82210030b1 593-594,600-605,779,818,825,915
+megatron/core/fusions/vision_rope_pad.py
+  s_15f4fb425c9eb6::t_a839c0d269e2a0 3-4,19,35-36,73-74,91,99-104,121-123,143,151-162,165-166,170,172,177,181-182,185,194,199-200,202-209,215,217,220,238-242,244-260,262-268
+  s_15f4fb425c9eb6::t_8511b5983fef46 192-193,195,201
+  s_15f4fb425c9eb6::t_8899dbaab44540 243,261
+  s_15f4fb425c9eb6::t_11fd22349a5c84 196-198
+tests/unit_tests/models/test_vision_rope_pad.py
+  s_15f4fb425c9eb6::t_82dd1103ea3f5f 157-158,169-174
+  s_15f4fb425c9eb6::t_8192ea600c4e59 154-156,159-168,175-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "92bba9c62631fd2aaff47633f88c906b9df449c5",
+  "prompts": {},
+  "sessions": {
+    "s_15f4fb425c9eb6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0be3a-bc5a-7a91-9ad4-ff2a7bea2ad9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11fd22349a5c84": 21,
+    "t_4af3dd54c2a6c9": 11,
+    "t_8192ea600c4e59": 21,
+    "t_82dd1103ea3f5f": 21,
+    "t_8511b5983fef46": 21,
+    "t_8899dbaab44540": 21,
+    "t_a839c0d269e2a0": 21,
+    "t_b5ce82210030b1": 21,
+    "t_f838cb9052279d": 11
+  }
+}

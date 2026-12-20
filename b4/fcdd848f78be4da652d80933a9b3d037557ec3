@@ -1,0 +1,32 @@
+python/sglang/srt/arg_groups/speculative_hook.py
+  h_0eaad948cda463 927-929,931-934
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 5513,5565-5567,5585-5588
+python/sglang/srt/layers/attention/dsv4/dfly2_block.py
+  h_0eaad948cda463 29,34-41,140-154
+python/sglang/srt/layers/attention/dsv4/dfly2_cache.py
+  h_0eaad948cda463 7-16,20,24-31,49-100,109-113,128,155-161,165,176-179,195
+python/sglang/srt/layers/attention/dsv4/dfly2_correction.py
+  h_0eaad948cda463 20-21,25-32,59-60,65-86,141-159,170-171,270-271,286-287,300-302,326-373
+python/sglang/srt/layers/attention/dsv4/dfly2_triton.py
+  h_0eaad948cda463 1-672
+python/sglang/srt/models/deepseek_v4_dfly2.py
+  h_0eaad948cda463 49,300-301,373-375,1007-1010,1017-1018,1025
+python/sglang/srt/speculative/dfly2_worker.py
+  h_0eaad948cda463 18,47,75-78,104-106,207-219,225,232-234,317-321,399-401,405,455-491,528,628-640,693,735
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 608-609
+test/registered/spec/dspark/test_dfly2_unit.py
+  h_0eaad948cda463 24-26,275-318,454-480,511,772,860-861
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b4fcdd848f78be4da652d80933a9b3d037557ec3",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

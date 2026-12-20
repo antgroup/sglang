@@ -1,0 +1,46 @@
+megatron/core/extensions/sparse_attention/dsa_kernels.py
+  s_ba00be62d2f934::t_f18586eed64e1f 99-102,108-109
+megatron/core/extensions/sparse_attention/dsa_kv_forward.py
+  s_ba00be62d2f934::t_f18586eed64e1f 20-24
+megatron/training/yaml_arguments.py
+  s_ba00be62d2f934::t_f18586eed64e1f 445
+docs/DSA阶段2工程师AB分工.md
+  s_ba00be62d2f934::t_f18586eed64e1f 92-93,210,230-289,379-381,432
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_ba00be62d2f934::t_f18586eed64e1f 178,201-203,241-244,479
+megatron/core/extensions/transformer_engine.py
+  s_ba00be62d2f934::t_f18586eed64e1f 1043-1046
+megatron/training/arguments.py
+  s_ba00be62d2f934::t_f18586eed64e1f 2810-2816
+tests/standalone/check_dsa_compact_backward_cuda.py
+  s_ba00be62d2f934::t_f18586eed64e1f 1-132
+megatron/core/transformer/transformer_config.py
+  s_ba00be62d2f934::t_f18586eed64e1f 347-353,2998-3000
+tests/standalone/check_dsa_compact_forward_cuda.py
+  s_ba00be62d2f934::t_f18586eed64e1f 34-35,52-56,93-123
+  s_ba00be62d2f934::t_88b5e6d1313d0f 124
+docs/DSA优化计划.md
+  s_ba00be62d2f934::t_f18586eed64e1f 11,390,415-416
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_ba00be62d2f934::t_f18586eed64e1f 37,221,4412-4413,4492-4494,4562-4564,4625-4632,4703,4709-4711,4734-4736,4738-4740,4752-4755,4808
+tests/standalone/test_dsa_compact_backward.py
+  s_ba00be62d2f934::t_f18586eed64e1f 1-572
+megatron/core/extensions/sparse_attention/dsa_kv_backward.py
+  s_ba00be62d2f934::t_f18586eed64e1f 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "20dd57ed6ed073322d57936c94d93e5d037cff26",
+  "prompts": {},
+  "sessions": {
+    "s_ba00be62d2f934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305c-6fc6-7770-b450-d43695622129",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

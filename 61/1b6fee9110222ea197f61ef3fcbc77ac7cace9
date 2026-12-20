@@ -1,0 +1,33 @@
+tests/unit_tests/transformer/test_powlu_deterministic_dispatch.py
+  h_e94f2b5704cbef 39
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  h_e94f2b5704cbef 194,206
+tests/unit_tests/test_training_trace_capture.py
+  h_e94f2b5704cbef 121-122
+megatron/core/transformer/transformer_config.py
+  h_e94f2b5704cbef 1111,2967-2972
+megatron/core/fusions/fused_powlu.py
+  h_e94f2b5704cbef 18,31-32,36-37,44,76-77,83,87-88,452,492,498,750,767-768,918,925-926,1297,1306,1316,1335,1340-1341,1349,1352-1353
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  h_e94f2b5704cbef 105,107-108,115,117,163,179,184,191
+megatron/core/transformer/mlp.py
+  h_e94f2b5704cbef 443,473,516
+tests/unit_tests/transformer/moe/test_powlu_router_precision.py
+  h_e94f2b5704cbef 18,24-28,30-33,35-38,41-47,52,86-87,99,102,117,138,143
+  h_e94f2b5704cbef 29
+megatron/core/transformer/moe/experts.py
+  h_e94f2b5704cbef 275,1106-1107,2428-2429,2609,2613,2827,2833,2919,2925,2932,2939,3135,3212,3330,3333
+megatron/training/arguments.py
+  h_e94f2b5704cbef 3907
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "611b6fee9110222ea197f61ef3fcbc77ac7cace9",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

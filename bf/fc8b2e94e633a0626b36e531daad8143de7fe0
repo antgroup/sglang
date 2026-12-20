@@ -1,0 +1,41 @@
+scripts/serve_n0_customar.sh
+  s_15f8448037f6d1::t_7106621c3243d9 1-9
+scripts/serve_n1_customar.sh
+  s_15f8448037f6d1::t_ad19c5e8a3144a 1-9
+scripts/serve_monitor.sh
+  s_15f8448037f6d1::t_5de82a4d45e692 1-10
+scripts/p1o_quick_a.sh
+  s_15f8448037f6d1::t_2b8c6ded01096e 1-49,52-83
+  s_15f8448037f6d1::t_1bd2ae03e5c8e2 50-51
+scripts/analyze_dcp94l_trace.py
+  s_15f8448037f6d1::t_68c70f6e0f19f3 1-24,27-29,33-71,77-133,137,142-218,222-232,236-265,269,271-321,326-327,332-333,337-338,342-350,354-355,359-377,381-382,388,396-398,403-414,419-427,432-433,440,444-464,474-478,484-485,492-500,504-507,515-518
+  s_a38f4ee67936d1::t_85b49e65ef24c8 25-26,30-32,72-76,134-136,138-141,219-221,233-235,266-268,270,322-325,328-331,334-336,339-341,351-353,356-358,378-380,383-387,389-395,399-402,415-418,428-431,434-439,441-443,465-473,479-483,486-491,501-503,508-514
+scripts/serve_n1_eth0.sh
+  s_15f8448037f6d1::t_264f5a859b2990 1-4
+scripts/serve_n0_eth0.sh
+  s_15f8448037f6d1::t_6649388c483506 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bffc8b2e94e633a0626b36e531daad8143de7fe0",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_a38f4ee67936d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27914-dbbe-7120-a39c-c4a281288bb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

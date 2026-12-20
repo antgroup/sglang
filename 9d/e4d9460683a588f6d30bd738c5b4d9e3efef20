@@ -1,0 +1,35 @@
+tests/standalone/test_yoco_sparse.py
+  s_ac7b63a0c07bdd::t_313e8e2a30a1c7 141
+  s_ac7b63a0c07bdd::t_e5612438779018 123-140,142-159
+tests/standalone/test_yoco_shared_window.py
+  s_ac7b63a0c07bdd::t_b81f64828f819d 974,976,1039
+  s_ac7b63a0c07bdd::t_4c9746fe56aa7a 604-606,620-622
+megatron/core/transformer/yoco_shared_window.py
+  s_ac7b63a0c07bdd::t_344d6f15c9a293 47,374-377
+  s_ac7b63a0c07bdd::t_4c9746fe56aa7a 84-89
+  s_ac7b63a0c07bdd::t_ea8599a927be11 380-381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9de4d9460683a588f6d30bd738c5b4d9e3efef20",
+  "prompts": {},
+  "sessions": {
+    "s_ac7b63a0c07bdd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24092-106b-7a62-8034-6eacc9d3e2fc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_313e8e2a30a1c7": 5,
+    "t_344d6f15c9a293": 5,
+    "t_4c9746fe56aa7a": 5,
+    "t_b81f64828f819d": 9,
+    "t_e5612438779018": 5,
+    "t_ea8599a927be11": 5
+  }
+}

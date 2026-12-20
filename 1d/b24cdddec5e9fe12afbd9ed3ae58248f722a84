@@ -1,0 +1,64 @@
+python/sglang/srt/managers/scheduler_components/dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_7eb78877ebdc39 87-89,165-167,181,196-211,239-242
+  s_e4f6b4e83692e9::t_334d8fd5430a11 1-86,90-99
+  s_e4f6b4e83692e9::t_9ead4a62c85a88 125-164,168-180,182-195
+  s_e4f6b4e83692e9::t_d611e0a0f112f9 259-263,279,295-297,302,304
+  s_e4f6b4e83692e9::t_87677f99f2bdc2 250-258,264-274,276-278,280-290,306-329
+  s_e4f6b4e83692e9::t_0a3a97e9e0aec8 124
+  s_e4f6b4e83692e9::t_1e4bb7a086f624 275,291-294,298-301,303,305
+  s_e4f6b4e83692e9::t_37b5c0f509d5e2 100-123,212-238,243-249
+python/sglang/srt/managers/min_free_slots_delayer.py
+  s_e4f6b4e83692e9::t_4a0f242594046e 57-60
+python/sglang/srt/models/bailing_mm_v3.py
+  s_e4f6b4e83692e9::t_5ff26e7dc98a3e 283,334-342
+test/registered/unit/spec/test_dspark_layer_resume.py
+  s_e4f6b4e83692e9::t_9488b91eee6146 1-42,46-51,59-107,109-132,139-152,156-163
+  s_e4f6b4e83692e9::t_4d240d8008d378 43-45,52-58,108,133-138,153-155
+test/registered/unit/spec/test_dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_9ef7ad0c568ba3 110,299-328
+  s_e4f6b4e83692e9::t_7f6f747cc8e447 1-109,111-168
+  s_e4f6b4e83692e9::t_46d5c9c604feb3 169-175,180-183,185-214,218-272,285-298,329-340
+  s_e4f6b4e83692e9::t_abad630eaf487a 176-179,184,215-217,273-284
+python/sglang/srt/managers/scheduler.py
+  s_e4f6b4e83692e9::t_1c0e42e475e38e 3443-3444,3528,4158,4298-4302
+  s_e4f6b4e83692e9::t_89af049d069ba7 1856,1870-1875,1880-1881,1886-1890,1905-1906,1908-1909,1913-1922,1926-1932
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e4f6b4e83692e9::t_aa52eb74ebbb98 746,756,761-772,791,793-797,831-832,880-882,1005,1101-1102
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_7b20091cac8e5c 525-527
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_4d240d8008d378 8,3588-3590,3769,3771,3773
+  s_e4f6b4e83692e9::t_74e2ef3399fcad 9,3244-3259,3591-3620,3631-3632,3638-3639,3683,3695,3766-3768,3770,3772,3774,3790-3791,3793,3807,3809-3810,3861,3935-3951,4485,4493-4494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1db24cdddec5e9fe12afbd9ed3ae58248f722a84",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a3a97e9e0aec8": 2867,
+    "t_1c0e42e475e38e": 2867,
+    "t_1e4bb7a086f624": 2867,
+    "t_334d8fd5430a11": 2867,
+    "t_37b5c0f509d5e2": 2867,
+    "t_4a0f242594046e": 2867,
+    "t_7b20091cac8e5c": 2867,
+    "t_7eb78877ebdc39": 2867,
+    "t_87677f99f2bdc2": 2867,
+    "t_89af049d069ba7": 2867,
+    "t_9ead4a62c85a88": 2867,
+    "t_9ef7ad0c568ba3": 2867,
+    "t_aa52eb74ebbb98": 2867,
+    "t_d611e0a0f112f9": 2867
+  }
+}
