@@ -1,0 +1,52 @@
+python/sglang/kernels/ops/lora/moe/trtllm_lora_temp/virtual_experts.py
+  h_1f940cd96f2dab 933-936
+python/sglang/kernels/ops/lora/moe/virtual_experts.py
+  h_1f940cd96f2dab 706-709
+python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py
+  h_1f940cd96f2dab 491-494
+python/sglang/launch_server.py
+  h_1f940cd96f2dab 18-20,37
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 1869-1873
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=128,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  h_1f940cd96f2dab 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=128,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  h_1f940cd96f2dab 1-164
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=128,device_name=NVIDIA_H20.json
+  h_1f940cd96f2dab 1-164
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=128,device_name=NVIDIA_H20_down.json
+  h_1f940cd96f2dab 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  h_1f940cd96f2dab 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  h_1f940cd96f2dab 1-164
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=256,device_name=NVIDIA_H20.json
+  h_1f940cd96f2dab 1-164
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=256,device_name=NVIDIA_H20_down.json
+  h_1f940cd96f2dab 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=512,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  h_1f940cd96f2dab 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=256,N=512,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  h_1f940cd96f2dab 1-164
+python/sglang/srt/model_loader/loader.py
+  h_1f940cd96f2dab 30,123,429-431,443,614-622,651-654,836-839
+python/sglang/srt/model_loader/weight_utils.py
+  h_1f940cd96f2dab 755-771
+python/sglang/srt/models/qwen4_exp.py
+  h_1f940cd96f2dab 2944-2947,3217
+python/sglang/srt/utils/weight_page_cache_prefetch.py
+  h_1f940cd96f2dab 1-216
+test/registered/unit/utils/test_weight_page_cache_prefetch.py
+  h_1f940cd96f2dab 1-249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c23d414ac1fee77c1ccb293a47e024a221bbee2f",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

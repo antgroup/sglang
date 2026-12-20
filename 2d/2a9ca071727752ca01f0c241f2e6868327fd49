@@ -1,0 +1,31 @@
+python/sglang/srt/layers/communication/k3_ar_fusion.py
+  s_982563a78b5037::t_a6931f128a51e2 6-10,21,28,30-31,58,61-70,152,316-326,336,342,345-348,350-358,361-367,369-401,414-418,421-448,450,452-453,457-479,600,605,608-609,612-637,642,644
+python/sglang/srt/models/gemma4_causal.py
+  s_fd9648b8f9b37f::t_17b99251d181b5 1102-1103
+test/registered/unit/kernel_plugins/amd/test_mono_framework.py
+  s_982563a78b5037::t_b9daaf073975ac 157,159-162,465-481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2d2a9ca071727752ca01f0c241f2e6868327fd49",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

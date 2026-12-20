@@ -1,0 +1,52 @@
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_f5a50be0fc3a60::t_33140451dce6a4 43-44,277-292
+  s_f5a50be0fc3a60::t_d984e9b5d7c3a6 293-295
+python/sglang/srt/layers/attention/linear/kernels/kda_ling_sm90.py
+  s_f5a50be0fc3a60::t_33140451dce6a4 1-22,24-118,120-122
+  s_f5a50be0fc3a60::t_1c123db7d3e377 23,119
+python/sglang/srt/environ.py
+  s_f5a50be0fc3a60::t_33140451dce6a4 1421-1422
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_f5a50be0fc3a60::t_33140451dce6a4 55,521-537,541-545
+  s_f5a50be0fc3a60::t_be4e8cbf93d0b6 48,538-540,1257
+python/sglang/kernels/jit/csrc/kda_prefill/LICENSE
+  s_f5a50be0fc3a60::t_7ba70cd98efa17 1-21
+python/sglang/kernels/jit/csrc/kda_prefill/PROVENANCE.json
+  s_f5a50be0fc3a60::t_8d818a541cd919 1-19
+python/sglang/kernels/jit/csrc/kda_prefill/entry.cuh
+  s_f5a50be0fc3a60::t_3f3c36c0811180 1-135
+python/sglang/kernels/jit/csrc/kda_prefill/fwd.h
+  s_f5a50be0fc3a60::t_2e3de1459efbe5 1-102
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel1.cuh
+  s_f5a50be0fc3a60::t_7ca638aef55705 1-542
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_kernel2.cuh
+  s_f5a50be0fc3a60::t_376ab713662557 1-997
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_launch.cu
+  s_f5a50be0fc3a60::t_e0d2bde80fbe5b 1-397
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/utils.cuh
+  s_f5a50be0fc3a60::t_3dff7cd938d8f6 1-442
+python/sglang/kernels/ops/attention/__init__.py
+  s_f5a50be0fc3a60::t_a38e6c42b3e537 78-88
+python/sglang/kernels/ops/attention/kda_fused_prefill.py
+  s_f5a50be0fc3a60::t_8be9cb500a2e1d 1-98
+python/sglang/kernels/ops/kvcache/__init__.py
+  s_f5a50be0fc3a60::t_c6363fd07f05eb 14,19-29
+test/registered/kernels/ops/attention/test_ling_sm90_kda_prefill.py
+  s_f5a50be0fc3a60::t_bdb5d1815ce69b 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7505d3609d11b1a8695ff01829e9f1c870c7d5ce",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

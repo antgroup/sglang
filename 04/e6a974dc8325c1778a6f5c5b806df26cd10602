@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/attention/ling_csa_decode_pending.py
+  s_15f8448037f6d1::t_760c3cf3d8ac65 218,224-225,238,242-244
+  s_15f8448037f6d1::t_be1e6d0464ad09 1-217,219-223,226-237,239-241,245-259
+python/sglang/srt/environ.py
+  s_15f8448037f6d1::t_a674d8f633f055 1604-1608
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_15f8448037f6d1::t_ff95affd613c98 377-407
+  s_15f8448037f6d1::t_953daddcafd8f0 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "04e6a974dc8325c1778a6f5c5b806df26cd10602",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_760c3cf3d8ac65": 422,
+    "t_be1e6d0464ad09": 422
+  }
+}
