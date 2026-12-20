@@ -1,0 +1,42 @@
+megatron/core/models/audio/whisper_model.py
+  s_0c7cad8c295f7c::t_d41579f269f107 420,481
+  s_0c7cad8c295f7c::t_e9977be1f49a25 415-419,421-428,430,433-441,444-447,450-454,482-483,505,536-537,575,596
+  s_0c7cad8c295f7c::t_9e95fc9738402a 374,476-480,504,506,574,595
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_0c7cad8c295f7c::t_561847068f21bd 186-189,193
+  s_0c7cad8c295f7c::t_a51feaadaf4a0f 200,202-212,214-215,217-218,226-251,253-262
+  s_0c7cad8c295f7c::t_d288038b335635 165-185,190-192,194-198,220-225,263-264
+  s_0c7cad8c295f7c::t_d446725c5fe793 199,201,213,216,219,252
+megatron/core/models/audio/PACKING_DIAGNOSTICS.md
+  s_0c7cad8c295f7c::t_3d775077f58d21 2,10-17,20-22,59,92-96,98-102
+  s_0c7cad8c295f7c::t_6c80494867f918 1,3-9,18-19,23-58,60-91,97,103-106
+tests/unit_tests/models/test_audio_packing_diagnostics.py
+  s_0c7cad8c295f7c::t_3a73fd6f624374 146-168
+  s_0c7cad8c295f7c::t_4277b29824ecb6 33-35,73-75,78-94
+  s_0c7cad8c295f7c::t_06dbf4756ef22b 49-55,70-71,134
+  s_0c7cad8c295f7c::t_1a1bf5d975e946 1-32,36-48,56-69,72,76-77,95-133,135-145,169-189
+megatron/core/models/audio/packing_diagnostics.py
+  s_0c7cad8c295f7c::t_8753d7b8bbf374 256-263,267
+  s_0c7cad8c295f7c::t_b6f0b389bd5368 69,74,109-110,126-130,132-140,142-192,204-207,213-214,242,249-251,254,265,268-275,277
+  s_0c7cad8c295f7c::t_bf7e399f9eecac 1-53,55-61,63-68,70-73,75-100,103-108,111-125,208-212,215-229,231-239,243-248,252-253,255,264,266,278-286,297
+  s_0c7cad8c295f7c::t_f60aeb427775dd 101-102,230,240-241
+  s_0c7cad8c295f7c::t_a7474c1c362b9a 193-203
+  s_0c7cad8c295f7c::t_640eeb87bf2662 287-296
+  s_0c7cad8c295f7c::t_77715038825e77 54,62,131,141,276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "34b3ed053fd01e314bba63f2873e65ee12eeda5f",
+  "prompts": {},
+  "sessions": {
+    "s_0c7cad8c295f7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec87-e387-7240-9e6e-f5c0b4997ec2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

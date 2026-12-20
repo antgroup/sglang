@@ -1,0 +1,45 @@
+megatron/training/async_utils.py
+  s_a70aa2032086bd::t_91b5d69d9b9f48 77
+megatron/training/arguments.py
+  s_a70aa2032086bd::t_c1ef3d39dd30f8 1333-1336,3434-3436
+  s_a70aa2032086bd::t_91b5d69d9b9f48 1349-1351,1354-1355,3432-3433
+tests/unit_tests/dist_checkpointing/test_fast_save.py
+  s_a70aa2032086bd::t_c1ef3d39dd30f8 108-134
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  s_a70aa2032086bd::t_ca115a7ea419d4 78,89,171
+  s_a70aa2032086bd::t_91b5d69d9b9f48 265
+megatron/training/checkpointing.py
+  s_a70aa2032086bd::t_91b5d69d9b9f48 713,824
+tests/unit_tests/dist_checkpointing/test_metadata_finalize.py
+  s_a70aa2032086bd::t_91b5d69d9b9f48 25
+megatron/core/dist_checkpointing/strategies/cached_save.py
+  s_a70aa2032086bd::t_c1ef3d39dd30f8 89,92-93,109-110,112,115,117-118,123-125,127
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_a70aa2032086bd::t_c1ef3d39dd30f8 796,815-816,840-841,887-891,920,922,960
+  s_a70aa2032086bd::t_91b5d69d9b9f48 795,810,821,836,875-876,955,958,962
+tests/unit_tests/dist_checkpointing/test_async_save.py
+  s_a70aa2032086bd::t_c1ef3d39dd30f8 98-105,111,130,158,166,174
+  s_a70aa2032086bd::t_91b5d69d9b9f48 115-116,128,139,147
+  s_a70aa2032086bd::t_ca115a7ea419d4 127,134-137,173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e88a9a1877bee2b76d383506758bb11a6b47b44a",
+  "prompts": {},
+  "sessions": {
+    "s_a70aa2032086bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01961-37e1-7820-ac03-077b5256aa71",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_91b5d69d9b9f48": 411,
+    "t_c1ef3d39dd30f8": 399,
+    "t_ca115a7ea419d4": 408
+  }
+}

@@ -1,0 +1,24 @@
+test/registered/moe/test_triton_moe_block_fp8_tail.py
+  s_296d3c86bb22a7::t_7b6de797a3a11a 130-163
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  s_296d3c86bb22a7::t_7b6de797a3a11a 12-13,32-72,216-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c8d0803ac6532f1586fd1ff794b2b0e30d084a19",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7b6de797a3a11a": 2
+  }
+}
