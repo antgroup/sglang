@@ -1,0 +1,29 @@
+test/registered/unit/layers/test_max_decode_switches.py
+  s_cab16b7e8c64cd::t_4dfb8979301238 72-93,169-172
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_cab16b7e8c64cd::t_1083b9fc0b12d4 171-180,628-632,716-718,1093-1095,1232
+test/registered/unit/distributed/test_pp_token_relay.py
+  s_cab16b7e8c64cd::t_22bdf033b0a595 50,122,167,496,563,572,634-635,638-640,654,658-659,672,679-684
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_cab16b7e8c64cd::t_403ed633e40432 74-81
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_cab16b7e8c64cd::t_fa1c2a380df8f3 107-122,909
+python/sglang/srt/models/bailing_moe_v3.py
+  s_cab16b7e8c64cd::t_1b067684deeb75 3328-3330,3332-3334,3393-3396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "153055103a77d0a5654e080ba080fea6153530b5",
+  "prompts": {},
+  "sessions": {
+    "s_cab16b7e8c64cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27862-5881-7c82-aaf8-445eb90924a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

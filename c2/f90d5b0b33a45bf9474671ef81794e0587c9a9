@@ -1,0 +1,49 @@
+test/registered/unit/managers/test_pp_stage_media.py
+  s_0c9ad28a405ad9::t_da7d32b55288c6 212,214-218,239,243-248,307,313-319
+  s_0c9ad28a405ad9::t_9536be3c3aac0e 219-221,240-242,308-311
+test/registered/unit/managers/test_release_memory_flush_failure.py
+  s_0c9ad28a405ad9::t_9536be3c3aac0e 11-13,23,31-36,42-45,48-53,55-60,63-65,68-70,74-78
+  s_0c9ad28a405ad9::t_da7d32b55288c6 1,5,8-10,15,24-30,37,39,61-62,66-67,71-73,79-116,118-128,130-135
+  s_0c9ad28a405ad9::t_cb93c2c73b95cf 4,46-47
+test/registered/unit/managers/test_data_parallel_controller.py
+  s_0c9ad28a405ad9::t_9536be3c3aac0e 328-330,335
+  s_0c9ad28a405ad9::t_cb93c2c73b95cf 287-289
+  s_0c9ad28a405ad9::t_da7d32b55288c6 284-286,290-295,325-327,339
+test/registered/unit/multimodal/test_image_preprocessing_config.py
+  s_0c9ad28a405ad9::t_633f051de7dabb 205-209
+  s_0c9ad28a405ad9::t_4f25281ab07dd2 203-204
+test/registered/unit/managers/test_mm_preprocess_abort.py
+  s_0c9ad28a405ad9::t_633f051de7dabb 76-90,93-94,101-102,107-113
+  s_0c9ad28a405ad9::t_9536be3c3aac0e 91-92,95-100,103-106
+  s_0c9ad28a405ad9::t_1a543921c72a6d 459,468,470,500-501
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_0c9ad28a405ad9::t_c0bc0c0c140660 91-92,344-349,415,417-424,532-534,542-543,547
+python/sglang/srt/ray/engine.py
+  s_0c9ad28a405ad9::t_633f051de7dabb 239
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  s_0c9ad28a405ad9::t_9536be3c3aac0e 145-146,152-155
+  s_0c9ad28a405ad9::t_c0bc0c0c140660 144,148-149,163,202,221,223-224
+  s_0c9ad28a405ad9::t_cb93c2c73b95cf 147
+python/sglang/srt/multimodal/image_preprocessing_config.py
+  s_0c9ad28a405ad9::t_633f051de7dabb 110-123,127-131
+python/sglang/srt/ray/data_parallel_controller.py
+  s_0c9ad28a405ad9::t_c0bc0c0c140660 86
+python/sglang/srt/managers/mm_data_processor.py
+  s_0c9ad28a405ad9::t_633f051de7dabb 601-607,621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c2f90d5b0b33a45bf9474671ef81794e0587c9a9",
+  "prompts": {},
+  "sessions": {
+    "s_0c9ad28a405ad9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c6-9702-7580-b860-1d469d901921",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

@@ -1,0 +1,38 @@
+tests/test_dsa_padding_mask.py
+  s_320adec19d9f7e::t_2f6c09d4dd08ab 234
+  s_320adec19d9f7e::t_300c3eabe3184e 5
+  s_320adec19d9f7e::t_f427bba6c402a7 184-233,235-250
+tests/test_dsa_global_kl_context.py
+  s_320adec19d9f7e::t_300c3eabe3184e 175-178
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_320adec19d9f7e::t_6f2faf511fa187 256-258,277-287,291-293,297-301,305
+  s_320adec19d9f7e::t_300c3eabe3184e 288-290,302-304
+megatron/core/transformer/transformer_config.py
+  s_320adec19d9f7e::t_6f2faf511fa187 1734-1737,1747-1750,1753-1756,1758-1759,2831-2835,2839-2841
+pretrain_gpt.py
+  s_320adec19d9f7e::t_6f2faf511fa187 149-151,153-154,158
+megatron/training/arguments.py
+  s_320adec19d9f7e::t_6f2faf511fa187 2778
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_320adec19d9f7e::t_f427bba6c402a7 23,295-310
+tests/unit_tests/transformer/test_dsa_config.py
+  s_320adec19d9f7e::t_f427bba6c402a7 88,97-98,103,131,136-158
+  s_320adec19d9f7e::t_b13cd7248241ce 172-212
+  s_320adec19d9f7e::t_48ca55ea9c3ab0 159-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cfecbe73613e10b8679fe2411ee77e2348b61e44",
+  "prompts": {},
+  "sessions": {
+    "s_320adec19d9f7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c01e-2850-7861-ac98-1bed41172836",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

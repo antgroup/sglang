@@ -1,0 +1,38 @@
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_91774119ccce52::t_9a03872bf9fb57 2826,2834
+  s_91774119ccce52::t_652514b3ca76ff 2818-2821
+test/registered/unit/mem_cache/test_linker_lookup.py
+  s_91774119ccce52::t_652514b3ca76ff 1-124
+python/sglang/srt/mem_cache/unified_cache/linker_lookup.py
+  s_91774119ccce52::t_9a03872bf9fb57 1-52,56,78-90,94-158
+  s_91774119ccce52::t_652514b3ca76ff 53-55,57-77,91-93
+test/registered/unit/mem_cache/test_linker_prefetch_capacity.py
+  s_91774119ccce52::t_9a03872bf9fb57 10
+python/sglang/srt/managers/scheduler.py
+  s_91774119ccce52::t_9a03872bf9fb57 4504
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_91774119ccce52::t_652514b3ca76ff 50,578-586,589-591,596-604,610-618,620-623,646,698-706,720-722,729,731,733-746,750-752
+  s_91774119ccce52::t_9a03872bf9fb57 35,42,56-62,313-314,316-327,329-338,413-418,505-508,510-511,514,517-520,529,532-533,535-557,564-574,576-577,587-588,592-595,624,626-629,631,763-765,1166-1167,1172,1197-1198
+  s_91774119ccce52::t_79758ac76116be 310-312,605-609,640-642
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "689238b949580c786f381192d084c767a1c41264",
+  "prompts": {},
+  "sessions": {
+    "s_91774119ccce52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28310-21bf-77e0-8080-3f41b5b437a3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_652514b3ca76ff": 36,
+    "t_79758ac76116be": 36,
+    "t_9a03872bf9fb57": 35
+  }
+}

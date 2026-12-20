@@ -1,0 +1,33 @@
+test/manual/flash_ags_p/ags_fixed.py
+  s_1e91ba4ea30a16::t_0cdb30e5c3ee36 1-23,25-98
+  s_1e91ba4ea30a16::t_2a69468ff6776d 24,99-100
+test/manual/flash_ags_p/plan.py
+  s_1e91ba4ea30a16::t_f6708aacd33aa0 46-47
+  s_1e91ba4ea30a16::t_aa9eb521d863b4 1-45,48-63
+test/manual/flash_ags_p/verify.py
+  s_1e91ba4ea30a16::t_bef1e529ae4f3c 1-110,113-171,173-226
+  s_1e91ba4ea30a16::t_2a69468ff6776d 111-112,172
+test/manual/flash_ags_p/ags_hooks.py
+  s_1e91ba4ea30a16::t_be0aff32e65974 1-291
+test/manual/flash_ags_p/sitecustomize.py
+  s_1e91ba4ea30a16::t_74310c3f88dacf 1-36
+test/manual/flash_ags_p/ags_binding.py
+  s_1e91ba4ea30a16::t_7f89086ba3d012 1-10,12-92,94-108,111-127,132-145
+  s_1e91ba4ea30a16::t_2a69468ff6776d 11,93,109-110,128-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "37e0efff8be7e7713f726d9e78e3661a82782e20",
+  "prompts": {},
+  "sessions": {
+    "s_1e91ba4ea30a16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fc2-9011-7562-8db6-0ee7c6056c05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

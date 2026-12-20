@@ -1,0 +1,120 @@
+megatron/training/training.py
+  s_52357a0f43e3ed::t_b34a73967e0038 1339-1340
+  s_52357a0f43e3ed::t_4ea36ff3356080 1363-1364,2744-2754,3162-3168
+tests/cpu/test_engram_migration.py
+  s_52357a0f43e3ed::t_ce174563ca54ad 1-560
+megatron/core/models/gpt/fine_grained_schedule.py
+  s_52357a0f43e3ed::t_b34a73967e0038 518-519,550
+megatron/core/transformer/attention_residual.py
+  s_52357a0f43e3ed::t_b34a73967e0038 645-647,651-658,828-829,950-951
+tests/unit_tests/transformer/test_attention_residual.py
+  s_52357a0f43e3ed::t_b34a73967e0038 386-396
+tests/cpu/test_ngram_root_source.py
+  s_52357a0f43e3ed::t_ce174563ca54ad 1-220
+tests/cpu/test_ngram_root_order_blockdiag.py
+  s_52357a0f43e3ed::t_ce174563ca54ad 1-371
+aci_pipeline/megatron_ut_config_4gpus.yaml
+  s_52357a0f43e3ed::t_83c4235be1d373 92
+megatron/core/distributed/distributed_data_parallel.py
+  s_52357a0f43e3ed::t_7915053930a355 19-22,68-72,143,159-162,356-378,425-433,590,607-639,645,650,672,686,698,703,720,722,730,733-737
+megatron/core/model_parallel_config.py
+  s_52357a0f43e3ed::t_10f2d8aade499d 431-439
+megatron/core/models/common/embeddings/engram_language_model_embedding.py
+  s_52357a0f43e3ed::t_d56370ef3008e7 1-688
+megatron/core/models/common/embeddings/engram_utils.py
+  s_52357a0f43e3ed::t_88953a5418da8f 1-360
+megatron/core/models/common/embeddings/oe_parallel_state.py
+  s_52357a0f43e3ed::t_189a97c3d7bab8 1-320
+megatron/core/models/gpt/fine_grained_callables.py
+  s_52357a0f43e3ed::t_bcd712407a1870 362-367
+megatron/core/models/gpt/gpt_model.py
+  s_52357a0f43e3ed::t_5b6cd0918b0f58 286,405-421,1171,1186-1196,1217-1222,1291-1294,1550,1592
+megatron/core/optimizer/__init__.py
+  s_52357a0f43e3ed::t_2e8d2e51b24613 47,57-108,233,260-268,287,373,382,391,406,415,442,451,564,756,799,877-889,897,905-939,961,1013
+megatron/core/optimizer/distrib_optimizer.py
+  s_52357a0f43e3ed::t_6d0c4de8e31027 31,512-513,556,832-833,843
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_52357a0f43e3ed::t_97a41613f99545 24-26,50-51,80-92,149,152,155,159,162-164,180-186,204-208,222-231,252-286,367-368,374,376-387
+megatron/core/optimizer/optimizer.py
+  s_52357a0f43e3ed::t_f98070c75e09fd 101,354,367-374,380,1139-1142,1152,1154-1180,1234-1257,1259-1260,1262,1264
+megatron/core/parallel_state.py
+  s_52357a0f43e3ed::t_fcd108bd049fc2 515,1493-1505,2539-2548
+megatron/core/tensor_parallel/layers.py
+  s_52357a0f43e3ed::t_4a10359dfc3c2e 42-47,140-150,156-160,165-167,254-259,293,300-323,329,347,353-354,366-375,383-386,415-421,425,440-463
+megatron/core/tensor_parallel/mappings.py
+  s_52357a0f43e3ed::t_158f10acbcf921 23-34,37-38,42,232-235,238,240-241,244-251,256,549-559
+megatron/core/tensor_parallel/random.py
+  s_52357a0f43e3ed::t_388dde53373cc2 109,237-242,257-262,488-489,518-532
+megatron/core/tensor_parallel/utils.py
+  s_52357a0f43e3ed::t_2783310497e4fa 4,11-12,112-125
+megatron/core/transformer/enums.py
+  s_52357a0f43e3ed::t_1f9a5a4f439d84 79-90
+megatron/core/transformer/transformer_block.py
+  s_52357a0f43e3ed::t_5df588858c711d 470-471,511-512,606-607,650-651,697-698,755-774,837-838,840-841,931-948,1019-1020,1036-1037,1079-1081
+megatron/core/transformer/transformer_config.py
+  s_52357a0f43e3ed::t_3cae088099e40a 7,13-19,25-45,1302-1332,1338-1346,1375-1439,1552,1663-1683
+megatron/core/transformer/transformer_layer.py
+  s_52357a0f43e3ed::t_522b99a5574406 6,320-321,326-347,353,609,660-661,684-690,710-716,728-729,762,846-877,886-889,917-920,1836-1852,1876,1882,1887-1891
+megatron/core/utils.py
+  s_52357a0f43e3ed::t_0d629fb2ae555d 732-733,739-750,755-767,799-800,1993-1997,1999,2002,2038,2040-2041,2043,2049-2051
+megatron/training/__init__.py
+  s_52357a0f43e3ed::t_8e8a316219f9aa 14-15
+megatron/training/arguments.py
+  s_52357a0f43e3ed::t_4007c72110eee8 25,1280,1335-1348,1681-1689,1732-1776,1992-1995,2435-2438
+megatron/training/global_vars.py
+  s_52357a0f43e3ed::t_4a567c01a2bff3 14,26,46-49,139,150,168-172,346-348
+megatron/training/initialize.py
+  s_52357a0f43e3ed::t_a5c7811ad9a4f0 613
+megatron/training/utils.py
+  s_52357a0f43e3ed::t_cec6011ac00121 466-468,487-493,504,513,519,556-568,576,585,601,604-606
+megatron/training/yaml_arguments.py
+  s_52357a0f43e3ed::t_7e837cce99eeb2 20-21,445-449
+pretrain_gpt.py
+  s_52357a0f43e3ed::t_d1ca7ddd7d6f6f 26,185,196,199,204-206,294-302,313
+tests/cpu/test_ngram_root_context.py
+  s_52357a0f43e3ed::t_10a57911834a04 1-139
+tests/cpu/test_ngram_root_context_input_basis_gate.py
+  s_52357a0f43e3ed::t_4c48c3aae1af9f 1-297
+tests/features/engram.yaml
+  s_52357a0f43e3ed::t_82d6b0424758e3 1-43
+tests/features/engram_cuda_graph.yaml
+  s_52357a0f43e3ed::t_48c0af20c46c7d 1-43
+tests/features/engram_init.yaml
+  s_52357a0f43e3ed::t_c1468d65b830e1 1-43
+tests/features/engram_layerwise_muon.yaml
+  s_52357a0f43e3ed::t_49ba0daae0d467 1-43
+tests/features/engram_placement.yaml
+  s_52357a0f43e3ed::t_2aa3870f82c3ee 1-44
+tests/unit_tests/distributed/test_distributed_data_parallel.py
+  s_52357a0f43e3ed::t_3f4d4f277ccc8d 8,358-490
+tests/unit_tests/tensor_parallel/test_engram_dim1_parallel.py
+  s_52357a0f43e3ed::t_25ca39a1f75563 1-797
+tests/unit_tests/tensor_parallel/test_mappings.py
+  s_52357a0f43e3ed::t_d4652ea48ce7d2 32
+tests/unit_tests/tensor_parallel/test_tensor_parallel_utils.py
+  s_52357a0f43e3ed::t_944b707622f167 56-64
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_52357a0f43e3ed::t_cbec7a657f6ff0 31-36,88-120,134,140,157,168-217,236-237,253-254,270-271,286-287,293-319,324-331,336-365,373-374,388-389,395-420,454,456-457,461,464,476-477,502-503,518-519,525-561
+tests/unit_tests/test_optimizer.py
+  s_52357a0f43e3ed::t_f00a240985677b 3,11,87-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "27aaf5ee4d9ce335d80c219fd422e68175238fa5",
+  "prompts": {},
+  "sessions": {
+    "s_52357a0f43e3ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f20-9e8e-7660-9b55-c4cec334f170",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b34a73967e0038": 28,
+    "t_ce174563ca54ad": 28
+  }
+}

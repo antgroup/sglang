@@ -1,0 +1,35 @@
+tests/standalone/bench_csa_bf16_indexer.py
+  s_9b1546e04ec031::t_72e0aafe4c194f 121,133-142,144
+  s_9b1546e04ec031::t_bce2b5e97f8548 1-86,118-120,122-130,132,143,145-158,161-165
+  s_9b1546e04ec031::t_f8f6bead77e127 87-117,159-160
+  s_9b1546e04ec031::t_8ffe74e0aeb123 131
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_9b1546e04ec031::t_bcd73c7b1e443a 2259-2279
+  s_9b1546e04ec031::t_67fa61bf4484b6 2258
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_9b1546e04ec031::t_d8dd6bd381c32c 663-666,668-670,674,686,698-722,1511,1545-1556,1588-1597,3130
+  s_9b1546e04ec031::t_916d838987f6fb 3131-3132,3147
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_9b1546e04ec031::t_14d70e40652115 36-38,745-767,891-892
+megatron/core/extensions/sparse_attention/dsa_cudnn_plan.py
+  s_9b1546e04ec031::t_14f2fa75a0e021 598
+  s_9b1546e04ec031::t_cbaf91eb631a3a 118,136,524,599-600
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_9b1546e04ec031::t_873d34cedb62f2 261-265,268,274,288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "15d8e5d60bb627d8727dfd884543aec1df37c417",
+  "prompts": {},
+  "sessions": {
+    "s_9b1546e04ec031": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215db-804d-7911-8951-2b13fb820ca7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}
