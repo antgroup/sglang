@@ -1,0 +1,54 @@
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_72ba92940eeef6 1609-1611
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_72ba92940eeef6 1375-1386,1756-1757,1767-1770,1772,1774-1776,1780,1787-1789,1795,1799-1802,1826-1827,1843,1901,1903-1907,1919-1923,1936-1938,3447-3449,3458
+  s_7a64d91f26e78a::t_3622d6f67e681b 156,1790-1794,3510-3513
+  s_7a64d91f26e78a::t_308fb7f1631b5b 1771,1773,1781-1784,3450-3452,3471-3474
+  s_7a64d91f26e78a::t_f5dbc54c3a3493 1778
+  s_7a64d91f26e78a::t_b1881ac2034f80 1777,1779
+test/registered/unit/models/test_bailing_moe_v3_humming_attnres.py
+  s_7a64d91f26e78a::t_8e58e36f6c5a10 343-378
+test/registered/unit/layers/attention/test_ling_prefill_latent_rows.py
+  s_7a64d91f26e78a::t_fa088b983ae609 7,270-310,314-335
+  s_7a64d91f26e78a::t_2f2bbdf3a6552b 220,244-269
+  s_7a64d91f26e78a::t_b1881ac2034f80 224-226,228-230,311-313
+  s_7a64d91f26e78a::t_f5dbc54c3a3493 336-339
+  s_7a64d91f26e78a::t_ef01789a5ed3ad 10,15,137-138,148,151-158,160-164,189-219,221-223,227,231-243
+  s_7a64d91f26e78a::t_33571ceb46c419 340
+python/sglang/srt/layers/moe/ling_prefill_overlap.py
+  s_7a64d91f26e78a::t_b210ad55d70926 1-12,14,17-19,21-66
+  s_7a64d91f26e78a::t_f5dbc54c3a3493 13,15-16,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "351a703a13e154050988abd072e2b4bd4a939872",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2f2bbdf3a6552b": 1133,
+    "t_308fb7f1631b5b": 1133,
+    "t_3622d6f67e681b": 1133,
+    "t_72ba92940eeef6": 1133,
+    "t_8e58e36f6c5a10": 1133,
+    "t_a44512953ebd03": 1138,
+    "t_a819da88c3fc32": 1134,
+    "t_b1881ac2034f80": 1133,
+    "t_b210ad55d70926": 1133,
+    "t_cd14d19109d20d": 1133,
+    "t_ecfa53ba37e56d": 1133,
+    "t_eeb5a880d8d184": 1133,
+    "t_ef01789a5ed3ad": 1133,
+    "t_f5dbc54c3a3493": 1133,
+    "t_fa088b983ae609": 1133
+  }
+}
