@@ -1,0 +1,156 @@
+docs/cookbook/diffusion/FireRed/FireRed-Image-Edit.mdx
+  h_1f940cd96f2dab 1-94
+docs/cookbook/diffusion/JoyAI-Image/JoyAI-Image-Edit.mdx
+  h_1f940cd96f2dab 1-96
+docs/cookbook/diffusion/Tencent/Hunyuan3D-2.mdx
+  h_1f940cd96f2dab 1-71
+docs/cookbook/diffusion/intro.mdx
+  h_1f940cd96f2dab 112-123,224-236
+docs/docs.json
+  h_1f940cd96f2dab 1603-1608,1631,1717
+docs/docs/sglang-diffusion/api/cli.mdx
+  h_1f940cd96f2dab 536-562
+docs/src/snippets/configs/FireRedTeam/firered-image-edit.jsx
+  h_1f940cd96f2dab 1-135
+docs/src/snippets/configs/JoyAI/joyai-image-edit.jsx
+  h_1f940cd96f2dab 1-118
+docs/src/snippets/configs/tencent/hunyuan3d-2.jsx
+  h_1f940cd96f2dab 1-98
+docs/src/snippets/diffusion/model-catalog.jsx
+  h_1f940cd96f2dab 137,142,163
+python/pyproject.toml
+  h_1f940cd96f2dab 87
+python/pyproject_cpu.toml
+  h_1f940cd96f2dab 66
+python/pyproject_npu.toml
+  h_1f940cd96f2dab 67
+python/pyproject_other.toml
+  h_1f940cd96f2dab 67
+python/pyproject_xpu.toml
+  h_1f940cd96f2dab 66
+python/sglang/multimodal_gen/.agents/skills/sglang-diffusion-benchmark-profile/SKILL.md
+  h_1f940cd96f2dab 26-29,71,127
+python/sglang/multimodal_gen/.agents/skills/sglang-diffusion-benchmark-profile/benchmark-and-profile.md
+  h_1f940cd96f2dab 87-89,145,325,676,833
+python/sglang/multimodal_gen/.agents/skills/sglang-diffusion-performance/SKILL.md
+  h_1f940cd96f2dab 18,31-34,56,58,63-66,70-71,73,75,78-81,93,100,103,107,116,120,122,124,126-127,131,155-156,158-163,165-167,169-170,172,204,218,237-239,266-267,301,340
+python/sglang/multimodal_gen/.claude/CLAUDE.md
+  h_1f940cd96f2dab 119
+python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py
+  h_1f940cd96f2dab 32,222
+python/sglang/multimodal_gen/runtime/models/dits/magi2_layers.py
+  h_1f940cd96f2dab 12
+python/sglang/multimodal_gen/runtime/models/dits/magi2_preview.py
+  h_1f940cd96f2dab 48
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/wan_s2v.py
+  h_1f940cd96f2dab 5-6,39,91,99-114,320-328,330-337
+python/sglang/multimodal_gen/runtime/utils/image_io.py
+  h_1f940cd96f2dab 9-17
+python/sglang/multimodal_gen/runtime/utils/vision.py
+  h_1f940cd96f2dab 20,255
+python/sglang/multimodal_gen/test/unit/test_component_residency.py
+  h_1f940cd96f2dab 97-98,222-225
+python/sglang/multimodal_gen/test/unit/test_magi2.py
+  h_1f940cd96f2dab 48-52
+python/sglang/multimodal_gen/test/unit/test_openai_utils.py
+  h_1f940cd96f2dab 8,46-66
+python/sglang/multimodal_gen/test/unit/test_wan_s2v_audio_encoder_placement.py
+  h_1f940cd96f2dab 4-6,188-220,223-225,227-229
+python/sglang/srt/entrypoints/anthropic/protocol.py
+  h_1f940cd96f2dab 59,95-138,165-166,178-179
+python/sglang/srt/entrypoints/anthropic/serving.py
+  h_1f940cd96f2dab 23,26,37-38,47-48,162-394,461-478,954-955,958-998
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  h_1f940cd96f2dab 6,20,24-38,235-252,282-287
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_1f940cd96f2dab 1083-1088,2118-2143,2173-2177,2491,2557
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_1f940cd96f2dab 1013-1016,1764,1906,1966-2028
+python/sglang/srt/entrypoints/openai/serving_deepseek_recipe.py
+  h_1f940cd96f2dab 14-15,20,22,36,38,55-60,119-122,179-220,229-231,236-251,428-432,442,447-449,452-458,523-535
+python/sglang/srt/entrypoints/openai/serving_inkling.py
+  h_1f940cd96f2dab 52
+python/sglang/srt/entrypoints/openai/serving_kimi_k3.py
+  h_1f940cd96f2dab 115
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  h_1f940cd96f2dab 16,47,76-78,80-81,125,136-268,376-377,497-504,506-511,520-526,611-614,810-813,902-908,932-933,1158,1202-1206,1211-1212,1446,1455,1458-1462,1469,1520-1523,1568-1865,1867-1868,2699,2770,2778,3025-3031,3100,3302,3304-3306,3308,3315,3321-3323,3326-3338,3361,3391,3537
+python/sglang/srt/layers/attention/attention_registry.py
+  h_1f940cd96f2dab 428,436-437,440
+python/sglang/srt/layers/attention/minimax_sparse/__init__.py
+  h_1f940cd96f2dab 1-92
+python/sglang/srt/layers/attention/minimax_sparse/base.py
+  h_1f940cd96f2dab 1-301
+python/sglang/srt/layers/attention/minimax_sparse/bf16_backend.py
+  h_1f940cd96f2dab 1-630
+python/sglang/srt/layers/attention/minimax_sparse/hybrid_backend.py
+  h_1f940cd96f2dab 1-153
+python/sglang/srt/layers/attention/minimax_sparse/metadata.py
+  h_1f940cd96f2dab 1-25
+python/sglang/srt/layers/attention/minimax_sparse/msa_v1_backend.py
+  h_1f940cd96f2dab 2-3,11-14,30,102-104,107,111-112,142,396-398
+python/sglang/srt/layers/attention/minimax_sparse/npu_backend.py
+  h_1f940cd96f2dab 1-3,14-18,22-25,90-91,94-103,113-115,118,127,132,134-135,174-178,184,187,197,382,403-406,431-436,439,447,458,471,481,485,562-563,571,607,626,671,743-744,748,751-752,755,801,804,815,820,832,876,893,960,975,993-996,1013,1015,1045-1047,1050,1062-1071,1073-1074,1081,1086,1118,1121,1144-1152
+python/sglang/srt/layers/attention/minimax_sparse/rocm_backend.py
+  h_1f940cd96f2dab 1-2,11-15,17,22,71-207
+python/sglang/srt/layers/dp_attention.py
+  h_1f940cd96f2dab 1045
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1f940cd96f2dab 44,777-779,1098-1100,1104,1863,1914-1995,2003,2625-2631
+python/sglang/srt/model_executor/runner/row_bucket_graph_runner.py
+  h_1f940cd96f2dab 126-127,134-136,151-155
+python/sglang/srt/models/deepseek_v4_replay_tail.py
+  h_1f940cd96f2dab 15,73-74,160,310-311,314-315,376,395,397-399,427-438,714,763,770-777
+python/sglang/srt/parser/deepseek_recipe_output.py
+  h_1f940cd96f2dab 8,21-22,83,111-114,213-234,245-255,257
+python/sglang/srt/parser/deepseek_recipe_renderer.py
+  h_1f940cd96f2dab 16-19,104-149,329,382-417
+python/sglang/srt/runtime_context.py
+  h_1f940cd96f2dab 629-634
+python/sglang/srt/utils/device.py
+  h_1f940cd96f2dab 981-994
+python/sglang/test/dsv41_flash_common.py
+  h_1f940cd96f2dab 3,20,30,93,107-108,113-114,127-130
+python/sglang/test/kits/anthropic_messages_kit.py
+  h_1f940cd96f2dab 100-102
+rust/Cargo.lock
+  h_1f940cd96f2dab 3979-4038,4136-4138
+rust/sglang-processor/Cargo.toml
+  h_1f940cd96f2dab 40-42
+sgl-router/Cargo.lock
+  h_1f940cd96f2dab 3669-3728,3829-3831
+test/registered/amd/test_minimax_rocm_verify.py
+  h_1f940cd96f2dab 16
+test/registered/e2e/models/test_deepseek_v41_flash_gb300_tp2ep2_gsm8k.py
+  h_1f940cd96f2dab 1-20
+test/registered/e2e/models/test_deepseek_v41_flash_gb300_tp2ep2_mmmu_pro.py
+  h_1f940cd96f2dab 1,6,9-12,15
+test/registered/unit/entrypoints/anthropic/test_serving.py
+  h_1f940cd96f2dab 35,66,518-537
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  h_1f940cd96f2dab 1,3,28-30,51,61-63,73,656-1546
+test/registered/unit/layers/attention/test_kv_translate_ownership.py
+  h_1f940cd96f2dab 37,132-134
+test/registered/unit/layers/attention/test_minimax_sparse_nvfp4_idle.py
+  h_1f940cd96f2dab 56-57,60,78,80
+test/registered/unit/layers/attention/test_minimax_sparse_subpackage.py
+  h_1f940cd96f2dab 1-249
+test/registered/unit/model_executor/runner/test_prefill_cuda_graph_padding.py
+  h_1f940cd96f2dab 2,9,25,222-243,333-412
+test/registered/unit/model_executor/test_num_token_non_padded_localization.py
+  h_1f940cd96f2dab 632-731
+test/registered/unit/models/test_minimax_m31_model.py
+  h_1f940cd96f2dab 604,638,642
+test/registered/unit/utils/test_device.py
+  h_1f940cd96f2dab 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a03a61c68f74b1620ee5737e6948ed2efb82d9a6",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
