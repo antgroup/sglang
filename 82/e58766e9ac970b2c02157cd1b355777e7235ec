@@ -1,0 +1,60 @@
+megatron/core/transformer/multi_latent_attention.py
+  s_ed9f91fe64f68c::t_1505b963070435 540,949,1008,1072,1136
+tests/unit_tests/transformer/moe/test_mxfp8_2d_weights.py
+  s_ed9f91fe64f68c::t_5dc8661f0b9df3 10,43-44
+  s_ed9f91fe64f68c::t_e81ee9b1cde7ab 1-9,11-42,45-52
+megatron/core/transformer/mxfp8_linear.py
+  s_ed9f91fe64f68c::t_0a634f7dd63a4a 236-238,390,544-546,726,818-820,955
+  s_ed9f91fe64f68c::t_1505b963070435 103,105-107,124,175,203-205,222-224,325-328,417,419-421,438-439,492,511-513,530-532,648-651,753,805,890-893
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  s_ed9f91fe64f68c::t_3d035dc3c27275 519,523,525,559
+megatron/training/arguments.py
+  s_ed9f91fe64f68c::t_cc85031bc39b1b 4438-4439
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_ed9f91fe64f68c::t_3b8db4fd9f7ebc 923
+megatron/core/transformer/moe/fused_mxfp8.py
+  s_ed9f91fe64f68c::t_5dc8661f0b9df3 31-33,48
+  s_ed9f91fe64f68c::t_cc85031bc39b1b 203-206,208-221
+  s_ed9f91fe64f68c::t_0a634f7dd63a4a 27
+  s_ed9f91fe64f68c::t_52b911fc1a0d1d 28-30,34-47,49-61
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  s_ed9f91fe64f68c::t_5dc8661f0b9df3 314,341
+  s_ed9f91fe64f68c::t_3d035dc3c27275 462
+megatron/core/transformer/moe/experts.py
+  s_ed9f91fe64f68c::t_52b911fc1a0d1d 83,996-998,2047-2049,2057-2061,2074-2075,2080,2100,2107,2118-2122,2138-2139,2167,2173,2352,2359,2371-2372,2387
+megatron/core/ssm/kda.py
+  s_ed9f91fe64f68c::t_1505b963070435 966,1008-1009,1351,1594-1595,1705
+  s_ed9f91fe64f68c::t_0a634f7dd63a4a 1352
+megatron/core/transformer/mlp.py
+  s_ed9f91fe64f68c::t_0a634f7dd63a4a 1093-1095,1097
+  s_ed9f91fe64f68c::t_1505b963070435 487,778,780-782,807,817,835-838,853,871,883,956,974,986,1079-1081,1096,1118,1137,1301
+megatron/core/transformer/transformer_config.py
+  s_ed9f91fe64f68c::t_cc85031bc39b1b 997-999,2991-2997
+  s_ed9f91fe64f68c::t_335a9aabfe4a4c 2998
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "82e58766e9ac970b2c02157cd1b355777e7235ec",
+  "prompts": {},
+  "sessions": {
+    "s_ed9f91fe64f68c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27289-bea8-7632-b063-3a560003733b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a634f7dd63a4a": 25,
+    "t_1505b963070435": 25,
+    "t_3b8db4fd9f7ebc": 26,
+    "t_3d035dc3c27275": 25,
+    "t_52b911fc1a0d1d": 25,
+    "t_5dc8661f0b9df3": 25,
+    "t_cc85031bc39b1b": 25,
+    "t_e81ee9b1cde7ab": 25
+  }
+}

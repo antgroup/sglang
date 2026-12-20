@@ -1,0 +1,31 @@
+megatron/core/fusions/multi_rope_cat_fusion.py
+  s_92eace4103ace9::t_e68a6c54583522 181,184-185,188,203,208
+megatron/core/models/common/embeddings/rope_utils.py
+  s_92eace4103ace9::t_ad9f205b9f3c7d 113-114,139-141,168-169,218,235,267-268,314,337,351-353,404,426-427,432-434,486,563,577,596
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_5a1430fa595c8b 42-44
+  s_92eace4103ace9::t_e68a6c54583522 21,24-25,30-31,34-35,38,45-46,49,54-56,59,76-88
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_5a1430fa595c8b 797-798
+  s_92eace4103ace9::t_c55b305fe32f2a 784,793,824,1137-1138,1151,1153,1156-1161,1163,1178,1201,1222-1227,1268,1332,1338,1341-1347,1373
+tests/test_dsa_multimodal_rope.py
+  s_92eace4103ace9::t_a8262ad0047fae 16,63
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_a8262ad0047fae 4822-4825,6226-6267,6269-6270,6275,6277-6280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1eb413b7888c13d46bfe7245ab60702f614876a6",
+  "prompts": {},
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

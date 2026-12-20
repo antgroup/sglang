@@ -1,0 +1,40 @@
+tests/standalone/test_attention_residual_fp8_gpu.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 21-22
+megatron/core/tensor_parallel/random.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 609-612,759-761,1132-1134
+megatron/core/fusions/fused_attnres.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 78,117-121,144-148,174,231-236,270-275,354-358,369,447,475
+megatron/core/pipeline_parallel/packet_communication.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 135-139,142,144-145,147-149
+  s_05e2b0a0d6a604::t_22c3f970251936 140-141
+tests/standalone/test_attention_residual_bf16_compat_cpu.py
+  s_05e2b0a0d6a604::t_22c3f970251936 111-117
+  s_05e2b0a0d6a604::t_7ac91d770d7699 170-172
+  s_05e2b0a0d6a604::t_25f129f7b647af 108-110
+  s_05e2b0a0d6a604::t_d1d03460ba9c93 118-120,167-169
+  s_05e2b0a0d6a604::t_c105048053021e 173-175
+megatron/core/fusions/fused_attnres_fp8.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 1-684
+megatron/core/transformer/attention_residual_fp8.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 166,191
+megatron/core/extensions/transformer_engine.py
+  s_05e2b0a0d6a604::t_ebee4b9f3aa9ff 1937-1940
+docs/attention_residual_fp8.md
+  s_05e2b0a0d6a604::t_c63c10cac704e7 38-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "af6dba59db914d1580363df66aa9af740fc5175a",
+  "prompts": {},
+  "sessions": {
+    "s_05e2b0a0d6a604": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b425-0e08-7882-b523-64304af6b140",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

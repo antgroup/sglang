@@ -1,0 +1,25 @@
+benchmark/kernels/flash_ag_shared/joint.py
+  s_1e91ba4ea30a16::t_21610d180314bd 79,82,129-131
+benchmark/kernels/flash_ag_shared/test_waves.py
+  s_1e91ba4ea30a16::t_ac1f3a09e95b9d 1-96
+benchmark/kernels/flash_ag_shared/bench.py
+  s_1e91ba4ea30a16::t_21610d180314bd 285-286,288-290,300,312,328,333,340,460-462,486,673-676
+benchmark/kernels/flash_ag_shared/replay.py
+  s_1e91ba4ea30a16::t_21610d180314bd 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9b60482adee0157ff031be948ae54a8a2cf7374d",
+  "prompts": {},
+  "sessions": {
+    "s_1e91ba4ea30a16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fc2-9011-7562-8db6-0ee7c6056c05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_320adec19d9f7e::t_e73aaae36440b8 28-29,88,97-110,199-208,215-218
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_320adec19d9f7e::t_d0019dd26f3a67 221-222,294-297,299,332
+tests/unit_tests/transformer/test_dsa_config.py
+  s_320adec19d9f7e::t_d0019dd26f3a67 44,72-74,146-166,168,172-189
+  s_320adec19d9f7e::t_fec1ee74df134d 167
+  s_320adec19d9f7e::t_51ac00a34a817e 8,169-171
+  s_33fa736ad98142::t_8ea7cae7aaaf94 190-191
+tests/test_dsa_checkpoint_aux_loss.py
+  s_320adec19d9f7e::t_f9333cd7f0a017 318-319
+  s_320adec19d9f7e::t_d0019dd26f3a67 283-317,320-332
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  s_320adec19d9f7e::t_e73aaae36440b8 117,203
+megatron/core/transformer/transformer_config.py
+  s_320adec19d9f7e::t_e73aaae36440b8 25,1727-1753,1755-1770,2816,2819,2821,2824-2825
+  s_320adec19d9f7e::t_fec1ee74df134d 15-18,1754
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "95a8e26e1c3270b07261f9ea9fe01d26903da5b8",
+  "prompts": {},
+  "sessions": {
+    "s_320adec19d9f7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c01e-2850-7861-ac98-1bed41172836",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_33fa736ad98142": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eee7-48fc-7812-b98d-f8b0e474c6f6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

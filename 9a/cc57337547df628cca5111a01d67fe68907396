@@ -1,0 +1,37 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_1f7db3fb6a49c8 1829-1831
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_1f7db3fb6a49c8 1189-1191
+benchmark/prefill_only/ling_work_router.py
+  s_7a64d91f26e78a::t_95275fae71c748 11-28,30-41,43-67,73-123,126-129,131-132,134-202,205-237,239-256,258-303,316-322,326-337,339-346,348-354,356-357,363-397,399-424,426-438
+  s_7a64d91f26e78a::t_998e8cfffc1008 1-10,29,68-72,124-125,238,304-309,311-315,323-325,358-362,425
+  s_7a64d91f26e78a::t_5f36375fa1333f 42,130,133,203-204,257,310,338,347,355,398
+python/sglang/srt/layers/moe/mega_moe.py
+  s_7a64d91f26e78a::t_1f7db3fb6a49c8 117-119,153-156,168
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  s_7a64d91f26e78a::t_1f7db3fb6a49c8 202-230,237-241
+python/sglang/srt/managers/schedule_batch.py
+  s_7a64d91f26e78a::t_1f7db3fb6a49c8 2384
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_7a64d91f26e78a::t_1f7db3fb6a49c8 535,826
+test/registered/unit/managers/test_ling_megamoe_prefill_hint.py
+  s_7a64d91f26e78a::t_fdfb9cb6e09502 2,20-22
+  s_7a64d91f26e78a::t_04acf626da3459 23-27,29-31,35-37,39-48,63-69
+  s_7a64d91f26e78a::t_4491be6d76237b 1,3-19,28,32-34,38,49-62,70-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9acc57337547df628cca5111a01d67fe68907396",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

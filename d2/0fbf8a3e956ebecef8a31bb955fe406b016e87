@@ -1,0 +1,46 @@
+megatron/core/transformer/moe/router.py
+  s_ec516b9de24445::t_0af75df4c3b225 1517-1520,1668-1671,1766-1769
+  s_ec516b9de24445::t_bda82a2a478a92 58,62,64-65,68,72,91,97-100,106
+megatron/core/transformer/moe/moe_layer.py
+  s_ec516b9de24445::t_bda82a2a478a92 89-94,708-712,721-725
+megatron/core/transformer/moe/README.md
+  s_ec516b9de24445::t_bda82a2a478a92 554-559
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_ec516b9de24445::t_101451538311bf 183-188,190,192,204-206,315,320-321,371-375,386,388-389,481-485
+megatron/core/transformer/moe/token_dispatcher.py
+  s_ec516b9de24445::t_d3001c1afb4814 164-166,168,191-193,215
+tests/unit_tests/transformer/moe/test_routers.py
+  s_ec516b9de24445::t_772cde69e6dc61 573,577-578,606,610-611,636,640-641
+megatron/core/transformer/moe/moe_utils.py
+  s_ec516b9de24445::t_bda82a2a478a92 871-889,933-934,951,961-969,973,978,1024,1027-1028
+tests/unit_tests/transformer/moe/test_deepep_compact_metadata.py
+  s_ec516b9de24445::t_d3001c1afb4814 260-261,306-322
+  s_ec516b9de24445::t_009a30f80d4438 128-141,195-220
+  s_ec516b9de24445::t_772cde69e6dc61 67-69,85,434,441,453-454,487,498-499,505-545,566,576,657,677-678,682,685,690,699-700,705-706,708-709
+  s_ec516b9de24445::t_d2b46c90f9c2f4 384-433
+  s_e31027ecb8d425::t_cec2a3a16caebe 221-222,323-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d20fbf8a3e956ebecef8a31bb955fe406b016e87",
+  "prompts": {},
+  "sessions": {
+    "s_e31027ecb8d425": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0e2-b514-7f52-aba3-464a0ee039b7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ec516b9de24445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b39c-761c-7b93-bc1c-905ed491b89c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}
