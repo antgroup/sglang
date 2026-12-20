@@ -1,0 +1,39 @@
+python/sglang/kernels/kda_kernels/silu_temporal_pad.py
+  s_f32c46ccfbc025::t_3849c8dbff7dee 1-60
+python/sglang/kernels/ops/attention/dsv4/index_logits.py
+  s_f32c46ccfbc025::t_0e777208d070cc 50-54,66
+python/sglang/multimodal_gen/runtime/models/vaes/minimax_h3_video_vae/conv.py
+  s_f32c46ccfbc025::t_1b72751f5dbcc0 62-74,79,83-84
+python/sglang/multimodal_gen/runtime/models/vaes/minimax_h3_video_vae/norm.py
+  s_f32c46ccfbc025::t_d68720f316f51e 31,33,36-41
+python/sglang/multimodal_gen/runtime/models/vaes/minimax_h3_video_vae/vae_cnn.py
+  s_f32c46ccfbc025::t_9cfbdde3bdd8cd 3,8,22-40,151-152
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_fd9648b8f9b37f::t_2f67dc2520fc4d 38-40,92,1084-1088,3998-4005,4066-4067,4071-4077,4122-4140,4191
+test/registered/kernels/ops/diffusion/test_activation.py
+  s_f32c46ccfbc025::t_2e496e0bfb92b4 24,33-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f145b2ff81c729606cd0d5263723dd040c84dc1",
+  "prompts": {},
+  "sessions": {
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

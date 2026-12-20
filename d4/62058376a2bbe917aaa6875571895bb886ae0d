@@ -1,0 +1,72 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_21d0214c38b53b::t_4ddf6c94840248 1876-1878,1880,1883,1889
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  s_21d0214c38b53b::t_98b6431e7fa186 218-223,240,351,353,355,360-364,371-373,375-383,385,388-393,395,1175,1183-1190
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_21d0214c38b53b::t_98b6431e7fa186 1371
+  s_21d0214c38b53b::t_271ffbeef2fba4 669,672
+  s_21d0214c38b53b::t_fae700497744ee 1364-1370
+python/sglang/srt/model_executor/runner_utils/deepep_adapter.py
+  s_21d0214c38b53b::t_f904a7bf843e9f 21-24
+  s_21d0214c38b53b::t_98b6431e7fa186 34,45-48,50,55-58
+  s_21d0214c38b53b::t_0f165351b2bcbf 44,49
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_21d0214c38b53b::t_19fbe08451e811 798,1461,1481-1490
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_21d0214c38b53b::t_cae07c05382cb3 112-146
+python/sglang/srt/models/dspark.py
+  s_21d0214c38b53b::t_a9e9f6e1b7329d 15,36-40
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_21d0214c38b53b::t_271ffbeef2fba4 38,118
+  s_21d0214c38b53b::t_4ddf6c94840248 17-18,134,143-150,155-156
+  s_21d0214c38b53b::t_cae07c05382cb3 332-343
+test/registered/spec/dspark/test_dspark_deep_backend_contracts.py
+  s_21d0214c38b53b::t_a9e9f6e1b7329d 388-402,406-417
+  s_21d0214c38b53b::t_e0c6879c9b2927 570-620
+  s_21d0214c38b53b::t_c95002d035d3f4 140,146,150-155,157,174-176,183-184,187-188,191-195
+  s_21d0214c38b53b::t_a4226a95573f70 879-915
+  s_21d0214c38b53b::t_a109bf452076ba 12,15,219-224,1029-1034,1036-1075
+  s_21d0214c38b53b::t_f904a7bf843e9f 147-149,185-186,189-190,196-198
+  s_21d0214c38b53b::t_5f859b9965dd3a 403-405
+  s_21d0214c38b53b::t_e7c92582d7cb64 662-663
+  s_21d0214c38b53b::t_ba4ba3fcb1147e 1035
+  s_21d0214c38b53b::t_33c514b3e52269 621-661,664-672
+python/sglang/srt/speculative/dspark_components/dspark_config.py
+  s_21d0214c38b53b::t_271ffbeef2fba4 43,46-48
+python/sglang/srt/speculative/dspark_components/dspark_backend_contract.py
+  s_21d0214c38b53b::t_4ddf6c94840248 23-27,30,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d462058376a2bbe917aaa6875571895bb886ae0d",
+  "prompts": {},
+  "sessions": {
+    "s_21d0214c38b53b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26479-c43a-7930-9ce2-6c8ffadee8fa",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_19fbe08451e811": 19,
+    "t_271ffbeef2fba4": 29,
+    "t_33c514b3e52269": 19,
+    "t_4ddf6c94840248": 19,
+    "t_5f859b9965dd3a": 30,
+    "t_968be78f9f1d14": 30,
+    "t_98b6431e7fa186": 19,
+    "t_a109bf452076ba": 19,
+    "t_a4226a95573f70": 19,
+    "t_a9e9f6e1b7329d": 30,
+    "t_ba4ba3fcb1147e": 19,
+    "t_c95002d035d3f4": 29,
+    "t_cae07c05382cb3": 24,
+    "t_e0c6879c9b2927": 24,
+    "t_e7c92582d7cb64": 19,
+    "t_f904a7bf843e9f": 29
+  }
+}

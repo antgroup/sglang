@@ -1,0 +1,31 @@
+docker/Dockerfile
+  s_0ca26086b92470::t_e46987a44f460c 26
+docker/Dockerfile.community
+  s_0ca26086b92470::t_e137ae42ff3e06 17
+docker/Dockerfile.cu134
+  s_0ca26086b92470::t_e797fa14082235 37
+python/pyproject.toml
+  s_0ca26086b92470::t_8dc7d073099a3e 41
+python/sglang/kernels/jit/include/sgl_kernel/speculative/sampling.cuh
+  s_0ca26086b92470::t_e069552705941e 137-139,158-165
+python/sglang/srt/layers/sampling_renorm.py
+  s_0ca26086b92470::t_194e6df846cc37 36
+test/registered/kernels/ops/speculative/test_speculative_sampling.py
+  s_0ca26086b92470::t_17078df6616fe9 220-248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "86cefd19fc65a3a679f60f4359ba2cc06dc9c496",
+  "prompts": {},
+  "sessions": {
+    "s_0ca26086b92470": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b71-6087-7943-b2ff-37e9d4cc13ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}

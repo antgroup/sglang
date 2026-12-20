@@ -1,0 +1,56 @@
+python/sglang/kernels/ops/kvcache/mla_buffer.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 404
+test/registered/kernels/ops/attention/test_ling_sm90_kda_prefill.py
+  s_f5a50be0fc3a60::t_61090253d7cb33 13-21,38
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 64
+  s_f5a50be0fc3a60::t_61090253d7cb33 65-68
+python/sglang/kernels/ops/attention/kda_fused_prefill.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 19-22
+test/registered/unit/layers/moe/test_humming_runner.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 103,129
+  s_f5a50be0fc3a60::t_f5e22fb2204da7 110-112,122
+  s_f5a50be0fc3a60::t_61090253d7cb33 113-121,123-126
+python/sglang/srt/layers/moe/moe_runner/ling_h20_tuning.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 68,72,112,146-147,186,190-196
+  s_f5a50be0fc3a60::t_61090253d7cb33 80-84,141-144,181-182
+test/registered/kernels/ops/layernorm/test_kda_norm_humming_quant.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 13
+test/registered/kernels/ops/attention/test_kda_qkv_pack.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 33-35
+test/registered/kernels/ops/moe/test_humming_fp8_dispatch.py
+  s_f5a50be0fc3a60::t_61090253d7cb33 327-339
+python/sglang/srt/layers/attention/linear/kernels/kda_ling_sm90.py
+  s_f5a50be0fc3a60::t_61090253d7cb33 34-35
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 39
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 280,983
+python/sglang/srt/models/llama_eagle.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 158
+python/sglang/kernels/ops/attention/fla/kda_qkv_pack.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 66
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 133-136,146-153
+  s_f5a50be0fc3a60::t_61090253d7cb33 137-145
+  s_f5a50be0fc3a60::t_f5e22fb2204da7 132
+python/sglang/kernels/jit/csrc/kda_prefill/entry.cuh
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 22-24
+python/sglang/kernels/ops/layernorm/fused_kda_output_quant.py
+  s_f5a50be0fc3a60::t_53a4403d4b0e10 163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1c2b9d0b0d82bd651539ad47201746c9ff8f3c79",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
