@@ -1,0 +1,29 @@
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_50db8023f49913 89-142
+  s_f5a50be0fc3a60::t_cd95579866013c 143-144
+test/registered/attention/test_ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_50db8023f49913 7-11,222-246
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_f5a50be0fc3a60::t_50db8023f49913 29,514-569
+  s_f5a50be0fc3a60::t_ec824adc3b6336 570
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_f5a50be0fc3a60::t_59292b1456edc7 2241-2251,2256-2259
+python/sglang/srt/model_executor/forward_batch_deepseek_mha_mixin.py
+  s_f5a50be0fc3a60::t_553a99159b0fd8 54-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b284359b4c9f7caceadf8b5c40cb5e577fb6f173",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

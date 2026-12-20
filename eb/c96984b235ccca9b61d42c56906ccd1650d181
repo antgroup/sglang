@@ -1,0 +1,65 @@
+test/registered/kernels/ops/gemm/bench_v203_h20_gemms.py
+  h_0eaad948cda463 3-4,6-11,16-24,63,68-72,83-87,90,93-98,100-120,122-123,126-135,137-155,159-162,168,171-172,175-177,249-263,271,281-282,317-319,323-328,340,343,356-359,373-389,395,400,415,419-420,435-436,438-443,448-476,478,481,487-510,522-524,529-530,537,543-559,562,565,567,569-573,581-586,588-589,606-678,708-710,713-715,721-725,728,735,740,744,746,751,759-764,766-771,775,778-779,787,789,793-799,802-807,809-811,817,822-824,828,835,848,852,854,856-860,862-870,873,878,881-883,885-886,922,935-947,950-951,954,956-962,965-966,995,997,1005-1020,1023-1032,1056,1058,1060,1065
+test/registered/kernels/ops/gemm/test_dsv41_v22_sm90_kernels.py
+  h_0eaad948cda463 91,111-113
+  s_b79468f9e6d162::t_e39ce34f55a0eb 16-19,32,95,98,114-179,184-262
+  s_b79468f9e6d162::t_49f287b24d22e0 96-97
+  h_0eaad948cda463 92-94,99-110
+python/sglang/kernels/ops/attention/dsv4/fp4_indexer_rope.py
+  h_0eaad948cda463 104-106
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 782-784
+python/sglang/kernels/jit/csrc/deepseek_v4/fp4_indexer_rope.cuh
+  h_0eaad948cda463 41-42,249-251,271-272,274,277-278,280-281,360-361,363,368-369,524-526,565,569-573,599-607,610,626-631
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 174-177,192-269,341-381,465-479
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_0eaad948cda463 136,144,146-148,175,178-179,193,201,205-213,215,221,223,225,1525-1555,1818-1825,1838
+test/registered/unit/layers/test_dsv41_sm90.py
+  h_0eaad948cda463 12,15-16,20,150,178-197,206,208-209,294-306
+test/registered/unit/speculative/test_dsv41_v221_verify_graph.py
+  s_fda7ef05560ba7::t_0969f2a5dd7b3e 1-297
+python/sglang/srt/layers/attention/dsv4/v41_indexer/scoring.py
+  h_0eaad948cda463 181-183
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 8-9,79-85,88-94,144,206-214,225-226,231-232
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  s_fda7ef05560ba7::t_ff9cf647d5b19c 22-23,32,136-137,141-206,208,224-234,315-318,320-330,338,531,550-552,575-577,580-583,590-626,739,756,761-764,789-797,799-802,821-823,869-870,877-884
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 628-631,763,896-897
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode.json
+  h_0eaad948cda463 4,6-8,10-11,13-17,19-23,25-26,28-35,40,42-44,46-47,49-53,55-59,61-62,64-71,76,78-79,81,83-84,86,88-90,92-96,98-99,101-102,104-108,116,118,120-121,123,125,127-128,130-131,133-135,137-138,140-141,149,154,156,158,161,166-167,169-171,173-174,176-180,182-186,188-201,215-254
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0eaad948cda463 661,1600
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  h_0eaad948cda463 1-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ebc96984b235ccca9b61d42c56906ccd1650d181",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_b79468f9e6d162": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5210ee32-d955-4339-ad01-dd9d1d79e354",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_fda7ef05560ba7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a0f-9595-7be1-b96f-861ef79e4e5e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

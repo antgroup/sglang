@@ -1,0 +1,53 @@
+experiment_logs/20261208_v1.4_16g_stage2_lingb_r1_prepared/README.md
+  s_274047d12fd096::t_60967a31a9ed43 1-10
+experiment_logs/20261208_v1.4_16g_stage2_lingb_r1_prepared/record.json
+  s_274047d12fd096::t_4ba1d0df1d8812 1-55
+experiment_logs/README.md
+  s_38caef72b31c1f::t_145b9b7b738885 3,7-9
+experiments/README.md
+  s_38caef72b31c1f::t_dbdd5d6bb8b765 5,9-10
+study/20261208_v1.4_16g_lingb_handoff.md
+  s_274047d12fd096::t_eade19264cb52c 1-73
+study/README.md
+  s_2d43e63923c581::t_c740a90809cad9 9-10,23
+study/VERSIONS.md
+  s_2d43e63923c581::t_b82e02b9c725a3 19
+validation_logs/20261208_v1.4_16g_lingb_r1/platform_metadata.json
+  s_274047d12fd096::t_ab048455a21e48 1-121
+validation_logs/20261208_v1.4_16g_lingb_r1/static_checks.json
+  s_274047d12fd096::t_a67cd7af47ea9b 1-41
+validation_logs/README.md
+  s_2d43e63923c581::t_0e1c825a844435 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9aace0c36f9088f6df1c345e0135ae45e0fdfb80",
+  "prompts": {},
+  "sessions": {
+    "s_274047d12fd096": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2558e-8bdc-7cc3-b6d5-d7dc819d23c0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    },
+    "s_2d43e63923c581": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28946-a551-7500-be3e-75b71fbd1837",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    },
+    "s_38caef72b31c1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278e0-281f-78f1-a2a3-8d5f5d3a7f81",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

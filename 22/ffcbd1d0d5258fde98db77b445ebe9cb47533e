@@ -1,0 +1,35 @@
+megatron/core/transformer/mxfp8_sm100_ext.py
+  s_32a3664f43b4a1::t_375a80e8b6731f 9-10,105-107,116-118
+  s_32a3664f43b4a1::t_6b3f2fbdc71701 1-8,11-104,108-115,119
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  s_32a3664f43b4a1::t_375a80e8b6731f 100
+  s_32a3664f43b4a1::t_6b3f2fbdc71701 9-10,52,54,56,58,62,64,68,76,78,83,85-96,101,143,145-146,149,192
+megatron/core/transformer/csrc/mxfp8_sm100.cu
+  s_32a3664f43b4a1::t_6b3f2fbdc71701 1-444
+tests/unit_tests/ssm/test_kda_long_seq_opt.py
+  s_32a3664f43b4a1::t_375a80e8b6731f 42,634-659
+  s_32a3664f43b4a1::t_07bf337868c9cb 660-663,715-717
+MANIFEST.in
+  s_32a3664f43b4a1::t_6b3f2fbdc71701 4
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  s_32a3664f43b4a1::t_6b3f2fbdc71701 9-10,31,37,58,66,260
+megatron/core/ssm/kda_opt.py
+  s_32a3664f43b4a1::t_375a80e8b6731f 1-19
+  s_32a3664f43b4a1::t_22c872f6361914 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "22ffcbd1d0d5258fde98db77b445ebe9cb47533e",
+  "prompts": {},
+  "sessions": {
+    "s_32a3664f43b4a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21371-aa65-7f00-9647-0b7463af3551",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

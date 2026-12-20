@@ -1,0 +1,24 @@
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2131-2133
+python/sglang/srt/layers/cp/bcg/bcg.py
+  h_4b260d30a53a95 20,22,31-34,38,41,54,97-162,518-526,528-549,554,582-587
+python/sglang/srt/layers/logits_processor.py
+  h_4b260d30a53a95 214-216,648,675-685,745-746,779
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_4b260d30a53a95 2487
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_4b260d30a53a95 79,862,2740-2763,2813,4480-4484
+test/registered/unit/layers/test_cp_bcg_dflash_local_proj.py
+  h_4b260d30a53a95 1-321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1bd121d60e53f2f863b091027da7c5bf6832643f",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

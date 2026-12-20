@@ -1,0 +1,52 @@
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/entry.cuh
+  h_0eaad948cda463 27-30,33-34,47,49,53,55
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/kernel.cuh
+  h_0eaad948cda463 32,53,365-370,533-539,697-703,726-731,746-751,1057,1061-1077,1098,1100
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_0eaad948cda463 473,523-526
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  h_0eaad948cda463 510-524,634,640-646,698
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_prefill_sm90.py
+  h_0eaad948cda463 20,67-72,74,83,88-90,94-98,103-104
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 55-60,70-79
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1236-1238,1329-1336,1339-1343,1347
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 21,29-31,77-92,345,349-361,760-761,772-774,786-787,796-797,799-823
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2439,2550-2558,3227-3233
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_0eaad948cda463 14,39-42,44-46,99-100,139-142,147
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_0eaad948cda463 82,153,184,483,491,504,605-606
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 104-108,110-114,120-131,135-147,191,203,224-225,227-230,352,408-410,440-441,509-544,710,742,796-857,867-870
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  h_0eaad948cda463 47-50
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/gmem_writer.cuh
+  h_0eaad948cda463 143-148,170-180,205-215
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/kernel/humming.cuh
+  h_0eaad948cda463 292-299
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_a.cuh
+  h_0eaad948cda463 45-53,70-75,83-105,117,243,282-294
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 253-307,318-319,324-329,338-342,344,353,355-356,391,421-422
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 1027-1032,1169-1177,1188-1198,1220,1229-1315,1332-1333,1338-1340,1701-1704,1743-1803
+test/registered/unit/layers/moe/test_v25_p32k_humming_mla.py
+  h_0eaad948cda463 1-571
+test/registered/unit/models/test_v25_p32k_cp_comm.py
+  h_0eaad948cda463 1-1787
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "95a4040d1197fc00f923054683894da17b00ba3f",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+tests/unit_tests/models/test_vision_cp_performance.py
+  s_af48726f980579::t_28b78ca0174c20 279-283,300-304
+  s_af48726f980579::t_3aecfd1f536776 1-278,284-299,305-541
+megatron/core/tensor_parallel/mappings.py
+  s_af48726f980579::t_3aecfd1f536776 13-16,757,773-774,804,819-820
+megatron/core/models/vision/qwen3_vit_model.py
+  s_af48726f980579::t_f56898ffcf5549 45-48,971,1529-1539,1564-1565
+megatron/core/vision_cp_performance.py
+  s_af48726f980579::t_3aecfd1f536776 1-89,95-139,145-159,165-173,179-195,201-670
+  s_af48726f980579::t_28b78ca0174c20 90-94,140-144,160-164,174-178,196-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "363960b13c662570d5d143b63167f922371ed613",
+  "prompts": {},
+  "sessions": {
+    "s_af48726f980579": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f38-8aab-7b60-b40b-985d17ff9736",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+python/sglang/srt/layers/quantization/humming.py
+  s_3e4a55f3f80e4f::t_7f5bb0eced242c 347,353-355,780-783,796,820-823,836,838
+python/sglang/srt/layers/quantization/modelslim/modelslim.py
+  s_3e4a55f3f80e4f::t_7f5bb0eced242c 128-130
+test/registered/unit/layers/attention/test_glm53_sparse_mla_dispatch.py
+  s_3e4a55f3f80e4f::t_299210423c8c69 312,314-315,330,344,364,366,368-369,380-381,386,400,495-497,500,504,508,518,530-538,551,555
+  s_3e4a55f3f80e4f::t_27c9bf84df1202 80,83-86
+test/registered/unit/models/test_dsa_fp8_prefix_backend.py
+  s_3e4a55f3f80e4f::t_299210423c8c69 76-77,82,93
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_3e4a55f3f80e4f::t_3ffe16ae102b15 946-947
+python/sglang/srt/layers/quantization/compressed_tensors/utils.py
+  s_3e4a55f3f80e4f::t_299210423c8c69 72-74
+test/registered/spec/dspark/test_dspark_tp_sync.py
+  s_3e4a55f3f80e4f::t_b381ecbd324cd2 7,30-32,115-116
+test/registered/unit/layers/quantization/test_humming_compressed_tensors_mixed.py
+  s_3e4a55f3f80e4f::t_4d9a77fb432232 202-213
+test/registered/unit/spec/test_deepseek_v4_dspark_positionwise.py
+  s_3e4a55f3f80e4f::t_e72d4726288217 6-8,80-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0f625df58d2c3201071dd62c92fb5390d9dd6d79",
+  "prompts": {},
+  "sessions": {
+    "s_3e4a55f3f80e4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a03c24-ee4c-7c60-879b-38244e8233f3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
