@@ -1,0 +1,29 @@
+python/sglang/kernels/jit/include/sgl_kernel/algorithm.cuh
+  s_f32c46ccfbc025::t_6e0bafda99972a 1-90
+python/sglang/kernels/ops/moe/muse_spark_routing.py
+  s_f32c46ccfbc025::t_ecf7fdcffd076b 33-36,761-762,764-768,779,781,784,786-789,792,797-798,803,806-807,809-811
+test/registered/amd/test_dsv4_fused_quant_dispatch.py
+  s_f32c46ccfbc025::t_83d81bf2b00b0d 1-159
+test/registered/kernels/benchmark/moe/bench_moe_route_warp.py
+  s_f32c46ccfbc025::t_4f7ee6888d0cd9 1-2,6-8,15-21,25-27,30-46,48-49
+test/registered/kernels/ops/moe/test_marlin_packed_topk_unpack.py
+  s_f32c46ccfbc025::t_23556b273a488b 91-93,104-105,107,110,112-114,117,121,123,127,129-132,134,137-141
+test/registered/kernels/ops/moe/test_muse_spark_routing.py
+  s_f32c46ccfbc025::t_06e3c1819143f2 62-66,68-69,72,75-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6d73308513c4ea5c9e3bbb5020304b5e6a573bf6",
+  "prompts": {},
+  "sessions": {
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

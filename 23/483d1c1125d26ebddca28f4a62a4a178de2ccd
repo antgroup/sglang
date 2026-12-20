@@ -1,0 +1,44 @@
+python/sglang/benchmark/one_batch_server.py
+  h_0eaad948cda463 746-766,769-773,778-791,801-806,816-821,831-832,863-864,900-906,1538-1539,1550-1552,1702-1703,1758-1759,1826-1827
+python/sglang/srt/entrypoints/ollama/serving.py
+  h_0eaad948cda463 8,11,14,29,70-102,114-131,133-163
+python/sglang/srt/entrypoints/openai/chat_encoding.py
+  h_0eaad948cda463 11,72,77-87,89-90,94-103,161-163,165-171,203-204,227-231
+python/sglang/srt/entrypoints/openai/encoding_dsv41.py
+  h_0eaad948cda463 107,110-233,235-248,330-342,358,366-380,384-385,387-396,404,408,478,517,576,580,631,652,904-921,923,926,928-937,939-944,955-956,972-976,1016,1021-1032,1039-1040,1043
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_0eaad948cda463 829,832-838,844-845,861,864-884,890-891,961,980-981,998,1005-1006,1013-1014,1102-1103,2252-2253,2308-2310
+python/sglang/srt/entrypoints/openai/serving_base.py
+  h_0eaad948cda463 17-23,48-51,105-185,208-215,247-252
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_0eaad948cda463 468,618-626,635-641,729-822,1308-1312,1341-1346,1592-1594,2024,2026-2028,2199-2204,2209-2220,2387,2395-2409,2411-2434,2440-2442,2459,2470
+python/sglang/srt/entrypoints/openai/serving_completions.py
+  h_0eaad948cda463 165-167
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  h_0eaad948cda463 103-105,720-724,758-759,777-782,959-972,2030-2031,2033-2034,2036-2048
+python/sglang/srt/function_call/deepseekv41_detector.py
+  h_0eaad948cda463 3,28-34,63,76,90
+python/sglang/srt/managers/long_prompt_tokenizer.py
+  h_0eaad948cda463 299-344
+python/sglang/srt/parser/reasoning_parser.py
+  h_0eaad948cda463 2584,2592-2637,2686-2692
+python/sglang/srt/speculative/dspark_components/configs/v24_h20_dspark_sps_compact_2d_1214.json
+  h_0eaad948cda463 1-39
+python/sglang/srt/speculative/dspark_components/dspark_planner.py
+  h_0eaad948cda463 39,42,1752-1756,1768-1779,1785-1786,1800-1801,1804,1807
+test/registered/spec/dspark/test_dspark_sps_table.py
+  h_0eaad948cda463 214-239
+test/registered/unit/entrypoints/openai/test_encoding_dsv41.py
+  h_0eaad948cda463 433-2608
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "23483d1c1125d26ebddca28f4a62a4a178de2ccd",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

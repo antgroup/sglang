@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/csrc/kda_prefill/fwd.h
+  s_f5a50be0fc3a60::t_c9b67dc6f1b855 39
+test/registered/kernels/ops/attention/test_ling_sm90_kda_prefill.py
+  s_f5a50be0fc3a60::t_95422acfb67676 103-111
+  s_f5a50be0fc3a60::t_12351dea1b67bf 28-29,100-102
+  s_f5a50be0fc3a60::t_5c4e56e91fd99b 112
+python/sglang/kernels/jit/csrc/kda_prefill/PROVENANCE.json
+  s_f5a50be0fc3a60::t_12351dea1b67bf 15
+python/sglang/kernels/jit/csrc/kda_prefill/entry.cuh
+  s_f5a50be0fc3a60::t_c9b67dc6f1b855 66,68,74-75,105
+  s_f5a50be0fc3a60::t_f96c76ee6ab76e 48-49
+python/sglang/kernels/jit/csrc/kda_prefill/smxx/fwd_launch.cu
+  s_f5a50be0fc3a60::t_c9b67dc6f1b855 42,148,317,330,359,394
+python/sglang/kernels/ops/attention/kda_fused_prefill.py
+  s_f5a50be0fc3a60::t_12351dea1b67bf 71-72,94
+  s_f5a50be0fc3a60::t_c9b67dc6f1b855 70,85-93,99
+  s_f5a50be0fc3a60::t_560d6225a59db2 73-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78d1a51dea8b6af61bb1a8ffb67052f9d8e7966a",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/kvcache/mla_buffer.py
+  s_f5a50be0fc3a60::t_dd91d66f3c1069 432
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_7e63888a958cb4 66,69-82
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_80697d7883a028 150-152
+python/sglang/kernels/ops/activation/silu_mul_token_quant.py
+  s_f5a50be0fc3a60::t_dd91d66f3c1069 53-55
+test/registered/kernels/ops/kvcache/test_set_mla_kv_buffer.py
+  s_f5a50be0fc3a60::t_af62c324dda08b 41-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1092ed7549146d0b58eb2ad68e852e29cb09c66d",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
