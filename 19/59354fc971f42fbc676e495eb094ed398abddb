@@ -1,0 +1,30 @@
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  h_af66309245b35a 48-52,277-331
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_af66309245b35a 85-91,199-200,202,401,611,622-626,628-680,682,692-693
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 1509,1578,1580-1581,1587,1594-1595,1603,1853
+python/sglang/srt/models/bailing_moe_v3.py
+  h_af66309245b35a 808
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_af66309245b35a 266
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  h_af66309245b35a 34,78-88,90-97,99-103,175,178-180,184-267
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  h_af66309245b35a 461-486,570-667,1051-1120,1474-1510
+test/registered/unit/layers/test_bailing_dsa_dcp.py
+  h_af66309245b35a 687-718
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  h_af66309245b35a 585-586,601-646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1959354fc971f42fbc676e495eb094ed398abddb",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

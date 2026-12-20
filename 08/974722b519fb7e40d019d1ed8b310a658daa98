@@ -1,0 +1,24 @@
+test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul.py
+  s_f5a50be0fc3a60::t_4b1241e21d456e 112-122
+python/sglang/kernels/ops/elementwise/elementwise.py
+  s_f5a50be0fc3a60::t_4b1241e21d456e 27,41,88,104,125
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_4b1241e21d456e 302-306
+  s_f5a50be0fc3a60::t_948e6b753006c3 190-195,292-293,299-301,307-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "08974722b519fb7e40d019d1ed8b310a658daa98",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

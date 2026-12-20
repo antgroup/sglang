@@ -1,0 +1,56 @@
+python/sglang/srt/disaggregation/encoder/server.py
+  s_d75c8fc577c4b1::t_a3ad53ad7a6212 1092,1107
+  s_d75c8fc577c4b1::t_1d7697ee1b0858 1093
+test/registered/unit/disaggregation/test_epd_fault_injection.py
+  s_d75c8fc577c4b1::t_10f9cfdc2cb4b9 106-108,123-125
+  s_d75c8fc577c4b1::t_1d7697ee1b0858 112-116
+  s_d75c8fc577c4b1::t_ce729f295741a7 104-105,109-111,117-122,126-133
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_d75c8fc577c4b1::t_5ac79022038120 13,994,1007-1009,1012,1018,1021-1023,1025-1026,1028-1029,1033,1040-1045,1047
+  s_d75c8fc577c4b1::t_c3b1d0ac25ff70 1006,1011,1019-1020,1024,1027,1046
+  s_d75c8fc577c4b1::t_9754bd78b9662c 995-1005,1010,1034-1035
+  s_d75c8fc577c4b1::t_10f9cfdc2cb4b9 1013-1017,1036-1039
+  s_d75c8fc577c4b1::t_c1a130be09d8e2 1030-1032
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_d75c8fc577c4b1::t_9f41d0e3b2c73b 1439-1440,1442-1444,3477,4248-4250,4398-4400,4411-4418,4420-4421
+  s_d75c8fc577c4b1::t_10f9cfdc2cb4b9 4397
+  s_d75c8fc577c4b1::t_d15f354435978f 1988-1994,2117,4238,4300,4419
+test/registered/unit/disaggregation/test_encoder_meta_retry.py
+  s_d75c8fc577c4b1::t_10f9cfdc2cb4b9 74-78,124-126
+  s_d75c8fc577c4b1::t_bee09d5f6f0cba 68-70,86-97,99-101,103-104,106-107,116,118,123
+  s_d75c8fc577c4b1::t_9754bd78b9662c 20
+  s_d75c8fc577c4b1::t_1fe25c97ddbcb5 11,84-85
+  s_d75c8fc577c4b1::t_c3b1d0ac25ff70 67,72-73,82-83,98,102,105,108,110,114,117,121,128,130,137,141,151
+python/sglang/srt/disaggregation/encoder/http_server.py
+  s_d75c8fc577c4b1::t_a3ad53ad7a6212 539-541,948,951-952
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b4319eb57a53b4b07c3248776feb441894905383",
+  "prompts": {},
+  "sessions": {
+    "s_d75c8fc577c4b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278a5-30e5-7550-9119-c9001adf3e34",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10f9cfdc2cb4b9": 17,
+    "t_1d7697ee1b0858": 17,
+    "t_1fe25c97ddbcb5": 17,
+    "t_5ac79022038120": 17,
+    "t_9754bd78b9662c": 20,
+    "t_9f41d0e3b2c73b": 17,
+    "t_a3ad53ad7a6212": 17,
+    "t_bee09d5f6f0cba": 17,
+    "t_c1a130be09d8e2": 20,
+    "t_c3b1d0ac25ff70": 17,
+    "t_ce729f295741a7": 17,
+    "t_d15f354435978f": 17
+  }
+}
