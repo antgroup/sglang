@@ -1,0 +1,83 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_65b01b634cb143::t_fec07ee1fb0f77 1019-1022
+  s_65b01b634cb143::t_87d17435b621eb 1005-1009,1055-1062,1331-1335,1602
+  s_65b01b634cb143::t_e3e754d1bdc0ae 248-250,1668
+  s_65b01b634cb143::t_30f1a5298a1113 1471-1472,1474,1535,1540-1588,1656,1660,1669,1676-1679
+  s_65b01b634cb143::t_080068f8b3f9cb 224,251,253-257,259,269,276-278,289-295,306,362,382,385-386,688-689,692-695,730,792-794
+  s_65b01b634cb143::t_40f98046d4719f 225,252,1468,1657
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_65b01b634cb143::t_18e3a97857ce7a 71,76
+  s_65b01b634cb143::t_6889e1bdb9c2b6 89,92-94,100
+  s_65b01b634cb143::t_65204eb0d34069 147-150,154,160-164
+  s_65b01b634cb143::t_e3e754d1bdc0ae 43,95,241-245,249,296-297
+tests/unit_tests/transformer/moe/test_fused_moe_chunked_backward.py
+  s_65b01b634cb143::t_c615cf73a708ee 181-182,197,199
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_65b01b634cb143::t_314350d4d01e9a 113-127,137-204,206,211-212
+  s_65b01b634cb143::t_6889e1bdb9c2b6 496
+  s_65b01b634cb143::t_18e3a97857ce7a 500-501,503-506
+  s_65b01b634cb143::t_fec07ee1fb0f77 128-136,205,207-210
+  s_65b01b634cb143::t_65204eb0d34069 409-411,418-426
+  s_65b01b634cb143::t_e3e754d1bdc0ae 280,289,428,502,572
+megatron/training/yaml_arguments.py
+  s_65b01b634cb143::t_ccfa54e5232f0e 437-440
+  s_65b01b634cb143::t_86ee05b8e8b215 432
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_65b01b634cb143::t_544bbbea0e09ee 450,453-458,461-464,466-470,472-473,475,477-485
+  s_65b01b634cb143::t_ccfa54e5232f0e 347-348,354-355,359-360,379-382,814-815,879-885,909-911,915,934-937,961-962
+  s_65b01b634cb143::t_e3e754d1bdc0ae 451-452,474,476,517,867,1034,1041-1043,1086,1093,1142-1143,1153,1160
+  s_65b01b634cb143::t_83721b69be9cb1 374
+  s_65b01b634cb143::t_300ed28e434447 371-373,375-378
+  s_65b01b634cb143::t_6889e1bdb9c2b6 459-460,502,512-514,516,584,1035,1040,1085,1092,1133-1135,1140-1141,1144-1147,1159,1163-1164,1174,1183,1188-1190,1193,1195,1300,1323
+  s_65b01b634cb143::t_fba3541157cbe6 486-501
+  s_65b01b634cb143::t_65204eb0d34069 953-960,963-967,1431-1433,1443,1447-1451
+  s_65b01b634cb143::t_c615cf73a708ee 1158
+  s_65b01b634cb143::t_62f9b55a0b41dc 873-875
+  s_65b01b634cb143::t_210ec832610400 465,471
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  s_65b01b634cb143::t_65204eb0d34069 129-131,134,140-144
+megatron/core/transformer/moe/experts.py
+  s_65b01b634cb143::t_080068f8b3f9cb 2067-2070,2278,2305,2310-2315,2405-2410,2419-2429,2433-2435
+  s_65b01b634cb143::t_fba3541157cbe6 2436
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_65b01b634cb143::t_544bbbea0e09ee 1,14,28,42,46,123,133,135
+  s_65b01b634cb143::t_300ed28e434447 5,52-53,55,57-59,61-63
+  s_65b01b634cb143::t_e3e754d1bdc0ae 15,30-32,44-45,48-51,54,56,60,64-66
+  s_65b01b634cb143::t_62f9b55a0b41dc 90-94
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_65b01b634cb143::t_e3e754d1bdc0ae 3-7,39,45-53,57-60,72-75,89-90
+  s_65b01b634cb143::t_62f9b55a0b41dc 91-93
+  s_65b01b634cb143::t_0695fecdfe88ef 1,9-11,14,18-20,23-26,29-31,40,54-56,61-71,76-88,94-105
+  s_65b01b634cb143::t_85ea1aa3587e41 2,8,12-13,15-17,21-22,27-28,32-38,41-44
+megatron/training/arguments.py
+  s_65b01b634cb143::t_30f1a5298a1113 4051-4052
+  s_65b01b634cb143::t_00a1622fde6fb2 4048-4050
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_65b01b634cb143::t_9f8eb09c8f8c49 154
+  s_65b01b634cb143::t_728b6b4e4697d7 153
+megatron/core/transformer/moe/moe_layer.py
+  s_65b01b634cb143::t_30f1a5298a1113 1521-1522
+  s_65b01b634cb143::t_12964c265e44c2 1520
+megatron/core/transformer/transformer_config.py
+  s_65b01b634cb143::t_30f1a5298a1113 690-691,2180,2182-2183,2186-2187,2192
+  s_65b01b634cb143::t_a1d11110e10c7f 687-688,696
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_65b01b634cb143::t_e3e754d1bdc0ae 38-39,86,88,222
+  s_65b01b634cb143::t_ccfa54e5232f0e 37,82-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "064179512aa585b6e15f83963d477e7d49972841",
+  "prompts": {},
+  "sessions": {
+    "s_65b01b634cb143": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca06-31e5-7e62-9bea-140fb0bcb3cf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

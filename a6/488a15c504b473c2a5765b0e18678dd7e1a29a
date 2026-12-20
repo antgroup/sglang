@@ -1,0 +1,29 @@
+docker/ant/sglang-router/02-pair-prefill-bootstrap.patch
+  s_d0f01a3ac35a30::t_6ae28c7b3a4322 12
+  s_d0f01a3ac35a30::t_b02d12a084c4ed 1-11,13-25
+docker/ant/sglang-router/tests/test_mini_lb.py
+  s_d0f01a3ac35a30::t_b02d12a084c4ed 7,60-68
+  s_d0f01a3ac35a30::t_ad1dd8d9630fca 69
+docker/ant/sglang-router/build-wheel.sh
+  s_d0f01a3ac35a30::t_b02d12a084c4ed 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a6488a15c504b473c2a5765b0e18678dd7e1a29a",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6ae28c7b3a4322": 18,
+    "t_b02d12a084c4ed": 18
+  }
+}

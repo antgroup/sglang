@@ -1,0 +1,47 @@
+megatron/core/transformer/transformer_block.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 734
+  s_52357a0f43e3ed::t_32b46f7b6275e0 719
+megatron/training/arguments.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 1703-1704
+megatron/core/transformer/attention_residual.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 9,644,650,820,937
+megatron/core/models/gpt/fine_grained_callables.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 363,505
+megatron/core/models/gpt/fine_grained_schedule.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 134
+megatron/core/transformer/enums.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 83
+tests/cpu/test_engram_migration.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 76,126,157,161
+  s_52357a0f43e3ed::t_96ee09684a28d9 119-124,478-511
+  s_52357a0f43e3ed::t_f1964086c9611c 512-513
+megatron/core/transformer/transformer_config.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 1166,1250-1251,1340
+tests/cpu/test_ngram_root_context.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 65
+megatron/core/transformer/transformer_layer.py
+  s_52357a0f43e3ed::t_8fc9869fc0a063 18,809-811,813,827,829,831,1783,1792-1793,1802,1821,1829,1833,1836,1838
+docs/engram_v4_migration_review.md
+  s_52357a0f43e3ed::t_8fc9869fc0a063 41,96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "671f46e621fbcf95f7360b56412527bcd2896813",
+  "prompts": {},
+  "sessions": {
+    "s_52357a0f43e3ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f20-9e8e-7660-9b55-c4cec334f170",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_32b46f7b6275e0": 20,
+    "t_8fc9869fc0a063": 20,
+    "t_96ee09684a28d9": 20
+  }
+}

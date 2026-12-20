@@ -1,0 +1,38 @@
+megatron/training/arguments.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 3292-3295
+megatron/core/transformer/moe/moe_layer.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 21-26,302-413,609-610,741-742,760-764
+megatron/core/transformer/transformer_config.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 910-912,1219-1222
+megatron/core/transformer/moe/token_dispatcher.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 378,402,991,1002
+megatron/core/transformer/moe/independent_reading.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 1-82
+docs/moe_independent_reading.md
+  s_1af67abc5e5104::t_8be7eddbfc3942 1-2,4-27,29-117
+  s_1af67abc5e5104::t_de501615274d65 3,28,118-127
+tests/standalone/test_moe_independent_reading_cpu.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 1-150,152-260,263,268,270-552
+  s_1af67abc5e5104::t_de501615274d65 151,261-262,264-267,269
+megatron/core/transformer/transformer_layer.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 408-416,526-527,778-789,867,1020-1032
+  s_1af67abc5e5104::t_9fd724ab202105 1033
+megatron/training/checkpointing.py
+  s_1af67abc5e5104::t_8be7eddbfc3942 98,1498-1499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f493a2490c2529e6e9ce86c33cb71b3bd2c9104a",
+  "prompts": {},
+  "sessions": {
+    "s_1af67abc5e5104": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b68a-734b-7fc1-9283-1d23e8594a94",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

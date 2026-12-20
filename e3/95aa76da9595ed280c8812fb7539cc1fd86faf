@@ -1,0 +1,36 @@
+MANIFEST.in
+  h_693faa404bd2d9 4
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 40,533,535-540,563-584,865,1440-1443,1445,1489-1492,1517-1519
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  h_693faa404bd2d9 1-402
+megatron/core/ssm/kda_opt.py
+  h_693faa404bd2d9 1-104
+megatron/core/transformer/csrc/mxfp8_sm100.cu
+  h_693faa404bd2d9 1-609
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  h_693faa404bd2d9 1-195
+megatron/core/transformer/mxfp8_linear.py
+  h_693faa404bd2d9 6-9,119-121,230-235,420-421,467-469,586-589,591-601,603-610,700
+megatron/core/transformer/mxfp8_sm100_ext.py
+  h_693faa404bd2d9 1-148
+megatron/core/transformer/transformer_config.py
+  h_693faa404bd2d9 541-544,1843,1845
+megatron/training/arguments.py
+  h_693faa404bd2d9 4262-4263
+megatron/training/yaml_arguments.py
+  h_693faa404bd2d9 427
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_693faa404bd2d9 1-518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e395aa76da9595ed280c8812fb7539cc1fd86faf",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

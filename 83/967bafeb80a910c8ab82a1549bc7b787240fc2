@@ -1,0 +1,40 @@
+megatron/core/dist_checkpointing/cpu_validation.py
+  s_6b1d161f0b183a::t_a9ae11dee5bfb6 174-175
+  s_6b1d161f0b183a::t_862dbee59524fb 156,158,179-190,210,226-227,283,292-298,318
+  s_6b1d161f0b183a::t_94bf6922eaeb47 176-178,201-204,211-219,231-236,244-249,269-271,274-277
+  s_6b1d161f0b183a::t_9a6e93e47e743d 3,16-21,23-26,28,31-32,50,155,157,159-173,191-200,205-209,220-225,228-230,237-242,250,252,254-255,257-262,264-265,268,272-273,278-282,284-288,299-305,307-313,319-320
+  s_6b1d161f0b183a::t_6378703020b20a 22,289-291
+megatron/core/dist_checkpointing/cpu_validation_reader.py
+  s_6b1d161f0b183a::t_9a6e93e47e743d 1-4,6,8,10-17,19,21-27,30-74,78-84,88-97,101-116,120,125-133,143-158,162-164,278-285,289-290,299-311
+  s_6b1d161f0b183a::t_c9c78ae615f84c 121
+  s_6b1d161f0b183a::t_6378703020b20a 7,9,18,20,28-29,134-138,165-166,205-211,215-217,223-227,235-241,245,250-252,256-262,266-277,291-292,296-298
+  s_6b1d161f0b183a::t_94bf6922eaeb47 75-77,85-87,98-100,117-119,122-124,139-142,159-161,212-214,219-221,228-234,242-244,246-249,253-255,263-265,286-288,293-295
+  s_6b1d161f0b183a::t_862dbee59524fb 196-198,200
+  s_6b1d161f0b183a::t_618a1e84b93d3e 5,167-195,199,201-204,218,222
+megatron/training/rl_checkpointing.py
+  s_6b1d161f0b183a::t_314565d0c3aac0 169
+megatron/core/dist_checkpointing/strategies/fast_filesystem_reader.py
+  s_6b1d161f0b183a::t_a9ae11dee5bfb6 426
+  s_6b1d161f0b183a::t_9a6e93e47e743d 421,443
+tests/unit_tests/dist_checkpointing/test_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_a9ae11dee5bfb6 143-179
+  s_6b1d161f0b183a::t_cd05a86287e665 4,180-209
+  s_6b1d161f0b183a::t_a9616f5c1facb4 13-16
+  s_6b1d161f0b183a::t_6e44253f465482 210-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "83967bafeb80a910c8ab82a1549bc7b787240fc2",
+  "prompts": {},
+  "sessions": {
+    "s_6b1d161f0b183a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee46-e3fc-73c0-b295-889a711bb1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}

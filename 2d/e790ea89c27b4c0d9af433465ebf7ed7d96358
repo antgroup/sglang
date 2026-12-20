@@ -1,0 +1,38 @@
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_780b3146920bab 404,406,408
+  h_af66309245b35a 10,16,21,39,57,62,66,112,114,118,128,132,138,141,197,252,257,272,279,282,586,599
+  s_3d09a3e3306d12::t_23875d10b94130 305,310-319,425
+  s_3d09a3e3306d12::t_c578814ef632c5 302-304
+  s_3d09a3e3306d12::t_de48fa42e23a26 306-309
+  s_3d09a3e3306d12::t_9b4a2abecec2a1 424
+  h_af66309245b35a 458,474-475
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_af66309245b35a 136-145,157,159,164,175,208-209,211-219,276,355-366,564-577,675-686
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  s_3d09a3e3306d12::t_780b3146920bab 226-227
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_af66309245b35a 21-22,54-56,111,115-119,127,139,142-149,151-199,266
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  h_af66309245b35a 29-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2de790ea89c27b4c0d9af433465ebf7ed7d96358",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

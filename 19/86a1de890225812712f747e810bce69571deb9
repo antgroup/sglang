@@ -1,0 +1,47 @@
+tests/standalone/test_dsa_packed_layout_metadata.py
+  s_08372465618507::t_8de54be6bc21fc 29-31,123
+megatron/core/ssm/kda.py
+  s_08372465618507::t_0acf9e7a5fb4b0 1350-1352
+  s_08372465618507::t_da21ca00d8df7e 33,1153,1165
+tests/unit_tests/ssm/test_kda_custom_cp_split_layout.py
+  s_08372465618507::t_c19ed73898112f 44,97-98,117,220,222,226-236,238,245
+megatron/core/packed_seq_params.py
+  s_08372465618507::t_ecc0214eb343c0 6,39-40,42-43,45-46,68-80,82-86,88-91,94-98,100,107-110,112-122,124-129
+  s_08372465618507::t_a146a72750dc51 4,41,49-50,63,87,92-93,101-106
+  s_08372465618507::t_c45290ed7ab540 37-38,44,47-48,51-62,64-67,81,99,111,123,181,189-190,206-208
+  s_08372465618507::t_676da9f4a4e42d 130-131
+megatron/core/models/gpt/gpt_model.py
+  s_08372465618507::t_c45290ed7ab540 26-29,1325-1328,1394-1397
+  s_08372465618507::t_da21ca00d8df7e 1283-1284,1319
+tests/unit_tests/pipeline_parallel/test_variable_sequence_lengths.py
+  s_08372465618507::t_dd3904d130efde 166-187
+tests/unit_tests/ssm/test_kda.py
+  s_08372465618507::t_c0cc66e746b329 18,107-133,135-147,152-172
+  s_08372465618507::t_0324698a44d307 134,148-151
+  s_08372465618507::t_a5b7653b5525d5 173-174
+tests/standalone/test_te_image_attention_plumbing.py
+  s_08372465618507::t_c45290ed7ab540 38-40
+tests/unit_tests/ssm/test_kda_packed_metadata_cpu.py
+  s_08372465618507::t_bb593b163aeb28 96,130-148
+  s_08372465618507::t_8cb91a442d0b4c 6,52-53,55-95,97-118,120-129
+tests/standalone/test_kda_cpu_metadata_pipeline.py
+  s_08372465618507::t_9fe831e544c46a 243-246
+  s_08372465618507::t_a561cc5a32d92c 29,116-119
+  s_08372465618507::t_c2e913c46586f6 50-55,66,79,105-115,120-128,227-235,237,242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1986a1de890225812712f747e810bce69571deb9",
+  "prompts": {},
+  "sessions": {
+    "s_08372465618507": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2186f-4926-7963-89ab-ece3abfe8e28",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

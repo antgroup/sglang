@@ -1,0 +1,62 @@
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d6e7bb870fdc2a::t_4ff53c0260a11c 9,44,51
+  s_d6e7bb870fdc2a::t_74265ebdbcdeb8 7
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_1061009ee698ec 25-26,202
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 24,3349
+python/sglang/srt/arg_groups/fields/model.py
+  s_d6e7bb870fdc2a::t_1061009ee698ec 60-63
+python/sglang/srt/model_loader/ling_csa_weights.py
+  s_d6e7bb870fdc2a::t_1061009ee698ec 7,22
+  s_d6e7bb870fdc2a::t_3542d1a17c0b21 6
+python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_4ff53c0260a11c 79,84
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 12,80
+python/sglang/srt/layers/attention/attention_registry.py
+  s_d6e7bb870fdc2a::t_7f83e3076a13c7 249,257-259
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 22,248
+  s_d6e7bb870fdc2a::t_c3e09ed98fac15 250-254
+python/sglang/srt/configs/model_config.py
+  s_d6e7bb870fdc2a::t_4ff53c0260a11c 44,1711-1714
+  s_d6e7bb870fdc2a::t_890fbd7894e5e8 1715
+python/sglang/srt/arg_groups/model_hook.py
+  s_d6e7bb870fdc2a::t_f4f0946b1aa9c4 41
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 271
+python/sglang/srt/model_executor/pool_configurator.py
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 24,413
+python/sglang/srt/configs/ling.py
+  s_d6e7bb870fdc2a::t_f4f0946b1aa9c4 246-252
+python/sglang/srt/configs/model_execution.py
+  s_d6e7bb870fdc2a::t_1061009ee698ec 61-62,248-260,287-288
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 20,148
+python/sglang/srt/arg_groups/overrides.py
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 60,2380
+test/registered/unit/layers/test_ling_csa_runtime.py
+  s_d6e7bb870fdc2a::t_9cf89747f1cd25 244-253
+  s_d6e7bb870fdc2a::t_fa450c8fc361ab 170-172,197-199
+  s_d6e7bb870fdc2a::t_7f83e3076a13c7 207-218,225,229-230,234-235,239-240,254-255,259-260
+  s_d6e7bb870fdc2a::t_1061009ee698ec 136,152-162,166,176-187,191-193,200,204-205
+  s_d6e7bb870fdc2a::t_fad9cfb2cd6e82 219-224,226-228,231-233,236-238,241-243,256-258
+  s_d6e7bb870fdc2a::t_1c1b89718534cf 64-82,124,163-165,167-169,173-175,194-196,201-203
+  s_d6e7bb870fdc2a::t_1d6ac3ee104702 188-190
+  s_d6e7bb870fdc2a::t_766ad8c7c53a86 13,56-62,121,327,345-347,352-354
+  s_d6e7bb870fdc2a::t_74265ebdbcdeb8 8
+  s_d6e7bb870fdc2a::t_b949ba3e9b7e42 63,206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "be6d2ef59dea6b1b3118e354b98deb93ab77e767",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  }
+}
