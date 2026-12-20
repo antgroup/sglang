@@ -1,0 +1,25 @@
+megatron/core/extensions/sparse_attention/determinism.py
+  s_b2e0ad005b501e::t_ee18752d98f572 7,20-22,123-133,274,284-297
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b2e0ad005b501e::t_ee18752d98f572 130,4049,4051
+tests/test_dsa_determinism.py
+  s_b2e0ad005b501e::t_ee18752d98f572 450-504
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_b2e0ad005b501e::t_ee18752d98f572 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3f688bd2da083a0251494632c6fdffa30336c5a",
+  "prompts": {},
+  "sessions": {
+    "s_b2e0ad005b501e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e85d-de43-7d43-a69c-3542c8b986df",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_2508e94ddf2f7c::t_22ce7056ef681c 8,524-534,538-539,541-543,561-562,577-586,596-597,602-605,609
+  s_6c8eb6d727e01f::t_04bd33bb75f4fc 535-537,540
+tests/unit_tests/models/test_whisper_model_cp.py
+  s_2508e94ddf2f7c::t_bfcec95656d057 462
+  s_2508e94ddf2f7c::t_670d6278f814ea 455-457,463-465
+  s_2508e94ddf2f7c::t_9a7ab2fe35006d 13,461,466-473
+  s_2508e94ddf2f7c::t_577aabdc9519c0 24,452-454,458-460
+  s_2508e94ddf2f7c::t_6d6be6c19c7fcc 474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d89afc1d2f1eec1e6a64a0db9643d10908d75e0c",
+  "prompts": {},
+  "sessions": {
+    "s_2508e94ddf2f7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f399-8025-7a41-bda7-d8ca894c1b32",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    },
+    "s_6c8eb6d727e01f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2082a-e927-7580-90f4-9d35b351794b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

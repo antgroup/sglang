@@ -1,0 +1,28 @@
+megatron/core/fusions/fused_fp4_expert.py
+  h_3a4b0b9da4f93f 1-93,1-73,75-93
+megatron/core/fusions/fused_powlu.py
+  h_3a4b0b9da4f93f 701,753-754,888,920-921,1224,1249,1272,1281-1282,1302,1311,1318,1329
+megatron/core/ssm/kda.py
+  h_3a4b0b9da4f93f 1268,1279-1280,1298
+megatron/core/transformer/custom_fp4.py
+  h_3a4b0b9da4f93f 37,228,230-231,1032-1033,1036,1048
+megatron/core/transformer/moe/experts.py
+  h_3a4b0b9da4f93f 1043,1348-1361,1357-1361
+tests/unit_tests/determinism/kernels/manifest.py
+  h_3a4b0b9da4f93f 1-23
+tests/unit_tests/determinism/kernels/test_fp4_expert_activation.py
+  h_3a4b0b9da4f93f 1-149,1-63
+tests/unit_tests/ssm/test_kda_unpacked_split_conv.py
+  h_3a4b0b9da4f93f 1-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b2464f9269ab69775daf389320e654c1ec7bba76",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

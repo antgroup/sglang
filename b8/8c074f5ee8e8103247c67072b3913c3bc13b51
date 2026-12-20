@@ -1,0 +1,41 @@
+python/sglang/formal_draft_window.py
+  s_595dacea46aa17::t_98cb9886263957 10-11,14,16-17,20-21
+python/sglang/srt/layers/attention/dsa/formal_dsa_tree_publish.py
+  s_595dacea46aa17::t_87aeee4eb880ae 4-5,10-183
+python/sglang/srt/layers/attention/dsa/formal_dsa_tree_verify.py
+  s_595dacea46aa17::t_4e94d4597fb555 6-7,11,15-195
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_595dacea46aa17::t_91554eae9c1752 3,1444-1448
+python/sglang/srt/layers/attention/wtv659_rope_window.py
+  s_595dacea46aa17::t_9a6b3e50ea7350 1,9-13,17,19-48,51-54,56-57,59-70,72,75-79,81-82,84-87,90,93
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_595dacea46aa17::t_c5269546599348 382
+python/sglang/srt/speculative/dflash_tree_commit.py
+  s_595dacea46aa17::t_b599bbb21db821 1-2,44,53-55,62-82
+python/sglang/srt/speculative/dflash_tree_fallback.py
+  s_595dacea46aa17::t_d31f65bd5f88f0 1-2,7,28,53-54
+python/sglang/srt/speculative/dflash_tree_proposal.py
+  s_595dacea46aa17::t_7ed178c6df2c4d 1-2,6-53,97,100-101,104-106,109-115,119-122,124-152
+python/sglang/srt/speculative/dflash_tree_sampling.py
+  s_595dacea46aa17::t_2a5a5804b63aef 1,4-7,10,12,15-130,134-141,144,149-152,157-158,162-164,207-210,215-241
+python/sglang/srt/speculative/dflash_tree_verify.py
+  s_595dacea46aa17::t_26559939933d5f 33-61
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_595dacea46aa17::t_f05b2de6275dea 245,294-296,628-630,678-680,691-692,2285,2393,2403,2405,2507,2509,2512
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b88c074f5ee8e8103247c67072b3913c3bc13b51",
+  "prompts": {},
+  "sessions": {
+    "s_595dacea46aa17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235f0-b360-71c0-bab5-3e6b2b1c35f3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

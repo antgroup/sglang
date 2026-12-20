@@ -1,0 +1,60 @@
+megatron/core/memory/__init__.py
+  h_283ce2169356b7 1-18
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  h_283ce2169356b7 558
+tests/unit_tests/memory/test_record_stream_guard.py
+  h_283ce2169356b7 1-235
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  h_283ce2169356b7 361,366,369,677,690,704,706-707,716,722-745,765,768-771,828-830,882-886
+  h_283ce2169356b7 42-54,66
+megatron/core/memory/handoff.py
+  h_283ce2169356b7 1-314
+megatron/core/optimizer/vision_dp_owner.py
+  h_283ce2169356b7 14-50,78-83,91,97-101,106,114,117,122-131,142-147,150,157,188,195,201-211,213,218,223,227-235,245-252
+megatron/core/transformer/moe/fused_a2a.py
+  h_283ce2169356b7 7-8,10-11,15-16,71-338,404,408-415,417-418,509,521,523-524,640-642,645-651,662-663,670-671,679-688,690-694,702-713,719-742,745-747,759,761-763,776,797,806,855-858,870,872,880,882-888,895,897-917,919-920,931-932,941-947,954,956-972,974-976,990-992,995-1001,1011-1012,1024,1033-1038,1045,1053-1069,1071-1073,1075-1078,1088,1098,1100-1106,1113,1115-1133,1135-1144,1273-1274,1303-1308,1321,1323,1343,1345-1346,1348-1371,1405,1414-1420,1427,1429-1445,1481,1485-1491,1493,1495-1511,1546,1552-1558,1560,1562-1579,1687-1697,1716-1751,1773,1801,1806,1808,1818-1819,1824-1825,1829,1835-1837,1841-1850,1853,2066-2075
+  h_283ce2169356b7 62-70,1070
+tests/unit_tests/transformer/moe/test_deepep_timeout.py
+  h_283ce2169356b7 43-46,66
+megatron/core/tensor_parallel/mappings.py
+  h_283ce2169356b7 1320
+tests/unit_tests/transformer/moe/test_fused_moe_latent_distributed.py
+  h_283ce2169356b7 475-489,510
+tests/unit_tests/transformer/moe/test_fused_moe_latent_recompute_order.py
+  h_283ce2169356b7 48,61
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  h_283ce2169356b7 4,12,276,283-295,298-302,315,317,320-335,337-342
+  h_283ce2169356b7 336
+megatron/core/pipeline_parallel/dt_async_forward.py
+  h_283ce2169356b7 13,24-39,201-205,207,255-257
+megatron/core/optimizer/cpu_offloading/hybrid_optimizer.py
+  h_283ce2169356b7 83-114,117,128,167-171
+tests/unit_tests/transformer/moe/test_fused_a2a_recompute.py
+  h_283ce2169356b7 92,110
+megatron/core/optimizer/muon.py
+  h_283ce2169356b7 638-641,643,729-732,734,740,1040-1161
+tests/unit_tests/memory/test_handoff.py
+  h_283ce2169356b7 1-710,712-775
+  h_283ce2169356b7 711
+megatron/core/transformer/moe/fused_moe_transport.py
+  h_283ce2169356b7 5-6,8,13-58,62-74,93,97,101,105,109,123-126,129-148,168-205,218,229-244,247,249,251-257,260,262-269,272,274-283,286,288-295,306-309,315-383,396,399,427-429,431-432,434-449
+  h_283ce2169356b7 112-122
+megatron/core/transformer/moe/token_dispatcher.py
+  h_283ce2169356b7 35,1641,1643-1645,1737,1739-1741,2205,2220,2341,2355-2357,2365-2366,2410,2418-2419
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  h_283ce2169356b7 586-587,610-629,631
+  h_283ce2169356b7 12,59-66
+megatron/core/transformer/moe/fused_moe_expert.py
+  h_283ce2169356b7 1234-1235,1238-1256,1293,1313,1347-1348,1380-1381,1436-1438,1491,1495-1497,1569,1574,1650,1654,1790,1794,1803-1804
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e784a022a3fbc09da3c268ab4dc2beb6d9c16d6",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}
