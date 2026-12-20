@@ -1,0 +1,36 @@
+megatron/core/transformer/moe/moe_utils.py
+  h_11c2160c4efe2b 1312-1322,1345,1417,1493
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 92-94
+megatron/training/arguments.py
+  h_11c2160c4efe2b 1955-1958
+megatron/training/checkpointing.py
+  h_11c2160c4efe2b 1849-1880,2583-2591
+tests/unit_tests/test_dspark_zero_init_expert_bias.py
+  h_11c2160c4efe2b 1-117
+tests/unit_tests/transformer/moe/test_dspark_router_metric_counts.py
+  h_11c2160c4efe2b 1-126
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_92eace4103ace9::t_5d17535b682b8a 533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a473fecc00000df2d9e12fa96dd289b58865458a",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  },
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

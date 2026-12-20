@@ -1,0 +1,40 @@
+dcp/templates/midtrain_vl_agentic_chat_template.jinja
+  s_c8bacc11bd2489::t_19adc4e698f8b6 1-96
+dcp_conversion_func.py
+  s_c8bacc11bd2489::t_e7e372c7ef785a 101,104-111,148,150
+  s_c8bacc11bd2489::t_c3b2da337a2fb6 102-103
+  s_c8bacc11bd2489::t_f0a702c91a91bf 122,149
+model_conversion_script.py
+  s_c8bacc11bd2489::t_e7e372c7ef785a 13,42,431,461-462,524-529,540-541,544-546,647
+dcp/test_ling_vl_assets.py
+  s_c8bacc11bd2489::t_c3b2da337a2fb6 143-157
+tests/test_platform_entrypoint.py
+  s_c8bacc11bd2489::t_c3b2da337a2fb6 10,231-232,288-308
+  s_c8bacc11bd2489::t_0b033fc4be187a 309
+dcp/convert_dcp_to_safetensors_append.py
+  s_c8bacc11bd2489::t_f0a702c91a91bf 129,147,150,416-421,424,431,439-441,481,520,522,524,531-537,2246,2311-2312,2342-2346
+README.md
+  s_c8bacc11bd2489::t_e7e372c7ef785a 150-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "321c4ff5147164f9c639ae22add7611667759082",
+  "prompts": {},
+  "sessions": {
+    "s_c8bacc11bd2489": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2128a-0038-71c0-aa43-ae8ee424698b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "rambler <rambler@U-61C41YQM-0102.local>"
+    }
+  },
+  "trace_turns": {
+    "t_19adc4e698f8b6": 24,
+    "t_c3b2da337a2fb6": 24,
+    "t_e7e372c7ef785a": 24,
+    "t_f0a702c91a91bf": 24
+  }
+}

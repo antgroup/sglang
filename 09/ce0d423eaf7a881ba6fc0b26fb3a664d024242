@@ -1,0 +1,45 @@
+tests/test_dsa_global_kl_config.py
+  s_ba00be62d2f934::t_d85697d1dfe8db 288-292
+  s_ba00be62d2f934::t_447281a40d4811 255-287
+tests/standalone/test_dsa_kv_exchange.py
+  s_ba00be62d2f934::t_a1149bd5a90a25 375-483
+  s_ba00be62d2f934::t_d85697d1dfe8db 484-492
+docs/DSA主KV反向FP64开关.md
+  s_ba00be62d2f934::t_534056109cb021 1-50
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_ba00be62d2f934::t_8933538f73132b 143-144,155-156,184-185,187-188
+megatron/core/extensions/sparse_attention/dsa_kv_exchange.py
+  s_ba00be62d2f934::t_5cf98fceb1f3b1 74-102,119-120,127-132
+megatron/core/extensions/sparse_attention/dsa_kv_exchange_probe.py
+  s_ba00be62d2f934::t_721b16e2e83a5e 52,55-56,65,92-93
+megatron/core/extensions/transformer_engine.py
+  s_ba00be62d2f934::t_43e02e009403dd 1126-1127
+megatron/core/transformer/transformer_config.py
+  s_ba00be62d2f934::t_42efb97bf946d2 359-365,3020-3024
+megatron/training/arguments.py
+  s_ba00be62d2f934::t_5a5e766e62ab30 2823-2827
+megatron/training/yaml_arguments.py
+  s_ba00be62d2f934::t_e0e2a61a153a53 446
+tests/test_dsa_global_kl_cp_overlap.py
+  s_ba00be62d2f934::t_1446db2c0fb879 216,218,235,245-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "09ce0d423eaf7a881ba6fc0b26fb3a664d024242",
+  "prompts": {},
+  "sessions": {
+    "s_ba00be62d2f934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305c-6fc6-7770-b450-d43695622129",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a1149bd5a90a25": 61,
+    "t_d85697d1dfe8db": 61
+  }
+}

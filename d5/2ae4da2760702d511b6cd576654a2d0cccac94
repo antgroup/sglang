@@ -1,0 +1,32 @@
+megatron/core/pipeline_parallel/dt_async_forward.py
+  s_ed8bec6cfad6fd::t_0bd04e461b0c4a 161,176-178,282-290
+  s_2f780800d78529::t_6c732cafcd00d1 161,176-178,282-290
+tests/unit_tests/pipeline_parallel/test_dt_continuous_boundaries_cpu.py
+  s_ed8bec6cfad6fd::t_66eb7cc792806b 4,7-8,10,61-173
+  s_2f780800d78529::t_6c732cafcd00d1 7-8,120-173
+  s_2f780800d78529::t_55e089af8a0cda 4,10,61-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d52ae4da2760702d511b6cd576654a2d0cccac94",
+  "prompts": {},
+  "sessions": {
+    "s_2f780800d78529": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2128b-bcb8-7cb2-878e-3f1357a8fa62",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xiangwan <longlingkun.llk@antgroup.com>"
+    },
+    "s_ed8bec6cfad6fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ca-6abc-7500-a678-040199176f1c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xiangwan <longlingkun.llk@antgroup.com>"
+    }
+  }
+}

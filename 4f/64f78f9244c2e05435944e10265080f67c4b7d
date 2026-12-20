@@ -1,0 +1,132 @@
+tests/unit_tests/memory/test_tombstone_wgrad.py
+  s_7555cd677fd3be::t_0f8b8f2bb26aab 13-14,148-150,152,162-167,169-171,173-179,241
+tests/unit_tests/memory/test_memory_management_pr4.py
+  s_7555cd677fd3be::t_bb18cab22f5f51 277-278,282-283,289
+megatron/core/memory/diagnostics/external.py
+  s_7555cd677fd3be::t_98f1dc5470d340 1-498
+tests/unit_tests/memory/test_env_contract.py
+  s_7555cd677fd3be::t_0634941f70c140 1-173
+megatron/core/memory/diagnostics/__init__.py
+  s_7555cd677fd3be::t_8854aa2c4a9b2a 1-15
+megatron/core/distributed/param_and_grad_buffer.py
+  s_7555cd677fd3be::t_8247b9beb92cb3 27,1555-1559,1562,1567-1568,1590,1592-1596
+  s_7555cd677fd3be::t_c8294f86990ef7 1561,1563-1566
+megatron/core/memory/diagnostics/report.py
+  s_7555cd677fd3be::t_a06871a0711b63 23-27,227-231,237-238
+  s_7555cd677fd3be::t_d6e7aeed6d0a2c 1-22,28-226,232-236,239-544
+megatron/core/pipeline_parallel/schedules.py
+  s_7555cd677fd3be::t_90be046779e563 14
+megatron/core/weight_grad_store.py
+  s_7555cd677fd3be::t_7d2bdaf186db67 163,165-167
+megatron/core/memory/env_contract.py
+  s_7555cd677fd3be::t_2d675e45fbcbcf 1-63
+tests/unit_tests/memory/conftest.py
+  s_7555cd677fd3be::t_1ab8c41951f44c 143-147,151
+megatron/core/memory/resident.py
+  s_7555cd677fd3be::t_ae03b4bda41eb1 57-62,131,136,141,146
+  s_7555cd677fd3be::t_9a0aa72d3175fc 156-158
+  s_7555cd677fd3be::t_b916eab19d7171 32,97-100,104,142-145
+  s_7555cd677fd3be::t_f85115df77311e 1-7,9-31,33-56,63-96,101-103,105-130,132-135,137-140,147-155,159
+  s_7555cd677fd3be::t_4fceed90a6eff7 8
+tests/unit_tests/memory/test_resident.py
+  s_7555cd677fd3be::t_3f50b4155f3fe0 1-85,87-100
+  s_7555cd677fd3be::t_6e456c1418756e 86
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_7555cd677fd3be::t_c00172339fe729 167-170
+  s_7555cd677fd3be::t_d9331853bd46d3 14-16,68,75,144-166,171,283
+tests/unit_tests/distributed/test_layerwise_expert_reduce_scatter.py
+  s_7555cd677fd3be::t_e2642cfde76078 69-82
+  s_7555cd677fd3be::t_54f757ddf6d316 53
+megatron/training/arguments.py
+  s_7555cd677fd3be::t_89f51818c1925a 91-93,109,409,431,434,484-485,528,537,548-549,558-559,579-581,583,588,593,599,601,942,3671-3674,3699-3705
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_7555cd677fd3be::t_aa193b53810daf 24,880,887,1618,1627
+tests/unit_tests/memory/test_admission.py
+  s_7555cd677fd3be::t_8c45646075541c 1-109,111-211
+  s_7555cd677fd3be::t_8f2bb9cb986c84 110
+megatron/core/memory/__init__.py
+  s_7555cd677fd3be::t_0c189d442b4469 14-15,17-20,45-48
+  s_7555cd677fd3be::t_d6a62f2fbf1de5 2-3,6-8,12-13,21-26,28-42
+  s_7555cd677fd3be::t_df5f01c1d1975f 4-5
+megatron/training/training.py
+  s_7555cd677fd3be::t_b57168c57f9bab 1764-1771
+  s_7555cd677fd3be::t_d960ff5c537b11 1901-1905,2749-2753,2755-2758,2794,2801-2809,3086-3090,3092,3096-3101,3107-3108,3192-3193,3225-3230
+megatron/core/diagnostics/external_cuda_memory.py
+  s_7555cd677fd3be::t_ccb7e5d4253a80 2,6
+megatron/core/memory/admission.py
+  s_7555cd677fd3be::t_e655e9b24116b6 4-9,118,166,172,315-319
+  s_7555cd677fd3be::t_f3c3d717c012bb 87,132
+  s_7555cd677fd3be::t_81ff17eb2a075c 1-3,10,12-28,32-48,53-86,88-117,119-131,133-150,152-154,156-165,167-171,173-194,199-222,226-314,320-344
+  s_7555cd677fd3be::t_c1a8de20ef85cb 29-31,49-52,151,155,195-198,223-225,345
+  s_7555cd677fd3be::t_d9733d8cf7f9b7 11
+  s_7555cd677fd3be::t_63c25959accbc4 346
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_7555cd677fd3be::t_f5e96fcae95efc 31
+megatron/core/transformer/moe/fused_a2a.py
+  s_7555cd677fd3be::t_7fbae4fe38137e 30,35,39,104-110,155-156,160-161,163,203-208,315-318,401,791
+  s_7555cd677fd3be::t_9ac7140d995688 151
+megatron/core/parallel_state.py
+  s_7555cd677fd3be::t_5e805f7d1fabf6 161,182-185,193-194,249,1509,1525,2633-2635
+megatron/core/transformer/moe/token_dispatcher.py
+  s_7555cd677fd3be::t_2eafc3d80e9298 583,1360-1361,1575,2014-2018
+megatron/core/optimizer/optimizer.py
+  s_7555cd677fd3be::t_6098960b5dd6e6 111-121,179-180,187-190,222-225
+megatron/core/dist_checkpointing/strategies/two_stage.py
+  s_7555cd677fd3be::t_f3ff95f95c3dd0 156-158
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_7555cd677fd3be::t_50a19f97d490a8 16
+megatron/core/extensions/transformer_engine.py
+  s_7555cd677fd3be::t_0c94f96e6cda2e 778
+megatron/core/memory/diagnostics/timeline.py
+  s_7555cd677fd3be::t_395e82d9a4a1fc 2,8,29
+megatron/core/optimizer/vision_dp_owner.py
+  s_7555cd677fd3be::t_3d2e2b31bdda32 40,196
+megatron/core/pipeline_parallel/dt_async_forward.py
+  s_7555cd677fd3be::t_4f0999ce7d14aa 118
+megatron/core/pipeline_parallel/encoder_comm/multi_pp.py
+  s_7555cd677fd3be::t_6152832e23188a 22,88-91,103,109-110,112,114-125,282
+megatron/core/pipeline_parallel/encoder_comm/p2p.py
+  s_7555cd677fd3be::t_fc7476982b97aa 11,34,45,48,157,165,171-175,278,366-372,379,387-404
+megatron/core/pipeline_parallel/encoder_comm/window.py
+  s_7555cd677fd3be::t_8a8f37dba687ce 301-409,615,642,644-651,654-656,658-688,691-692,694-707,714-732,739,741-743,751-752,766,779,783,791-811,814-815,817
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_7555cd677fd3be::t_a90523392ec29f 183-247,342-384,390,392-393,395-429,432-436,438-485,500-503
+megatron/core/pipeline_parallel/packet_communication.py
+  s_7555cd677fd3be::t_859dbf230d413b 492-532
+megatron/core/pipeline_parallel/packet_shared_pools.py
+  s_7555cd677fd3be::t_662f4a3319b39d 261
+megatron/core/pipeline_parallel/symmetric_p2p.py
+  s_7555cd677fd3be::t_3162f3a785c966 87-88,129-130,190-191,470
+megatron/core/transformer/attention.py
+  s_7555cd677fd3be::t_f04b930ed1996f 1778
+megatron/core/transformer/moe/fused_moe_transport.py
+  s_7555cd677fd3be::t_d984dee62b414e 182
+megatron/training/initialize.py
+  s_7555cd677fd3be::t_2ee9829e2c0472 534-535,543-544,546,548,557-568,596-603
+tests/standalone/test_encoder_torch_window_backend_cpu.py
+  s_7555cd677fd3be::t_f9554d8e9c8bf7 1,3-4,6,11-52
+tests/standalone/test_symmetric_bootstrap_setup_cpu.py
+  s_7555cd677fd3be::t_bd2f88a57ddb50 378
+tests/unit_tests/memory/test_memory_timeline.py
+  s_7555cd677fd3be::t_ca8c245b9805cd 11-13,27,97-98,114
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  s_7555cd677fd3be::t_1945f26308ce25 154,164-168,313,327-331,539,555-559
+tests/unit_tests/test_vision_one_sided_arguments.py
+  s_7555cd677fd3be::t_5ea78a7b900b5e 27-28,44,59,72,76,81,84,97,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f64f78f9244c2e05435944e10265080f67c4b7d",
+  "prompts": {},
+  "sessions": {
+    "s_7555cd677fd3be": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a269eb-6ce5-766b-8207-814b870c002e",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

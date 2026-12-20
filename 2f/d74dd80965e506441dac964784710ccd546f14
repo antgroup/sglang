@@ -1,0 +1,36 @@
+megatron/core/datasets/dynamic_cp_data_schedule.py
+  s_9676992e82e7e7::t_9c32a54b36665a 1830-1840,2488-2493,2495,2497-2504,2506-2509,2518,2521
+  s_9676992e82e7e7::t_e88bf278501532 1828,2494,2496,2505
+megatron/training/arguments.py
+  s_9676992e82e7e7::t_9c32a54b36665a 1121-1122,3453-3471
+megatron/core/datasets/dynamic_cp_tail.py
+  s_9676992e82e7e7::t_da7aa3ed7f5a06 8,232
+  s_9676992e82e7e7::t_b603e59a66c9a5 1-7,9-48,50-145,150-157,162-172,174-231,233-273,278-284
+  s_9676992e82e7e7::t_e88bf278501532 146-149,158-161,173,274-277
+  s_9676992e82e7e7::t_51f16a2435c41a 49
+megatron/core/datasets/dynamic_cp_vl.py
+  s_9676992e82e7e7::t_9c32a54b36665a 228-233
+tests/standalone/dynamic_cp_tail_gloo.py
+  s_9676992e82e7e7::t_51f16a2435c41a 1-90
+tests/test_dynamic_cp_tail.py
+  s_9676992e82e7e7::t_2bd3a8e8b63377 1-83,93-208,210-211,215-224,227-235
+  s_9676992e82e7e7::t_749cf73496247c 209,212-214,225-226
+  s_9676992e82e7e7::t_f0aef32b5659e3 236-294
+  s_9676992e82e7e7::t_51f16a2435c41a 84-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2fd74dd80965e506441dac964784710ccd546f14",
+  "prompts": {},
+  "sessions": {
+    "s_9676992e82e7e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1775a-7671-7e10-b973-905993707623",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

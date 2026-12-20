@@ -1,0 +1,49 @@
+megatron/training/training.py
+  s_730709f91405e0::t_583e96ea478cc0 1554,1557-1558
+  s_730709f91405e0::t_b5af78772a13eb 1365-1366,1552-1553,1555-1556,1559
+  s_730709f91405e0::t_1fbcc7015e9501 1591-1593
+  s_730709f91405e0::t_3bc11ff152d8c7 1595,1597-1600,1604-1614,1631,1640-1642
+  s_730709f91405e0::t_621a42602428c2 1601-1603,1632-1633
+  s_730709f91405e0::t_755949857e5400 1559
+  h_e08869d2f317ec 1432,1436,1440-1444,1488,1491-1493,1505,1529,1532,1534,1560-1561,1563,1575-1578,1580-1590
+  s_730709f91405e0::t_1371abb45a7fb4 1432,1440,1442,1488,1491-1493,1532,1534,1560,1563,1576-1578
+  s_730709f91405e0::t_0d990869ec95a5 1436,1441,1443-1444,1505,1529,1561,1575,1580-1590
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_730709f91405e0::t_0a912fed5e166b 333-357
+  s_730709f91405e0::t_04b0e70fe7bad2 358-373
+  h_e08869d2f317ec 238,290-293,374-408
+  s_730709f91405e0::t_0295d6c161e987 290-293,396,398-399
+  s_730709f91405e0::t_1ebb688acbe0bc 238,374-395,397,400-408
+tests/test_dsa_full_attn_checkpoint.py
+  s_730709f91405e0::t_6de337e3e9d665 57,59,66-113,115-157
+  s_730709f91405e0::t_38307d66456d98 114
+  s_730709f91405e0::t_72f6a00b75cde1 158-159
+  s_730709f91405e0::t_4328b6bf8b3a21 158-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "36cb8bb2dbaa6b7bf6f996b847a0695479051d1f",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    },
+    "h_e08869d2f317ec": {
+      "author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_730709f91405e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258b3-87fd-73d3-9650-9a2e8b8b5f04",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+python/sglang/srt/disaggregation/encoder/http_server.py
+  s_d75c8fc577c4b1::t_9c52f9c46838e2 107-108,529-551,615,671,718-721,948,951-952
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_d75c8fc577c4b1::t_d1c8c4601a0547 1202-1216,1439-1440,1442-1444,1588-1591,1604,1988-1994,2100,2105-2107,2114-2117,3233-3245,3300-3305,3477,3804,3880-3889,3891,3893,3895-3897,3900,4238,4248-4250,4260-4263,4266,4271-4274,4276-4288,4291-4300,4397-4400,4411-4421
+python/sglang/srt/disaggregation/encoder/runtime.py
+  s_d75c8fc577c4b1::t_4f2c37f290ad42 24,159-162,210-215,480-484,1017-1021
+python/sglang/srt/disaggregation/encoder/server.py
+  s_d75c8fc577c4b1::t_ed79c92d12ebce 24,977-978,1045,1047-1048,1069-1070,1073-1074,1092-1093,1107,2622
+python/sglang/srt/managers/data_parallel_controller.py
+  s_d75c8fc577c4b1::t_fa8ceeb618bcc1 49,478,480,1045
+python/sglang/srt/managers/io_struct.py
+  s_d75c8fc577c4b1::t_a3445812e0aa27 2847-2848
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  s_d75c8fc577c4b1::t_5fd64e6df82ebf 29,383-384,395
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d75c8fc577c4b1::t_a73c3a48bf50b8 88,3293-3295,4052-4054,5671-5674,5689-5691,6359-6365,6417-6418,6427-6444,6449
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_d75c8fc577c4b1::t_e5dedd3017ccec 13,52,57,106-131,246,322,994-1047
+test/registered/unit/disaggregation/test_encoder_meta_retry.py
+  s_d75c8fc577c4b1::t_d73dac2e88b33b 11,20,67-70,72-78,82-108,110,114,116-118,121,123-126,128,130,137,141,151
+test/registered/unit/disaggregation/test_encoder_preload_isolation.py
+  s_d75c8fc577c4b1::t_4b3974e649ec15 866-879
+test/registered/unit/disaggregation/test_epd_fault_injection.py
+  s_d75c8fc577c4b1::t_d302a1b1dea408 1-261
+test/registered/unit/managers/test_data_parallel_controller.py
+  s_d75c8fc577c4b1::t_fdecac47772c64 45,999-1001,1005,1019
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_d75c8fc577c4b1::t_14be7c8e72c40f 632-665
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9d7d7b1adc7e5b76a6594f2f9fb6719d00152e82",
+  "prompts": {},
+  "sessions": {
+    "s_d75c8fc577c4b1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278a5-30e5-7550-9119-c9001adf3e34",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}
