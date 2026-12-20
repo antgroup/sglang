@@ -1,0 +1,26 @@
+tests/unit_tests/transformer/test_dsa_kl_mask_routing.py
+  s_b56c85894a5655::t_2f4f693321d010 177-178
+megatron/core/extensions/sparse_attention/dsa_sparse_teacher.py
+  s_b56c85894a5655::t_e681760d5060fe 10-23,25-27,29-30,33,37-72,74-78,81-83,86-87,92-96
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_b56c85894a5655::t_73da0ffc8eeee6 1240
+  s_b56c85894a5655::t_dc9bdf2dce9138 1130,1144-1147,1149,1161,1170-1172,1174-1175,1178-1179,1207,1210-1211,1227-1228,1234-1239,1241-1243,1245,1247-1249
+  s_b56c85894a5655::t_8918ab1ecf279d 1209,1215-1226,1229-1230,1244,1246
+  s_b56c85894a5655::t_8dc13f23e30648 1250-1251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c9bb369faa9972264beb1ab3da97aeb14d1012d",
+  "prompts": {},
+  "sessions": {
+    "s_b56c85894a5655": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2c8-ed2d-7dc0-b761-7f0e3dbe4cbf",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+megatron/core/distributed/distributed_data_parallel.py
+  s_1dcebbc6b1417a::t_7f9c834e711b1f 452-454,456
+megatron/core/distributed/fp64_grad_accumulator.py
+  s_1dcebbc6b1417a::t_5da24b9fc208d2 1-90
+megatron/core/distributed/param_and_grad_buffer.py
+  s_1dcebbc6b1417a::t_e12701bce8883f 315-319,1080-1083
+megatron/core/distributed/vision_fp64_grads.py
+  s_1dcebbc6b1417a::t_e5af7b61d6d35f 114-207,212-214,234-258,260-264
+megatron/core/model_parallel_config.py
+  s_1dcebbc6b1417a::t_9ae27dddc779a7 101-102,511-512
+megatron/core/models/vision/precision_reference.py
+  s_1dcebbc6b1417a::t_d9aa38ce8ff35c 1-240
+megatron/core/models/vision/qwen3_vit_model.py
+  s_1dcebbc6b1417a::t_69f03b2fd62961 245,638-640,686-688,1091-1098,1167,1170-1174,1190-1193,1196-1204
+megatron/core/pipeline_parallel/schedules.py
+  s_1dcebbc6b1417a::t_049993532fc580 1994-2002,2111-2112,2136-2137,2148-2150
+megatron/training/arguments.py
+  s_1dcebbc6b1417a::t_06fd6ae9b254d9 3630-3631
+tests/unit_tests/distributed/test_fp64_grad_accumulator.py
+  s_1dcebbc6b1417a::t_2ae3af08ee0fbe 1-137
+tests/unit_tests/distributed/test_precision_reference_coop_cpu.py
+  s_1dcebbc6b1417a::t_b124d8c2234a43 1-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4666b21a1aad651e2976785048522f8d162063e0",
+  "prompts": {},
+  "sessions": {
+    "s_1dcebbc6b1417a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258bf-3116-7d51-8555-eeac44a2b0bc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "liguangyan <liguangyan@U-6CFYYW25-2304.local>"
+    }
+  }
+}

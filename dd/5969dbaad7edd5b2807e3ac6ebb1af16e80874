@@ -1,0 +1,33 @@
+tests/unit_tests/transformer/moe/test_mxfp8_2d_weights.py
+  s_ed9f91fe64f68c::t_0ef51871d4893a 53-90
+megatron/core/extensions/fp4_blockwise_quantizer.py
+  s_ed9f91fe64f68c::t_fe05e5293ce8c8 147-149,154
+megatron/training/arguments.py
+  s_ed9f91fe64f68c::t_fe05e5293ce8c8 4439
+megatron/core/extensions/transformer_engine.py
+  s_ed9f91fe64f68c::t_fe05e5293ce8c8 352-359,1768-1770,1775
+megatron/core/transformer/transformer_config.py
+  s_ed9f91fe64f68c::t_fe05e5293ce8c8 998
+megatron/core/fp8_utils.py
+  s_ed9f91fe64f68c::t_fe05e5293ce8c8 427-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dd5969dbaad7edd5b2807e3ac6ebb1af16e80874",
+  "prompts": {},
+  "sessions": {
+    "s_ed9f91fe64f68c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27289-bea8-7632-b063-3a560003733b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ef51871d4893a": 34,
+    "t_fe05e5293ce8c8": 34
+  }
+}

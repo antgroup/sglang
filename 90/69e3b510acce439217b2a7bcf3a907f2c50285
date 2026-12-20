@@ -1,0 +1,34 @@
+tests/unit_tests/memory/test_physical_slab.py
+  s_8e70dceea19ba4::t_06f823b7a0475c 295,301
+  s_8e70dceea19ba4::t_79104001c0b52c 307-308,310,314,316-325
+  s_8e70dceea19ba4::t_998f7c118b9900 309,311-313,315
+megatron/core/memory/ledger.py
+  s_8e70dceea19ba4::t_7ef94e42150b13 584
+megatron/core/comm/window.py
+  s_8e70dceea19ba4::t_9f95f9e278d5f2 303,309,360,387,400-401,468
+megatron/core/comm/bootstrap.py
+  s_8e70dceea19ba4::t_3cd79a6c691752 137-141
+megatron/core/memory/physical.py
+  s_8e70dceea19ba4::t_1af3eaba9db768 360,638-641
+megatron/core/distributed/param_and_grad_buffer.py
+  s_8e70dceea19ba4::t_be57f75de045d2 308-321
+tests/unit_tests/comm/test_comm_infra.py
+  s_8e70dceea19ba4::t_011d7292cb11fa 334-338,340-344
+  s_8e70dceea19ba4::t_e65f7801ee204a 339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9069e3b510acce439217b2a7bcf3a907f2c50285",
+  "prompts": {},
+  "sessions": {
+    "s_8e70dceea19ba4": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a264ae-907b-76b8-ac15-c6a9685d47f1",
+        "model": "gemini-4-carbon"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

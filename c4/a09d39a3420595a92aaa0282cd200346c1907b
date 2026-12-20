@@ -1,0 +1,107 @@
+python/sglang/srt/layers/attention/dsa/formal_dsa_tree_publish.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-54
+python/sglang/srt/speculative/fused_tree_commit.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-56
+python/sglang/srt/speculative/formal_certified_tree_sampling.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-54
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 374-384,1267-1270,1374-1379,1644-1648
+python/sglang/srt/speculative/formal_tree_assets/tree_probability_certificate.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-71
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 354-363,435-452
+python/sglang/srt/speculative/formal_tree_assets/fused_features.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-51
+python/sglang/launch_server.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 78-82
+python/sglang/srt/speculative/path_limited_tree_sampling.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-93
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 3266-3271,3461,4153,4156-4157,4159
+python/sglang/srt/speculative/formal_tree_commit.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-28
+python/sglang/formal_draft_window.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-22
+python/sglang/srt/layers/attention/dsa/formal_kpool_path_commit.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-129
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1443-1454
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1641-1651
+python/sglang/srt/layers/attention/dsa/formal_q8kv8_path_copy.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-55
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1074-1087
+python/sglang/srt/model_executor/model_runner.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 31-34,1804-1816
+  s_dc5f47692d0dfc::t_05589fe9a7904b 1817
+python/sglang/srt/speculative/formal_tree_assets/tree_layout.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-159
+python/sglang/srt/speculative/formal_tree_assets/fork_prepare_graph.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 83,136-139,284,366,372-376,386,415,417-420
+python/sglang/srt/layers/attention/dsa/formal_tree_attention_index.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-46
+python/sglang/srt/speculative/formal_tree_assets/formal_batch_packet.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-111
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1355,1402,1406-1407
+python/sglang/srt/layers/attention/dsa/formal_kpool_tree_build.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-124
+python/sglang/srt/layers/attention/wtv659_rope_window.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-102
+python/sglang/srt/speculative/conditional_fallback.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-119
+python/sglang/srt/speculative/formal_target_forward_audit.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-22
+python/sglang/srt/speculative/formal_tree_assets/__init__.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 5,54,227-228,230,234,244-247,264-269,293-301,354-357,600-603,634-635,644,646,680-699,1161,1493,1500-1503,1549-1555,1581-1588,1820,1882-1883,2285-2309,2320,2323-2324,2347-2351,2353-2356,2364,2395-2430,2514-2550,2574,2577-2578,2596,2598-2609
+python/sglang/srt/mem_cache/index_key_cache.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 18-30,45-47
+  s_dc5f47692d0dfc::t_564458cfdb7b44 48
+python/sglang/srt/speculative/formal_tree_assets/tree_packet.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-72
+python/sglang/srt/speculative/formal_tree_graph_buffer.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-32
+python/sglang/srt/layers/attention/dsa/formal_dsa_tree_verify.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-115
+python/sglang/srt/speculative/dflash_info.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 3,19,50-52,67-68,123-126
+python/sglang/srt/speculative/formal_tree_verify_input.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-20
+python/sglang/srt/speculative/tree_commit_packet.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-30
+python/sglang/srt/speculative/dflash_tp_sync.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 64-99
+python/sglang/srt/layers/attention/dsa/formal_tree_kpool_pages.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-70
+python/sglang/srt/speculative/formal_tree_runtime.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 1-61
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 17-20,828-836
+python/sglang/srt/mem_cache/memory_pool.py
+  s_dc5f47692d0dfc::t_f1b398432e4bb6 78,4940-4948
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c4a09d39a3420595a92aaa0282cd200346c1907b",
+  "prompts": {},
+  "sessions": {
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f1b398432e4bb6": 1,
+    "t_fb11dadbdd9544": 2
+  }
+}

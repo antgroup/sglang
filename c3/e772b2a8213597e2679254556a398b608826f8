@@ -1,0 +1,46 @@
+test/registered/unit/managers/test_dspark_pp_interleaved.py
+  s_e4f6b4e83692e9::t_35b25b71d2942c 1-564
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_e4f6b4e83692e9::t_7d1c9495a7e5db 91,251,294,317,325-327,331-333,336,354
+python/sglang/srt/managers/scheduler_components/dspark_decode_pipeline.py
+  s_e4f6b4e83692e9::t_35b25b71d2942c 1-225
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e4f6b4e83692e9::t_35b25b71d2942c 870-876
+  s_e4f6b4e83692e9::t_b5f343c4c34fcb 3,64,79,171-181,241-255,435-437,603-604,606,609-611,652-653,661-683,806,816-819,824-829,848-869,877-901,924-926,929,1104-1131,1133-1138,1169-1174,1203-1212,1245
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_d015aacfe98b8a 529-530
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_e4f6b4e83692e9::t_68d751eb4f2bc1 14-26,167,204-210,245-246,329,349,383-387,392,425-426,486,515,541-542,547,648-649,656-657,705,722-723,736,745,760,769,778
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_e4f6b4e83692e9::t_9278a785352e4c 1287,1298-1313,1346
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_76b2428e8b12b4 971-977
+python/sglang/srt/managers/scheduler.py
+  s_e4f6b4e83692e9::t_ebdd644dab32b3 1371-1380,1390,1865-1899,1943-1957,3547,3608,4183,4323-4327
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  s_e4f6b4e83692e9::t_427ac068de03e0 151-200
+test/registered/unit/managers/test_dspark_pp_refill.py
+  s_e4f6b4e83692e9::t_c7c399bd41418e 106-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c3e772b2a8213597e2679254556a398b608826f8",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_35b25b71d2942c": 2766,
+    "t_7d1c9495a7e5db": 2766,
+    "t_b5f343c4c34fcb": 2766,
+    "t_d015aacfe98b8a": 2766
+  }
+}

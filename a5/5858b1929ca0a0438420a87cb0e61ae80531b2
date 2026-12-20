@@ -1,0 +1,42 @@
+megatron/core/transformer/moe/cudnn_grouped_gemm.py
+  s_0e8ea7101fe574::t_d0c68b0fda0ca4 94-101,109,145-146
+  s_0e8ea7101fe574::t_21d17ad6c3929d 36-37,40-43,114-115,142-143
+  s_0e8ea7101fe574::t_4915b6d4d52f6e 18,139-141
+tests/unit_tests/transformer/moe/test_cudnn_mxfp8_grouped_gemm.py
+  s_0e8ea7101fe574::t_4915b6d4d52f6e 80-81
+  s_0e8ea7101fe574::t_b458d5981c5eab 7-8,20-49
+  s_0e8ea7101fe574::t_6ec91dac5530b4 65
+  s_0e8ea7101fe574::t_b74475c206f975 71-76,78,100,115-123,126-127,131-132,147-148
+  s_0e8ea7101fe574::t_c5121b808105db 50-51
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_0e8ea7101fe574::t_6ec91dac5530b4 338-377
+megatron/core/transformer/moe/experts.py
+  s_0e8ea7101fe574::t_d0c68b0fda0ca4 1895-1914,1985,2046,2262,2533-2537,2610
+  s_0e8ea7101fe574::t_ebdc84aa375d58 1894
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  s_0e8ea7101fe574::t_d0c68b0fda0ca4 53,155-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a55858b1929ca0a0438420a87cb0e61ae80531b2",
+  "prompts": {},
+  "sessions": {
+    "s_0e8ea7101fe574": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2539a-7d8f-7dc1-b1cb-7fa9f453ecbe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_21d17ad6c3929d": 5,
+    "t_4915b6d4d52f6e": 5,
+    "t_6ec91dac5530b4": 5,
+    "t_b458d5981c5eab": 5,
+    "t_b74475c206f975": 5,
+    "t_d0c68b0fda0ca4": 5
+  }
+}

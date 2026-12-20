@@ -1,0 +1,38 @@
+tests/unit_tests/models/test_audio_step_diagnostics.py
+  s_0c7cad8c295f7c::t_9827fe84c84d8e 74-92,94,170-172,176-179
+  s_0c7cad8c295f7c::t_9e1c7ba5f0e51c 162-169,173-175
+  s_0c7cad8c295f7c::t_aaa6fd46dd7c8d 1-8,10,13-41,43-63,65-69,71-73,95-105,107-114,116-122,125-161
+  s_0c7cad8c295f7c::t_890e7205a6a7c9 123-124
+  s_0c7cad8c295f7c::t_324a92f6ec3a05 9,11-12,42,64,70,93,106,115
+megatron/core/models/audio/PACKING_DIAGNOSTICS.md
+  s_0c7cad8c295f7c::t_8f113be7e88397 221,223,231,297-346,355-365,370-376
+  s_0c7cad8c295f7c::t_9e1c7ba5f0e51c 347-354
+  s_0c7cad8c295f7c::t_9827fe84c84d8e 366-369
+megatron/core/models/audio/step_diagnostics.py
+  s_0c7cad8c295f7c::t_890e7205a6a7c9 223-224
+  s_0c7cad8c295f7c::t_3f6d1b112629a9 44,70-74
+  s_0c7cad8c295f7c::t_9e1c7ba5f0e51c 103-129,131-132
+  s_0c7cad8c295f7c::t_bee0aae215028d 1-43,45-69,76-102,133-144,146-150,152-178,180-222,225-239
+  s_0c7cad8c295f7c::t_c479c46bb54179 75,130,145,151,179
+megatron/training/training.py
+  s_0c7cad8c295f7c::t_3f6d1b112629a9 2515
+  s_0c7cad8c295f7c::t_890e7205a6a7c9 2547-2548
+  s_0c7cad8c295f7c::t_bee0aae215028d 2495-2497,2513-2514,2544-2546,2549-2553,2555-2558
+  s_0c7cad8c295f7c::t_6baf9f4534a7c8 2554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cb30e69cc8ec4dc9c85919c9a61a14e09f209b8e",
+  "prompts": {},
+  "sessions": {
+    "s_0c7cad8c295f7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec87-e387-7240-9e6e-f5c0b4997ec2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

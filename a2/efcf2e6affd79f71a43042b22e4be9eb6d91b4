@@ -1,0 +1,32 @@
+3rdparty/amd/tuning/benchmark_moe_rocm.py
+  s_c818f598bd5972::t_efb46975286226 28-30
+  s_c818f598bd5972::t_ab1d50ed1a560f 11-22,26-27,73-74,121-125,181,186,256-257,261,288-289,314-316,326-330,332-334,339-354,370,376
+test/registered/unit/layers/test_grouped_topk_dispatch.py
+  s_c818f598bd5972::t_8e0dd6fab43aa7 15-32
+test/registered/unit/layers/moe/test_fused_shared_expert_scaling.py
+  s_c818f598bd5972::t_2bdaea4923ef3d 258-295
+test/registered/moe/test_shared_expert_routing_extra.py
+  s_c818f598bd5972::t_e957b05e46730d 139-141,155-157
+  s_c818f598bd5972::t_b8ba10f1388eff 128-138,142-154,158
+python/sglang/srt/layers/moe/topk.py
+  s_c818f598bd5972::t_7d44b68d1885e0 1267-1300,1528,1532-1540,1664,1669-1677,1867,1872-1880
+  s_c818f598bd5972::t_134b30a31e05b9 3169-3181,3399-3409
+  s_c818f598bd5972::t_b87a13c59e32b5 1317-1332,1451
+  s_c818f598bd5972::t_8e0dd6fab43aa7 1505,1655,1836-1838
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a2efcf2e6affd79f71a43042b22e4be9eb6d91b4",
+  "prompts": {},
+  "sessions": {
+    "s_c818f598bd5972": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a14-7cb3-7351-af62-bc8edeff79f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

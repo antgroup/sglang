@@ -1,0 +1,31 @@
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_92eace4103ace9::t_720a39c54a8f34 126-131,149,184-204
+  s_92eace4103ace9::t_d6374eb06ca092 330-331
+  s_92eace4103ace9::t_8e25f3730e20a8 205
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_92eace4103ace9::t_2b86c982423c41 7,362-365,369,379-381
+  s_92eace4103ace9::t_720a39c54a8f34 340,346-347,350-352,356-357,361,366,377-378
+  s_92eace4103ace9::t_918d0526892b36 341-342,353-355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a63bff5a7a351061bd54f19c546f9dab50200d4e",
+  "prompts": {},
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2b86c982423c41": 19,
+    "t_720a39c54a8f34": 19,
+    "t_918d0526892b36": 19,
+    "t_d6374eb06ca092": 19
+  }
+}

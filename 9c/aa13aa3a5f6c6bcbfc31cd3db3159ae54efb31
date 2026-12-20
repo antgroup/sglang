@@ -1,0 +1,29 @@
+tools/dynamic_cp/compare_input_audit.py
+  s_7823cef7a50024::t_2f7b3a9edf2aa8 1-115
+megatron/core/datasets/dynamic_cp_data_schedule.py
+  s_7823cef7a50024::t_3a195ef05a17cd 2438-2439
+tests/test_input_audit_cpu.py
+  s_7823cef7a50024::t_6fd8e837ab772b 129-145
+  s_7823cef7a50024::t_dd0c30cb14b993 1-128
+megatron/core/input_audit.py
+  s_7823cef7a50024::t_a1e7ef36ff2d49 1-11,13-64,66-73,78-117
+  s_7823cef7a50024::t_2f7b3a9edf2aa8 12,65,74-77
+tools/dynamic_cp/grad_audit.md
+  s_7823cef7a50024::t_6fd8e837ab772b 3-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9caa13aa3a5f6c6bcbfc31cd3db3159ae54efb31",
+  "prompts": {},
+  "sessions": {
+    "s_7823cef7a50024": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf87-ce45-7040-9c7e-c4ff4fde9746",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

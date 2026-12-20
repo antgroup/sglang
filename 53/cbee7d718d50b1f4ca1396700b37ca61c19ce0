@@ -1,0 +1,42 @@
+test/manual/test_glm53_prefill_overlap.py
+  s_00967458075e46::t_4aeae02725d702 53-54,58,63-66,71,76-81,104-106,108,110-115,117-122,126,132,134,136-138,141,144-145,147-148,150-154,170
+  s_00967458075e46::t_ce94b5e4ce7fc6 62,82-103,107,109,116,123-125,127-131,133,135,139-140,142-143,146,149,155-169
+  s_00967458075e46::t_acd3eb29a184d8 59-61,67-70,72-75
+python/sglang/srt/layers/communication/glm53_prefill_overlap/__init__.py
+  s_00967458075e46::t_b4096e43688b7a 130,134
+  s_00967458075e46::t_f587c2e99a5b72 132
+python/sglang/srt/layers/communication/glm53_prefill_overlap/humming_ready.py
+  s_00967458075e46::t_b1c43cbe0543a1 252,254-264,268-283,286-287,289,312-315,318-320
+  s_00967458075e46::t_b4096e43688b7a 1,92,104,117-132,138,141,168,215,217-218,231,236
+  s_00967458075e46::t_21d78fe09c9488 144
+  s_00967458075e46::t_4aeae02725d702 253,265-267,284-285
+  s_00967458075e46::t_0da1de9b96118c 142-143,152,245-247
+python/sglang/srt/environ.py
+  s_00967458075e46::t_b4096e43688b7a 1406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "53cbee7d718d50b1f4ca1396700b37ca61c19ce0",
+  "prompts": {},
+  "sessions": {
+    "s_00967458075e46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2747d-e378-7172-83b1-114e72a12df7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0da1de9b96118c": 3,
+    "t_21d78fe09c9488": 3,
+    "t_4aeae02725d702": 3,
+    "t_acd3eb29a184d8": 3,
+    "t_b1c43cbe0543a1": 3,
+    "t_b4096e43688b7a": 3,
+    "t_ce94b5e4ce7fc6": 3,
+    "t_f587c2e99a5b72": 3
+  }
+}

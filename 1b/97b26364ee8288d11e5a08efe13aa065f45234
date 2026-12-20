@@ -1,0 +1,52 @@
+test/registered/unit/layers/moe/test_attnres_dspark_capture_layout.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 31,47-48
+python/sglang/srt/models/bailing_moe_v3.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1056,1826-1830,2654,2767-2784,2790-2794,2829-2851,2992-3001,3093-3159,3496-3506,3528
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1-89
+test/registered/unit/models/test_bailing_moe_v3_maxx_port.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 37-38,43-44
+test/manual/moe/test_ling_verify_router_sm90.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1-71
+test/manual/attention/test_ling_prefill_norm_sm90.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1-66
+python/sglang/srt/environ.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1598-1601,1676-1677
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 469,472-497,2665-2675,2985-3046,3061,3082
+test/manual/attention/test_ling_csa_verify_cp_sm90.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1-118
+test/registered/unit/models/test_bailing_attnres_token_shard.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 67-68
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1-174
+test/registered/spec/dspark/test_ling_dspark_mla_protocol.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 426-427,455-456
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 155-176,223-236,238-240,254-255
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  s_296d3c86bb22a7::t_5e136f8095ca01 1-108
+python/sglang/srt/layers/communicator.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 735-738
+test/registered/unit/mem_cache/test_ling_csa_hicache_l2.py
+  s_296d3c86bb22a7::t_5e136f8095ca01 1288-1289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1b97b26364ee8288d11e5a08efe13aa065f45234",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5e136f8095ca01": 2
+  }
+}

@@ -1,0 +1,54 @@
+tools/run_cudnn_kcp_profile.sh
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-52
+megatron/core/transformer/transformer_config.py
+  s_f9f0a043f5d2bf::t_dca6ea38c1c408 515,518-519
+  s_f9f0a043f5d2bf::t_2aa6a3b96a0b4d 127-131,520-522,2390-2394,3079-3080
+  s_f9f0a043f5d2bf::t_c0bf9b9d59324a 3081
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-209
+megatron/core/ssm/kda.py
+  s_f9f0a043f5d2bf::t_2aa6a3b96a0b4d 523,1298-1342
+tools/benchmarks/cudnn_bsa_require_repo.yaml
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-18
+docs/cudnn_flex_te_versions.md
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-87
+docs/cudnn_kda_kcp_migration.md
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-129
+tests/standalone/test_te_image_attention_plumbing.py
+  s_f9f0a043f5d2bf::t_cace892825167e 370-371,392
+  s_f9f0a043f5d2bf::t_bad9ccf41f79f0 252,279-331
+  s_f9f0a043f5d2bf::t_a23434b3a23c3b 332-333
+megatron/training/training.py
+  s_f9f0a043f5d2bf::t_347383d9d59d8e 3504-3506,3576-3586,3598-3604
+tools/benchmarks/cudnn_kda_kcp_require_repo.yaml
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-15
+megatron/training/arguments.py
+  s_f9f0a043f5d2bf::t_347383d9d59d8e 1790-1791,4037-4039
+  s_f9f0a043f5d2bf::t_dca6ea38c1c408 4048
+megatron/core/ssm/cudnn_kda_cp.py
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-664
+tests/standalone/test_kda_custom_cp_backend_plumbing.py
+  s_f9f0a043f5d2bf::t_cace892825167e 1-80
+megatron/core/extensions/transformer_engine.py
+  s_f9f0a043f5d2bf::t_347383d9d59d8e 735-746,751-761
+tools/cudnn_kda_cp_validate.py
+  s_f9f0a043f5d2bf::t_06fe8e29feb64d 1-502
+tests/unit_tests/ssm/test_kda_custom_cp_split_layout.py
+  s_f9f0a043f5d2bf::t_cace892825167e 136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "94e451187a73e79af3801cfc225200b53266e8fa",
+  "prompts": {},
+  "sessions": {
+    "s_f9f0a043f5d2bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b1c-ade4-7362-9e9c-6febae08dcd9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  }
+}

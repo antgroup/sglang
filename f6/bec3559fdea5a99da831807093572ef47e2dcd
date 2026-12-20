@@ -1,0 +1,36 @@
+python/sglang/srt/environ.py
+  s_af4b7ec33b7cb3::t_5859695eb345dd 2204
+  s_af4b7ec33b7cb3::t_3c128cb87f0c5e 1391-1392,2205
+python/sglang/srt/models/deepseek_v2.py
+  s_af4b7ec33b7cb3::t_3c128cb87f0c5e 2095,2145-2146,2224-2225
+test/registered/unit/models/test_glm5_next_attn_fp8.py
+  s_af4b7ec33b7cb3::t_4054e965666fcc 205-206
+  s_af4b7ec33b7cb3::t_d4086ace67a575 20,48,185-190,193,196,199,202,209,211
+  s_af4b7ec33b7cb3::t_74582b37504e28 29-31,93-95,166-171,194-195,197-198,200-201,203-204,207-208,210,224-226,234-253,260-263,272-280,285-293,302-304,308-310
+  s_af4b7ec33b7cb3::t_3555fd88463c4d 1-19,21-28,32-47,49-92,96-165,172-184,191-192,212-223,227-233,254-259,264-271,281-284,294-301,305-307,311-314
+test/registered/kernels/ops/layernorm/test_mhc_kernels.py
+  s_af4b7ec33b7cb3::t_c84e629906c11b 182,202
+  s_af4b7ec33b7cb3::t_74582b37504e28 180-181
+  s_af4b7ec33b7cb3::t_5859695eb345dd 24-27,106,179,183
+python/sglang/srt/models/glm5_next.py
+  s_af4b7ec33b7cb3::t_5859695eb345dd 1400
+  s_af4b7ec33b7cb3::t_3c128cb87f0c5e 62-64,401,424,466,575,766,781-793,800,819,867-869,993,1111,1145,1396,1398-1399,1401-1409,1415-1418,1816-1832,1836-1843,1850-1851
+  s_af4b7ec33b7cb3::t_74582b37504e28 1833-1835,1844-1846
+  s_af4b7ec33b7cb3::t_92c8f40bf06384 1847
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f6bec3559fdea5a99da831807093572ef47e2dcd",
+  "prompts": {},
+  "sessions": {
+    "s_af4b7ec33b7cb3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e81-3993-7e22-aeaf-1ba957ac3a3c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+tests/unit_tests/tensor_parallel/test_cog_mixin.py
+  s_52dbbbba40df52::t_2e24d46337f759 83,85
+  s_52dbbbba40df52::t_03f4b055fde9b4 81-82,84,86-93
+megatron/core/transformer/multi_latent_attention.py
+  s_52dbbbba40df52::t_6ce058a3a3f6bd 397-399,409-411
+megatron/core/ssm/kda.py
+  s_52dbbbba40df52::t_1196cd811245ca 701-707,711,719-723,732-738,743,746-750,762-764
+  s_52dbbbba40df52::t_c1aba780316936 1182-1184,1194-1196
+megatron/core/transformer/mlp.py
+  s_52dbbbba40df52::t_1c57df68d5b86d 313-317,334-338
+megatron/core/tensor_parallel/layers.py
+  s_52dbbbba40df52::t_193d7d3de7d641 931-932,935-940,942-947
+  s_52dbbbba40df52::t_6ba533b6870a24 941
+  s_52dbbbba40df52::t_70700157304375 948
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7eaa8f271f139c126d64e6d59fab0144c5108df0",
+  "prompts": {},
+  "sessions": {
+    "s_52dbbbba40df52": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "a9cf2f39-5ffb-4649-b7fb-6bea86c92078",
+        "model": "glink/Kimi-K3:glink_domestic"
+      },
+      "human_author": "鑫合 <jiangxiaowen.jxw@antgroup.com>"
+    }
+  }
+}
