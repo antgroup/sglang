@@ -1,0 +1,36 @@
+docker/Dockerfile
+  s_b33122948828d3::t_c91dcd5fe6b3e6 381-382
+  s_b33122948828d3::t_3d30862462251a 1
+  s_b33122948828d3::t_84e90cac1c4a29 335-336,343-351,375-376,378-380,383-384
+docker/ant/README.md
+  s_b33122948828d3::t_cf3d2a9fc1cf6a 52,64-65,193-195
+docker/ant/build_parameters.py
+  s_b33122948828d3::t_9bf7359ca433c3 120-124
+  s_b33122948828d3::t_cf3d2a9fc1cf6a 116
+docker/ant/aci/sglang_runtime.aci.yml
+  s_b33122948828d3::t_cf3d2a9fc1cf6a 38,76,157
+  s_b33122948828d3::t_9bf7359ca433c3 40-42,64,68-69,79,121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a47728157eeb8ff51747178c25fc901a3618ea69",
+  "prompts": {},
+  "sessions": {
+    "s_b33122948828d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15814-6857-7390-bcd0-0974a07af080",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3d30862462251a": 23,
+    "t_84e90cac1c4a29": 27,
+    "t_9bf7359ca433c3": 23,
+    "t_c91dcd5fe6b3e6": 27,
+    "t_cf3d2a9fc1cf6a": 27
+  }
+}

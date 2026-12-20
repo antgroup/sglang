@@ -1,0 +1,33 @@
+test/registered/unit/layers/moe/test_sail_deepgemm_fused_api.py
+  s_8055a6b4b1464e::t_8b30c0f28de3dd 42-47
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  s_8055a6b4b1464e::t_7d31c531ae8daf 261-268
+test/registered/unit/test_aci_flashinfer_cache.py
+  s_8055a6b4b1464e::t_4b31de40cb6f62 49-53
+test/registered/unit/multimodal/test_deepseek_ocr_processor.py
+  s_54b89546af9d53::t_73c70ffe13ab79 267,282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64e22b69e90661b5a3b9d6bcefb75eb2e0f12dfc",
+  "prompts": {},
+  "sessions": {
+    "s_54b89546af9d53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27390-ae0b-7393-846b-eb01e8ed80f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "詹晨 <zhengyoufu.zyf@antgroup.com>"
+    },
+    "s_8055a6b4b1464e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a270fd-8528-7fe3-a28b-58df791e99ed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "詹晨 <zhengyoufu.zyf@antgroup.com>"
+    }
+  }
+}

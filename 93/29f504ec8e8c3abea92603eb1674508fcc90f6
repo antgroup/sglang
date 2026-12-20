@@ -1,0 +1,47 @@
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  h_93c0cedf8b5841 84-89
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_595dacea46aa17::t_88b02c8c2b6ee4 1169
+test/registered/kernels/test_dflash_integrated_widths.py
+  s_17d34898ca0204::t_baebf46518d5ad 1-53
+  s_dc5f47692d0dfc::t_d86ef950012671 54-66
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_dc5f47692d0dfc::t_c73f71b3529de6 177-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9329f504ec8e8c3abea92603eb1674508fcc90f6",
+  "prompts": {},
+  "humans": {
+    "h_93c0cedf8b5841": {
+      "author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_595dacea46aa17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235f0-b360-71c0-bab5-3e6b2b1c35f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

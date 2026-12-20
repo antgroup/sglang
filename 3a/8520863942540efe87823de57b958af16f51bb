@@ -1,0 +1,26 @@
+tests/standalone/test_dsa_balanced_cp_routing.py
+  s_94dad96e093798::t_f0c9156e9667ba 35-36,62-63
+  s_94dad96e093798::t_fbd0c0631ea560 64
+tests/standalone/DSA_INDEXER_CP_RESULTS.md
+  s_94dad96e093798::t_3857dfcbaa49d5 116-133
+megatron/core/extensions/sparse_attention/dsa_balanced_cp.py
+  s_94dad96e093798::t_f0c9156e9667ba 219-224,244-264,269
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_94dad96e093798::t_f0c9156e9667ba 4632,4634,4636-4638,4650-4651
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a8520863942540efe87823de57b958af16f51bb",
+  "prompts": {},
+  "sessions": {
+    "s_94dad96e093798": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9b2-9e2b-7923-a911-c94faed520d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+test/registered/kernels/benchmark/attention/v34_gpu1_validation.py
+  s_eecbf7f757e981::t_7ae3f015253585 49-56,75-78,85-89,91-109,120-123,137-141,153-158,160-162,171-179,191-200,214-217,220-223,225-239,241-256,268-270,281-283,285-291,293-301,319-332,335-350,356-377,381-386,407-414,422-428,438-445
+  s_eecbf7f757e981::t_619ebf9251ac89 1-48,57-74,79-84,90,110-119,124-136,142-152,159,163-170,180-190,201-213,218-219,224,240,257-267,271-280,284,292,302-318,333-334,351-355,378-380,387-406,415-421,429-437,446-447
+test/registered/unit/layers/attention/test_csa_sm90_small_heads.py
+  s_eecbf7f757e981::t_a1d7dcd2551a91 5,61-63,68-69,143,150,163-164
+  s_eecbf7f757e981::t_3d87459cb2da9f 64-67
+python/sglang/srt/layers/attention/ling/sparse_small_heads.py
+  s_eecbf7f757e981::t_d52bd4456b81c9 3-4,22-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a965d0992c61af2981ce87623d70f84c9a79026",
+  "prompts": {},
+  "sessions": {
+    "s_eecbf7f757e981": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26951-63aa-7782-98d0-04d81d96cbed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3d87459cb2da9f": 12,
+    "t_619ebf9251ac89": 12,
+    "t_620f20e3f747ef": 12,
+    "t_7ae3f015253585": 12,
+    "t_a1d7dcd2551a91": 12,
+    "t_d52bd4456b81c9": 12
+  }
+}

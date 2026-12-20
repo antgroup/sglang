@@ -1,0 +1,30 @@
+docs/DSA阶段2主dKV反向FP32对照.md
+  s_ba00be62d2f934::t_f075de7ca442e9 1-63
+  s_ba00be62d2f934::t_2c05eb83c320c0 64-66
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_ba00be62d2f934::t_469a94394ab3d9 311,440,442
+tests/test_dsa_global_kl_cp_overlap.py
+  s_ba00be62d2f934::t_83f21e58707e08 66-69,217,225,230,245,251,258-341
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_ba00be62d2f934::t_7866cd6252c4be 6646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "19c8b492145ead1e8f794b87e97d31946a2f6c50",
+  "prompts": {},
+  "sessions": {
+    "s_ba00be62d2f934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305c-6fc6-7770-b450-d43695622129",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c05eb83c320c0": 55,
+    "t_f075de7ca442e9": 55
+  }
+}
