@@ -1,0 +1,34 @@
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 258-265
+python/sglang/kernels/ops/kimi_k3/glm53_gate_bmm.py
+  h_0eaad948cda463 72,74,80,83,103
+python/sglang/kernels/ops/moe/glm53_router288.py
+  h_0eaad948cda463 11,17,53,57,68-69,73,107,117,126,131,150,157,160,170-174,183-184
+python/sglang/srt/arg_groups/glm53_h20_defaults.py
+  h_0eaad948cda463 304-311,314-315
+python/sglang/srt/layers/attention/linear/glm53_gate_fusion.py
+  h_0eaad948cda463 92,94,100,103,107-118,121-131,134-148,154
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 4714-4716
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 634,640-641,1320,1337,1349
+test/manual/test_glm53_b4_decode_kernels.py
+  h_0eaad948cda463 4-5,61,72,81-87,89,431-506,510
+test/registered/kernels/ops/moe/test_glm53_router288.py
+  h_0eaad948cda463 33,36,45,49,51-55,58,83,86-118
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  h_0eaad948cda463 402-418,425-427
+test/registered/unit/test_glm53_b4_decode_kernels_cpu.py
+  h_0eaad948cda463 4-6,31,54,69-72,135-138,185-192,194-208,210-213,215-217,220-248,250-254,256-257,260-271,273-283,285,287,289-292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "58e748abc853ac7b823ddeb4af7520974027c120",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

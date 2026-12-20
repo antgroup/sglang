@@ -1,0 +1,100 @@
+python/sglang/srt/arg_groups/model_hook.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 266-282
+python/sglang/srt/layers/attention/ling/csa_mxfp8_reference.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1-63
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 24-27,204-208,226,266-267,283,285-291,293-340,342-345,374-381,2857,2889-2917,2919-2925,3102-3113
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 284,292,341,2842-2850,3101
+test/registered/unit/model_loader/test_ling_csa_weights.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-38,40-122,162-253,257-331
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 39,123-161,254-256
+python/sglang/srt/layers/attention/ling/indexer_policy.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-109
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 126,128-129,164-171,176,181-186,194,205-206
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-125,127,130-163,172-175,177-180,187-193,195-204,207-433
+python/sglang/srt/layers/attention/ling/__init__.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1
+python/sglang/srt/model_executor/pool_configurator.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 12,412-427
+  s_d6e7bb870fdc2a::t_4a6e731b42ace7 428
+test/registered/unit/layers/test_ling_csa_runtime.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1-159
+python/sglang/srt/mem_cache/ling_csa_cache.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 46-65,68,71,83,86,90-119,121-122
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-45,66-67,69-70,72-82,84-85,87-89,120,123
+python/sglang/kernels/ops/attention/ling_csa_mqa.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 25,53,221
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-24,26-52,54-220,222-332
+python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 74-104
+test/registered/unit/layers/test_ling_csa_math.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 8,197-201,203,425-427,595
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-7,9-196,202,204-424,428-594,596-632
+test/registered/unit/layers/attention/test_ling_csa_cuda.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1-113
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-14,19-34,36-41,52-60,70-72,75-88,90-95,104-105,109-110,112-115,117-122
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 15-18,35,42-51,61-69,73-74,89,96-103,106-108,111,116
+python/sglang/srt/mem_cache/memory_pool.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 585-586
+test/registered/unit/layers/test_ling_csa_metadata.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 6,12-16,53-55,82,112-197
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-5,7-11,17-52,56-81,83-111,198-333
+python/sglang/srt/environ.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 352-353
+python/sglang/srt/configs/ling.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-38,41-70,89-96,99-102,105-107,109,124,126-203,205-234,236-242,244-252,254-263,265-266,269,272,274-281,283-292,294-310,333,337,339,341,360,374,376-396
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 39-40,71-88,97-98,103-104,108,110-123,125,204,235,243,253,264,267-268,270-271,273,282,293,311-332,334-336,338,340,342-359,361-373,375,397-421
+python/sglang/srt/model_loader/ling_csa_weights.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-161
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1-74
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 8,21,36,149-154,156-157,163,165-166,190,196,210,238-248,261-267,270,277
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-7,9-20,22-35,37-148,155,158-162,164,167-189,191-195,197-209,211-237,249-260,268-269,271-276
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1,4,11,17-33,40-41,43-44,46-48,52-55,85-92,94,100,102,106-112,121,131,141-144,150-151,156,160-161,166,169-172,191-197,227-228
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 2-3,5-10,12-16,34-39,42,45,49-51,56-84,93,95-99,101,103-105,113-120,122-130,132-140,145-149,152-155,157-159,162-165,167-168,173-190,198-226
+python/sglang/srt/layers/rotary_embedding/mrope.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 71,74-79,208-209,301-302
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 80,153-154,184
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1025-1038
+python/sglang/srt/layers/attention/ling/csa_indexer_mxfp8.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 1-67
+python/sglang/srt/layers/rotary_embedding/factory.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 255
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 3348-3358
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-30,34-44,59-62,65-66,68-72,83-84,92-153,162-165,170-176,180-200,202-207,209,212-231,235-268,270-281,285-305,311-313
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 31-33,45-58,63-64,67,73-82,85-91,154-161,166-169,177-179,201,208,210-211,232-234,269,282-284,306-310,314-357
+python/sglang/srt/arg_groups/overrides.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 2377-2381
+python/sglang/srt/layers/attention/ling/rotary.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 10-12,18,20-24,26-29,36
+  s_d6e7bb870fdc2a::t_86b3339bb7b945 1-9,13-17,19,25,30-35,37-93
+python/sglang/srt/configs/bailing_hybrid.py
+  s_d6e7bb870fdc2a::t_d1420759aa5ba5 272-273,299,301-306,308-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b805d8bca2e1983e9d00861dc26ee7c84ecd4324",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_86b3339bb7b945": 2,
+    "t_d1420759aa5ba5": 3
+  }
+}

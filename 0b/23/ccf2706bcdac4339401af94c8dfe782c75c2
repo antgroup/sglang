@@ -1,0 +1,28 @@
+test/registered/unit/npu/attention/test_npu_dsv41_low_ratio_backend.py
+  s_b011c8af9b7561::t_3b6c9d2fe4127a 12,84,89,91,94-99,334-365
+  s_b011c8af9b7561::t_bd8d70c408ed2e 366
+test/registered/unit/mem_cache/test_dsv4_compressed_pools.py
+  s_b011c8af9b7561::t_3b6c9d2fe4127a 2,616-622,626-648
+  s_b011c8af9b7561::t_b14191f8cb050d 623-625
+  s_b011c8af9b7561::t_88d78b2ba5a952 649
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0b23ccf2706bcdac4339401af94c8dfe782c75c2",
+  "prompts": {},
+  "sessions": {
+    "s_b011c8af9b7561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b9-7fa0-73f0-820b-8765fd16ac18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b6c9d2fe4127a": 4,
+    "t_b14191f8cb050d": 4
+  }
+}
