@@ -1,0 +1,200 @@
+tests/test_dsa_determinism.py
+  s_c5e210a20be6c0::t_5547840b840a24 244,248-251,253,272,278-282,295-309,343-368,429-432,449,467-468,488-490,494-583,801-803,811-830,1153-1248,1271-1280,1282-1285,1288-1289,1291,1296-1297,1299-1300,1304-1306,1309-1320,1322,1330,1337-1340,1679
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_c5e210a20be6c0::t_5547840b840a24 10,18-19,42,50-75,94-95,102,106-116,120-125,141-160,166-173,184-188,193-196,200-210
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_c5e210a20be6c0::t_5547840b840a24 8-46
+megatron/core/transformer/transformer_config.py
+  s_c5e210a20be6c0::t_5547840b840a24 325-336,593-598,737-739,763-765,774-775,780-787,2041-2049,2267-2294,2422-2423,2430-2431,2434-2437
+  s_c5e210a20be6c0::t_3b20996f9b2c36 725,2636,2640-2641
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  s_c5e210a20be6c0::t_5547840b840a24 461
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_c5e210a20be6c0::t_5547840b840a24 344
+megatron/core/distributed/distributed_data_parallel.py
+  s_c5e210a20be6c0::t_5547840b840a24 85-88,219-230,685-696,880-886
+tests/unit_tests/test_fp64_precision_flags_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-188
+tests/unit_tests/extensions/test_flash_mla_native_h96_adapter.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-77
+tests/unit_tests/transformer/test_attention_residual_pipeline.py
+  s_c5e210a20be6c0::t_5547840b840a24 869
+megatron/core/transformer/moe/mok_backend.py
+  s_c5e210a20be6c0::t_3b20996f9b2c36 114-128
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 123-125,131-132,156,158,200,203-204,225,227,232,415-420,422,424-427
+tests/test_dsa_padding_mask.py
+  s_c5e210a20be6c0::t_5547840b840a24 65
+megatron/core/transformer/transformer_block.py
+  s_c5e210a20be6c0::t_5547840b840a24 21,584,789
+tests/unit_tests/test_fp64_optimizer_flags_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-296
+megatron/core/optimizer/clip_grads.py
+  s_c5e210a20be6c0::t_5547840b840a24 63-64,66,85-87,125-134
+megatron/training/arguments.py
+  s_c5e210a20be6c0::t_a0f74478b1706a 3927
+  s_c5e210a20be6c0::t_5547840b840a24 526-540,2028-2032,2788-2799,3017-3020,3041-3043,3229-3241,3934-3939,4189-4191,4193,4195-4201
+  s_c5e210a20be6c0::t_3b20996f9b2c36 3926
+megatron/core/distributed/param_and_grad_buffer.py
+  s_c5e210a20be6c0::t_5547840b840a24 961-1030
+megatron/training/training.py
+  s_c5e210a20be6c0::t_5547840b840a24 1407-1411,1454,1460-1461,1577-1578
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_c5e210a20be6c0::t_3b20996f9b2c36 740
+  s_c5e210a20be6c0::t_5547840b840a24 8-9,17,66-70,84-85,88,96-97,101,113,135,229-364,570,580,596,606-683,701-702,716
+tests/unit_tests/transformer/test_attention_residual_fp64_padded_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-162
+tests/unit_tests/distributed/test_deferred_encoder_grad_sync.py
+  s_c5e210a20be6c0::t_5547840b840a24 53,209-210
+megatron/core/extensions/sparse_attention/determinism.py
+  s_c5e210a20be6c0::t_5547840b840a24 440-451,460,463-468,470-489,494-510,515-521,525-527,529-547,549,552-555,559-560,567,572,576,583-591,593
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_c5e210a20be6c0::t_5547840b840a24 98,124
+tools/mok_367507391/prepare_short_runs.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-60,62-66,75-83
+  s_c5e210a20be6c0::t_3b20996f9b2c36 61,67-74
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_c5e210a20be6c0::t_5547840b840a24 17,35,48-50,58,67-75,80-81,86,94-99,105-106,128,134-135,142-147,151,161-166,173,175-178,189
+megatron/core/transformer/transformer_layer.py
+  s_c5e210a20be6c0::t_5547840b840a24 29,43-50,481-487,546-547,701-703,705,721-731,757-761,763,927,1402-1405,1780-1781,1904,1916-1934
+tests/standalone/test_fused_moe_reuse_sync_config.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-71
+megatron/core/models/gpt/gpt_model.py
+  s_c5e210a20be6c0::t_5547840b840a24 68,604-608,1155,1157-1172,1182-1188,1524-1528,1643-1644,1674-1680,1702-1710
+tests/unit_tests/pipeline_parallel/test_attention_residual_fp64_schema_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-295
+megatron/core/transformer/moe/router.py
+  s_c5e210a20be6c0::t_5547840b840a24 36,434-435,442-450,462,1387-1394,1398-1404,1408,1476-1486,1800-1807,1871,1880-1881,1960,1962,1966,1968-1976,1998-2002,2026,2028-2029,2044,2048-2049
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_c5e210a20be6c0::t_5547840b840a24 3,12,77-78,95,98-100,102-105,107,2009-2082,2454,3809,3887,4818-4856,5329-5368,5559-5560,5574,5576,5590
+megatron/core/optimizer/optimizer_config.py
+  s_c5e210a20be6c0::t_5547840b840a24 41-52
+tests/unit_tests/transformer/test_mtp_loss_reweight_integration.py
+  s_c5e210a20be6c0::t_5547840b840a24 31,275,537,783
+megatron/core/extensions/sparse_attention/dsa_kernels.py
+  s_c5e210a20be6c0::t_5547840b840a24 25-37,55-59,96-98
+megatron/core/transformer/moe/moe_utils.py
+  s_c5e210a20be6c0::t_5547840b840a24 5,233-236,396-474,1153-1154,1240-1242,1258-1261
+megatron/core/tensor_parallel/layers.py
+  s_c5e210a20be6c0::t_5547840b840a24 205-207,224-232,296,343,351,1053-1059,1072
+megatron/training/checkpoint_master_weights.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-475
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_c5e210a20be6c0::t_5547840b840a24 102-104,106-109,143,150-151,163-175,177-179,181-186
+megatron/training/yaml_arguments.py
+  s_c5e210a20be6c0::t_5547840b840a24 434-436,443,449-450
+tests/unit_tests/distributed/test_finalize_model_grads.py
+  s_c5e210a20be6c0::t_5547840b840a24 14,17,19-20,49,276-574
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_c5e210a20be6c0::t_5547840b840a24 125
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_c5e210a20be6c0::t_5547840b840a24 12-29
+megatron/core/transformer/moe/dy_offload_buffer.py
+  s_c5e210a20be6c0::t_5547840b840a24 3,23-24,34-35,38-39,84-167
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_c5e210a20be6c0::t_5547840b840a24 11,40,388-422,903-907,939,942
+tests/unit_tests/transformer/test_attention_residual_fp64_partition_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-309
+megatron/core/transformer/attention_residual.py
+  s_c5e210a20be6c0::t_5547840b840a24 302-307,401-404,455-463,479,494-499,562-565,591-595,695-715,893-904,916-926
+megatron/core/optimizer/layer_wise_muon.py
+  s_c5e210a20be6c0::t_5547840b840a24 429,450-452,468-473,735,816,1341,1349,1395,1403,1430,1449,1467,1488,1505,1521,1539,1552,2059
+aci_pipeline/gpu_scheduler.py
+  s_c5e210a20be6c0::t_5547840b840a24 22,48,52,245,273,275-276,278,281-291,300-302,306-345,348-353,401,452,464-465,479-484,508-517,519,526,544-545,553,744-760,771,800-801
+tests/unit_tests/transformer/test_attention_residual_fp64_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-319
+megatron/core/optimizer/distrib_optimizer.py
+  s_c5e210a20be6c0::t_5547840b840a24 974,978-979,996-997,1003-1005,1014-1015,1019,1075,1097-1099,1352-1353,1363,1468-1469,1492-1494,1786-1788,1798-1800,1806-1807,1834
+tests/unit_tests/distributed/test_param_and_grad_buffer.py
+  s_c5e210a20be6c0::t_5547840b840a24 133,212,238
+tests/unit_tests/transformer/moe/test_router_aux_loss_token_scale_source.py
+  s_c5e210a20be6c0::t_5547840b840a24 105,109,111-114
+megatron/core/attention_residual_pipeline.py
+  s_c5e210a20be6c0::t_5547840b840a24 59-61,96,442-448,481-488,524,530-535,580-582
+megatron/core/transformer/moe/moe_layer.py
+  s_c5e210a20be6c0::t_5547840b840a24 36,519-521,1536-1544,1595,1599,1805
+  s_c5e210a20be6c0::t_3b20996f9b2c36 518,1535
+megatron/core/transformer/moe/README.md
+  s_c5e210a20be6c0::t_5547840b840a24 205-210
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_c5e210a20be6c0::t_5547840b840a24 24-27,32,113,179,394,400-404,406-407,409-410,520,524,545-546,567,585-626
+  s_c5e210a20be6c0::t_d0ea14acfe3040 627-628
+megatron/core/transformer/moe/mok_routed.py
+  s_c5e210a20be6c0::t_3b20996f9b2c36 5,30-32,40-41
+  s_c5e210a20be6c0::t_5547840b840a24 1-4,6-29,33-39,42-45
+megatron/core/transformer/multi_token_prediction.py
+  s_c5e210a20be6c0::t_5547840b840a24 30,2218
+megatron/training/checkpointing.py
+  s_c5e210a20be6c0::t_5547840b840a24 488,2031,2147-2158
+tests/unit_tests/tensor_parallel/test_fp32_grad_accum_embedding.py
+  s_c5e210a20be6c0::t_5547840b840a24 5-7,119-202
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_c5e210a20be6c0::t_5547840b840a24 44,70,157,277-278,282,296
+tests/standalone/mok_mxfp8_ep4.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-38,40-186
+  s_c5e210a20be6c0::t_3b20996f9b2c36 39
+megatron/core/transformer/moe/eplb_manager.py
+  s_c5e210a20be6c0::t_5547840b840a24 10,16-17,28-51,55-57,112-115,126,294,305,309
+megatron/core/optimizer/optimizer.py
+  s_c5e210a20be6c0::t_5547840b840a24 214-215,229-230,1328-1329
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_c5e210a20be6c0::t_5547840b840a24 25,30,34-36,70-75,214,334,340,365,470-471,475,480,502-509,1132,1243,1250-1252,1297-1298,1437,1469,1489,1510,1718,1733-1735,1761,1803,1871,1919-1920,1988,1991-1995,2025-2026,2101,2130-2131,2164,2182-2183,2220,2236,2268,2293-2294,2423,2468-2475,2674,2706,2818,2969-2988,3011-3012,3031,3048-3053,3055-3056,3063-3064,3104-3105,3138,3162,3166-3168,3183,3199,3211,3224,3239,3257,3279,3296,3314,3319-3322,3337,3341,3343,3359-3365,3368-3370,4286,4657-4658,4671,4675-4677,4691-4697,4729
+tests/unit_tests/distributed/test_separated_encoder_param_sync.py
+  s_c5e210a20be6c0::t_5547840b840a24 73-75,109
+tests/unit_tests/transformer/test_transformer_block.py
+  s_c5e210a20be6c0::t_5547840b840a24 6-7,187,189-212,239-242,244-248
+tests/unit_tests/extensions/test_dsa_sparse_backward.py
+  s_c5e210a20be6c0::t_5547840b840a24 97-98,103,146-149
+megatron/core/models/common/embeddings/language_model_embedding.py
+  s_c5e210a20be6c0::t_5547840b840a24 34-38,40-42,44-45
+megatron/core/distributed/finalize_model_grads.py
+  s_c5e210a20be6c0::t_5547840b840a24 141-189,220-233,299-312,532-535,606-617
+tests/unit_tests/tensor_parallel/test_layers.py
+  s_c5e210a20be6c0::t_5547840b840a24 57,64-65,80-82,91-95,101,105,107-108
+tests/unit_tests/test_checkpoint_master_weights.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-612
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_c5e210a20be6c0::t_5547840b840a24 3,5,10,87-100,247,253,260-261,274-276,282-283,290-300,302-305,314,324-333,349-352,355,405-804
+megatron/core/model_parallel_config.py
+  s_c5e210a20be6c0::t_5547840b840a24 154-161,495-500
+tests/standalone/test_mok_backend_cpu.py
+  s_c5e210a20be6c0::t_a0f74478b1706a 29-30,61-73
+  s_c5e210a20be6c0::t_8934d24317c93f 74
+aci_pipeline/config.yaml
+  s_c5e210a20be6c0::t_5547840b840a24 3-5,7,9,26-73,79-86,93,114-116,118-146,148-160,163-173,195-205,211,214-217,255,265,273,275,282-285,301-410,458,462-468,480,490-494,499,515,529,532-536,560,563-571,578,580-581,587-590,598-665,668-670,672-676,678,699,709-711,719,728,730-750
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_c5e210a20be6c0::t_5547840b840a24 98-99,374
+megatron/core/models/gpt/fine_grained_callables.py
+  s_c5e210a20be6c0::t_5547840b840a24 27,490-492
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_c5e210a20be6c0::t_5547840b840a24 635-642,648,656
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_c5e210a20be6c0::t_5547840b840a24 24-27,230,259,276-278,280-292,294,302-304,397-398,1467,1481,1608-1610,1679
+tests/unit_tests/distributed/test_grad_reduce_fp64_cpu.py
+  s_c5e210a20be6c0::t_5547840b840a24 1-377
+tests/unit_tests/models/test_gpt_model_aux_scale_sideband.py
+  s_c5e210a20be6c0::t_5547840b840a24 1,4,7,13-14,103-163
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_c5e210a20be6c0::t_5547840b840a24 17,244,248,253,291-298,305,330-333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f636bc0456f6ab8188aea0eba961003c5a8ec68b",
+  "prompts": {},
+  "sessions": {
+    "s_c5e210a20be6c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f5a-82c2-71c2-bbd3-3bd169799634",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b20996f9b2c36": 7,
+    "t_5547840b840a24": 7,
+    "t_a0f74478b1706a": 7
+  }
+}

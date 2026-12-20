@@ -1,0 +1,28 @@
+3rdparty/deepgemm/maxvl-b300-powlu-lookup.patch
+  s_7a64d91f26e78a::t_adc737ea4f5057 6-38
+  s_7a64d91f26e78a::t_086acb3330cdae 1-5,39-56
+3rdparty/deepgemm/write_b300_powlu_header.py
+  s_7a64d91f26e78a::t_04846e8982fd40 22-24,30-32,34-36,39,44-46,48-51
+  s_7a64d91f26e78a::t_004dd1874f2431 1-21,25-29,33,37-38,40-43,52-53
+  s_7a64d91f26e78a::t_8c507d0611e497 47
+3rdparty/deepgemm/README.md
+  s_7a64d91f26e78a::t_54520415696ffe 24-45
+3rdparty/deepgemm/generate_b300_powlu_table.cu
+  s_7a64d91f26e78a::t_94c8cf3b59b3e1 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "867690c3f5df481c3bcb835736d9eb52a655a5f3",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

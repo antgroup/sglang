@@ -1,0 +1,37 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_0ea39a0762533c 283-284,288-296,340,347,353,386
+test/registered/unit/layers/test_ling_csa_runtime.py
+  s_d6e7bb870fdc2a::t_0ea39a0762533c 56-62,65-71,115-120
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_d6e7bb870fdc2a::t_0ea39a0762533c 194-196,1028-1029
+python/sglang/srt/layers/attention/qsa/kernel.py
+  s_d6e7bb870fdc2a::t_c7d1fbb0786706 277-289
+  s_d6e7bb870fdc2a::t_d6e6c4c59f0941 290-291
+test/registered/unit/layers/attention/test_ling_csa_cuda.py
+  s_d6e7bb870fdc2a::t_74265ebdbcdeb8 7
+test/registered/unit/layers/test_ling_csa_metadata.py
+  s_d6e7bb870fdc2a::t_74265ebdbcdeb8 12
+  s_d6e7bb870fdc2a::t_fa450c8fc361ab 159-160
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d6e7bb870fdc2a::t_74265ebdbcdeb8 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "556e24e41316f43195587e589b4f1c7544c21935",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0ea39a0762533c": 99,
+    "t_dd9d3ecd8029c7": 99
+  }
+}

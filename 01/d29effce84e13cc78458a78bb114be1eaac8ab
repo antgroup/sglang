@@ -1,0 +1,46 @@
+megatron/training/arguments.py
+  s_2f27b98ed4e99b::t_9ad1a1141c298a 3120-3122,3124-3125
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_2f27b98ed4e99b::t_9ad1a1141c298a 1314
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_2f27b98ed4e99b::t_44bb109cb5da9a 63-65,86,310-311,325,328-329
+megatron/core/extensions/transformer_engine.py
+  s_2f27b98ed4e99b::t_9ad1a1141c298a 1105
+tests/unit_tests/extensions/test_dsa_cp_fp32_reduce_scatter.py
+  s_2f27b98ed4e99b::t_9ad1a1141c298a 65
+megatron/core/transformer/transformer_config.py
+  s_2f27b98ed4e99b::t_9ad1a1141c298a 710-711,715-717
+tests/unit_tests/transformer/test_dsa_config.py
+  s_2f27b98ed4e99b::t_5787f693f8cc02 61,64-65
+  s_2f27b98ed4e99b::t_ffdb6194a2e2ab 62-63
+  s_2f27b98ed4e99b::t_49199a29ac0556 42-60,66-67
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_2f27b98ed4e99b::t_49199a29ac0556 100
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_2f27b98ed4e99b::t_49199a29ac0556 6989,6991,7075-7076,7097,7099,7702-7703
+megatron/training/yaml_arguments.py
+  s_2f27b98ed4e99b::t_9ad1a1141c298a 458
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "01d29effce84e13cc78458a78bb114be1eaac8ab",
+  "prompts": {},
+  "sessions": {
+    "s_2f27b98ed4e99b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27357-4d72-7430-b704-b89e29ce48e0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_44bb109cb5da9a": 19,
+    "t_49199a29ac0556": 19,
+    "t_5787f693f8cc02": 19,
+    "t_9ad1a1141c298a": 19,
+    "t_ffdb6194a2e2ab": 19
+  }
+}

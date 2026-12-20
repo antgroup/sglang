@@ -1,0 +1,42 @@
+megatron/core/transformer/moe/moe_layer.py
+  s_10ab1c1c8bd414::t_66218b3dfb8435 386-391,427-433,435-436,439,1397-1401,1449-1453,1525-1526
+  s_10ab1c1c8bd414::t_60d0a65f23517b 1396
+megatron/core/transformer/moe/lingep_mxfp8.py
+  s_10ab1c1c8bd414::t_44f4b5a1dfe974 1-266
+megatron/core/transformer/moe/experts.py
+  s_10ab1c1c8bd414::t_0182ba2c92b35b 2000-2007,2247-2249,2255,2435-2440,2445-2450,2514-2519,2642-2646,2731,2733-2738,2766-2770,2798-2802,3012,3015,3019-3029,3043-3044,3058-3059,3083,3086,3090-3100,3162-3167,3189-3193
+megatron/core/optimizer/replica_sync.py
+  s_10ab1c1c8bd414::t_14923b8171e900 22,27-28,46-51,73-74,76-81,88-89
+megatron/core/transformer/transformer_config.py
+  s_10ab1c1c8bd414::t_14923b8171e900 910-921
+megatron/training/arguments.py
+  s_10ab1c1c8bd414::t_14923b8171e900 3938-3945
+megatron/core/transformer/moe/lingep_fused.py
+  s_10ab1c1c8bd414::t_60d0a65f23517b 10,199-200
+  s_10ab1c1c8bd414::t_14923b8171e900 13,15-17,19-23,29-32,76
+  s_10ab1c1c8bd414::t_44f4b5a1dfe974 1-9,11-12,14,18,24-28,33-75,77-198,201-206
+tests/unit_tests/transformer/moe/test_lingep_b200_lifecycle.py
+  s_10ab1c1c8bd414::t_16f36b37d4fc44 1-38
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_10ab1c1c8bd414::t_66218b3dfb8435 462,501-514,1179,1396,1414-1415,1417-1418,1624-1628,1741-1742
+megatron/core/transformer/moe/lingep_training.py
+  s_10ab1c1c8bd414::t_14923b8171e900 133,138-139,182,196
+  s_10ab1c1c8bd414::t_44f4b5a1dfe974 1-59,61-132,134-137,140-181,183-195,197-198
+  s_10ab1c1c8bd414::t_60d0a65f23517b 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7ca56e6efc22f9953f58f3fee590c9cbb4b0c651",
+  "prompts": {},
+  "sessions": {
+    "s_10ab1c1c8bd414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2275f-becc-7d01-928f-7bf8041654d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

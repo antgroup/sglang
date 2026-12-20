@@ -1,0 +1,48 @@
+megatron/core/transformer/moe/moe_layer.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 36,1751
+megatron/core/transformer/transformer_layer.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 18,685,895,1370-1371,1746-1747,1870,1882-1891
+megatron/core/models/gpt/gpt_model.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 68,1161-1165,1501-1503,1647-1652,1674-1678
+megatron/core/transformer/transformer_block.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 21,584,789
+megatron/core/transformer/multi_token_prediction.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 30,2218
+tests/unit_tests/transformer/moe/test_moe_padding_mask_coverage.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 5,172,212-220
+tests/unit_tests/models/test_gpt_model_aux_scale_sideband.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 3,11-12,101-128
+megatron/core/transformer/moe/moe_utils.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 5,233-236,396-470
+  s_63a3bdd4badaa8::t_cd1236e199cb4d 471-472
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 461
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 8-9,79-80,83,91-92,96,128,222-290,496,506,522,549-550,564,588
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 115,180,532,553-554,575
+  s_63a3bdd4badaa8::t_239bfdc9218d6c 24-30,593-638
+  s_63a3bdd4badaa8::t_b6f61832344509 639-640
+megatron/core/models/gpt/fine_grained_callables.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 27,490-492
+megatron/core/transformer/moe/router.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 36,1350,1368,1372,1375,1382-1386,1467-1468,1780-1786,1850,1937,1950-1952,2001,2021,2025-2026
+tests/unit_tests/transformer/moe/test_router_aux_loss_token_scale_source.py
+  s_63a3bdd4badaa8::t_fb299d534f2311 127-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3cfc81c1db7fc95bbc100703443d514d8e1088de",
+  "prompts": {},
+  "sessions": {
+    "s_63a3bdd4badaa8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac3-b8a6-7ab2-bf75-dbe939ef345e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shixin.tyx <shixin.tyx@antgroup.com>"
+    }
+  }
+}

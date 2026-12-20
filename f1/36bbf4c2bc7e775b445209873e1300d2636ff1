@@ -1,0 +1,48 @@
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  h_8fa530db24ef2e 261
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  h_8fa530db24ef2e 107,109,111-117
+megatron/core/optimizer/__init__.py
+  h_8fa530db24ef2e 215,218-223,500-503
+megatron/core/optimizer_param_scheduler.py
+  h_8fa530db24ef2e 250,269-275
+megatron/core/ssm/kda.py
+  h_8fa530db24ef2e 197
+megatron/core/transformer/transformer_block.py
+  h_8fa530db24ef2e 973-977,1396,1399-1400,1402-1403
+megatron/core/transformer/transformer_config.py
+  h_8fa530db24ef2e 304-305,309,323-329,1876-1877
+megatron/core/transformer/yoco_shared_window.py
+  h_8fa530db24ef2e 23-73,92-95,119,138,145-146,177,197,232-233,251,256-257,352,431,433,435-438,441,443,445-459,461-462,475-482,485-486,546-547,551-552,556-561,687,690-711,788,790-803,867,909
+megatron/core/transformer/yoco_sparse.py
+  h_8fa530db24ef2e 1,3-15,19,22,29-34,38-61,64,70,83,89,94,107-235,252,257-304,306-310,313-314,317-356,358-415,417-423,425-448,450-451,455,457-464,468,479,493-504,535,546-555,568,579,588-1100,1114-1123,1125-1127,1134-1138,1140-1271,1278-1483,1486-1496,1505,1507-1509,1527,1530,1542,1546
+megatron/core/transformer/yoco_triton_kernels.py
+  h_8fa530db24ef2e 1-700
+megatron/legacy/data/data_samplers.py
+  h_8fa530db24ef2e 48
+megatron/training/arguments.py
+  h_8fa530db24ef2e 1518-1520,2753-2758,2764-2765,2779-2792
+megatron/training/training.py
+  h_8fa530db24ef2e 2158,2160,2162,3623-3625
+tests/standalone/benchmark_yoco_long_context.py
+  h_8fa530db24ef2e 23-27,39-42,47-50,92,103-104,196-199,222-223,241-242,244,263-276,280-281,285,288-290,293,298-325
+tests/standalone/benchmark_yoco_v14_distributed.py
+  h_8fa530db24ef2e 1-344
+tests/standalone/probe_yoco_v14_step0.py
+  h_8fa530db24ef2e 1-199
+tests/standalone/test_yoco_shared_window.py
+  h_8fa530db24ef2e 241
+tests/standalone/test_yoco_v14.py
+  h_8fa530db24ef2e 1-636
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f136bbf4c2bc7e775b445209873e1300d2636ff1",
+  "prompts": {},
+  "humans": {
+    "h_8fa530db24ef2e": {
+      "author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+python/sglang/kernels/ops/moe/moe_align_small_indexed.py
+  s_907bf771064a6b::t_fd9e36965db9d7 1-32
+python/sglang/kernels/jit/csrc/moe/align_small_indexed.cuh
+  s_907bf771064a6b::t_5055df409a7fe6 1-103
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_907bf771064a6b::t_dc7c930a58c808 917-933
+  s_d2c5085f7b56b3::t_99842e6b54d5df 916
+test/registered/kernels/ops/moe/test_align_small_indexed.py
+  s_907bf771064a6b::t_1046a2ecc0598c 1-60
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_narrow.json
+  s_907bf771064a6b::t_32394f6f3016b5 2,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3267e4174297f797b7f9d998a2dbcf8949dda70a",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    },
+    "s_d2c5085f7b56b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28dc9-f076-7200-8584-78acad8a9a14",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1046a2ecc0598c": 492,
+    "t_32394f6f3016b5": 492,
+    "t_5055df409a7fe6": 492,
+    "t_dc7c930a58c808": 492,
+    "t_fd9e36965db9d7": 492
+  }
+}

@@ -1,0 +1,41 @@
+scripts/dcp94l_trace_breakdown.py
+  s_8f22b8c2941dbd::t_d7c5f726cbb248 11,110-113,116-124,136,191,198-199,214,216-218
+  s_8f22b8c2941dbd::t_30ea2b4695a526 109,114-115,125,137,200,207
+test/manual/test_dcp94l_trace_breakdown.py
+  s_8f22b8c2941dbd::t_d7c5f726cbb248 4-5,13-15,58-75,82-83,86-87,89,91-93,95
+  s_8f22b8c2941dbd::t_30ea2b4695a526 76-81,84-85,88,90,94
+scripts/check_dcp94l_tp8_ar.py
+  s_8f22b8c2941dbd::t_30ea2b4695a526 9-26,28-31,33-34,36-54,56,59,63,72-74,84-86,88,90-99
+  s_8f22b8c2941dbd::t_dd49795572e6e0 1-8,27,32,35,55,57-58,60-62,64-71,75-83,87,89,100-103
+scripts/serve_tp8half.sh
+  s_8f22b8c2941dbd::t_d7c5f726cbb248 4-13,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e92fcf856d2a8adb7fc9b1459987867b8667bee7",
+  "prompts": {},
+  "sessions": {
+    "s_8f22b8c2941dbd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2951b-ff6e-7e20-9b97-2653556ab6fc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_134547e1814d94": 4,
+    "t_30ea2b4695a526": 2,
+    "t_32b6b976652487": 4,
+    "t_4872c4709b02d0": 1,
+    "t_53c8fb8872a81d": 4,
+    "t_797c222e4d054d": 3,
+    "t_911a0c2b819c24": 3,
+    "t_a663ffa023a8c8": 3,
+    "t_d7c5f726cbb248": 1,
+    "t_dd49795572e6e0": 1,
+    "t_e3ea09aa45874f": 2
+  }
+}
