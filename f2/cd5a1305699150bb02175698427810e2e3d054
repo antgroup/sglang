@@ -1,0 +1,30 @@
+test/registered/unit/disaggregation/test_staging_step_prefetch.py
+  s_0b0ee2176077bc::t_0ed6918add13f6 206,235-238,249-250,252-258
+test/manual/q38p/bench_kv_pack.py
+  s_0b0ee2176077bc::t_51b0f989eea90e 68-77,104-111
+  s_0b0ee2176077bc::t_e1425f6dacc0da 49-52,55,80-103,112-114
+python/sglang/srt/disaggregation/prefill.py
+  s_0b0ee2176077bc::t_d9fe439f83d18b 596-599
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f2cd5a1305699150bb02175698427810e2e3d054",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ed6918add13f6": 2,
+    "t_51b0f989eea90e": 2,
+    "t_d9fe439f83d18b": 2,
+    "t_e1425f6dacc0da": 2
+  }
+}

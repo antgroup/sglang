@@ -1,0 +1,45 @@
+tests/unit_tests/extensions/dsv32_exp_inference/requirements.txt
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-5
+tests/unit_tests/extensions/dsv32_exp_inference/generate.py
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-186
+tests/unit_tests/extensions/dsv32_exp_inference/convert.py
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-100
+tests/unit_tests/extensions/dsv32_exp_inference/config_671B_v3.2.json
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-26
+tests/unit_tests/extensions/dsv32_exp_inference/README.md
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-14
+tests/unit_tests/extensions/DSA_INDEXER_PARITY_NOTES.md
+  s_fc3c1c46394830::t_06f47706bd082b 1-131
+tests/unit_tests/extensions/dsv32_exp_inference/kernel.py
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-274
+tests/unit_tests/extensions/test_dsa_indexer_parity_dsv32.py
+  s_fc3c1c46394830::t_8ab607ba7cb095 18-19
+  s_fc3c1c46394830::t_1d49ae15d49e9f 237
+  s_fc3c1c46394830::t_41447ea24f3f1e 439-441
+  s_fc3c1c46394830::t_55b89e4d1d61a2 471
+  s_fc3c1c46394830::t_7c24429a764a53 1-17,20-39,43-212,214-236,238-291,298-438,442-470,472-526
+  s_fc3c1c46394830::t_1d4112964d00cd 40-42
+  s_fc3c1c46394830::t_5ff1190f493529 616-851
+  s_fc3c1c46394830::t_d8966cc194a205 534-539,541,543-544,546-547,549-550
+  s_fc3c1c46394830::t_5e97d9c3080278 527-533,540,542,545,548,551-615
+  s_fc3c1c46394830::t_403d246fe44da5 292-297
+  s_fc3c1c46394830::t_4f0fd5f2dfc83f 213
+tests/unit_tests/extensions/dsv32_exp_inference/model.py
+  s_fc3c1c46394830::t_e594b55d2abd6e 1-923
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7601fd62197ae364372137443c708c674499825c",
+  "prompts": {},
+  "sessions": {
+    "s_fc3c1c46394830": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "de7eacfa-995f-41f8-a941-58cd3046d275",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "hanxudong.hxd <hanxudong.hxd@antgroup.com>"
+    }
+  }
+}

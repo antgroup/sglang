@@ -1,0 +1,30 @@
+test/registered/kernels/ops/speculative/test_dflash_selector_walk.py
+  s_8bc7f034952cf5::t_f4473c606d1baf 1-21,29-41
+  s_8bc7f034952cf5::t_4c23cb7736e03b 22-28
+python/sglang/kernels/ops/speculative/dflash.py
+  s_8bc7f034952cf5::t_0aaba6aa64912d 441,446-447,453-457,476,504
+  s_8bc7f034952cf5::t_f4473c606d1baf 463
+  s_8bc7f034952cf5::t_d3c457e1220745 472-473
+test/registered/spec/dflash/test_dflash_ragged_verify.py
+  s_8bc7f034952cf5::t_52b9aa3e5f15c2 12,23-28,42-46,51-53,100-103,105,109-114,118-120,123-126,131,133-139
+  s_8bc7f034952cf5::t_4b426fde7b017e 11,22,29,32,72-80,86-87,98-99,104,106-108,115-117,121-122,127-130,132,140-144
+  s_8bc7f034952cf5::t_fd5d06a7825fed 145
+test/registered/unit/spec/test_dflash_logits.py
+  s_8bc7f034952cf5::t_4b426fde7b017e 438-465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90c82e83f70f552125124661d6955e0c5010beeb",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

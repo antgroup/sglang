@@ -1,0 +1,53 @@
+python/sglang/kernels/jit/csrc/ngram_corpus/ngram.h
+  s_54c5c0a766cacd::t_205932cf6380cd 83,91
+python/sglang/srt/managers/overlap_utils.py
+  s_54c5c0a766cacd::t_205932cf6380cd 16,236,239-252,259,424,579-585,629-633,854-856
+python/sglang/srt/speculative/cpp_ngram/ngram_corpus.py
+  s_54c5c0a766cacd::t_205932cf6380cd 115
+python/sglang/kernels/jit/csrc/ngram_corpus/ngram.cpp
+  s_54c5c0a766cacd::t_205932cf6380cd 329,337-339,341,344,347,353-355,419-420,423,435-443,446
+test/registered/unit/spec/test_ngram_mask.py
+  s_54c5c0a766cacd::t_205932cf6380cd 5
+python/sglang/kernels/jit/csrc/ngram_corpus/ngram_corpus_ffi.cpp
+  s_54c5c0a766cacd::t_205932cf6380cd 66,80,88,92,100,103,106,109,112,181-185,192,201,211-226,254
+python/sglang/srt/speculative/ngram_worker.py
+  s_54c5c0a766cacd::t_205932cf6380cd 36-38,535,537,540,548-558,656-666,668,670-671
+test/registered/unit/spec/test_ngram_corpus.py
+  s_54c5c0a766cacd::t_205932cf6380cd 8,15-19,510,556,565-570,581-590,592-593,595-597,600-645,647,649,657-658,661-662,666-667,841,851,854-855,860-863,894,897,899-902,905,910-912,927-931,940,953-954,965-987,989,992-1009,1017,1022,1025-1026,1029-1035,1038,1040-1041,1043-1044,1046-1047,1050
+python/sglang/kernels/ops/speculative/ngram_corpus.py
+  s_54c5c0a766cacd::t_205932cf6380cd 100,120,133
+python/sglang/srt/managers/scheduler.py
+  s_54c5c0a766cacd::t_205932cf6380cd 6412-6415
+python/sglang/srt/speculative/ngram_precompute.py
+  s_54c5c0a766cacd::t_205932cf6380cd 1-152
+python/sglang/srt/layers/attention/hybrid_attn_backend.py
+  s_54c5c0a766cacd::t_3df1046efcf105 52
+python/sglang/srt/speculative/ngram_info.py
+  s_54c5c0a766cacd::t_205932cf6380cd 49-51,161,171-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2e04efaf84db7cff4f55ce0a4194cda8aca102b4",
+  "prompts": {},
+  "sessions": {
+    "s_54c5c0a766cacd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ed480-e716-7d90-9189-96688f9eb54f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1b3e5db2ed8bab": 1,
+    "t_205932cf6380cd": 1,
+    "t_3df1046efcf105": 1,
+    "t_61b78740a51043": 1,
+    "t_625673c0789b34": 1,
+    "t_6d623d9a1018ad": 1,
+    "t_93a74122f56832": 1,
+    "t_b041883ec5d1b4": 1
+  }
+}

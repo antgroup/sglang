@@ -1,0 +1,36 @@
+megatron/core/dist_checkpointing/strategies/cached_save.py
+  s_a70aa2032086bd::t_880c532b2e504c 89-90,126,128,130
+  s_a70aa2032086bd::t_d248a70c931fec 91-120,122-125,127,129,155
+tests/unit_tests/dist_checkpointing/test_fast_save.py
+  s_a70aa2032086bd::t_d248a70c931fec 112,114-117,120-122,125,127,129-154
+  s_a70aa2032086bd::t_880c532b2e504c 7,14-17,123-124,126
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_a70aa2032086bd::t_880c532b2e504c 68,972-981
+  s_a70aa2032086bd::t_d248a70c931fec 44,776,890-902
+megatron/core/dist_checkpointing/strategies/metadata_finalize.py
+  s_a70aa2032086bd::t_880c532b2e504c 11,29-37,43-51,58
+tests/unit_tests/dist_checkpointing/test_metadata_finalize.py
+  s_a70aa2032086bd::t_880c532b2e504c 110-119
+megatron/training/arguments.py
+  s_a70aa2032086bd::t_880c532b2e504c 3435-3437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bb8ff24428934bf108c86cfc7900fd78be85d61d",
+  "prompts": {},
+  "sessions": {
+    "s_a70aa2032086bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01961-37e1-7820-ac03-077b5256aa71",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "linying <linying.zcy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_880c532b2e504c": 416,
+    "t_d248a70c931fec": 417
+  }
+}

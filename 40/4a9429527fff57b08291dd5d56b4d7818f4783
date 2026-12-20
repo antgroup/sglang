@@ -1,0 +1,32 @@
+examples/runtime/ling_med_h20_4gpu/launch_ling_med_h20_4gpu.sh
+  h_1f940cd96f2dab 29-32,34,36,62-63
+python/sglang/kernels/ops/attention/fla/fused_kda_conv_recurrent_verify.py
+  h_1f940cd96f2dab 34-37,41-52,412
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  h_1f940cd96f2dab 78
+python/sglang/srt/eplb/expert_location_dispatch.py
+  h_1f940cd96f2dab 15-16,46-119,235,248
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  h_1f940cd96f2dab 1514,1559,1567,1576,1585-1594
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_ep4_h20_ns3.json
+  h_1f940cd96f2dab 4-90,125-239
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  h_1f940cd96f2dab 140-143,235-254
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 1106
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 1386-1393,1395-1414,1418-1427
+test/registered/kernels/ops/attention/test_fused_kda_output_quant.py
+  h_1f940cd96f2dab 51-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "404a9429527fff57b08291dd5d56b4d7818f4783",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

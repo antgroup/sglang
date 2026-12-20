@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3e6238736197e9::t_d4a8e99c400d0e 537
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3e6238736197e9::t_a1f9d4787a9cf1 84-86,90,106-114,117-132,225-229,497-501,1658-1660
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_3e6238736197e9::t_b141d695241f50 340-349,353-354
+test/registered/unit/models/test_dsa_sparse_mla.py
+  s_3e6238736197e9::t_fb3133dbb25b19 103-104,328-329,340-347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e83cf4e134a38c4b08069563731131ed098cc4d9",
+  "prompts": {},
+  "sessions": {
+    "s_3e6238736197e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20730-687c-7a91-94ab-a1a3a91e780d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lunhengrui.lhr <lunhengrui.lhr@antgroup.com>"
+    }
+  }
+}

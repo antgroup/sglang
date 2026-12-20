@@ -1,0 +1,28 @@
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_63a3bdd4badaa8::t_28c80d56872f3b 114,120
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  s_63a3bdd4badaa8::t_28c80d56872f3b 364,460-461
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_63a3bdd4badaa8::t_c4be49aa256e1c 21,52-53,98-99,110-111,118-122,130,134-135
+  s_63a3bdd4badaa8::t_6d0ba021a00642 245-246,248-252,255-257,259-265,460-500
+megatron/core/transformer/moe/router.py
+  s_63a3bdd4badaa8::t_9b184b6dae964e 1298-1299,1334-1335,1337,1340-1342
+  s_63a3bdd4badaa8::t_e4852a5f071588 1270-1272,1280-1281,1288-1294,1297,1302,1333,1336,1338-1339,1343-1364,1369-1378
+  s_63a3bdd4badaa8::t_62e9175f299ad9 1858-1859,1903-1906,1917-1920,1923
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7dbf9d0fd20109abf6709ba46718773bd9a717e0",
+  "prompts": {},
+  "sessions": {
+    "s_63a3bdd4badaa8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac3-b8a6-7ab2-bf75-dbe939ef345e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shixin.tyx <shixin.tyx@antgroup.com>"
+    }
+  }
+}

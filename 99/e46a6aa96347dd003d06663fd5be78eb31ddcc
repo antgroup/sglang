@@ -1,0 +1,72 @@
+megatron/core/optimizer/distrib_optimizer.py
+  s_3c618345ae766a::t_00c8b4bb91f5d6 35,1048,1929,3042
+megatron/core/dist_checkpointing/strategies/state_dict_saver.py
+  s_3c618345ae766a::t_f62baf59234f63 51,176-178
+  s_3c618345ae766a::t_2c68f26340a000 52,179-183
+tests/unit_tests/dist_checkpointing/test_cpu_checkpoint.py
+  s_3c618345ae766a::t_b7d588e0798f96 1-97
+  s_3c618345ae766a::t_03ba5deef9c58c 98-111
+  s_3c618345ae766a::t_65c42f4d04aaaf 112-138
+megatron/core/dist_checkpointing/strategies/fully_parallel.py
+  s_3c618345ae766a::t_2c68f26340a000 98-103
+megatron/core/dist_checkpointing/cpu_checkpoint.py
+  s_3c618345ae766a::t_dd2c0c75f4b0c5 1-34,36-121,123,137-200
+  s_3c618345ae766a::t_b1b5e37a343f24 35
+  s_3c618345ae766a::t_30a9cd10572723 122,124-136
+  s_3c618345ae766a::t_06ccda2cb8e01d 201-278
+megatron/core/dist_checkpointing/cpu_validation.py
+  s_3c618345ae766a::t_5a293e24ace13d 1-14,18-107,110-112,135-136,146-156,158-161,163-166,168-228
+  s_3c618345ae766a::t_b1b5e37a343f24 15-17,137-145,157,162,167
+  s_3c618345ae766a::t_cd1e693621237d 108-109,113-134
+  s_3c618345ae766a::t_2cec32e099e86c 229-301
+tests/unit_tests/dist_checkpointing/test_cpu_snapshot.py
+  s_3c618345ae766a::t_d40b78103d89e7 1-129
+  s_3c618345ae766a::t_707a2b6c0ed053 130-141
+megatron/core/dist_checkpointing/cpu_snapshot.py
+  s_3c618345ae766a::t_30a9cd10572723 213
+  s_3c618345ae766a::t_2c68f26340a000 22-40
+  s_3c618345ae766a::t_2bc19de5ea19f1 125,157-159,196-208,214-237
+  s_3c618345ae766a::t_6ccd082b06eeb7 145
+  s_3c618345ae766a::t_271e4bea8ceb30 1-21,41-124,126-144,146-156,160-195,209-212
+  s_3c618345ae766a::t_f94dbd36253148 238-293
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  s_3c618345ae766a::t_f62baf59234f63 123,139-140,144-145,149-150,155-185,187-193,196-212,215-230,232,434-453,455-468,923
+  s_3c618345ae766a::t_dd2c0c75f4b0c5 186,620-636,650-655,880
+  s_3c618345ae766a::t_6ccd082b06eeb7 194-195
+  s_3c618345ae766a::t_2bc19de5ea19f1 213-214,231,454,491,811,861-867,875-876
+  s_3c618345ae766a::t_2635f021d697dd 124,151-154
+megatron/core/optimizer/muon_state_offload.py
+  s_3c618345ae766a::t_6ccd082b06eeb7 7-8,196,249,338,373,425,471,756,854-863
+  s_3c618345ae766a::t_54c114edbdcf87 864
+megatron/training/rl_checkpointing.py
+  s_3c618345ae766a::t_289b47a5bf783e 56,80-81
+  s_3c618345ae766a::t_2635f021d697dd 1-55,57-79,82-116,126
+  s_3c618345ae766a::t_cd1e693621237d 117-125
+  s_3c618345ae766a::t_c5a9e542b7e8ad 127-192
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_3c618345ae766a::t_2635f021d697dd 798,837,969-970,973-974
+  s_3c618345ae766a::t_f62baf59234f63 797,836,881,922-923,926-927
+  s_3c618345ae766a::t_2c68f26340a000 806-807,819-827,882,921,924-925
+  s_3c618345ae766a::t_03ba5deef9c58c 916
+  s_3c618345ae766a::t_cd1e693621237d 810-818
+  s_3c618345ae766a::t_80f0cc1562bf47 928
+megatron/core/optimizer/muon_master_weight_offload.py
+  s_3c618345ae766a::t_6ccd082b06eeb7 6-7,303,320,379,404,433,541,584,597,617-622
+  s_3c618345ae766a::t_8b3338803c5c81 623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "99e46a6aa96347dd003d06663fd5be78eb31ddcc",
+  "prompts": {},
+  "sessions": {
+    "s_3c618345ae766a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2fc-86ab-7041-a7c9-f6c0af9ede9f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}
