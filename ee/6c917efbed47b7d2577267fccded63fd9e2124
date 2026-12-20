@@ -1,0 +1,36 @@
+test/registered/unit/managers/test_dsv41_hidden_state_replay.py
+  s_55d04255ef3461::t_45616877845044 3,31-32,48,100-103
+  s_55d04255ef3461::t_fc6ffddd091152 34,42,47,74-99,104-109,581,584,596
+test/registered/unit/model_executor/test_encoder_swa_replay.py
+  s_55d04255ef3461::t_fc6ffddd091152 365-391,394
+  s_55d04255ef3461::t_d1e50b85fc2e46 392-393,395
+python/sglang/srt/managers/hidden_state_replay.py
+  s_55d04255ef3461::t_1bec7b8e0ed0cc 33-34
+python/sglang/srt/managers/tokenizer_manager.py
+  s_55d04255ef3461::t_1bec7b8e0ed0cc 1518
+python/sglang/srt/model_executor/encoder_swa_replay.py
+  s_55d04255ef3461::t_74cbce7caf827a 98
+  s_55d04255ef3461::t_1bec7b8e0ed0cc 63,69-72,94-97,101-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ee6c917efbed47b7d2577267fccded63fd9e2124",
+  "prompts": {},
+  "sessions": {
+    "s_55d04255ef3461": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27855-a6d4-75d2-8186-0d008e707b79",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1bec7b8e0ed0cc": 9,
+    "t_45616877845044": 9,
+    "t_74cbce7caf827a": 9,
+    "t_fc6ffddd091152": 9
+  }
+}

@@ -1,0 +1,27 @@
+docker/ant/aci/sglang_fast.aci.yml
+  s_aa46e01e828984::t_3bf5f192fafe54 102-104,106
+  s_aa46e01e828984::t_ba4c088d997769 101
+  s_aa46e01e828984::t_6da9537a39a7b9 105
+  s_aa46e01e828984::t_04de808ca17537 107-109
+docker/ant/aci/sglang_auto.aci.yml
+  s_aa46e01e828984::t_3bf5f192fafe54 569-571,573
+  s_aa46e01e828984::t_a10757b7201a4e 568
+  s_aa46e01e828984::t_fab17add73865d 572
+  s_aa46e01e828984::t_3437a1ce3a2683 574-576
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f1a0cf51423a9ed2a04e587212ab3c5c6fa00838",
+  "prompts": {},
+  "sessions": {
+    "s_aa46e01e828984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bbd-0d67-71d2-823a-22894980c86d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
