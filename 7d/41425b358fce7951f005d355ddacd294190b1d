@@ -1,0 +1,28 @@
+examples/deepseek/benchmark_max_moe_single_gpu.py
+  s_92e0558f6a4089::t_3dcb273848d54b 101,180-181
+  s_92e0558f6a4089::t_e63f300f46b03e 138,142-143,145-147,170-171
+  s_92e0558f6a4089::t_583f1dbaa351e6 1-36,38-100,102-137,139-141,144,148-169,172-179,182-221,223-237,253-256
+  s_92e0558f6a4089::t_929256d62153c0 37,222,238-252
+examples/deepseek/max_moe_single_gpu.yaml
+  s_92e0558f6a4089::t_583f1dbaa351e6 1-27
+examples/deepseek/max_moe_single_gpu.md
+  s_92e0558f6a4089::t_d7888b46069778 35-36
+  s_92e0558f6a4089::t_929256d62153c0 1-32,37-42
+  s_92e0558f6a4089::t_3dcb273848d54b 33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7d41425b358fce7951f005d355ddacd294190b1d",
+  "prompts": {},
+  "sessions": {
+    "s_92e0558f6a4089": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2303f-2e65-7570-877e-88482c65b939",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  }
+}

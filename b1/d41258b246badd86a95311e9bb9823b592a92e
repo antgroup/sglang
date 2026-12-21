@@ -1,0 +1,35 @@
+megatron/core/models/common/embeddings/engram_language_model_embedding.py
+  s_b58c1649feced5::t_978f4910e0f5ff 405,418,420-423
+megatron/training/yaml_arguments.py
+  s_b58c1649feced5::t_fe348f97a93783 428
+tests/cpu/test_engram_migration.py
+  s_b58c1649feced5::t_58ebb3dc76784a 329-330,332-335,343-377
+  s_b58c1649feced5::t_06faf2270cbda3 378-379
+megatron/core/models/common/embeddings/engram_utils.py
+  s_b58c1649feced5::t_fe348f97a93783 1-2,248,260-273,287,294-304,360-362,368-370
+megatron/core/transformer/transformer_config.py
+  s_b58c1649feced5::t_fe348f97a93783 1307-1308
+megatron/training/arguments.py
+  s_b58c1649feced5::t_fe348f97a93783 1772-1774
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b1d41258b246badd86a95311e9bb9823b592a92e",
+  "prompts": {},
+  "sessions": {
+    "s_b58c1649feced5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25662-26ea-7533-a015-b6f96c6befb8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_58ebb3dc76784a": 3,
+    "t_978f4910e0f5ff": 3,
+    "t_fe348f97a93783": 3
+  }
+}

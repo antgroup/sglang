@@ -1,0 +1,30 @@
+tests/unit_tests/fusions/test_whisper_audio_model_copy.py
+  s_2aa1246b047ab9::t_3c23e4f2e8643c 549-553
+tests/unit_tests/models/test_whisper_model.py
+  s_2aa1246b047ab9::t_9f0f2919006d32 139,337
+tests/unit_tests/models/test_whisper_model_cp.py
+  s_2aa1246b047ab9::t_b81f3b9ae034d5 91-92,158-159
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_2aa1246b047ab9::t_02309f55f28f62 48-60,62-63,65-70,73-75,86,149,155,164,202,213-214,260,262-264,267-268,279,281,285,287,289,291-293,295,297,301,334,365-369,384-386,565-566,668,678-685
+  s_2aa1246b047ab9::t_4c446281fa3633 150-152,475,478
+megatron/core/models/audio/whisper_model.py
+  s_2aa1246b047ab9::t_e94c3dce411fdc 189-190
+  s_2aa1246b047ab9::t_b32878ada9be8b 137,152-154,156-163,183-184,194-195,198-199,205,271,391-392,478-479,706-712,716-722,800,811
+  s_2aa1246b047ab9::t_157c11de9e4870 139-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a9a4ed9841b2cb0c392b39b5f4347ef98a886aa",
+  "prompts": {},
+  "sessions": {
+    "s_2aa1246b047ab9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec90-f668-7962-b513-2ac8199d571c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

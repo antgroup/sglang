@@ -1,0 +1,22 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  h_b538d7179643b0 177-180
+megatron/core/extensions/sparse_attention/dsa_kv_deepep.py
+  h_b538d7179643b0 37,61,63-99,112,115-116
+megatron/core/extensions/sparse_attention/dsa_kv_exchange.py
+  h_b538d7179643b0 4,83-84,95-99
+tests/standalone/test_dsa_deepep_transport.py
+  h_b538d7179643b0 24-37
+tests/standalone/test_dsa_kv_exchange.py
+  h_b538d7179643b0 14,20-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "961aeb76beca2628ed99d53a409485679a85b723",
+  "prompts": {},
+  "humans": {
+    "h_b538d7179643b0": {
+      "author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

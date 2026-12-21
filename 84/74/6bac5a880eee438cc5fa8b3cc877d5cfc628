@@ -1,0 +1,44 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_65b01b634cb143::t_f9b037f3631446 667,705
+  s_65b01b634cb143::t_44bbe8558ce344 1410,1412
+  s_65b01b634cb143::t_7583661d340ed0 199,222-228,250-254,256-259,261-265,267-285,287-300,302-304,306-317,319-322,324-365,1407-1409,1411,1413-1415,1586
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_65b01b634cb143::t_0ad085edaa67d9 977-981,983-986,988-1040,1042-1046,1048-1059
+  s_65b01b634cb143::t_98294ece2e0e8f 436,448,982,987,1041,1047,1060-1083,1183,1206,1213-1216
+  s_65b01b634cb143::t_640de49e5767b2 929-938,960-962
+  s_65b01b634cb143::t_854fe465a29900 792,797,963-964
+megatron/core/transformer/moe/moe_layer.py
+  s_65b01b634cb143::t_98c464405afeed 1472-1474
+megatron/training/arguments.py
+  s_65b01b634cb143::t_44bbe8558ce344 4013-4016
+megatron/core/transformer/moe/experts.py
+  s_65b01b634cb143::t_f9b037f3631446 2186,2213-2214,2307-2314,2324-2332
+tests/unit_tests/transformer/moe/test_fused_moe_backward_x_offload_config.py
+  s_65b01b634cb143::t_98294ece2e0e8f 77-78,87-88,90-98,100-101
+  s_65b01b634cb143::t_655b2e23a26e0b 1-12,14-24,28-30,35-36,40-48,50,52-68,70-73,75-76
+  s_65b01b634cb143::t_854fe465a29900 13,25-27,37-39,49,51,69,74,79-86,89,99
+  s_65b01b634cb143::t_3a76bdcf616e47 31-34
+docs/source/api-guide/fused_moe_backward_x_offload.md
+  s_65b01b634cb143::t_52e96b8086d56f 24-27
+  s_65b01b634cb143::t_22550de8aa979e 1-2,5-15,17-23,28-38,41-60
+  s_65b01b634cb143::t_68b528706197bb 3-4,16,39-40
+megatron/core/transformer/transformer_config.py
+  s_65b01b634cb143::t_98c464405afeed 686,688-689,2150,2156-2157,2159-2163
+  s_65b01b634cb143::t_44bbe8558ce344 681-685,687,2151-2155,2158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "84746bac5a880eee438cc5fa8b3cc877d5cfc628",
+  "prompts": {},
+  "sessions": {
+    "s_65b01b634cb143": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca06-31e5-7e62-9bea-140fb0bcb3cf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

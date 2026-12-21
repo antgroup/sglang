@@ -1,0 +1,33 @@
+tests/test_dcp_conversion_launch.py
+  s_41e05172b333b0::t_fc14ad8944a44c 11,14,25,206-245,357-364
+docs/hf-packaging.md
+  s_41e05172b333b0::t_c4e5db65d90a5d 52-53
+tests/test_hf_packaging.py
+  s_41e05172b333b0::t_c4e5db65d90a5d 23
+README.md
+  s_41e05172b333b0::t_c4e5db65d90a5d 23,258,264
+docs/validation.md
+  s_41e05172b333b0::t_c4e5db65d90a5d 3-5,11
+tests/test_platform_entrypoint.py
+  s_41e05172b333b0::t_c4e5db65d90a5d 34-43
+tests/test_asystem_conversion_entry.py
+  s_41e05172b333b0::t_fc14ad8944a44c 200-207,220-227
+tests/fixtures/dcp_checkpoint.py
+  s_41e05172b333b0::t_e6094fe73c46dd 1,8-9,137-147,149-170,173-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b6828f4ebce82c88dddd680b6b35fec86d4ac2d",
+  "prompts": {},
+  "sessions": {
+    "s_41e05172b333b0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba0-0fb6-7493-b296-cd4a067851ee",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}
