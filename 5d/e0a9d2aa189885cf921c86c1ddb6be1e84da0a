@@ -1,0 +1,37 @@
+megatron/core/transformer/dspark/tiled_l1.py
+  s_217a6acda77242::t_ffdc3d5fe195c9 195-196
+  s_217a6acda77242::t_3ab7bbe15baef8 199-200,202
+megatron/training/dspark_dt.py
+  s_217a6acda77242::t_de021f682b2ceb 275-278,330
+  s_217a6acda77242::t_3ab7bbe15baef8 328-329,331-333
+  s_217a6acda77242::t_ffdc3d5fe195c9 334-338,340
+tests/unit_tests/transformer/test_dspark_tiled_l1.py
+  s_217a6acda77242::t_4729c0b8cab455 3-4,9-10,58,96-105,112-114,118-120,122-145
+  s_217a6acda77242::t_de021f682b2ceb 108
+megatron/core/transformer/dspark_prediction.py
+  s_217a6acda77242::t_3ab7bbe15baef8 7,1053-1054,1057,1063-1064,1709-1711,1715
+  s_217a6acda77242::t_ffdc3d5fe195c9 1058-1062,1631,1637-1638,1640
+megatron/core/models/gpt/gpt_model.py
+  s_217a6acda77242::t_ffdc3d5fe195c9 6,168-170
+  s_217a6acda77242::t_3ab7bbe15baef8 138-140,324
+megatron/training/arguments.py
+  s_217a6acda77242::t_ffdc3d5fe195c9 2094
+megatron/core/transformer/transformer_config.py
+  s_217a6acda77242::t_ffdc3d5fe195c9 260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5de0a9d2aa189885cf921c86c1ddb6be1e84da0a",
+  "prompts": {},
+  "sessions": {
+    "s_217a6acda77242": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21246-b071-7220-ab4c-35a0510d69df",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

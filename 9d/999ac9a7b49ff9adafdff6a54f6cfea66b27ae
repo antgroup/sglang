@@ -1,0 +1,38 @@
+tests/test_dsa_determinism.py
+  s_00f927b749736e::t_a4fe514c7d0c10 539-549
+  s_e76a34409ce511::t_432b0a996f11d1 278-279,295-309,475,478,481-485,1119-1172,1200,1239,1587
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_00f927b749736e::t_b37bd517e9f1d7 11,403-414
+  s_00f927b749736e::t_a4fe514c7d0c10 387-402,415
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_00f927b749736e::t_56f1138c6e0d88 34,3006-3007,3016-3017,3118-3120,3271-3274,3311-3316
+  s_00f927b749736e::t_713abaa169b5b7 3293,3295,4638-4640
+megatron/core/extensions/sparse_attention/determinism.py
+  s_e76a34409ce511::t_432b0a996f11d1 487-489,497-503,510-514,518-520,522-540,544-546,551-552,561,568-570,575-576
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_e76a34409ce511::t_432b0a996f11d1 8-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9d999ac9a7b49ff9adafdff6a54f6cfea66b27ae",
+  "prompts": {},
+  "sessions": {
+    "s_00f927b749736e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ced6-1d22-72b0-90da-a7d2e2f52ba8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_e76a34409ce511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23075-9490-7681-be3d-0fa9807bfb6a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

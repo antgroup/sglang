@@ -1,0 +1,22 @@
+tests/standalone/run_mika_midtrain_gpu.py
+  s_a5ab90913cb255::t_de6bd4df8ac4d7 59,61,83-84,101-102,106,110
+  s_a5ab90913cb255::t_0b5c54b7dbe40f 85
+tests/standalone/run_mika_rope_oracle.py
+  s_a5ab90913cb255::t_6ddd4064558fe6 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "83f25d1606d0767f8cca291185490e9d250c0b5e",
+  "prompts": {},
+  "sessions": {
+    "s_a5ab90913cb255": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2368a-1545-7a00-a643-f4a637d3893b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

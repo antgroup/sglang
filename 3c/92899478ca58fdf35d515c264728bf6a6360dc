@@ -1,0 +1,37 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_581e7535232ae1::t_e13ab80e403310 618-621,632-637,659,662-663,1198,1377,1385-1389,1484-1490
+megatron/core/transformer/moe/lingep/execution.py
+  s_581e7535232ae1::t_e2d37640f5ca74 237-261,309,312-321
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_581e7535232ae1::t_bee65a397446cf 21-26,34-49
+megatron/core/transformer/moe/lingep/training.py
+  s_581e7535232ae1::t_47d91ebd459268 19,22,37-41,47,78
+tests/unit_tests/transformer/moe/lingep/test_training.py
+  s_581e7535232ae1::t_d83a4a1341b29c 118-138
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_581e7535232ae1::t_7ee99596a0f442 304-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3c92899478ca58fdf35d515c264728bf6a6360dc",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_581e7535232ae1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22e25-c92d-7020-bdf0-b15129fc7983",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

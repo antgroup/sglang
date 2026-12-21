@@ -1,0 +1,46 @@
+megatron/core/transformer/moe/fused_a2a.py
+  s_938b49c580341f::t_31ff811dba6074 158-159,176-191
+  s_938b49c580341f::t_c20f1cfd1eb9ab 155-157
+  s_938b49c580341f::t_be3c1e312946d4 160-162
+  s_938b49c580341f::t_285b20b635f5ef 175
+  h_283ce2169356b7 10,143,144,145-147,148,149-153,156-159,160-174,195-220,309,1710-1723,1724-1733,1734-1745,1767,1795,1800,1812,1817,1828,1832-1848,1851
+  s_7555cd677fd3be::t_7fbae4fe38137e 74,129-142,154-155
+  s_938b49c580341f::t_f35d84b3a27690 192-194
+megatron/core/transformer/moe/fused_moe_transport.py
+  s_938b49c580341f::t_fa01fd6dde9f6f 114
+  s_938b49c580341f::t_45df24700f8a89 115-116
+  h_283ce2169356b7 17-29,117-123,285,287,293-299,312,315,343,345,347,350-356,359,361
+  h_283ce2169356b7 8,13-16,30-47,286,300-311,313-314,316-317,339-342,346
+tests/unit_tests/memory/test_handoff.py
+  h_283ce2169356b7 942-970
+  h_283ce2169356b7 835-836,847-941,971-1163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "29635674b340b863a3d05e9f53f5c635ba221a22",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_7555cd677fd3be": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a269eb-6ce5-766b-8207-814b870c002e",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "s_938b49c580341f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a26a1a-2d4e-7488-913b-0efd68024558",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

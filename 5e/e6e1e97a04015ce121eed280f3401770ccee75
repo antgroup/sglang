@@ -1,0 +1,25 @@
+tests/unit_tests/test_ling_sparse_flops.py
+  s_42b2838b1bb5cc::t_7a3a5af282491d 3,11-16,97-117
+  s_42b2838b1bb5cc::t_00cb24bd17b3c3 118-119
+megatron/training/training.py
+  s_42b2838b1bb5cc::t_e4a1fbafd39cfb 173-177,202-203
+  s_42b2838b1bb5cc::t_7a3a5af282491d 211-216,219-220
+megatron/training/ling_attention_flops.py
+  s_42b2838b1bb5cc::t_7a3a5af282491d 7-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5ee6e1e97a04015ce121eed280f3401770ccee75",
+  "prompts": {},
+  "sessions": {
+    "s_42b2838b1bb5cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2032e-d6e8-7292-abbf-28d972eb0b2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanri.yr <yuanri.yr@antgroup.com>"
+    }
+  }
+}

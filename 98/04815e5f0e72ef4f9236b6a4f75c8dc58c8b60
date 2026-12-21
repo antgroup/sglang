@@ -1,0 +1,90 @@
+python/sglang/srt/model_executor/pool_configurator.py
+  s_7a64d91f26e78a::t_a2166401ea4d89 245
+  s_7a64d91f26e78a::t_7c76b4b9aacf7b 92-93,100-101
+  s_7a64d91f26e78a::t_15cbecd5cdcde4 167,246-249,532,537-545
+python/sglang/srt/models/ling_v3_dspark.py
+  s_7a64d91f26e78a::t_9aeb9ce0c89992 157,170-171,179,192,214-215,221,231,250-253
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_7a64d91f26e78a::t_0ed66373f8abd3 1610-1612,1619-1623,1639-1640
+test/registered/spec/dspark/test_ling_dspark_swa.py
+  s_7a64d91f26e78a::t_1347e3d2665af0 21,23,48-66,70-108
+  s_7a64d91f26e78a::t_34d156aef1dd04 191-196,205-216,219-221,223-228
+  s_7a64d91f26e78a::t_e61ccc93d75344 24,26,124,181-190,197-204,217-218,222,229-230
+  s_7a64d91f26e78a::t_f18d4e07ccd7df 67-69
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_7a64d91f26e78a::t_832286cad16a6f 1652
+  s_7a64d91f26e78a::t_947e5dda9a2dc0 123-127,129-139,358-373,376,401-402,1127,1132,1180-1195
+  s_7a64d91f26e78a::t_399e437a0573f6 1203-1206,1629-1651
+python/sglang/srt/speculative/dspark_components/draft_kv_ring.py
+  s_7a64d91f26e78a::t_af61758919739b 39-54,67,69-71,73,80
+  s_7a64d91f26e78a::t_493de71553d953 61-66,68,72,74-79,81-87
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_7a64d91f26e78a::t_af1b5a73681c87 232-234
+  s_7a64d91f26e78a::t_3d404020514f82 215-231,235-237,239-240,243
+  s_7a64d91f26e78a::t_d58596b860e4ea 148,151-153,238,241-242
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_7a64d91f26e78a::t_c887d5ad96593a 24,387,393,397-398
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_7a64d91f26e78a::t_ec64d7d2552d35 17,64-66,90,97-100,259
+  s_7a64d91f26e78a::t_5feba4669e2a93 78,95,172-174,196-198,209-212,215,221,252,255,257-258
+  s_7a64d91f26e78a::t_8dd1b1f64cc4bb 19-20,67-77,79,165-171,175-195,199-208,249-251,253-254,297
+python/sglang/srt/layers/attention/flashinfer_mla_backend.py
+  s_7a64d91f26e78a::t_80e931e4ae6f25 40,42-43,757,857,859,861-874,881,883,1247-1248
+  s_7a64d91f26e78a::t_e5650cb961e2b3 41,534,807,817,819,849
+  s_7a64d91f26e78a::t_9e0a1bf0b860df 808-810
+python/sglang/kernels/ops/kvcache/kv_indices.py
+  s_7a64d91f26e78a::t_5d92ec52f8402b 29-30,57-62
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_7a64d91f26e78a::t_71006bc8883631 49-52,502-504,506
+python/sglang/srt/speculative/dflash_info.py
+  s_7a64d91f26e78a::t_a7cff138b309ad 15,196-197,200,204-208,235-236
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  s_7a64d91f26e78a::t_b1a0a45ee378a8 7,52,225-234,243-244
+  s_7a64d91f26e78a::t_86b5da2f7d5b9a 235-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9804815e5f0e72ef4f9236b6a4f75c8dc58c8b60",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ed66373f8abd3": 864,
+    "t_1347e3d2665af0": 864,
+    "t_15cbecd5cdcde4": 864,
+    "t_34d156aef1dd04": 860,
+    "t_399e437a0573f6": 864,
+    "t_3d404020514f82": 860,
+    "t_493de71553d953": 860,
+    "t_5d92ec52f8402b": 860,
+    "t_5feba4669e2a93": 864,
+    "t_71006bc8883631": 864,
+    "t_7c76b4b9aacf7b": 860,
+    "t_80e931e4ae6f25": 860,
+    "t_86b5da2f7d5b9a": 860,
+    "t_8dd1b1f64cc4bb": 864,
+    "t_947e5dda9a2dc0": 860,
+    "t_9aeb9ce0c89992": 864,
+    "t_9e0a1bf0b860df": 864,
+    "t_a2166401ea4d89": 864,
+    "t_a7cff138b309ad": 860,
+    "t_af1b5a73681c87": 860,
+    "t_af61758919739b": 864,
+    "t_b1a0a45ee378a8": 860,
+    "t_c887d5ad96593a": 860,
+    "t_d58596b860e4ea": 864,
+    "t_e5650cb961e2b3": 864,
+    "t_e61ccc93d75344": 860,
+    "t_ec64d7d2552d35": 860,
+    "t_f18d4e07ccd7df": 864
+  }
+}

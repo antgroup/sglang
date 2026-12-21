@@ -1,0 +1,35 @@
+megatron/core/memory/__init__.py
+  s_938b49c580341f::t_d8c676d8cf7bf5 3,18-24,38,42,53-56,58-62
+megatron/core/memory/handoff.py
+  s_938b49c580341f::t_1ca19ba701be02 1-283,288-354
+  s_938b49c580341f::t_410f13ccd655f4 284-287
+megatron/core/transformer/moe/fused_a2a.py
+  s_938b49c580341f::t_20ee3ac064081a 745-746,773,782-787,794,802-807,814-816,831,841,843-849,856,858-863
+  s_938b49c580341f::t_0da22c294bb887 999-1000,1029-1034,1047,1049,1069,1071-1075,1077-1083,1125-1130,1137,1139-1144,1183-1188,1190,1192-1195,1235-1240,1242,1244-1248
+  s_938b49c580341f::t_d9a72f22a4d2ce 40
+  s_938b49c580341f::t_285b20b635f5ef 441-442,465-468,478-482,490-491,497-507,520-522,536,538-540,553,574,583,647,657,659-665,672,674-679,696-697,706-712,719,721-726
+tests/unit_tests/memory/test_handoff.py
+  s_938b49c580341f::t_634b23bcdd713c 219-220,412-414
+  s_938b49c580341f::t_2e225354750861 1-218,221-411,415-812
+megatron/core/transformer/moe/fused_moe_transport.py
+  s_938b49c580341f::t_45df24700f8a89 9-10,60-64,66-86,106-114
+  s_938b49c580341f::t_d8dc986052257d 115
+tests/unit_tests/memory/test_record_stream_guard.py
+  s_938b49c580341f::t_6c72f207bb4fde 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a73a9e82002a67efc3cec44349c01aca20aba356",
+  "prompts": {},
+  "sessions": {
+    "s_938b49c580341f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a26a1a-2d4e-7488-913b-0efd68024558",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

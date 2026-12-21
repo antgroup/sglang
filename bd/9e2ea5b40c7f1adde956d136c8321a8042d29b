@@ -1,0 +1,41 @@
+megatron/core/transformer/moe/lingep/execution.py
+  s_e85afcf71fb231::t_e8b4579a9a5b97 312
+megatron/core/transformer/moe/lingep/training.py
+  s_e85afcf71fb231::t_e8b4579a9a5b97 328-331
+  s_e85afcf71fb231::t_5e2626b56722b3 25-40
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_e85afcf71fb231::t_e8b4579a9a5b97 21,32-34
+tests/unit_tests/transformer/moe/lingep/test_mxfp8_wgrad.py
+  s_e85afcf71fb231::t_e8b4579a9a5b97 14,29,32,36
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  s_e85afcf71fb231::t_765f0be3cf7bf0 53-54
+  s_e85afcf71fb231::t_71a5da8d84698a 90,217-218,231,269-271,273-288,330,365-372
+  s_e85afcf71fb231::t_877182fb294c77 272
+  s_e85afcf71fb231::t_11ce4ada279b39 319-323
+  s_e85afcf71fb231::t_8f99482e8e4ef0 373-374
+megatron/core/transformer/moe/experts.py
+  s_e85afcf71fb231::t_86671df99c90d5 2006,2551
+  s_e85afcf71fb231::t_1ef0c372ca14da 2001-2005,2008,2011-2013,2017-2027,2030-2036,2038-2041,2043-2047,2081-2083,2568-2571,2573-2574,2678-2680,2831
+  s_e85afcf71fb231::t_765f0be3cf7bf0 1998-2000,2007,2009-2010,2014-2016,2028-2029,2037,2042
+  s_e85afcf71fb231::t_5476d76580bf3c 2895-2897,3104-3107
+  s_e85afcf71fb231::t_f55ef9d84dec19 2550
+tests/unit_tests/transformer/moe/lingep/test_training.py
+  s_e85afcf71fb231::t_b7dab9b3cd5acb 173,280-282,284-285,404
+  s_e85afcf71fb231::t_71a5da8d84698a 65-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bd9e2ea5b40c7f1adde956d136c8321a8042d29b",
+  "prompts": {},
+  "sessions": {
+    "s_e85afcf71fb231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2287a-c5c1-7d31-bb1a-0ce538431e09",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

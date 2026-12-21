@@ -1,0 +1,48 @@
+docs/conv_dense_0922.md
+  s_b4d5fc670a16ec::t_e492099fc5db02 26-73
+  s_b4d5fc670a16ec::t_c7a52613ab69a3 1-25
+tests/unit_tests/transformer/test_causal_conv_mlp.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 1-782,838-872
+  s_b4d5fc670a16ec::t_014c582feccb95 785-819,821-826,831-837
+  s_b4d5fc670a16ec::t_d5615db2d65370 827-830
+  s_b4d5fc670a16ec::t_c7a52613ab69a3 783-784,820
+megatron/core/models/gpt/gpt_layer_specs.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 12-15,118,132-135,149-151,181-203,399,423-425,604,633,652-656,677-678
+megatron/training/arguments.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 4105,4107-4108,4111,4127-4154
+megatron/core/transformer/layout_invariant_init.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 63-65,80-82
+megatron/core/transformer/causal_conv_mlp.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 1-707
+tests/unit_tests/transformer/test_causal_conv_mlp_packed_batch.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 1-306
+megatron/core/transformer/transformer_config.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 3,35-57,504,529-583,1828-1901,2460-2487
+megatron/core/transformer/transformer_layer.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 541-545
+pretrain_gpt.py
+  s_b4d5fc670a16ec::t_e492099fc5db02 118,122-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca9aea20e415960c9b61ce35109bba07982209db",
+  "prompts": {},
+  "sessions": {
+    "s_b4d5fc670a16ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a03251-f852-7071-b169-e6239dd7f89a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "jiangpeijie.jpj <jiangpeijie.jpj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_014c582feccb95": 11,
+    "t_0b70d360d7d206": 11,
+    "t_c7a52613ab69a3": 11,
+    "t_d5615db2d65370": 11,
+    "t_e492099fc5db02": 11
+  }
+}

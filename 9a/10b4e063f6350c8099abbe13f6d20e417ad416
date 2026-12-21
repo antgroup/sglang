@@ -1,0 +1,45 @@
+megatron/core/models/gpt/gpt_model.py
+  s_ea4d6b730d33b8::t_294ee79e63b41c 1786
+megatron/core/transformer/multi_token_prediction.py
+  s_ea4d6b730d33b8::t_e3d24d9958d33c 1981,2003-2009,2015
+  s_ea4d6b730d33b8::t_8fecf4a74090aa 1944-1945,1980,1989-1993,2047-2051,2115-2118,2120-2125,2149,2163-2164,2447,2461-2462
+  s_ea4d6b730d33b8::t_fab7c1697e8a17 1946,2033-2036,2038-2039
+tools/dynamic_cp/grad_audit.md
+  s_ea4d6b730d33b8::t_8a50bd7e0c5f15 178-213
+megatron/core/datasets/dynamic_cp_data_schedule.py
+  s_ea4d6b730d33b8::t_294ee79e63b41c 531-535,550-567,570-572,2409-2414,2497-2498
+  s_ea4d6b730d33b8::t_d5f13db52bdb31 536-549,568-569
+  s_ea4d6b730d33b8::t_ced6292a44cfbd 2499,2650,2659,2665
+megatron/core/extensions/transformer_engine.py
+  s_ea4d6b730d33b8::t_294ee79e63b41c 79
+megatron/training/utils.py
+  s_ea4d6b730d33b8::t_294ee79e63b41c 574
+tests/standalone/dynamic_cp_mtp_repack_gloo.py
+  s_ea4d6b730d33b8::t_bb92282835aaee 1-26,28-67,69-73,75-158
+  s_ea4d6b730d33b8::t_46b9813f5cb81b 68,74
+  s_ea4d6b730d33b8::t_0e4c509cca6309 27
+tools/dynamic_cp/repro_mtp_repack_gradient.py
+  s_ea4d6b730d33b8::t_cc6caf070af2c8 1,46,63-64,80-81,92-93
+megatron/core/utils.py
+  s_ea4d6b730d33b8::t_294ee79e63b41c 2159
+megatron/core/grad_audit.py
+  s_ea4d6b730d33b8::t_83fc66b2c31ac3 241-242,250-251
+megatron/core/packed_seq_params.py
+  s_ea4d6b730d33b8::t_d29d1a74d9b796 32,49,66,111-112,139-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9a10b4e063f6350c8099abbe13f6d20e417ad416",
+  "prompts": {},
+  "sessions": {
+    "s_ea4d6b730d33b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed5e-0a8c-7810-8319-3e9789c39746",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}
