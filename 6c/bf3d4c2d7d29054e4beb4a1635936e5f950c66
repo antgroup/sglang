@@ -1,0 +1,37 @@
+tests/unit_tests/transformer/moe/lingep/test_training.py
+  s_ed4b70539195e7::t_58783cac149b6f 46,48,55,58-67,69-76,79-80,84-85,404,512,576-577
+megatron/core/transformer/moe/lingep/weight_compute_order.py
+  s_ed4b70539195e7::t_58783cac149b6f 1-14
+tests/unit_tests/transformer/moe/lingep/test_weight_compute_order.py
+  s_ed4b70539195e7::t_58783cac149b6f 1-54
+megatron/core/transformer/moe/lingep/training.py
+  s_ed4b70539195e7::t_58783cac149b6f 334-335,337,512-515
+megatron/core/transformer/moe/moe_layer.py
+  s_ed4b70539195e7::t_58783cac149b6f 1151-1152,1183-1187,1300-1301
+tests/unit_tests/transformer/moe/lingep/test_mxfp8_wgrad.py
+  s_ed4b70539195e7::t_58783cac149b6f 10,40-95
+megatron/core/transformer/moe/lingep/execution.py
+  s_ed4b70539195e7::t_58783cac149b6f 120,134-135,145,171,234,303,317,322,327-345,353-356,358,364-365,406-412,420-426,444,449-461,464-465,472,477-478,482-490,515,538,540-541,543-546,552-557
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_ed4b70539195e7::t_58783cac149b6f 7-8,13-54
+megatron/core/transformer/moe/experts.py
+  s_ed4b70539195e7::t_58783cac149b6f 2049-2090,2131-2147,2624-2676,2751,2987-2989,3195-3197
+tests/unit_tests/transformer/moe/lingep/test_execution.py
+  s_ed4b70539195e7::t_58783cac149b6f 21,24-25,285-336,458-515,517-575,577-584
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6cbf3d4c2d7d29054e4beb4a1635936e5f950c66",
+  "prompts": {},
+  "sessions": {
+    "s_ed4b70539195e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fbf-dcf8-7f72-81f6-f42c4f2c6125",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  }
+}

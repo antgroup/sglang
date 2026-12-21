@@ -1,0 +1,32 @@
+megatron/core/fusions/fused_fp4_mlp.py
+  h_3a4b0b9da4f93f 1-57
+megatron/core/transformer/custom_fp4.py
+  h_3a4b0b9da4f93f 38-39,555-590,555,560-561,563-580,581-584,585-587,589-590,639,674,689-725,689,690-694,700,708-709,710,717,719-725,727-728,1089-1092,1096,1102-1103,1191-1195,1191,1197-1221,1197,1211-1221,1264-1265,1265,1268,1278,1280-1285,1280-1288,1290,1292-1296,1715,1717
+megatron/core/transformer/mlp.py
+  h_3a4b0b9da4f93f 323-329,405-410,406-407,408-409,518-523
+megatron/core/transformer/moe/shared_experts.py
+  h_3a4b0b9da4f93f 142,244-245
+tests/unit_tests/determinism/kernels/manifest.py
+  h_3a4b0b9da4f93f 28-39
+tests/unit_tests/determinism/kernels/test_fp4_linear_wgrad.py
+  h_3a4b0b9da4f93f 1-254
+tests/unit_tests/determinism/kernels/test_fp4_mlp_activation.py
+  h_3a4b0b9da4f93f 1-150
+tests/unit_tests/transformer/test_custom_fp4_optimization.py
+  h_3a4b0b9da4f93f 272-276,280,282-290,341-349
+megatron/core/transformer/moe/experts.py
+  h_3a4b0b9da4f93f 1021-1025,1270-1275,1292-1294
+tests/unit_tests/determinism/kernels/test_fp4_expert_activation.py
+  h_3a4b0b9da4f93f 64-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d2640cf04d8d1b4bbba558fcfec41a747c6bc623",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

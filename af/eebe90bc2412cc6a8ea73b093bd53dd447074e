@@ -1,0 +1,92 @@
+aci_pipeline/config.yaml
+  s_c410cde8502075::t_3ff1cfdeb22fb4 120-121,162-170
+megatron/core/attention_residual_pipeline.py
+  s_c410cde8502075::t_15d7937625abaa 59-61,96,442-448,481-488,524,530-535,580-582
+megatron/core/distributed/distributed_data_parallel.py
+  s_c410cde8502075::t_1098d9a43c2877 85-88,219-230,685-696,880-886
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_c410cde8502075::t_74e417051a3c7b 12-29
+megatron/core/distributed/finalize_model_grads.py
+  s_c410cde8502075::t_c213ceac3f4e34 141-189,220-233,299-312,532-535,606-617
+megatron/core/distributed/param_and_grad_buffer.py
+  s_c410cde8502075::t_04f1ccadde3861 961-1030
+megatron/core/model_parallel_config.py
+  s_c410cde8502075::t_ac94acf6b78536 154-161,495-500
+megatron/core/models/common/embeddings/language_model_embedding.py
+  s_c410cde8502075::t_c256608dc6ff9c 34-38,40-42,44-45
+megatron/core/models/gpt/gpt_model.py
+  s_c410cde8502075::t_c3c7dee0a98b60 603-607,1614-1615
+megatron/core/optimizer/clip_grads.py
+  s_c410cde8502075::t_a402b6d06b1f81 63-64,66,85-87,125-134
+megatron/core/optimizer/layer_wise_muon.py
+  s_c410cde8502075::t_110695fb0ddf2a 429,450-452,468-473,735,816,1341,1349,1395,1403,1430,1449,1467,1488,1505,1521,1539,1552,2059
+megatron/core/optimizer/optimizer.py
+  s_c410cde8502075::t_26de408ff2c082 214-215,229-230,1328-1329
+megatron/core/optimizer/optimizer_config.py
+  s_c410cde8502075::t_aea53d981bf27b 41-52
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_c410cde8502075::t_349e420e57d1af 635-642,648,656
+megatron/core/tensor_parallel/layers.py
+  s_c410cde8502075::t_c0a5736b4f49f9 205-207,224-232,296,343,351,1053-1059,1072
+megatron/core/transformer/attention_residual.py
+  s_c410cde8502075::t_4f7f5f5cd94df4 302-307,401-404,455-463,479,494-499,562-565,591-595,695-715,893-904,916-926
+megatron/core/transformer/transformer_config.py
+  s_c410cde8502075::t_8de5fd0236ff41 581-586,2230-2257
+megatron/core/transformer/transformer_layer.py
+  s_c410cde8502075::t_e473f8ce4c900e 29,531-532,703-713,739-743,745
+megatron/training/arguments.py
+  s_c410cde8502075::t_7d42f33a146617 526-540,2028-2032,3211-3223
+megatron/training/yaml_arguments.py
+  s_c410cde8502075::t_ab30b91e3bcf66 434-436
+tests/unit_tests/distributed/test_deferred_encoder_grad_sync.py
+  s_c410cde8502075::t_32962f300a5e4c 53,209-210
+tests/unit_tests/distributed/test_finalize_model_grads.py
+  s_c410cde8502075::t_afd93a3b7470c5 14,17,19-20,49,276-574
+tests/unit_tests/distributed/test_grad_reduce_fp64_cpu.py
+  s_c410cde8502075::t_b56ba46be9dfbc 1-377
+tests/unit_tests/distributed/test_param_and_grad_buffer.py
+  s_c410cde8502075::t_2ca25501f763e4 133,212,238
+tests/unit_tests/distributed/test_separated_encoder_param_sync.py
+  s_c410cde8502075::t_421e60e38aa248 73-75,109
+tests/unit_tests/pipeline_parallel/test_attention_residual_fp64_schema_cpu.py
+  s_c410cde8502075::t_06236fa25f53f3 1-295
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_c410cde8502075::t_fa1298292d554e 123
+tests/unit_tests/tensor_parallel/test_fp32_grad_accum_embedding.py
+  s_c410cde8502075::t_0fdb39dd6d7638 5-7,119-202
+tests/unit_tests/tensor_parallel/test_layers.py
+  s_c410cde8502075::t_1c1cd2629e1bb1 57,64-65,80-82,91-95,101,105,107-108
+tests/unit_tests/test_fp64_optimizer_flags_cpu.py
+  s_c410cde8502075::t_0a37d808c26b98 1-296
+tests/unit_tests/test_fp64_precision_flags_cpu.py
+  s_c410cde8502075::t_6d36d4dfab584e 1-188
+tests/unit_tests/transformer/test_attention_residual_fp64_cpu.py
+  s_c410cde8502075::t_9bae2d263fd754 1-319
+tests/unit_tests/transformer/test_attention_residual_fp64_padded_cpu.py
+  s_c410cde8502075::t_fa016704c8fe75 1-162
+tests/unit_tests/transformer/test_attention_residual_fp64_partition_cpu.py
+  s_c410cde8502075::t_41af11ce58bb17 1-309
+tests/unit_tests/transformer/test_attention_residual_pipeline.py
+  s_c410cde8502075::t_591b82429f9c42 869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "afeebe90bc2412cc6a8ea73b093bd53dd447074e",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c410cde8502075": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c410cde8502075",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

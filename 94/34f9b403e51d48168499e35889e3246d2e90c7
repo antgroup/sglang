@@ -1,0 +1,30 @@
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  s_70a62a457b8d26::t_5b42d97580c467 1553-1555
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_70a62a457b8d26::t_5b42d97580c467 65,95-111,439,483-486,497-511,624
+test/manual/q4_tp2_gdn_padding.py
+  s_70a62a457b8d26::t_5b42d97580c467 1-165
+test/registered/kernels/ops/attention/test_gdn_prefill_graph.py
+  s_70a62a457b8d26::t_5b42d97580c467 17,146-232
+python/sglang/srt/layers/attention/linear/gdn_prefill_graph.py
+  s_70a62a457b8d26::t_5b42d97580c467 19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9434f9b403e51d48168499e35889e3246d2e90c7",
+  "prompts": {},
+  "sessions": {
+    "s_70a62a457b8d26": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27eb2-7b3c-7cd1-8680-9e6fd6dd2ac5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5b42d97580c467": 6
+  }
+}

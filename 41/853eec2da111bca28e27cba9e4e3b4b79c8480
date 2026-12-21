@@ -1,0 +1,61 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_4c15e28c50adc0::t_7c6aacca15083e 533,559,582,610
+megatron/core/transformer/moe/cudnn_mxfp8_gmm.py
+  s_4c15e28c50adc0::t_548a7fcec3d4da 261-268
+  s_4c15e28c50adc0::t_7c6aacca15083e 1
+  s_4c15e28c50adc0::t_a1734395259cfc 28-34,256,273,278,281-291,301-303
+  s_4c15e28c50adc0::t_fde6aa3427f5fe 53-81
+  s_4c15e28c50adc0::t_d922988ba73262 89-92
+  s_4c15e28c50adc0::t_be2f1a0fda9ef2 2-5,7-22,35-37,41-50,52,82-88,93-95,111-113,118-124,126-142,152,154-175,180-194,199,204-205,207-215,220-235,238-240,255,257-260,269-270,292-295,304-320,322-329,331-339,341-343
+  s_4c15e28c50adc0::t_ac9efcdb2354b1 23-27,51,102-108,114-117,125,145-146,149-151,176-179,206,279
+  s_4c15e28c50adc0::t_df94e14aa409cf 96-101,109-110,153,216-219,241-254,271-272,274-277,280,296-300,321,330,340
+  s_4c15e28c50adc0::t_e60a1599a88335 143-144,147-148,195-198,200-203
+  s_4c15e28c50adc0::t_f9307545e86210 6,38-40,236-237
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_4c15e28c50adc0::t_9837216c69baee 80-82,96,137,274,281-283,294,296,302,312,314-334,449,455,470-471,475-479,498
+  s_4c15e28c50adc0::t_c3c90669674a1e 92,273,275-280,284-293,295,297-301,303-305,309,311,313
+  s_4c15e28c50adc0::t_8947a7419d6010 306-308,310,480-497,499-500
+tests/unit_tests/transformer/moe/test_cudnn_mxfp8_gmm.py
+  s_4c15e28c50adc0::t_f9307545e86210 71-72,74,78,84-94,103,127-140
+  s_4c15e28c50adc0::t_ac9efcdb2354b1 226,228-232
+  s_4c15e28c50adc0::t_84965cec4b9900 1-70,73,75-77,79-81,95-102,104,109-124,126,144-160,203-225,227,233-242
+  s_4c15e28c50adc0::t_548a7fcec3d4da 105-108,125,141-143
+  s_4c15e28c50adc0::t_d922988ba73262 161-202
+  s_4c15e28c50adc0::t_a1734395259cfc 82-83
+megatron/core/transformer/moe/experts.py
+  s_4c15e28c50adc0::t_f3014ed6a572eb 54,2465,2470-2471,2473,2481-2484,2486,2625
+  s_4c15e28c50adc0::t_7c6aacca15083e 2485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "41853eec2da111bca28e27cba9e4e3b4b79c8480",
+  "prompts": {},
+  "sessions": {
+    "s_4c15e28c50adc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258b2-5892-7e53-aec8-9e0636b6c5bd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_548a7fcec3d4da": 4,
+    "t_7c6aacca15083e": 7,
+    "t_84965cec4b9900": 4,
+    "t_8947a7419d6010": 7,
+    "t_9837216c69baee": 7,
+    "t_a1734395259cfc": 4,
+    "t_ac9efcdb2354b1": 4,
+    "t_be2f1a0fda9ef2": 3,
+    "t_c3c90669674a1e": 3,
+    "t_d922988ba73262": 4,
+    "t_df94e14aa409cf": 4,
+    "t_e60a1599a88335": 4,
+    "t_f3014ed6a572eb": 3,
+    "t_f9307545e86210": 4,
+    "t_fde6aa3427f5fe": 4
+  }
+}

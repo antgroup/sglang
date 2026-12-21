@@ -1,0 +1,52 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/c2.cuh
+  h_0eaad948cda463 329-771,783-785,799-803,886-947
+python/sglang/kernels/jit/csrc/deepseek_v4/main_norm_rope.cuh
+  h_0eaad948cda463 282,290-337,368-373,418,653,734,752-753
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_0eaad948cda463 14-18,127-133,406-468,483-502,619,823-925
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/kernel.cuh
+  h_0eaad948cda463 231,833
+python/sglang/kernels/ops/attention/dsv4/c2_epilogue_sm90.py
+  h_0eaad948cda463 1-170
+python/sglang/kernels/ops/attention/dsv4/low_ratio_compress.py
+  h_0eaad948cda463 110-149,292-372
+python/sglang/kernels/ops/attention/dsv4/norm_rope.py
+  h_0eaad948cda463 101
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_prefill_sm90.py
+  h_0eaad948cda463 216,242-244,266-268,330-331,377-379
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_0eaad948cda463 273-316
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  h_0eaad948cda463 1-180
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 1-307
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_0eaad948cda463 298-311,316-317,329
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_0eaad948cda463 46,48,99,233-240,337-339,543-547,690-714,735-738,758-840,843-868,896-898
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2374-2388,2398-2403
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 1-1132
+python/sglang/srt/layers/communication/dp_moe_scatter_mhc.py
+  h_0eaad948cda463 1-319
+python/sglang/srt/managers/mm_schedule.py
+  h_0eaad948cda463 204-211,353-361,364,472-479,486,565-568,572
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 1-2073
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_0eaad948cda463 1-1152
+python/sglang/srt/multimodal/deepseek_v41_vision_parallel.py
+  h_0eaad948cda463 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3c71508c456ac613e3198ba39f153e17c182e076",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

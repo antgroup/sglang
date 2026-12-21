@@ -1,0 +1,44 @@
+python/sglang/srt/layers/moe/moe_runner/hpc_ops.py
+  h_1f940cd96f2dab 95-96,98-100
+python/sglang/srt/layers/moe/moe_runner/runner.py
+  h_1f940cd96f2dab 46,55
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  h_1f940cd96f2dab 129,132-134
+python/sglang/srt/layers/quantization/fp8.py
+  h_1f940cd96f2dab 2821,2824
+python/sglang/srt/models/ling_v3_dspark.py
+  s_be1db62cd409ad::t_ba676cab17ca0e 75
+  s_be1db62cd409ad::t_6fdf86e23cb1dd 15,72-74,76-99,210,253,264,267-273,281-292,295
+test/registered/spec/dspark/test_ling_dspark_mla_protocol.py
+  s_be1db62cd409ad::t_6fdf86e23cb1dd 944,987,989,1002-1024
+python/sglang/srt/environ.py
+  s_be1db62cd409ad::t_6fdf86e23cb1dd 528
+test/registered/spec/dspark/test_ling_dspark_kv_projection.py
+  s_be1db62cd409ad::t_6fdf86e23cb1dd 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "051b1cd7304dc5b507252add2b4c74da1a23cecd",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_26f17bfbdf2301": 228,
+    "t_8e78e9ec88c9f9": 228,
+    "t_ba676cab17ca0e": 228
+  }
+}

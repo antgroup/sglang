@@ -1,0 +1,31 @@
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order.py
+  s_c17a1ef0cb2088::t_ce8bdf304083c1 357-380
+  s_c17a1ef0cb2088::t_45ac45e5d1f45c 66-68,85,381-395,398,401-442
+  s_c17a1ef0cb2088::t_6c3cfd482c1053 396-397,399-400
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order_cuda.py
+  s_c17a1ef0cb2088::t_72af00fe0c7156 16,155-216,219,273,278
+  s_c17a1ef0cb2088::t_21003453de63a9 1-15,17-154,217-218,220-272,274-277
+docs/source/api-guide/bf16_grouped_mlp_recompute_memory.md
+  s_c17a1ef0cb2088::t_98fecaf5c921c2 118-155
+  s_c17a1ef0cb2088::t_17868c3be1f4fc 1-117
+megatron/core/transformer/moe/experts.py
+  s_c17a1ef0cb2088::t_1148e2859257e9 3214-3217,3220,3522-3524,3527-3529
+docs/superpowers/plans/2026-11-21-bf16-grouped-mlp-recompute-memory-order.md
+  s_c17a1ef0cb2088::t_e38eae8dfdeef3 3,52-57,77-78,96-100,118-125,189-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c44ff4f5b11380086aec8d9d1b82892736ba0792",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

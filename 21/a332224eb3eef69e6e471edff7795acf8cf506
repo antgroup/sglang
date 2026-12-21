@@ -1,0 +1,79 @@
+megatron/core/ssm/kda_cp_state_hierarchical.py
+  s_544877566ff737::t_620e2da8de0335 557-558
+  s_544877566ff737::t_95d0a43ae5f902 7,92-99,227-234,242,469,473-507,511-512,521-522,525,533-535,538
+  s_544877566ff737::t_cdb4cecd3c39ec 101,465,467-468,471-472,537,546
+  s_01323632d6d84b::t_82265bbcd86981 100,102,104,126,131,218,245-246,539-541,547-549,559-561,586,596,698,705
+megatron/core/parallel_state.py
+  s_544877566ff737::t_f9724d58280fdc 1058-1059,1062,1066-1067,1146,1148,1150-1151,1159-1160
+  s_544877566ff737::t_95d0a43ae5f902 1149,1152,1158,1162
+megatron/core/transformer/transformer_config.py
+  s_544877566ff737::t_95d0a43ae5f902 588-592
+tests/unit_tests/ssm/test_kda_cp_state_tdss.py
+  s_544877566ff737::t_2facb6ddf9ac74 350
+  s_544877566ff737::t_cdb4cecd3c39ec 414,490
+  s_544877566ff737::t_84bc79aa737262 205-220,222-249,279,397,405-407,409-410,413,415-416,418-431,434-435,512-513
+  s_544877566ff737::t_09a86814aa8b69 280-292,294,296-339
+  s_544877566ff737::t_f9724d58280fdc 293,295
+  s_544877566ff737::t_2ff5b4bf52259c 221,250-278
+megatron/core/ssm/kda_cp_state_hierarchical_kernels.py
+  s_544877566ff737::t_0c5f0b6c248825 17-44,287
+  s_ca42a8389efc69::t_8e413f14e09150 45-61,285-286,325
+megatron/training/yaml_arguments.py
+  s_544877566ff737::t_95d0a43ae5f902 449,457
+megatron/training/arguments.py
+  s_544877566ff737::t_95d0a43ae5f902 4333-4336
+megatron/core/ssm/kda_cp_state_window.py
+  s_544877566ff737::t_39e31596c434f7 5-8,60,69-98,105-117,119-125,127-148,150-164,167-168,172,175-180,183-203,206-208,211,215,217-224,227-232,243,248-249,264-303,305,308-320,322-326,357,368,370-373,410
+  s_544877566ff737::t_061cd0f35b90ca 10-15,165-166,169-171,173-174,181-182,204-205,210,234,306
+  s_544877566ff737::t_09a86814aa8b69 225-226,327-330,336
+  s_544877566ff737::t_620e2da8de0335 395-397
+  s_544877566ff737::t_f9724d58280fdc 118,126,149,209,212-214,216,233,235-242,244-247,250-263
+  s_544877566ff737::t_152b579fae178f 398,401-404
+  s_ca42a8389efc69::t_5aaf0a4e548877 304,347-356,358-364,367,369,406-409,411-429
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "21a332224eb3eef69e6e471edff7795acf8cf506",
+  "prompts": {},
+  "sessions": {
+    "s_01323632d6d84b": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a234a0-f49b-7607-b2a5-11f4e3946ae5",
+        "model": "DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "s_544877566ff737": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234ac-e126-76d2-a447-d9574e76cd0a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    },
+    "s_ca42a8389efc69": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234f1-1812-7283-a182-e3829d706845",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  },
+  "trace_turns": {
+    "t_061cd0f35b90ca": 2,
+    "t_09a86814aa8b69": 2,
+    "t_0c5f0b6c248825": 2,
+    "t_152b579fae178f": 2,
+    "t_2facb6ddf9ac74": 2,
+    "t_2ff5b4bf52259c": 2,
+    "t_39e31596c434f7": 2,
+    "t_620e2da8de0335": 2,
+    "t_84bc79aa737262": 2,
+    "t_95d0a43ae5f902": 2,
+    "t_cdb4cecd3c39ec": 2,
+    "t_f9724d58280fdc": 2
+  }
+}

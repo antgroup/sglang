@@ -1,0 +1,26 @@
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_c8fad000d9717b 30,517-825,968-1427
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_c8fad000d9717b 148-152,167-200
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_c8fad000d9717b 33-34,126-135,345-624,867-885
+python/sglang/srt/distributed/parallel_state.py
+  h_c8fad000d9717b 831-864
+python/sglang/srt/environ.py
+  h_c8fad000d9717b 1194-1198
+python/sglang/srt/layers/dcp/comm.py
+  h_c8fad000d9717b 23,42,45-46,167-196,330-361,363-413,415-423,425-438
+python/sglang/srt/model_executor/model_runner.py
+  h_c8fad000d9717b 1012-1013
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ef28d79ecaa59c8dcc08c88f5a6d07d0f57f29a1",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

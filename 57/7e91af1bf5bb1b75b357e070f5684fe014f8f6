@@ -1,0 +1,52 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_844ca73f8c4685 3251,3606,3612,3618-3630,3955
+test/registered/unit/spec/test_dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_5027e9b8f062e9 287-340
+  s_e4f6b4e83692e9::t_c416c934998b84 348,353-376
+  s_e4f6b4e83692e9::t_844ca73f8c4685 19,200,203-207,215-221,264,282-286,341-345,379-385,387-390
+  s_e4f6b4e83692e9::t_20e79f83af6ea4 346-347,349-352,377-378,386,391-392
+  s_e4f6b4e83692e9::t_77a5752ed1f5dd 393
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_844ca73f8c4685 528-529
+python/sglang/srt/managers/scheduler_components/dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_c416c934998b84 233,241,243-247,249,252,256
+  s_e4f6b4e83692e9::t_844ca73f8c4685 43-59,61,64-65,67,131,287,289-302,304-306,308,310-314,380-393,397-399
+  s_e4f6b4e83692e9::t_20e79f83af6ea4 232,234-240,242,248,250,253-255,257,288,303,307,309
+test/registered/unit/spec/test_dspark_layer_resume.py
+  s_e4f6b4e83692e9::t_844ca73f8c4685 29,44,110-111,144-158
+  s_be1db62cd409ad::t_a6db1709647dae 159
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e4f6b4e83692e9::t_844ca73f8c4685 819-820
+python/sglang/srt/managers/scheduler.py
+  s_e4f6b4e83692e9::t_c416c934998b84 1859,1862-1863,1866-1873,1876-1878
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "577e91af1bf5bb1b75b357e070f5684fe014f8f6",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20e79f83af6ea4": 2881,
+    "t_5027e9b8f062e9": 2881,
+    "t_844ca73f8c4685": 2881,
+    "t_c416c934998b84": 2881
+  }
+}
