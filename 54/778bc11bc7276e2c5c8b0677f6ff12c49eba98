@@ -1,0 +1,57 @@
+megatron/training/arguments.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 4354-4356
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 184
+docs/moe_scheduler_ultraep.md
+  s_92e0558f6a4089::t_7b95a69cd769c6 33-61,74-75
+megatron/core/transformer/moe/ultraep_overlap.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 111
+megatron/training/training.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 86-89,1867-1868,2542,4047
+tests/unit_tests/distributed/test_distributed_data_parallel.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 67-83
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 78
+tests/unit_tests/test_training_log_hooks.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 158-206
+megatron/core/distributed/distributed_data_parallel.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 4,169-175,716
+megatron/core/transformer/transformer_config.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 1740-1745,3185-3191
+megatron/training/yaml_arguments.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 421
+megatron/training/training_log_hooks.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 48-64
+megatron/core/transformer/moe/ultraep_layer.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 50,77-146,154,229,358,362,374-390
+  s_92e0558f6a4089::t_8c1441fe18d80a 391
+  s_92e0558f6a4089::t_681e55d3ef29a9 303-308,359-361
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 220
+megatron/core/transformer/moe/moe_layer.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 901,1088,1441,1642,1753
+  s_92e0558f6a4089::t_95fb7ad828a883 1407,1560,1608,1703,1743
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 15,325-371,373-399,549,856
+  s_92e0558f6a4089::t_681e55d3ef29a9 372,400-424,781,962
+megatron/core/transformer/dspark_prediction.py
+  s_92e0558f6a4089::t_681e55d3ef29a9 2433
+megatron/core/transformer/dspark/ultraep.py
+  s_92e0558f6a4089::t_681e55d3ef29a9 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "54778bc11bc7276e2c5c8b0677f6ff12c49eba98",
+  "prompts": {},
+  "sessions": {
+    "s_92e0558f6a4089": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2303f-2e65-7570-877e-88482c65b939",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  }
+}

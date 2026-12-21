@@ -1,0 +1,25 @@
+test/registered/kernels/ops/gemm/test_ling_router_matvec.py
+  s_f5a50be0fc3a60::t_1af032f91a95c0 1-23
+python/sglang/kernels/ops/gemm/router_gate_matvec.py
+  s_f5a50be0fc3a60::t_58dd49007994d2 77-78,88-93,97-99,105-108,173,184-185
+  s_f5a50be0fc3a60::t_1af032f91a95c0 123,167-172
+  s_f5a50be0fc3a60::t_08bc4b6e3e8c69 79-87,94-96,100-104,120-122,174-183
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_58dd49007994d2 549-557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e6821362192664d51fb9734e4ebf2323acfc08a9",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

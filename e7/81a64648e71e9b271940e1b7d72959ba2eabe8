@@ -1,0 +1,27 @@
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_3e14508d90d443::t_8ded4344b3847e 929,1008,1011-1017
+megatron/core/transformer/moe/fused_a2a.py
+  s_3e14508d90d443::t_8ded4344b3847e 1216
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_3e14508d90d443::t_b0c92d4db4143a 15,433
+  s_3e14508d90d443::t_8ded4344b3847e 430-432,434-438,444-460,464,471,480,488
+megatron/core/transformer/moe/fused_moe_config.py
+  s_3e14508d90d443::t_8ded4344b3847e 7-8,32-35
+  s_3e14508d90d443::t_2e1458794d585e 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e781a64648e71e9b271940e1b7d72959ba2eabe8",
+  "prompts": {},
+  "sessions": {
+    "s_3e14508d90d443": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d443-8542-7681-a4a4-0387360784b1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

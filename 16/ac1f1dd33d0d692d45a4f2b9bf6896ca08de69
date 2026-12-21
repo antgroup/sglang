@@ -1,0 +1,46 @@
+python/sglang/srt/utils/prefill_hidden.py
+  s_ddbd5b55b76b9c::t_aba1c0a916f69a 25-30,55,63-66
+python/sglang/srt/entrypoints/http_server.py
+  s_ddbd5b55b76b9c::t_aba1c0a916f69a 905-906,908
+test/registered/unit/managers/test_prefill_hidden_chunks.py
+  s_ddbd5b55b76b9c::t_a488a4e7bb5b73 213,235-251,260
+  s_ddbd5b55b76b9c::t_8e0d7a115672b4 252-259,261-269
+  s_ddbd5b55b76b9c::t_766910f3585705 270
+  s_ddbd5b55b76b9c::t_20be6b91793b4f 271
+python/sglang/srt/managers/tokenizer_manager.py
+  s_ddbd5b55b76b9c::t_aba1c0a916f69a 842-851,857-858
+test/registered/unit/layers/quantization/test_humming_mxfp8_checkpoint.py
+  s_ddbd5b55b76b9c::t_a488a4e7bb5b73 1-37,40-43
+  s_ddbd5b55b76b9c::t_766910f3585705 38-39
+python/sglang/srt/layers/quantization/humming.py
+  s_ddbd5b55b76b9c::t_aba1c0a916f69a 314
+  s_ddbd5b55b76b9c::t_8e0d7a115672b4 311,313
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_ddbd5b55b76b9c::t_a488a4e7bb5b73 16,18-19,574-584,588-597,600-604
+  s_ddbd5b55b76b9c::t_8e0d7a115672b4 476-477,585-587,598-599
+  s_ddbd5b55b76b9c::t_8b42b31df9a3d7 605-606
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_ddbd5b55b76b9c::t_aba1c0a916f69a 574-575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "16ac1f1dd33d0d692d45a4f2b9bf6896ca08de69",
+  "prompts": {},
+  "sessions": {
+    "s_ddbd5b55b76b9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d55-cc90-7860-a3cd-f76343b17d53",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_766910f3585705": 64,
+    "t_8e0d7a115672b4": 64,
+    "t_a488a4e7bb5b73": 64,
+    "t_aba1c0a916f69a": 64
+  }
+}

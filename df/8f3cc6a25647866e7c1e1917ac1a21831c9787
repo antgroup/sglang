@@ -1,0 +1,50 @@
+megatron/core/ssm/cudnn_kda_cp.py
+  h_283ce2169356b7 10-11,14,16,25-26,67-68,72,79,82,87-348,377-381,383,637-666,681,684,686,691-758,760-764,782-789,807,812,817-853,887-888,901,909,925,928,933-944,946-951,953-983,989-999,1001-1027,1043,1069-1071,1085-1086,1108-1109,1151-1155,1169-1170,1175-1179
+megatron/core/ssm/kda.py
+  h_283ce2169356b7 126-161,627,636,1483,1485-1488,1506-1507,1522
+megatron/core/ssm/kda_cp_state.py
+  h_283ce2169356b7 78,91,93-96,98-102,104,108-109,205,216-217,224-226,231-238,268
+megatron/core/ssm/kda_cp_state_overlap.py
+  h_283ce2169356b7 1-215
+megatron/core/ssm/kda_cp_state_window.py
+  h_283ce2169356b7 409-423
+megatron/core/ssm/kda_opt.py
+  h_283ce2169356b7 20,77-78
+megatron/core/tensor_parallel/checkpoint_manager.py
+  h_283ce2169356b7 19,728-733,736,766
+megatron/core/tensor_parallel/random.py
+  h_283ce2169356b7 681-689
+megatron/core/transformer/transformer_block.py
+  h_283ce2169356b7 575,584-589,641-642,661,785,794-799,856,858-859,884,886
+megatron/core/transformer/transformer_layer.py
+  h_283ce2169356b7 665-672,861-864,866-871,928
+megatron/core/weight_grad_store.py
+  h_283ce2169356b7 9-27,95-98,105-174
+megatron/training/training.py
+  h_283ce2169356b7 1682-1688,2575-2583
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  h_283ce2169356b7 423,459-461,490,501-502,577-743
+tests/unit_tests/ssm/test_cudnn_kda_cp_recompute_in_advance.py
+  h_283ce2169356b7 1-624
+tests/unit_tests/ssm/test_cudnn_kda_cp_state_bridge.py
+  h_283ce2169356b7 1-334
+tests/unit_tests/ssm/test_kda_cp_state.py
+  h_283ce2169356b7 291-319,397,465-468
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_lifecycle.py
+  h_283ce2169356b7 210-219,222
+tests/unit_tests/ssm/test_kda_cp_state_overlap.py
+  h_283ce2169356b7 1-614
+tests/unit_tests/ssm/test_kda_opt_common.py
+  h_283ce2169356b7 56,58-59,61-64,68-69,73-74,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "df8f3cc6a25647866e7c1e1917ac1a21831c9787",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

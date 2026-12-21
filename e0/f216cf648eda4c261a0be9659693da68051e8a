@@ -1,0 +1,73 @@
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_17d34898ca0204::t_1180f6e6279610 4-5,37-51,60-80,91-127
+python/sglang/srt/speculative/dflash_utils.py
+  s_17d34898ca0204::t_13c7fbbaac260e 14,409-411,427-436
+test/registered/kernels/test_dflash_fused_scorer.py
+  s_17d34898ca0204::t_d691c9d4006313 1-72
+python/sglang/kernels/ops/speculative/dflash_pack16.py
+  s_17d34898ca0204::t_5df2bf07ffca71 1-137
+python/sglang/srt/speculative/dflash_tree/clock8.py
+  s_17d34898ca0204::t_3963b45826d551 1-299
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_17d34898ca0204::t_0ca3d1ccdd0026 7-8,29-30,35,47-48,53-55
+test/registered/kernels/test_dflash_clock8_shared8.py
+  s_17d34898ca0204::t_250fae92461ed8 1-140
+test/registered/kernels/test_dflash_clock_policy.py
+  s_17d34898ca0204::t_472b737694e46e 1-36
+python/sglang/srt/models/glm5_next.py
+  s_17d34898ca0204::t_58b2fab6545131 488-492,695-697,727,737-745,838,844-852,854,892,894-896
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_17d34898ca0204::t_a81e4f6ec2574c 3-4,98-100,123,129-138,145-164,168-169,181,201-204,212,219,230-235,237,239-241,245-246,267-268,300-307,334,346-349,352,366-385,399-401,404-413,415,471-474
+test/registered/kernels/test_dflash_tree_shortlist.py
+  s_17d34898ca0204::t_3e37b1665b98dd 1-143
+test/registered/kernels/ops/speculative/test_dflash_merge16.py
+  s_17d34898ca0204::t_750f402b2aa5f8 1-34
+python/sglang/dflash_config.py
+  s_17d34898ca0204::t_e798569d56faed 17-19,24-39,56-58,63-70,79,96-98
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  s_17d34898ca0204::t_868ea6a6b6ef62 3,26-49,58,61-62,67-74,86-91,101-114,119-124,126-140,151,154-155,158-172,186-192,203-206,211-217,220-225,241-259,268-338,355-370,375-376,387,390-391,394-439,451-470,472-473,558-596,646-653
+python/sglang/kernels/ops/speculative/dflash.py
+  s_17d34898ca0204::t_b02356aa00c09a 258,268-273,319,327-345
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_17d34898ca0204::t_2e92ca6b4f30e6 891,1040,1077-1078,1117-1118,1249-1250
+python/sglang/srt/speculative/dflash_tree/commit.py
+  s_17d34898ca0204::t_2d054b69c66716 108
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_17d34898ca0204::t_19fd9ab6bb6239 300-319,719-720,722,1610-1612,2416,2423,2432-2461,2471-2472,2565-2568,2570-2578,2583
+test/registered/kernels/ops/speculative/test_dflash_pack16.py
+  s_17d34898ca0204::t_16c6c9c482a86a 1-37
+test/registered/kernels/test_dflash_shard16.py
+  s_17d34898ca0204::t_6d44e48848e9f5 1-49
+python/sglang/srt/models/dflash.py
+  s_17d34898ca0204::t_bea698644881e1 14,137,677,1148-1152,1154-1200
+test/registered/kernels/test_dflash_walk16.py
+  s_17d34898ca0204::t_d7a96720d71176 1-82
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_17d34898ca0204::t_c04986373cd8b2 11-16,22,53-56,63-155,168,173-175,188-189,195,198-227,237
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_17d34898ca0204::t_7d7ca19b14f2e0 1450
+python/sglang/srt/speculative/dflash_tree/fused.py
+  s_17d34898ca0204::t_edf7185ecd4a7a 1-54
+test/registered/kernels/test_dflash_paged_rope.py
+  s_17d34898ca0204::t_aaf1923c597dbf 1-104
+test/registered/kernels/test_dflash_clock8_position.py
+  s_17d34898ca0204::t_4ac53a2d4b9a45 1-55
+test/registered/unit/spec/test_dflash_logits.py
+  s_17d34898ca0204::t_58a492d403ea71 244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e0f216cf648eda4c261a0be9659693da68051e8a",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

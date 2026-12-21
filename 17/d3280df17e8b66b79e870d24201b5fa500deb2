@@ -1,0 +1,46 @@
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1229-1232,1307-1314,1326-1330
+python/sglang/kernels/ops/gemm/fp8_kernel.py
+  h_0eaad948cda463 472-478
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2498-2505
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 172-175,191-194,200-201,207-217,229-232,238,244-246
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 37-43,115-119,122,126-131,134,138-143,146,150-155
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 158
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_0eaad948cda463 62-82,224-226,253-263,275-279,285,296,347-362,390-392,397-410,456-459,471,474-475,517,519-520
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 1147-1155,1367-1386,1483-1501,1509-1523
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 764,770-774
+test/registered/kernels/ops/gemm/test_wave7_h20_swapab_split_v5.py
+  h_0eaad948cda463 267,279,494-507,509-510,512-514,718-730
+test/registered/unit/layers/moe/test_humming_sm90.py
+  h_0eaad948cda463 198-202,204,223,225-230,261-262,265-301,350
+test/registered/unit/layers/quantization/test_dsv41_v23_h20_v4_and_hist.py
+  h_0eaad948cda463 52-59
+test/registered/unit/layers/quantization/test_dsv41_wave5b_decode_swapab_and_prep.py
+  h_0eaad948cda463 449-452
+test/registered/unit/layers/quantization/test_dsv41_wave9_h20_d1_configs.py
+  h_0eaad948cda463 457-458,460-462,465,802-804,806,826,829-830,832
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  h_0eaad948cda463 98,101-102
+test/registered/unit/models/test_v24_w10_decode_a4_opts.py
+  h_0eaad948cda463 842-846,849
+test/registered/unit/models/test_v25_lane1_decode_async_h203e.py
+  h_0eaad948cda463 1-1398
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "17d3280df17e8b66b79e870d24201b5fa500deb2",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

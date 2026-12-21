@@ -1,0 +1,36 @@
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  s_17d34898ca0204::t_80737176f3564e 50-64
+  s_17d34898ca0204::t_614164b8d4f72d 28-30,42,45,49,77,80,84,93,100-101,104,174-177,202-204
+python/sglang/dflash_config.py
+  s_17d34898ca0204::t_614164b8d4f72d 14-15
+python/sglang/srt/mem_cache/memory_pool.py
+  s_17d34898ca0204::t_614164b8d4f72d 4942-4943
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_17d34898ca0204::t_614164b8d4f72d 18-27,42-43,47,51,79,81,86,89,102-103,119,124-125,129,143-147,153,155,161,176,181,193,198-199,219,221,223,273-275,277,307-308,349
+  s_17d34898ca0204::t_80737176f3564e 68-70,82-84,148-150,177-180,228-230,300-302
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  s_17d34898ca0204::t_80737176f3564e 122-124,337-339,377-380
+  s_17d34898ca0204::t_614164b8d4f72d 324-327,335-336,343,346,368
+test/registered/kernels/test_dflash_tree_pages12.py
+  s_17d34898ca0204::t_80737176f3564e 1-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "824ea1a1e23ef1aa83e6baff50235739643d106e",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_614164b8d4f72d": 1675,
+    "t_80737176f3564e": 1675
+  }
+}

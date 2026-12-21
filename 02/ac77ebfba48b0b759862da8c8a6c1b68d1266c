@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  s_88c1d85d0861c9::t_67c8d356aeb0ca 419-420,424-425
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_88c1d85d0861c9::t_67c8d356aeb0ca 340-341,361-367,406-407,442-451,467-469,492-493
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  s_88c1d85d0861c9::t_67c8d356aeb0ca 304-317
+  s_88c1d85d0861c9::t_962d0141a696ff 303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "02ac77ebfba48b0b759862da8c8a6c1b68d1266c",
+  "prompts": {},
+  "sessions": {
+    "s_88c1d85d0861c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2881b-e7dc-7581-bcdf-118149c60b49",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e8dc3f04def87": 52,
+    "t_67c8d356aeb0ca": 55,
+    "t_e0da8e088e5629": 53
+  }
+}
