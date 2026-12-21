@@ -1,0 +1,240 @@
+python/sglang/srt/mem_cache/mamba_radix_cache.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 833-835
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 27,52,496,513,515-517,520-538,696-702,705,710-713,737-740,843-844,846-848
+test/registered/unit/spec/test_dflash_mamba_checkpoint.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-75
+test/registered/unit/managers/test_dspark_pp_refill.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 216-263
+python/sglang/kernels/ops/attention/ling_csa_mqa.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 127-136,139,141,153-199,201-203,205-213
+test/registered/unit/layers/moe/test_ling_tp8_moe_rows.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 7,16-21
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 836-837,904-911
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 172
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 643,755-756,1454-1455
+python/sglang/srt/layers/moe/ling_deepgemm_owner_route.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-193
+python/sglang/srt/layers/moe/ling_router_row_split.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 36
+python/sglang/srt/session/streaming_session.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 134-157
+python/sglang/srt/mem_cache/draft_ring_prefix.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1,3-4,36-98,103-112,116-118,121-136,143,173-174,176-178,180-211,213-216,218-221,223-294,296-318,321-323,325,327-337,339-364
+python/sglang/kernels/jit/csrc/gemm/hopper_fp8_block_gemv.cuh
+  s_e7b2046fa878c6::t_8812dfbe4978c7 4-5,9-10,13,40-46,59-110,469-1077
+  s_e7b2046fa878c6::t_043de4d55c48a4 1078
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1,10,90-91,116,216-299
+  s_e7b2046fa878c6::t_3cf14a8d50a3b4 300-301
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 154-155,171-172,374,376-395,440-447
+test/registered/unit/managers/test_routing_prefix_completion_pp.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 151-168
+test/registered/unit/multimodal/test_bailing_csa_position_identity.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 238-241
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 4,60,135-137,156,161,210,233-285,330-331,333-334,336-365,550-567,573,610-618,623-644,650,734,814,820,845
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 438-444,447-449,451-457
+test/registered/unit/managers/test_output_streamer_customized_info.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 717-846
+python/sglang/srt/managers/scheduler.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 154,1318-1323,1911,2620-2630,2640-2643,2690-2699,3783,3799-3807,3873-3875,3883,4894-4904,5667-5687,5691
+test/registered/kernels/ops/kvcache/test_hicache_page_first_write_back.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 16-21,263-372
+  s_e7b2046fa878c6::t_3ad1981c6d244a 373-374
+test/registered/unit/model_executor/model_runner_components/test_kda_weight_update.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-92
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 246-253,281-288
+test/registered/unit/spec/test_dspark_ring_prefix_pages.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 2,8-13,15-24,39,42,44-45,47-48,50-57,60-62,64-65,68-76,78,80-84,86-95,97-112,114-124,128,130-136,138,141-256,258-259,261-567
+python/sglang/srt/model_executor/model_runner_components/weight_updater.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 163-176
+python/sglang/kernels/ops/attention/ling_csa_decode_update.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-271
+test/registered/unit/mem_cache/test_ling_csa_hicache_l2.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 68-76,158-161,1301,1322-1323,1339,2794
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 765,1567,1699,1703,1705-1708,1721,1766-1776,2216-2217,2646-2660,2672-2679,2777-2786,2794,2796-2802,2903,3021-3024,3704-3728,3780
+test/registered/jit/test_ling_tp8_decode.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 15,41,44,114,231-235,239-240,242,246,268-275,298
+test/registered/unit/test_server_args_cli_metadata.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 281-298
+python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 26-27,60-109,156-172,185,221-233
+test/registered/kernels/ops/moe/test_ling_deepgemm_owner_route.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-94
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 601-607,1019-1029,1174-1176
+python/sglang/srt/model_executor/pool_configurator.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 510,525-527,529-540,560
+test/registered/jit/test_symm_mem_rows.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 25,77-108
+  s_e7b2046fa878c6::t_b5e923da235090 109-110
+python/sglang/srt/layers/attention/ling/tp4_projection.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-292
+python/sglang/srt/mem_cache/memory_pool.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 345-346
+python/sglang/srt/speculative/dspark_components/draft_kv_ring.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1,52-57
+  s_e7b2046fa878c6::t_8a3530e6672570 58-59
+test/registered/unit/layers/attention/test_kda_idle_verify.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1,4,17-78
+test/registered/unit/managers/test_routing_prefix_longchain.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 18,26,86,649-705,707-708,711-739
+test/registered/unit/mem_cache/test_unified_mamba_pp_capacity.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 91
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 3-5,297-382,400,471-474,483,510-516
+python/sglang/srt/mem_cache/multi_ended_allocator.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1861-1865
+python/sglang/test/kernels/kda_verify.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-116
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 31-33
+test/registered/kernels/test_dspark_kda_verify_accuracy.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-130
+python/sglang/kernels/ops/kvcache/hicache.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 43-44,50
+python/sglang/srt/managers/tokenizer_manager.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 919-945,973-977,2506-2508
+benchmark/bench_linear_attention/bench_dspark_kda_verify.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-169
+python/sglang/srt/models/ling_v3_dspark.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 15,72-99,119,210,253,264,267-273,279-299,304-306
+python/sglang/srt/layers/moe/moe_runner/runner.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 45-46,49-64,168-170
+python/sglang/srt/multimodal/processors/bailing_mm.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 187,235-237
+python/sglang/srt/server_args.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 914-915,10781-10785
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1528,1535-1537,1550,1553,2135-2137,2143
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 828-831,1479-1486
+test/registered/spec/dspark/test_dspark_pp_prefill_pipeline.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 19-20,40-50,84-87,122-154
+  s_e7b2046fa878c6::t_eae7e6e4ea355b 155
+test/registered/spec/dspark/test_ling_dspark_mla_protocol.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 425,456,940,942,946-1027,1504
+python/sglang/srt/models/kimi_linear.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 629,788-790
+test/registered/unit/layers/test_ling_csa_metadata.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 373-393
+python/sglang/srt/managers/scheduler_components/dspark_prefill_pipeline.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 7,34-43,66-67,73-75,132-134
+test/registered/unit/spec/test_dspark_pp_swa_prefix.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 20-21,29-86,134,137-156,158-192,195,201-224
+python/sglang/srt/layers/moe/ling_owner_route.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1,15,47,50-65
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 137-139,144-152,179-195,202
+test/registered/spec/dspark/test_ling_dspark_kv_projection.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-81
+test/registered/unit/managers/test_pp_strip_mm_features.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 10-12,16,29,75-128
+  s_e7b2046fa878c6::t_4c5da94784c538 129-130
+test/registered/gemm/test_hopper_fp8_block_gemv.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 72-81
+python/sglang/kernels/jit/csrc/kvcacheio/staged_write_back.cuh
+  s_e7b2046fa878c6::t_8812dfbe4978c7 7,12-13,39-51,66,95-104,109-111,116,125,130-147,175-182,189-190,193-194,197-215,230,235-236,240,246,334,339
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 43-44,131-132,139,152
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 28-32,222
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 9-10,126,360-361,365-412
+python/sglang/srt/mem_cache/pool_host/base.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 5,30-42
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 38,251-258
+test/registered/unit/layers/attention/test_ling_tp4_projection.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-123
+test/registered/unit/layers/moe/test_moe_fused_mul_sum_output_add.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 29-44
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 107,109,112-114,152-153,155-159,161-168,170-171,173,1155,1159,1162-1163,1179,1185-1216,1218-1221,1223-1224,1226-1227,1249,2520-2532,2535-2538
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 16,18,72,87,96-97,113,118-151,163-175,186
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 75-76,124-134,141
+python/sglang/srt/layers/quantization/fp8.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 2614-2619,2819-2824
+  s_e7b2046fa878c6::t_c83bdb1f17db9e 2825-2826
+benchmark/kernels/bench_ling_tp4_projection.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-233
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 23-28,86
+docs/docs/advanced_features/hyperparameter_tuning.mdx
+  s_e7b2046fa878c6::t_8812dfbe4978c7 86-92
+docs/docs/advanced_features/server_arguments.mdx
+  s_e7b2046fa878c6::t_8812dfbe4978c7 489
+python/sglang/srt/layers/moe/moe_runner/hpc_ops.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 95-103,168,177-184,206,222,226-229
+test/registered/unit/managers/test_scheduler_hicache_attach.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 11,39,44-56
+  s_e7b2046fa878c6::t_a29c0ab5ade0f5 57
+python/sglang/srt/environ.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 523,527-533,757-758,1219,1224-1225,1617-1620
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 25,389,391-393,395,427
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 158-161,208-210,258,289-291,339
+python/sglang/srt/mem_cache/radix_cache.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 588-590
+test/registered/unit/layers/moe/test_ling_deepgemm_owner_route.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1-153
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 18,218-221,223
+test/registered/kernels/ops/attention/test_ling_csa_kernels.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 454-473,479-485,575,593,595-604,609-615,627,631,824
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 505-507,511,596-597,614,617-618,620,623-632,634,637,640-707
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_e7b2046fa878c6::t_8812dfbe4978c7 159-169,434-435,611-612,638-639,675,695,828-831,833,932-941,961-962,964,967-968,971-972,974-976,979,1074-1076
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 301-302,969-998,1086-1096,1140,1144
+python/sglang/srt/mem_cache/swa_radix_cache.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 604-606
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_rows.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 184-206,217,225,264-273,455-456,468-469,481,489,562-566,688,700-701
+  s_e7b2046fa878c6::t_f483ed4a7039a3 183
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 861-868,914-915
+python/sglang/srt/managers/schedule_policy.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 71,236-239,245-250,254-260,270-271
+python/sglang/srt/managers/schedule_batch.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 973,1460,1504,1506,1791
+test/registered/unit/mem_cache/test_mamba_queue_protection.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 9-10,13-18,25,39,113-124,270,273-343,371,416,458-469,474,476,482,492,500,512-513,517-521
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 326,332-338,348-355
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_e7b2046fa878c6::t_8812dfbe4978c7 1387-1392,1396-1406
+  s_e7b2046fa878c6::t_8f51987cd656f9 1407
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "17d4deec3a244b262236a198a965efc8ad3897ad",
+  "prompts": {},
+  "sessions": {
+    "s_e7b2046fa878c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29778-a1e1-7823-b5a3-3f96446df4ba",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "清声 <fw222241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_22ccadf3a3c052": 2,
+    "t_8812dfbe4978c7": 2
+  }
+}

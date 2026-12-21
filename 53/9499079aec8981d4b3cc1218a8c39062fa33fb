@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  s_8152015605f086::t_8b676af79f39ec 62,81-91,97,104,110-113,119
+  s_8152015605f086::t_92aaaf23b19ad2 115
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_8152015605f086::t_905cb9f12f903d 40,53-69
+  s_8152015605f086::t_8b676af79f39ec 102-103,117
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_8152015605f086::t_8b676af79f39ec 299
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  s_8152015605f086::t_92aaaf23b19ad2 521,599
+  s_8152015605f086::t_4191723a89d83c 437-440,524-533,585-598,600-610,699-702,792-795,1544-1548
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_8152015605f086::t_8b676af79f39ec 4098-4114,4125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "539499079aec8981d4b3cc1218a8c39062fa33fb",
+  "prompts": {},
+  "sessions": {
+    "s_8152015605f086": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27eb3-98ec-7a73-ac3e-5fd7088d2979",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "连良 <lianliang.yz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4191723a89d83c": 11,
+    "t_8b676af79f39ec": 11,
+    "t_905cb9f12f903d": 11,
+    "t_92aaaf23b19ad2": 11
+  }
+}

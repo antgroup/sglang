@@ -1,0 +1,22 @@
+megatron/core/fusions/fused_powlu.py
+  h_e94f2b5704cbef 1325-1349
+megatron/core/transformer/mlp.py
+  h_e94f2b5704cbef 33,511-517
+megatron/core/transformer/moe/experts.py
+  h_e94f2b5704cbef 39-40,273-279,1102-1108,1382,1601
+tests/unit_tests/test_training_trace_capture.py
+  h_e94f2b5704cbef 119-122,124,128-129,134,137
+tests/unit_tests/transformer/moe/test_powlu_router_precision.py
+  h_e94f2b5704cbef 1,10-12,21-22,33,54-57,66-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b69c991d5f7a4c656147313cf09b74df71292d85",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

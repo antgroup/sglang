@@ -1,0 +1,28 @@
+megatron/core/ssm/kda.py
+  h_283ce2169356b7 804-834
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  h_283ce2169356b7 1,5,17-19,133-479,570-658,667-679,849-1111,1125-1142
+megatron/core/ssm/kda_opt.py
+  h_283ce2169356b7 20
+megatron/core/transformer/mxfp8_sm100_ext.py
+  h_283ce2169356b7 13-19,240-244,246,249
+tests/unit_tests/ssm/test_cudnn_kda_cp_state_bridge.py
+  h_283ce2169356b7 537
+tests/unit_tests/ssm/test_kda_cp_conv_fused.py
+  h_283ce2169356b7 497
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_283ce2169356b7 716-1181,1516-1575
+tests/unit_tests/ssm/test_kda_opt_common.py
+  h_283ce2169356b7 106,112,120-125,132-136,221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79f0369db17558109c09efd6a9d30f07021b6be3",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

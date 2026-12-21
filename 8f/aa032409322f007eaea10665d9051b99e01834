@@ -1,0 +1,28 @@
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_3c311e2111baef::t_2574c3a8b580b2 64
+  s_3c311e2111baef::t_58f29b8da10008 62-63
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_2574c3a8b580b2 165-169,171-183
+tests/standalone/test_kda_node_grad_reset_cpu.py
+  s_3c311e2111baef::t_77be10159672ed 1-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8faa032409322f007eaea10665d9051b99e01834",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2574c3a8b580b2": 29,
+    "t_77be10159672ed": 29
+  }
+}

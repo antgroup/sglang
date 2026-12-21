@@ -1,0 +1,26 @@
+DCP94L_PLAN.md
+  s_15f8448037f6d1::t_3a24f21d5788c7 3,25-27,48,63-110,119,183,216,220-221,224,230,239,243,245
+scripts/make_dcp94l_mock.py
+  s_15f8448037f6d1::t_3a24f21d5788c7 20,32-33,108
+test/manual/test_make_dcp94l_mock.py
+  s_15f8448037f6d1::t_3a24f21d5788c7 6,12,14-15,18-73,83,91,107-118,122-123,131-138
+  s_15f8448037f6d1::t_9fb564bfae7888 139
+scripts/check_dcp94l_humming.py
+  s_15f8448037f6d1::t_3a24f21d5788c7 1-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "63edf3e81b940e243923decb91345dec3b943c49",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

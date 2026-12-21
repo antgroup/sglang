@@ -1,0 +1,23 @@
+test/registered/unit/utils/test_jit_manifest.py
+  s_6c0549dcabc2b3::t_8804a6c561d81b 592,597-600,645-651,674,681-683,695,697-703,717,721,725-727,772-779
+python/sglang/srt/utils/jit_manifest.py
+  s_6c0549dcabc2b3::t_590a5392b3e71c 582,594-596,603,608-610,1696,1698-1704
+python/sglang/srt/utils/jit_manifests/glm53-sm90-prefill-tp8-cp8.json
+  s_6c0549dcabc2b3::t_48f0cf5b70d3a8 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d3b8890267150dcfef35450da778b24c8781f6d4",
+  "prompts": {},
+  "sessions": {
+    "s_6c0549dcabc2b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234e0-6f6a-77a0-a98c-b2b857ff0431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/attention/__init__.py
+  s_60212b924e20fc::t_bf2e82b7c9b497 436-452
+python/sglang/kernels/ops/gemm/__init__.py
+  s_60212b924e20fc::t_d32d533bcdfc12 739-746
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_60212b924e20fc::t_cac00236565433 215,808-815,898-904,911
+python/sglang/srt/environ.py
+  s_60212b924e20fc::t_142f5192b22198 2469
+python/sglang/srt/layers/dsv41_sm90.py
+  s_60212b924e20fc::t_c7493b0e243317 150-151
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_60212b924e20fc::t_f9b104c87e4478 25,27-36,57,73-75,140-178,189-191,222-223,227-241,309-313,319-323,338-339,346-347,357-376,407,426,441-442,457-460,500-501,607-630,676-677,738-739,778-810,821-842,898-901,1051-1063,1163-1334,1368,1378-1381,1386-1391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c661ce1203fcaa9897c640bcd73fc40526d67b2d",
+  "prompts": {},
+  "sessions": {
+    "s_60212b924e20fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fdc-896f-7021-8b8f-9eb7aae465ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

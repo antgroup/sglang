@@ -1,0 +1,21 @@
+benchmark/kernels/flash_ag_shared/prepare_bundle.py
+  s_1e91ba4ea30a16::t_61c8cb1b461313 11-13,28-30,50-54,62,74-75,78-79,83-86,88-89,107-110
+benchmark/kernels/flash_ag_shared/launch.sh
+  s_1e91ba4ea30a16::t_61c8cb1b461313 13-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6cd0080b4e70ffbf9313ae2ed43ff515a5eb9acb",
+  "prompts": {},
+  "sessions": {
+    "s_1e91ba4ea30a16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fc2-9011-7562-8db6-0ee7c6056c05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}
