@@ -1,0 +1,24 @@
+test/registered/unit/entrypoints/openai/test_encoding_dsv41.py
+  s_907bf771064a6b::t_3425322cb50b3e 1792-1821
+test/manual/test_dsv41_empty_thinking_cache.py
+  s_907bf771064a6b::t_73dc6e4fcdc401 1-88,92-156,161-228,232-238,243-255,262-270,279-283
+  s_907bf771064a6b::t_fc2b70f299a14a 89-91,157-160,229-231,239-242,256-261,271-278
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_907bf771064a6b::t_feaff173aa061f 2459-2465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "691b15214720d29e69d191909dc5e4defaabc680",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}
