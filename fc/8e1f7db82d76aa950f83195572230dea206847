@@ -1,0 +1,41 @@
+docs/engram_v4_migration_review.md
+  s_52357a0f43e3ed::t_ce23c4fc0fcb21 88-89
+megatron/core/transformer/transformer_config.py
+  s_52357a0f43e3ed::t_d990812bd3abe5 1219-1220,1225-1226
+megatron/core/transformer/transformer_layer.py
+  s_52357a0f43e3ed::t_d990812bd3abe5 839-842
+tests/cpu/test_ngram_root_context.py
+  s_52357a0f43e3ed::t_32e6ff07cae8a6 1-139
+megatron/training/arguments.py
+  s_52357a0f43e3ed::t_d990812bd3abe5 1698-1699,1701-1702
+megatron/core/models/common/embeddings/engram_language_model_embedding.py
+  s_52357a0f43e3ed::t_d990812bd3abe5 290-297,309-314,324-328,525,527
+tests/cpu/test_ngram_root_order_blockdiag.py
+  s_52357a0f43e3ed::t_d99699b7e21bcd 227-229
+  s_52357a0f43e3ed::t_32e6ff07cae8a6 2-4,13-33,44-46,152,155,160,163,168,171-173,178,180,185,187,189,193,330-332
+tests/cpu/test_ngram_root_context_input_basis_gate.py
+  s_52357a0f43e3ed::t_32e6ff07cae8a6 9-11,83-103,124,127-136,141,170,179,217,226,246
+  s_52357a0f43e3ed::t_d99699b7e21bcd 2,248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fc8e1f7db82d76aa950f83195572230dea206847",
+  "prompts": {},
+  "sessions": {
+    "s_52357a0f43e3ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f20-9e8e-7660-9b55-c4cec334f170",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_32e6ff07cae8a6": 20,
+    "t_ce23c4fc0fcb21": 20,
+    "t_d990812bd3abe5": 20,
+    "t_d99699b7e21bcd": 20
+  }
+}

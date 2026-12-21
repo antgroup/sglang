@@ -1,0 +1,41 @@
+tests/unit_tests/pipeline_parallel/test_noninterleaved_ep_recompute.py
+  s_d393718aa38ec2::t_65d79a9fb0ade2 48-50,83,177-178
+  s_d393718aa38ec2::t_5225bf11745152 176
+  s_d393718aa38ec2::t_ac4a96cd0bf5cb 34,71,87-91,132-143,167-175,179-181,188-189,197-200,230,257-259,278-303
+  s_d393718aa38ec2::t_6293bf7107d925 304
+megatron/core/pipeline_parallel/schedules.py
+  s_d393718aa38ec2::t_4a0422a5b6c7c3 2074-2099,2101-2125
+megatron/core/transformer/moe/README.md
+  s_d393718aa38ec2::t_541843fc2e564a 219,221-227
+megatron/core/transformer/transformer_config.py
+  s_d393718aa38ec2::t_4a0422a5b6c7c3 1956,1958-1962,1974-1981
+  s_d393718aa38ec2::t_541843fc2e564a 1971-1973
+tests/unit_tests/tensor_parallel/test_checkpoint_manager.py
+  s_d393718aa38ec2::t_541843fc2e564a 1366,1377-1386
+  s_d393718aa38ec2::t_99c4e9ec62825c 1387
+megatron/core/tensor_parallel/checkpoint_manager.py
+  s_d393718aa38ec2::t_541843fc2e564a 931-934,936-937
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "56e4001c2375c792222205052fa1700fc6672bc5",
+  "prompts": {},
+  "sessions": {
+    "s_d393718aa38ec2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f60-6264-7a12-83a5-92433c988eb0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4a0422a5b6c7c3": 6,
+    "t_5225bf11745152": 6,
+    "t_541843fc2e564a": 6,
+    "t_65d79a9fb0ade2": 6,
+    "t_ac4a96cd0bf5cb": 6
+  }
+}

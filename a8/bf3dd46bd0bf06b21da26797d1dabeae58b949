@@ -1,0 +1,30 @@
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_d7d4e54c4dde3d::t_f4165a5461b9c3 59,75
+python/sglang/srt/environ.py
+  s_d7d4e54c4dde3d::t_f4165a5461b9c3 1072
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d7d4e54c4dde3d::t_f4165a5461b9c3 1094-1099,1823-1828
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_d7d4e54c4dde3d::t_f4165a5461b9c3 39,850
+python/sglang/srt/runtime_context.py
+  s_d7d4e54c4dde3d::t_f4165a5461b9c3 513,541
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a8bf3dd46bd0bf06b21da26797d1dabeae58b949",
+  "prompts": {},
+  "sessions": {
+    "s_d7d4e54c4dde3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25039-5485-7260-80df-8c191c084e5e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f4165a5461b9c3": 108
+  }
+}

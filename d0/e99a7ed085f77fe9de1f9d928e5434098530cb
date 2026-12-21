@@ -1,0 +1,55 @@
+tools/profiling/csa_kv_reuse/experiment.json
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-72
+megatron/core/extensions/transformer_engine.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1313
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 87,306
+tools/profiling/csa_kv_reuse/benchmark_gpt_training.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-258
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 5510-5511,5515-5518,5522,5542,5605,5689,5714
+megatron/training/arguments.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 2487-2491
+  s_07faef4b4e6257::t_2bc6803e739cc2 2486
+megatron/core/extensions/sparse_attention/h96_shared_kv/README.md
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-30
+tools/profiling/csa_kv_reuse/analyze_native96.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-43
+megatron/core/extensions/sparse_attention/h96_shared_kv/kernel.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-4814
+megatron/core/extensions/sparse_attention/h96_shared_kv/LICENSE
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-202
+megatron/core/transformer/transformer_config.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 357-359,1655-1658
+  s_07faef4b4e6257::t_a3771e72ec1fbc 1659
+megatron/core/extensions/sparse_attention/h96_shared_kv/interface.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-241
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 162,3713-3723,3740,3744-3763,4163,4221,4294,4327
+tools/profiling/csa_kv_reuse/benchmark_layer.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-263
+tests/unit_tests/extensions/test_dsa_h96_shared_kv.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-194
+tools/profiling/csa_kv_reuse/analyze_gpt_training.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-67
+tools/profiling/csa_kv_reuse/benchmark_core.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-94
+megatron/core/extensions/sparse_attention/h96_shared_kv/__init__.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d0e99a7ed085f77fe9de1f9d928e5434098530cb",
+  "prompts": {},
+  "sessions": {
+    "s_07faef4b4e6257": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1346f-e7f9-7a00-8cfe-52b8819f7372",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

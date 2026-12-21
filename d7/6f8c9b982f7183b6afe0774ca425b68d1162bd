@@ -1,0 +1,43 @@
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  h_c57971d5160727 21-22,32,34,36
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  h_c57971d5160727 18,21-36,43,68,70,155,157-158,160-163,166-167,198,213,235-240,261-263,295-297,303,329-333,343,362,374-375,394,404,406
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_c57971d5160727 108
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_c57971d5160727 97-99,102-103,109,112-117,183,185-186,230,262,362,368,391,397
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_c57971d5160727 16-17,87-88,93,234,246,262-263,286,349,857-858,862,979-980,1132-1133,1137,1152,1161,1260-1263,1266,1268,1270,1272,1274,1276,1278,1280,1282,1284,1286,1288,1290,1292,1294,1296,1298,1300,1302,1304,1306
+python/sglang/kernels/jit/csrc/attention/dcp_a2a_lse_fast.cuh
+  h_c57971d5160727 71,89,102,153,245,279-280
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c57971d5160727 2203-2210,2223,2337,2375,2379,2448,2470,2546,2548,2585,2621,2627,2896-2901,3592,3594,4937-4940,5176,5198-5201,5211
+  h_c57971d5160727 2651
+python/sglang/kernels/jit/csrc/bailing_v3/powlu_and_mul_masked_post_quant.cuh
+  h_c57971d5160727 334-350
+python/sglang/srt/layers/dcp/comm.py
+  h_c57971d5160727 507
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  h_c57971d5160727 86,101-102,123
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_c57971d5160727 173
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c57971d5160727 85,110-111,118,124,911-912,919-923,926-930,933-934,938-939,945-951,954-957,966-969,971,1677,1679
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  h_c57971d5160727 543-545,1122,1142-1146
+python/sglang/kernels/ops/attention/dcp_a2a_lse_fast.py
+  h_c57971d5160727 17-18,29,31-32,40,48,57-58
+python/sglang/kernels/ops/moe/powlu.py
+  h_c57971d5160727 53-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d76f8c9b982f7183b6afe0774ca425b68d1162bd",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

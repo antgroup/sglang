@@ -1,0 +1,51 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_afeff667cba0fd::t_af7638c8a78f21 1559-1560,1594-1597
+  s_afeff667cba0fd::t_f9f8ddf8390ce0 148,1516-1558,1561-1593,1598-1618,1623,1806-1807,1812
+megatron/core/transformer/transformer_config.py
+  s_afeff667cba0fd::t_8ea9962f920c87 1759-1761,3592-3600
+  s_afeff667cba0fd::t_8115a2ee37a740 3601
+tests/unit_tests/transformer/moe/lingep/test_mxfp8_owner_compute.py
+  s_afeff667cba0fd::t_60cc2955fdf3ad 1-182
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_afeff667cba0fd::t_60cc2955fdf3ad 1282,1305-1307,1568
+  s_afeff667cba0fd::t_4a7ef0e773fd4b 1190,1281,1283,1308,1439-1440,1449-1453,1455-1456,1566-1567,1569,1572-1573
+megatron/core/transformer/moe/experts.py
+  s_afeff667cba0fd::t_60cc2955fdf3ad 2166-2168,2172,2250-2251,2767,2793-2794,2796,2813-2814
+  s_afeff667cba0fd::t_2e54c6cf1713cb 2765,2790-2792,2795
+megatron/core/transformer/moe/lingep/weight_compute_order.py
+  s_afeff667cba0fd::t_60cc2955fdf3ad 19-22
+megatron/training/arguments.py
+  s_afeff667cba0fd::t_8ea9962f920c87 4364-4365
+megatron/core/transformer/moe/README.md
+  s_afeff667cba0fd::t_60cc2955fdf3ad 180-190
+megatron/core/transformer/moe/lingep/training.py
+  s_afeff667cba0fd::t_f7d62dfcc7c51b 156-157,488-489,506,572-573
+  s_afeff667cba0fd::t_8ea9962f920c87 155,158,209,468-475,490-491,507,682
+  s_afeff667cba0fd::t_ac1c1072e4f5fb 154
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_afeff667cba0fd::t_746d814c96df26 239-308
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_afeff667cba0fd::t_20ca00865de622 32,232,234,300-306,309-310,313-316,321,324,373,567,579,631,645-647,710-711,732,739,764-765,768,858-885,901,910,913-922,944-945,949,953-956,999,1012,1023-1026
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_afeff667cba0fd::t_7bbcf82ef17496 80-81
+  s_afeff667cba0fd::t_f7d62dfcc7c51b 78,133-142,184-186,245-246,261-265
+  s_afeff667cba0fd::t_0b7bd82f4be384 266-267
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_afeff667cba0fd::t_60cc2955fdf3ad 22,28-31,33-34,36-39,47-62,65,70,72-73,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "032d0373ddfbd21e73060121df84cdf4d43edb03",
+  "prompts": {},
+  "sessions": {
+    "s_afeff667cba0fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2356f-6900-7ad0-af66-2ecc829aadf1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}
