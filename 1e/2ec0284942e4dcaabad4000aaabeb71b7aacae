@@ -1,0 +1,28 @@
+python/sglang/srt/model_executor/model_runner.py
+  s_85057d54ee78ed::t_c9da6ea4ef3c12 1069
+python/sglang/srt/models/bailing_moe_v3.py
+  s_85057d54ee78ed::t_c9da6ea4ef3c12 1210-1224,1244
+python/sglang/srt/model_executor/model_runner_components/moe_ep_setup.py
+  s_85057d54ee78ed::t_c9da6ea4ef3c12 113,146,149-150
+  s_85057d54ee78ed::t_ab4a90c8acdf94 147-148
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  s_85057d54ee78ed::t_1b61f09a0b33f3 587
+  s_85057d54ee78ed::t_ab4a90c8acdf94 357-358
+  s_85057d54ee78ed::t_c9da6ea4ef3c12 292,354-356,594-599
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1e2ec0284942e4dcaabad4000aaabeb71b7aacae",
+  "prompts": {},
+  "sessions": {
+    "s_85057d54ee78ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b63-c2ae-75c3-888a-40601b4b6643",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  }
+}

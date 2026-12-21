@@ -1,0 +1,37 @@
+docker/Dockerfile
+  s_982563a78b5037::t_b6711a3e83c568 14,22,26,28,41-45,53-58,77,208,220,222,224-225,227-231,237-238,244-251,253,387,396-399,562,664-666,669-675,684,690,721-722,877-881,887,890-894,897-898
+docker/ant/Dockerfile.compile
+  s_982563a78b5037::t_483f8a3a126f7e 2-3,10,19,83,86-87,90-94,96
+docker/ant/build_kernel_wheel.py
+  s_982563a78b5037::t_519b99d5d5a9e1 1,13,17-21,26-28,42-47,71-76,81-90,92
+docker/ant/build_native_wheels.sh
+  s_982563a78b5037::t_7a114b637ca486 2-4,11
+docker/ant/build_runtime_wheel.py
+  s_982563a78b5037::t_65e3a44ebb6317 11,15-16,57,69-82,93,112,126,128,147-152
+docker/ant/build_sglang_wheel.sh
+  s_982563a78b5037::t_0335a9325c9632 2-4,6-9,49,99,102,116,129,140,151,157,163,169,203,206
+docker/ant/cuda_wheel_pyproject.py
+  s_982563a78b5037::t_94bc42e7aad508 1,9-26,28-29,32-35,37-38,42-43,45-66,70
+docker/ant/requirements-build-cp312-cu134.txt
+  s_982563a78b5037::t_c009f08a019dc8 1-42
+python/sglang/kernels/aot/Dockerfile
+  s_982563a78b5037::t_44e1ba8267e7f6 104,107-111
+python/sglang/kernels/aot/build.sh
+  s_982563a78b5037::t_786ef96949f9f2 9-10,75-81,170-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9484bdb6245b3ad546d99078538e06e8d52ac7b5",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

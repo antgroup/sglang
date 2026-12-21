@@ -1,0 +1,36 @@
+tests/unit_tests/transformer/moe/test_mxfp4_weight_qdq.py
+  s_bff3a807d5000f::t_f1902caba3a238 86,91,99-102,104-105,108-113,115-116,123-126
+megatron/core/extensions/csrc/mxfp4_to_mxfp8.cu
+  s_bff3a807d5000f::t_58d96c5d0faae0 1-118
+megatron/core/extensions/mxfp4_weight_qdq.py
+  s_bff3a807d5000f::t_bae5e01216f6ca 1
+megatron/core/extensions/mxfp4_to_mxfp8.py
+  s_bff3a807d5000f::t_f31120c1ea2afd 1-58,63-67,71-86
+  s_bff3a807d5000f::t_58d96c5d0faae0 70
+  s_bff3a807d5000f::t_15b849734b7fdd 59-62,68-69
+docs/mxfp4_direct_mxfp8.md
+  s_bff3a807d5000f::t_bae5e01216f6ca 1-109
+tests/unit_tests/transformer/moe/test_mxfp4_to_mxfp8.py
+  s_bff3a807d5000f::t_f1902caba3a238 1-110
+  s_bff3a807d5000f::t_15b849734b7fdd 111-124
+megatron/core/transformer/transformer_config.py
+  s_bff3a807d5000f::t_15b849734b7fdd 890
+megatron/core/transformer/moe/experts.py
+  s_bff3a807d5000f::t_58d96c5d0faae0 2015,2017-2020,2051,2053-2055,2058,2246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7fd870f072a69de0c6e664e267c9eb5a17ccd56e",
+  "prompts": {},
+  "sessions": {
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

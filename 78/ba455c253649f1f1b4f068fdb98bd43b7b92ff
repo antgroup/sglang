@@ -1,0 +1,32 @@
+megatron/core/dist_checkpointing/lw_shard/snapshot.py
+  s_8b7aa76f4098c9::t_d8fa9e44f546bb 170,173-178
+  s_8b7aa76f4098c9::t_83db8a19d45237 66
+  s_8b7aa76f4098c9::t_b678ce500cb35f 259-266
+  s_8b7aa76f4098c9::t_e740920c70a7fb 95-99
+  s_8b7aa76f4098c9::t_1a25a1d77f4c64 45-50
+  s_8b7aa76f4098c9::t_38a59f1c04ffa4 179,254-258
+megatron/training/checkpointing.py
+  s_8b7aa76f4098c9::t_bc45b14f667003 1956-1961,1963-1968
+  s_8b7aa76f4098c9::t_12a34b3cbea7a4 821
+megatron/training/arguments.py
+  s_8b7aa76f4098c9::t_25794411630175 528
+  s_8b7aa76f4098c9::t_c8a49ea6b5fc32 527,529-537,541-543,545
+megatron/core/dist_checkpointing/lw_shard/dump.py
+  s_8b7aa76f4098c9::t_40909b00f40d06 74,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78ba455c253649f1f1b4f068fdb98bd43b7b92ff",
+  "prompts": {},
+  "sessions": {
+    "s_8b7aa76f4098c9": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "73dee21c-0cda-4f9b-b60f-b2f332bd194d",
+        "model": "glink/GLM-5.3:glink_domestic"
+      },
+      "human_author": "Ma Jie Yue <jieyue.majy@antgroup.com>"
+    }
+  }
+}

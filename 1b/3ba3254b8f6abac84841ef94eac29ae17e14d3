@@ -1,0 +1,46 @@
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  s_79aa68980deb8f::t_5f8546b53bee9f 1072-1193
+python/pyproject_cpu.toml
+  s_79aa68980deb8f::t_5f8546b53bee9f 66
+python/pyproject_xpu.toml
+  s_79aa68980deb8f::t_5f8546b53bee9f 66
+python/pyproject_npu.toml
+  s_79aa68980deb8f::t_5f8546b53bee9f 67
+python/pyproject_other.toml
+  s_79aa68980deb8f::t_5f8546b53bee9f 67
+python/pyproject.toml
+  s_79aa68980deb8f::t_5f8546b53bee9f 88
+python/sglang/multimodal_gen/runtime/pipelines/diffusers_pipeline.py
+  s_79aa68980deb8f::t_5f8546b53bee9f 296-298,301-313
+python/sglang/multimodal_gen/test/unit/test_pipeline_regressions.py
+  s_79aa68980deb8f::t_5f8546b53bee9f 135-182
+rust/sglang-processor/Cargo.toml
+  s_79aa68980deb8f::t_5f8546b53bee9f 40-42
+python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py
+  s_79aa68980deb8f::t_5f8546b53bee9f 8,79-177,563
+python/sglang/multimodal_gen/test/unit/test_openai_utils.py
+  s_79aa68980deb8f::t_5f8546b53bee9f 7,30,33,470-621
+rust/Cargo.lock
+  s_79aa68980deb8f::t_0cb93e7d30c527 3991,3993,4014,4016,4025,4027,4040,4042
+sgl-router/Cargo.lock
+  s_79aa68980deb8f::t_5cdea0a5c7c77b 3671,3673,3694,3696,3705,3707,3720,3722
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1b3ba3254b8f6abac84841ef94eac29ae17e14d3",
+  "prompts": {},
+  "sessions": {
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5f8546b53bee9f": 3
+  }
+}

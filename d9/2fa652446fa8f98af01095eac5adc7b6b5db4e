@@ -1,0 +1,40 @@
+python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+  s_e5916a8aabdb5a::t_305d3df89384c7 60-76,78-80
+  s_e5916a8aabdb5a::t_f06b5d8b9530c4 60-76
+  s_e5916a8aabdb5a::t_8ef354dd5cd1da 78-80
+  s_be1db62cd409ad::t_3af66914703217 77,81-109
+  s_be1db62cd409ad::t_897d2b194d2378 26-27,156-172,185,221-233
+test/registered/gemm/test_hopper_fp8_block_gemv.py
+  s_e5916a8aabdb5a::t_305d3df89384c7 72-81
+  s_e5916a8aabdb5a::t_f06b5d8b9530c4 72-81
+python/sglang/kernels/jit/csrc/gemm/hopper_fp8_block_gemv.cuh
+  s_be1db62cd409ad::t_3a7fa51650f71c 4-5,9-10,13,40-46,59-110,469-1077
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d92fa652446fa8f98af01095eac5adc7b6b5db4e",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3a7fa51650f71c": 228,
+    "t_897d2b194d2378": 228
+  }
+}

@@ -1,0 +1,69 @@
+.github/workflows/_pr-test-detect-changes.yml
+  s_fd9648b8f9b37f::t_02d8f847b224c3 97-101,109-110,133-134,137-138,163,189
+docker/rocm.Dockerfile
+  s_fd9648b8f9b37f::t_21d889fe1deb8b 76,100,124,148,338,358
+python/sglang/srt/dllm/mixin/scheduler.py
+  s_0dd46b0183cd70::t_1d48c00ad55795 420
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_ceb0b6914ee56e::t_a7a0bfc22488fd 38-45,289-290,312-316,328-337,339-340,344-410,1778-1785,1787-1802,1813-1827,1831,1849,1852-1854,1857,1862-1867,1875-1880
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  s_fd9648b8f9b37f::t_b7dacba908493b 99-100
+sgl-router/REFERENCE.md
+  s_fd9648b8f9b37f::t_62c8b89ce265f3 564-567
+sgl-router/src/server/routes/chat/preparation.rs
+  s_fd9648b8f9b37f::t_12cfb802b983e8 8,398-402,425,855-856,1012,1037,1114-1116
+test/registered/unit/disaggregation/test_pd_admission_and_quarantine.py
+  s_ceb0b6914ee56e::t_bcc13d6d0b19dd 26,52,281,390
+test/registered/unit/disaggregation/test_pd_prehandoff_failure.py
+  s_c0281a5224b9a7::t_641c08296dded6 50,516,530,551,635
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  s_fd9648b8f9b37f::t_e99937dc42968f 14,302
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_0dd46b0183cd70::t_8cf6842277fa04 55,68,469,489,651,662
+test/registered/unit/managers/test_scheduler_health_check_signal.py
+  s_0dd46b0183cd70::t_df6a13e0f22183 16-20,37,101-106
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_0dd46b0183cd70::t_9964988b313310 200,206-209,264,315,323-324,390,410
+test/registered/unit/managers/test_scheduler_sampling_mask_validation.py
+  s_fd9648b8f9b37f::t_e3189b444c2c66 10-15,23,70,85,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3aa274209dbc492128345ff245fc0757577177af",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

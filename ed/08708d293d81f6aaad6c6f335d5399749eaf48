@@ -1,0 +1,29 @@
+docker/ant/sglang-router/04-preserve-upstream-error-protocol.patch
+  s_d0f01a3ac35a30::t_dc0e747b638f15 1-56
+docker/ant/sglang-router/build-wheel.sh
+  s_d0f01a3ac35a30::t_2dee288ee8ace0 7
+docker/ant/sglang-router/tests/test_upstream_error_headers.py
+  s_d0f01a3ac35a30::t_4e669cd2003c64 1-88
+  s_d0f01a3ac35a30::t_4ed4a66d45af13 89-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ed08708d293d81f6aaad6c6f335d5399749eaf48",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2dee288ee8ace0": 18,
+    "t_4e669cd2003c64": 18,
+    "t_dc0e747b638f15": 18
+  }
+}

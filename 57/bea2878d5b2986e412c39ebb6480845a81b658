@@ -1,0 +1,27 @@
+test/registered/kernels/ops/layernorm/test_mhc_fma_h20.py
+  s_17d34898ca0204::t_d011b488ccd75a 1,9-10,16-19,25-26,37,57-59,64
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_17d34898ca0204::t_d011b488ccd75a 822,830,906,1413,1415-1416,1487,1509,1743,1768,1770,1777,1790,1792,1872,1898
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_17d34898ca0204::t_d011b488ccd75a 13
+  s_17d34898ca0204::t_12fb2f92677949 14-18,297-299,307-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "57bea2878d5b2986e412c39ebb6480845a81b658",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d011b488ccd75a": 1680
+  }
+}

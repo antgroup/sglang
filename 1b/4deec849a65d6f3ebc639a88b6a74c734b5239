@@ -1,0 +1,33 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  s_3d09a3e3306d12::t_129396cac7d887 13,854-1228
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  s_3d09a3e3306d12::t_036d6a7d116f30 1305-1748
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  s_3d09a3e3306d12::t_82a123d4230f37 74-106
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_3d09a3e3306d12::t_031c1b1bf81085 32-33,483-599
+python/sglang/srt/layers/attention_residual.py
+  s_3d09a3e3306d12::t_231994ea4b2d71 5-6,24,27-72,1012-1084
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_3d09a3e3306d12::t_b5db104f387714 1476-1507,1624-1629,1631,1667-1676,1966-2002,2368,2371-2375
+python/sglang/srt/model_executor/model_runner.py
+  s_3d09a3e3306d12::t_97c5fabd21e8ee 25,1015-1043
+python/sglang/srt/models/bailing_moe_v3.py
+  s_3d09a3e3306d12::t_41abee0cd09399 9,2437-2449,2711-2858,3064-3073
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1b4deec849a65d6f3ebc639a88b6a74c734b5239",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

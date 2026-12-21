@@ -1,0 +1,31 @@
+docs/frame_cp_testing.md
+  h_3a4b0b9da4f93f 135-166
+megatron/core/models/vision/frame_cp.py
+  h_3a4b0b9da4f93f 8,10-12,18-19,31,47,61-62,122-134,407-491,592-611,620-621,632-635,638,650,655-657
+megatron/core/models/vision/qwen3_vit_model.py
+  h_3a4b0b9da4f93f 38-39,971,977,1265,1295-1302,1315-1329,1347,1363,1370-1384
+tests/unit_tests/models/test_frame_cp_encoder_numerics.py
+  h_3a4b0b9da4f93f 49-51
+tests/unit_tests/models/test_frame_cp_host_metadata.py
+  h_3a4b0b9da4f93f 7,186-209
+tests/unit_tests/models/test_frame_cp_partition.py
+  h_3a4b0b9da4f93f 73,93
+tests/unit_tests/models/test_frame_cp_redistribute.py
+  h_3a4b0b9da4f93f 8,11,18,220-222,240-241,243-246,266,269-270
+tests/unit_tests/models/test_frame_cp_worker_plan.py
+  h_3a4b0b9da4f93f 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb2b2127d407f0286aa2990deddb83643b520b40",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

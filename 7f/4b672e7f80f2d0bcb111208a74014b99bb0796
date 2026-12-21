@@ -1,0 +1,25 @@
+tests/test_dsa_determinism.py
+  s_00f927b749736e::t_a4fe514c7d0c10 518-528
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_00f927b749736e::t_b37bd517e9f1d7 11,403-414
+  s_00f927b749736e::t_a4fe514c7d0c10 387-402,415
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_00f927b749736e::t_56f1138c6e0d88 34,3006-3007,3016-3017,3118-3120,3271-3274,3311-3316
+  s_00f927b749736e::t_713abaa169b5b7 3293,3295,4638-4640
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7f4b672e7f80f2d0bcb111208a74014b99bb0796",
+  "prompts": {},
+  "sessions": {
+    "s_00f927b749736e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ced6-1d22-72b0-90da-a7d2e2f52ba8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

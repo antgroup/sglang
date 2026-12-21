@@ -1,0 +1,23 @@
+tests/unit_tests/transformer/test_powlu_deterministic_dispatch.py
+  s_b128fa02f29431::t_0c3cadfd2083c1 61,88
+  s_b128fa02f29431::t_5d461d5b85708d 20-55,66,70
+  s_b128fa02f29431::t_6c809a214ecad0 59,73,81
+  s_b128fa02f29431::t_f2a94638be2541 56-58,60,62-65,67-69,71-72,74-80,82-87
+  s_b128fa02f29431::t_eb24af25048cdc 17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0e78394ce650aa40a5606c977714c6d36f6dafcc",
+  "prompts": {},
+  "sessions": {
+    "s_b128fa02f29431": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b67e-2734-7b81-bf2e-0967019d522a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

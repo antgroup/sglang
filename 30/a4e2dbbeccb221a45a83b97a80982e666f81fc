@@ -1,0 +1,91 @@
+python/sglang/srt/layers/moe/topk.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 52,365-412,1669,1736,2905,3060-3067,3217-3218
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 871-888
+python/sglang/kernels/jit/csrc/moe/route_warp.cuh
+  s_350d7c6becf456::t_7ff12c8eb97fd5 58-59,127-128,164-168,351-352,371-392,439-445,496-499
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 65,71,182,227-252,376-377,656-667,669-688,1597-1603,1623-1626,1743-1755,1789,1791,1793,2345-2364
+python/sglang/srt/multimodal/dsv41/vl_routing.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 7,14,65-67,83,97-98
+test/manual/dsv4/check_w2_prefill_h20.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 1-502
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 799-801,805,812-828
+python/sglang/srt/model_executor/forward_context.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 60-62
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 6,28-63
+  s_350d7c6becf456::t_dac06f0bf28ff8 64-65
+python/sglang/kernels/ops/communication/__init__.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 125-131,142-151
+  s_350d7c6becf456::t_85e95220c3f3e8 152
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 49-52,142,307,323,329-332,345,433-438,517-523
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 59-79,146,266-274
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 673-697,847,863-866,878-886,946
+python/sglang/kernels/ops/moe/__init__.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 235-243
+python/sglang/kernels/jit/csrc/deepseek_v4/hash_topk.cuh
+  s_350d7c6becf456::t_7ff12c8eb97fd5 30-31,34,39-40,53-64,107,109,118-129,166-175,187-188
+python/sglang/kernels/ops/moe/dsv4.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 28,30-34,36,39,99-100,104-105,126-144
+test/manual/dsv4/check_w2_decode_h20.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 1-723
+python/sglang/srt/layers/quantization/fp8.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 405,497,505,510-522,545-547,610
+python/sglang/kernels/ops/layernorm/mhc_mix_sm90.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 30,395-404,411-427,453-492,540-547,588,632-639,728-733,885
+python/sglang/srt/models/deepseek_v4_boundary.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 8,15,37-38,565-574,582-596,605-606
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 61-99
+  s_350d7c6becf456::t_27e25eea53cc1b 60
+python/sglang/kernels/ops/moe/moe_route_warp.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 61,75,77,82,153,177,198
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 8-10,32,34,104,111,137-143,243-257,274-276,283-287,292,428-432,473,502,510-511,535
+test/registered/unit/models/test_dsv41_w2_decode_opts.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 1-464
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm.cuh
+  s_350d7c6becf456::t_7ff12c8eb97fd5 50-51,301-302,324-332,373,565,573-574,617-620,626-627,640-643,680-690
+  s_350d7c6becf456::t_2be522b152de35 691
+python/sglang/kernels/ops/moe/moe_align_pair.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 1-113
+python/sglang/srt/layers/dp_attention.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 803,825,839-843,845,858,928-932,942,963-964,969-970,979,1107,1130-1148,1218,1230-1233,1331-1338,1506,1557,1591,1600
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 12,27,278,281-289
+test/registered/unit/models/test_dsv41_w2_prefill_opts.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 1-317
+python/sglang/srt/models/deepseek_v4.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 4854,4857,4860-4865
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 68-69,102-104,239,294,303-304,351-360,424,508-509
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 1-167
+python/sglang/srt/layers/moe/hash_topk.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 18,23,245,251-261,269,340-344
+python/sglang/srt/layers/moe/moe_runner/triton_utils/moe_align_block_size.py
+  s_350d7c6becf456::t_7ff12c8eb97fd5 32-64,148-149
+python/sglang/srt/environ.py
+  s_350d7c6becf456::t_5ff0b68e03effd 2369-2374,2378-2381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30a4e2dbbeccb221a45a83b97a80982e666f81fc",
+  "prompts": {},
+  "sessions": {
+    "s_350d7c6becf456": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24274-bc86-7ee0-aa66-bda719f2b0b4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

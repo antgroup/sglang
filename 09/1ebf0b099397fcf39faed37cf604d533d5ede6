@@ -1,0 +1,51 @@
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_7a64d91f26e78a::t_06ad39aff2a1dc 146-155,157,281,285,324-329,339-344,353,367,377-378,383-386
+  s_7a64d91f26e78a::t_02b38c48c6649a 162-164
+3rdparty/deepgemm/ling-tp8-w13-powlu.patch
+  s_7a64d91f26e78a::t_85ab2c9dfc8018 1-174
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_7a64d91f26e78a::t_02b38c48c6649a 95-99,103-105
+  s_7a64d91f26e78a::t_65f2481d055462 48-57,71,94,100-102
+python/sglang/kernels/jit/csrc/bailing_v3/tp8_router_quant.cuh
+  s_7a64d91f26e78a::t_4e8d3f89a08194 27-30,97-107,139-141,177-181,204-215,240-243
+3rdparty/deepgemm/stage_tp8_w13.py
+  s_7a64d91f26e78a::t_f818a36dfce6fc 1-53
+python/sglang/kernels/ops/moe/ling_tp8_decode.py
+  s_7a64d91f26e78a::t_dd906782125241 141-143
+  s_7a64d91f26e78a::t_02b38c48c6649a 162-173,180-185,188-193,198-209,212-214,232-241
+  s_7a64d91f26e78a::t_63f118fcc6c62a 60,137-140,144-161,174-179,186-187,194-197,210-211,215-230,274
+benchmark/kernels/ling_tp8_decode/check_w13.py
+  s_7a64d91f26e78a::t_2ebd8794b8ae4c 1-140
+3rdparty/deepgemm/README.md
+  s_7a64d91f26e78a::t_f483bc5694114f 1-49
+test/registered/jit/test_ling_tp8_decode.py
+  s_7a64d91f26e78a::t_54b4a523023566 5,13,231-251,255,258,282,295-299,301,304-310,328,335,343,348-356
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "091ebf0b099397fcf39faed37cf604d533d5ede6",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06ad39aff2a1dc": 1033,
+    "t_2ebd8794b8ae4c": 1033,
+    "t_4e8d3f89a08194": 1033,
+    "t_54b4a523023566": 1033,
+    "t_63f118fcc6c62a": 1033,
+    "t_65f2481d055462": 1033,
+    "t_85ab2c9dfc8018": 1033,
+    "t_dd906782125241": 1033,
+    "t_f483bc5694114f": 1033,
+    "t_f818a36dfce6fc": 1033
+  }
+}

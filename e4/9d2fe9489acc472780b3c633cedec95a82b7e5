@@ -1,0 +1,26 @@
+tools/dynamic_cp/dsa_last_layer/run.sh
+  s_7823cef7a50024::t_3cfddeeb1d69d0 1-3,11-18,34-54
+  s_7823cef7a50024::t_c0b0598e46eb3b 4-10,19-33
+tools/dynamic_cp/dsa_last_layer/self_test.py
+  s_7823cef7a50024::t_6888d316d466bf 26,38
+  s_7823cef7a50024::t_3cfddeeb1d69d0 1-25,27-37,39-140
+tools/dynamic_cp/dsa_last_layer/sitecustomize.py
+  s_7823cef7a50024::t_3cfddeeb1d69d0 1-62,64,66,69-73,80-90,93-189,195,204-289,296-367
+  s_7823cef7a50024::t_5418671321c775 63,65,67-68,74-79,91-92,190-194,196-203,290-295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e49d2fe9489acc472780b3c633cedec95a82b7e5",
+  "prompts": {},
+  "sessions": {
+    "s_7823cef7a50024": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf87-ce45-7040-9c7e-c4ff4fde9746",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}
