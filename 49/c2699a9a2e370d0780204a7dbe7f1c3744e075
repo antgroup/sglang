@@ -1,0 +1,84 @@
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_e4f6b4e83692e9::t_d269c132b927db 40-42,46-51,86-93
+  s_e4f6b4e83692e9::t_a703f46eaad6d1 116,120,164,180,233-235,266
+  s_e4f6b4e83692e9::t_7c8d2a6b399266 52,117,196-198,230,267
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 85,94,111-115,149-159,173-179,185-194,262-265
+benchmark/kernels/ling_csa/bench_block_gather.py
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 13-15,45-48,57-59,62,69,71,73-75,79,81-85,87,92-95,103-112,116-130,140-142
+  s_e4f6b4e83692e9::t_205d2e363b3ccc 65-68,97
+  s_e4f6b4e83692e9::t_b7d4054075e81f 1-12,16-44,49-56,60-61,63-64,70,72,76-78,80,86,88-91,96,98-102,113-115,131-139,143-146
+python/sglang/kernels/ops/attention/ling_csa_block_gather.py
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 9-20,27-29,33-37,44-52,58-67
+  s_e4f6b4e83692e9::t_a703f46eaad6d1 1-8,21-26,30-32,38-43,53-57,68-69
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_e4f6b4e83692e9::t_a703f46eaad6d1 310,321-322,333,335,339-340,346
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 323-325,327-332,336-338,341-345
+test/registered/kernels/ops/attention/test_ling_csa_block_gather.py
+  s_e4f6b4e83692e9::t_fa3fd7f1c745e2 33,58
+  s_e4f6b4e83692e9::t_971c459fc40fe4 2,21-32,34-39,49,52,54-55,57,59-60,71-73,75-76,89-90
+  s_e4f6b4e83692e9::t_b7d4054075e81f 1,3-20,91-98,116-122,126-127,134-137,139-141,143,147-148,152-163
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 99-115,123-125,128-133,138,142,144-146,149-151
+  s_e4f6b4e83692e9::t_c836ecaf8b6c23 40-48,50-51,53,56,61-70,74,77-88
+test/registered/kernels/ops/attention/test_ling_csa_id_map.py
+  s_e4f6b4e83692e9::t_44995a17b6b830 45-47,66-68,73-75,85-87
+  s_e4f6b4e83692e9::t_8ddb3222b54c29 59
+  s_e4f6b4e83692e9::t_f4177bcce2b04c 1-44,48-58,60-65,69-72,76-84,88-92
+python/sglang/kernels/ops/attention/ling_csa_id_map.py
+  s_e4f6b4e83692e9::t_8ddb3222b54c29 69
+  s_e4f6b4e83692e9::t_44995a17b6b830 10-26,40-42,70-73,83-98
+  s_e4f6b4e83692e9::t_8d9912bcd387c9 1-9,27-39,43-68,74-82,99-100
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_e4f6b4e83692e9::t_8d9912bcd387c9 8-9,275-290
+benchmark/kernels/ling_csa/bench_id_map.py
+  s_e4f6b4e83692e9::t_be72c396615dd8 43-44,48-57,97
+  s_e4f6b4e83692e9::t_f4177bcce2b04c 1-42,45-47,58-59,66-67,74,78-79,83-89,104-107
+  s_e4f6b4e83692e9::t_44995a17b6b830 60-65,68-73,75-77,80-82,90-96,98-103
+test/registered/unit/layers/test_ling_csa_backends.py
+  s_e4f6b4e83692e9::t_d3f28f1e399ca0 430
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_e4f6b4e83692e9::t_97b965cbddc4a9 118-124,130-133,139-142,149-150,154,161-168,172,176-178,182
+  s_e4f6b4e83692e9::t_d269c132b927db 125-129,134-138,143-148,151-153,155-160,169-171,173-175,179-181
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_5db1957e30068c 1524
+  s_e4f6b4e83692e9::t_7c8d2a6b399266 1525-1526
+  s_e4f6b4e83692e9::t_8d9912bcd387c9 1523
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_e4f6b4e83692e9::t_d269c132b927db 351-361,378-393,603-605,607-614,617-629,634-643,645-659
+  s_e4f6b4e83692e9::t_f62b97482601e7 714-715,724-725
+  s_e4f6b4e83692e9::t_4d5dac333d2874 411-416
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 239-241,475-482,484-486,729-733
+  s_e4f6b4e83692e9::t_3dd6628b77cc19 38-49,349-350,362-377,394-410,417-426,513,517-520,562,577-579,599-602,606,615-616,630-633,644,695,697,720-721,764
+  s_e4f6b4e83692e9::t_5db1957e30068c 171,177-188,210,236,449,469,561,682,693-694,718-719,763,775,788,807
+  s_e4f6b4e83692e9::t_8592f73b6344b6 427
+benchmark/kernels/ling_csa/bench_score_select.py
+  s_e4f6b4e83692e9::t_1db1af92bcefd3 1-32,40-59,67-70,72,83-86,88-95,108,110-123,128-134,136-146,178-182,186-194
+  s_e4f6b4e83692e9::t_b6f9dc3b6658dd 33-39,60-66,71,73-82,87,96-107,109,124-127,135,147-177,183-185
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_e4f6b4e83692e9::t_7c8d2a6b399266 46,90,105
+  s_e4f6b4e83692e9::t_d269c132b927db 39-45,63-65,99-104
+python/sglang/srt/layers/attention/ling/csa_row_split.py
+  s_e4f6b4e83692e9::t_f62b97482601e7 7-9
+  s_e4f6b4e83692e9::t_ff84ba6b12db4d 130-132
+  s_e4f6b4e83692e9::t_a703f46eaad6d1 128-129,133-138
+test/registered/unit/layers/test_ling_csa_workspace.py
+  s_e4f6b4e83692e9::t_7c8d2a6b399266 114
+benchmark/kernels/ling_csa/bench_score_subchunks.py
+  s_e4f6b4e83692e9::t_5abc102a27ac12 1,7,14,16-17
+  s_e4f6b4e83692e9::t_b6f9dc3b6658dd 2-6,8-13,15,18-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "49c2699a9a2e370d0780204a7dbe7f1c3744e075",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

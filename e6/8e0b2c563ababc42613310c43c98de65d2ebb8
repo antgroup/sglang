@@ -1,0 +1,42 @@
+python/sglang/kernels/ops/attention/dsv4/candidate_blocks.py
+  h_0eaad948cda463 176-178
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_0eaad948cda463 20,334,406-407,419-451,472,475-477,491-512,517,713,749,757
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  h_0eaad948cda463 282-287,296-297,325,345-357,368-371,492-493,547,554-555,607-609,612-619,621,633-641
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 147-150,963-964,1027-1055,1065-1066,1068
+python/sglang/srt/environ.py
+  h_0eaad948cda463 889-895,2416-2427
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_0eaad948cda463 124-127,129-131
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_0eaad948cda463 23,41,58-59,74-77,80-87,102-110,127-143,166,246-248,257,278,305,308-309,311-313,320-334,336,339,341,346-350,356,363-385,393,397-399,539-541,552-566
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 1275-1279,1882,1886-1887,1890-1929,1931,1935,1940,1952,1972-1973,1977-1980,1995,2004-2015,2025-2034,2055,2218-2222,2369,2491-2494,2533-2535,2578,2590-2595,2636,2648,2695,2707,2714,2721-2723,2922
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 471-476,546-548,1503-1505,5061-5067,5072-5092,5097-5099,5130-5131,5142-5158,5173-5176,5178-5184,5228-5237,5313-5325,5343-5345,5352-5353,5363,5365-5383,5416-5418,5433-5439,5468-5470,5480,5487,5513-5515
+python/sglang/srt/mem_cache/prefill_budget.py
+  h_0eaad948cda463 332-347,595-608,1264-1283
+python/sglang/srt/mem_cache/radix_cache.py
+  h_0eaad948cda463 168-169
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 2115-2119,2235,2237-2253,2374-2378
+python/sglang/srt/models/deepseek_v4_v23_prefill_opts.py
+  h_0eaad948cda463 30,39-163,178,183-187,210-222,224-231,234-272,274-276,279-280,285-288
+test/registered/unit/models/test_v24_w4_prefill_indexer_opts.py
+  h_0eaad948cda463 1-968
+test/registered/unit/models/test_v24_w4_prefill_sched_opts.py
+  h_0eaad948cda463 1-1053
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e68e0b2c563ababc42613310c43c98de65d2ebb8",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

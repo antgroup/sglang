@@ -1,0 +1,54 @@
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_9c80e32fe88dc3 504,507-512,518-527
+  s_f5a50be0fc3a60::t_0926564b8c53ac 503,517,528-529
+  s_f5a50be0fc3a60::t_0d3ece6903c840 505-506,513-516,530-536
+test/registered/unit/models/test_bailing_vl_loader.py
+  s_f5a50be0fc3a60::t_bc5a60335c94a5 137-138,145-146
+python/sglang/kernels/ops/attention/ling_mha_prefix_projection.py
+  s_f5a50be0fc3a60::t_d8fb3c7e3c08fa 1-87
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_0926564b8c53ac 38,129-143,230
+test/registered/attention/test_ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_180996b89aac96 274-306
+  s_f5a50be0fc3a60::t_54d86878ecdafb 96-97
+  s_f5a50be0fc3a60::t_e7ef07c99dade5 107-110
+  s_f5a50be0fc3a60::t_18f2ec62ae10da 86-95,98-106,111-112
+python/sglang/kernels/ops/attention/__init__.py
+  s_f5a50be0fc3a60::t_7f36a695a0e671 91-102
+  s_f5a50be0fc3a60::t_595ea794c7af3e 89-90
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_f5a50be0fc3a60::t_114e0ee76d3d45 74,76-81,83-84,86-99,103-125,337-341,343,525-526,583,609-610,627-629,631-645,647
+  s_f5a50be0fc3a60::t_bc5a60335c94a5 75,85,100-102
+  s_f5a50be0fc3a60::t_0926564b8c53ac 82,646,659
+python/sglang/srt/models/bailing_moe_v3.py
+  s_f5a50be0fc3a60::t_114e0ee76d3d45 2000-2006,2009
+  s_f5a50be0fc3a60::t_bc5a60335c94a5 389-401,457-458,465-466,474,1943,2007-2008,2010-2014
+python/sglang/srt/environ.py
+  s_f5a50be0fc3a60::t_114e0ee76d3d45 1422
+python/sglang/srt/layers/attention/ling_fp8_prefill.py
+  s_f5a50be0fc3a60::t_53a6e0d1292d80 102
+  s_f5a50be0fc3a60::t_77bf3cb9ea71f5 18,22-25,28-34,46-47,54,97-101,103-104
+  s_f5a50be0fc3a60::t_507bca6a1752e6 48-53
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_f5a50be0fc3a60::t_c580577e8bcc81 349,407-412,1624-1626,1629-1632
+  s_f5a50be0fc3a60::t_e7ef07c99dade5 1627-1628
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_f5a50be0fc3a60::t_0993b498b61850 220,307-311,1580-1581,1585
+  s_f5a50be0fc3a60::t_e7ef07c99dade5 1582-1584
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "86df040752252b10b4a664a3b939bcdb32af3899",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

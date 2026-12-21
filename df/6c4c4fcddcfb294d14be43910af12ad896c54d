@@ -1,0 +1,41 @@
+tests/unit_tests/models/test_vision_cp_performance.py
+  s_af48726f980579::t_302692cfc9d208 193
+  s_af48726f980579::t_6a4e83cb190bbb 378-387,462-464,484-486,514-516,536-538
+  s_af48726f980579::t_591fa0ffcf5def 70,114,202,222,293,312,327,374-377,388-461,465-483,487-513,517-535,539-555
+  s_af48726f980579::t_ebceb090806a72 152-153,160-162,170-172
+  s_af48726f980579::t_c84668b0c4b5ce 556-557
+tests/unit_tests/models/test_frame_cp_redistribute.py
+  s_af48726f980579::t_ebceb090806a72 116,176,236-239,242,244,247,249-250,258,305,309,328,346-347,349-350,354-355
+megatron/core/models/vision/frame_cp.py
+  s_af48726f980579::t_48e4b3b7e55d69 27-28,53,55-56,632,653-656,664,668,676-677,685,688,695
+megatron/core/models/vision/qwen3_vit_model.py
+  s_af48726f980579::t_4351462685cf61 1530-1532,1535,1542
+  s_af48726f980579::t_48e4b3b7e55d69 974,980,1522-1527,1540,1552-1559,1563-1564
+docs/frame_cp_testing.md
+  s_af48726f980579::t_ebceb090806a72 3-20,23-62
+  s_af48726f980579::t_4351462685cf61 21-22
+megatron/core/vision_cp_performance.py
+  s_af48726f980579::t_11921a974da50c 4-5,12-19,62,64,89-109,122-124,133-141,145-152,159-164,172-173,179-180,186-189,196-197,200-201,212-216,222-225,236,239,242-249,266-269,275-293,315,318,325-326,335,340,345,414-416,433-434,443-444
+  s_af48726f980579::t_302692cfc9d208 589
+  s_af48726f980579::t_6a4e83cb190bbb 110-121,125-132,142-144,153-158,165-171,174-178,181-185,193-195,217-221,270-274,327-334
+  s_af48726f980579::t_48e4b3b7e55d69 20-23,29-31,460,487,514,536,552,577
+tests/unit_tests/models/test_frame_cp_collectives.py
+  s_af48726f980579::t_591fa0ffcf5def 54
+  s_af48726f980579::t_ebceb090806a72 34-35,146,160-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "df6c4c4fcddcfb294d14be43910af12ad896c54d",
+  "prompts": {},
+  "sessions": {
+    "s_af48726f980579": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f38-8aab-7b60-b40b-985d17ff9736",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+megatron/core/transformer/moe/dy_offload_buffer.py
+  s_938b49c580341f::t_641de35678e6aa 161-162
+megatron/core/transformer/moe/fused_moe_transport.py
+  s_938b49c580341f::t_45df24700f8a89 9-10,60-64,66-86,106-114
+  s_938b49c580341f::t_d8dc986052257d 115
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_938b49c580341f::t_f5182f2ef9fc98 89-91,587-591,614-625,627
+megatron/core/memory/handoff.py
+  s_938b49c580341f::t_1ca19ba701be02 1-283,288-354
+  s_938b49c580341f::t_410f13ccd655f4 284-287
+megatron/core/memory/__init__.py
+  s_938b49c580341f::t_d8c676d8cf7bf5 3,18-24,38,42,53-56,58-62
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_938b49c580341f::t_7fd70cf056c07b 1521-1522,1554-1555,1640-1642,1700-1701,2004-2005
+megatron/core/transformer/moe/fused_a2a.py
+  s_938b49c580341f::t_d9a72f22a4d2ce 40
+  s_938b49c580341f::t_20ee3ac064081a 741-742,769,778-783,790,798-803,810-812,827,837,839-845,852,854-859
+  s_938b49c580341f::t_0da22c294bb887 995-996,1025-1030,1043,1045,1065,1067-1071,1073-1079,1121-1126,1133,1135-1140,1179-1184,1186,1188-1191,1231-1236,1238,1240-1244
+  s_938b49c580341f::t_285b20b635f5ef 437-438,461-464,474-478,486-487,493-503,516-518,532,534-536,549,570,579,643,653,655-661,668,670-675,692-693,702-708,715,717-722
+tests/unit_tests/memory/test_handoff.py
+  s_938b49c580341f::t_2e225354750861 1-218,221-411,415-812
+  s_938b49c580341f::t_634b23bcdd713c 219-220,412-414
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_938b49c580341f::t_dae6f36bd05bb2 796-799
+tests/unit_tests/memory/test_record_stream_guard.py
+  s_938b49c580341f::t_6c72f207bb4fde 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a7889d5aba3f05487c2fc29f8d097f61a450367f",
+  "prompts": {},
+  "sessions": {
+    "s_938b49c580341f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a26a1a-2d4e-7488-913b-0efd68024558",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

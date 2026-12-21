@@ -1,0 +1,57 @@
+test/registered/unit/managers/test_prefill_adder.py
+  s_d46c0cda45f38d::t_5db80037f7ad77 185-194
+  s_d46c0cda45f38d::t_813f185510fce0 198-199
+  s_d46c0cda45f38d::t_69a3175ec7a21a 128
+  s_d46c0cda45f38d::t_1a06a6ba1bc3c4 6,13,151-184,195-197,200-205
+  s_d46c0cda45f38d::t_a86b71183c3f67 206
+python/sglang/srt/managers/schedule_policy.py
+  s_d46c0cda45f38d::t_618c59948d2528 645-647,737-743
+python/sglang/srt/managers/utils.py
+  s_d46c0cda45f38d::t_5db80037f7ad77 253-257
+  s_d46c0cda45f38d::t_618c59948d2528 222-227,233,235-236,243-247,251,262
+python/sglang/srt/managers/scheduler.py
+  s_d46c0cda45f38d::t_618c59948d2528 2262-2275,2298,2714,3041,3532-3534,3552-3561,3563-3564
+  s_d46c0cda45f38d::t_813f185510fce0 3043
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d46c0cda45f38d::t_813f185510fce0 1411,1413
+  s_d46c0cda45f38d::t_618c59948d2528 1412,1414-1420
+  s_30058120465a37::t_9b429454c0f298 1410
+test/registered/unit/managers/test_scheduler_init_req_max_new_tokens.py
+  s_d46c0cda45f38d::t_1a06a6ba1bc3c4 133-134,140-153,159-165
+  s_d46c0cda45f38d::t_69a3175ec7a21a 119-121,127,132,166-182,198-199,205-212,214-221,229-231
+  s_d46c0cda45f38d::t_813f185510fce0 135-137,154-158,183-197
+  s_d46c0cda45f38d::t_5db80037f7ad77 72,126,129
+python/sglang/srt/managers/tp_worker.py
+  s_d46c0cda45f38d::t_618c59948d2528 540-544,546
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "849ad1cf0931948f6b297ed910f4273223dcc157",
+  "prompts": {},
+  "sessions": {
+    "s_30058120465a37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa5b-84d0-7bb3-bb12-e65ce1a340d1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    },
+    "s_d46c0cda45f38d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dd2-3c45-70d1-87b1-93e0d057256c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a06a6ba1bc3c4": 7,
+    "t_5db80037f7ad77": 7,
+    "t_618c59948d2528": 7,
+    "t_69a3175ec7a21a": 7,
+    "t_813f185510fce0": 7
+  }
+}

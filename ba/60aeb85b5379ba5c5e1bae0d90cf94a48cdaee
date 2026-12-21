@@ -1,0 +1,30 @@
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_1d635ecd767a49 45,56
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 162-163,188-195,217-220,1036-1039,1059,1069-1073,1075-1079,1081-1086,1096-1099,1115,1117-1118
+python/sglang/srt/layers/prefill_workspace.py
+  h_1d635ecd767a49 1-35
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 17,395-396,412-421,425,439,441,443,445-446,459,461-465,467-494,499-500,505-509,511-516,522-536,543
+python/sglang/srt/model_executor/runner/eager_runner.py
+  h_1d635ecd767a49 275,322
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 139,266,282,1416,1729
+python/sglang/srt/runtime_context.py
+  h_1d635ecd767a49 488,521
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 2469-2480,5280-5285
+test/registered/kernels/ops/moe/test_minimax_quant_scatter.py
+  h_1d635ecd767a49 28,31,238-246,270-271,279,289-290,295,306-318,560,623-629,632,636,658,664-665,669
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ba60aeb85b5379ba5c5e1bae0d90cf94a48cdaee",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

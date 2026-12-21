@@ -1,0 +1,43 @@
+python/sglang/kernels/jit/csrc/distributed/glm53_moe_finalize.cuh
+  s_17d34898ca0204::t_4f7f0c7535b90d 19-21,153-159
+python/sglang/kernels/jit/utils/compile/cache.py
+  s_17d34898ca0204::t_fdcafeeb6f4926 472-475
+python/sglang/kernels/ops/attention/dsa/tilelang_kernel.py
+  s_17d34898ca0204::t_b275a38728bda8 1507,1543-1551,1557,1776,1850-1852,1858-1859
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_17d34898ca0204::t_3cc6bde43ade54 83-88,180,182-188,250-258
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_17d34898ca0204::t_b5232e56384d9f 11-12,822,830,902-908,1147,1165-1171,1192,1422,1424-1425,1496-1505,1507-1508,1510-1520,1633-1647,1649-1650,1652-1655,1657-1659,1661-1662,1664-1665,1667,1673-1678,1765,1790-1799,1812,1814,1894-1900,1920
+python/sglang/kernels/ops/moe/glm53_router288.py
+  s_17d34898ca0204::t_422537fae9c067 43,45,53,110-179,181-183,237-238
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_17d34898ca0204::t_df1d0c8c78b542 300
+python/sglang/srt/layers/moe/moe_runner/glm53_h20_tuning.py
+  s_17d34898ca0204::t_ee60e02f113f27 270-271,289-305,309,326-353
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_17d34898ca0204::t_2ee5525e6ba664 38,289-294,299-308
+test/registered/kernels/ops/layernorm/test_mhc_fma_h20.py
+  s_17d34898ca0204::t_b2c1dc80370edc 1-70
+test/registered/kernels/test_dflash_ring_slot.py
+  s_17d34898ca0204::t_07c300156d34f6 1-77
+test/registered/kernels/test_jit_cache.py
+  s_17d34898ca0204::t_818d55b5a46c95 85-107
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_17d34898ca0204::t_f9862796c7be6d 401-447
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fda70ef74d3d2bcd5372f6cdc756cbef7f2955cf",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

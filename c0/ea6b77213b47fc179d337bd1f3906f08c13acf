@@ -1,0 +1,57 @@
+test/registered/unit/models/test_bailing_moe_v3_dsa_weight_fusion.py
+  s_41ccd79a07a775::t_8b81019a23bc24 42
+test/manual/test_dcp94l_trace_breakdown.py
+  s_41ccd79a07a775::t_fbbf40d15ab690 132,135-136,156-162,193-198
+  s_41ccd79a07a775::t_facc0202a7e873 80-84,117,126,128-131,133,137-145,147,151-152,185-187,391-394
+  s_41ccd79a07a775::t_c098fe7a614a99 11,14,66-79,85-90,93-100,102-110,114-116,146,163-181,183-184,191,199-205,383-384,386-390
+  s_41ccd79a07a775::t_92f5e441119602 92,101,111-113,118-125,127,134,148-150,153-155,182,188-190,192,212,280
+test/registered/unit/models/test_bailing_moe_v3_maxx_port.py
+  s_41ccd79a07a775::t_8b81019a23bc24 41
+test/registered/unit/models/test_bailing_moe_v3_shared_padding.py
+  s_41ccd79a07a775::t_d99a171cc161d6 99-100,156-157,172,179-182,203-204,206,208,210-211,222-224,231,256
+  s_41ccd79a07a775::t_4812880fdcad1f 194-197,232-234,245,249
+  s_41ccd79a07a775::t_c1b8c8a874abbe 4,173-178,183-193,198-201,205,207,209,212-214,225-230,236-238,254-255
+  s_41ccd79a07a775::t_bb4790909abca1 202,215-221,235,239-244,246-248,250-253
+  s_41ccd79a07a775::t_8b9ffdfc873534 257
+DCP94L_PLAN.md
+  s_41ccd79a07a775::t_9c9087d5f0b245 3442-3463,3465-3467,3469-3474
+  s_41ccd79a07a775::t_0aa5c944eafc4b 3464,3468,3475
+scripts/dcp94l_trace_breakdown.py
+  s_41ccd79a07a775::t_aab182131c60c9 189,191,212,219-221,223,242,260-263,266-270,276-278,283-287,311,374,388-390
+  s_41ccd79a07a775::t_975df2af3044c9 6,15,58,208-209,213,216-218,222,238-239,244-245,248-251,255-257,273-275,279-282,288-294,300,309-310,364-373,375-377,381-387,392,413
+  s_41ccd79a07a775::t_d890a7f66eb5da 214-215,240-241,243,246-247,252-254,258-259,264-265,271-272,391
+  s_41ccd79a07a775::t_63f8feb0a4e411 210-211,224-237,400-401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c0ea6b77213b47fc179d337bd1f3906f08c13acf",
+  "prompts": {},
+  "sessions": {
+    "s_41ccd79a07a775": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29697-e0bd-7ce0-8707-3c5f0646431b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0aa5c944eafc4b": 2,
+    "t_4812880fdcad1f": 2,
+    "t_63f8feb0a4e411": 2,
+    "t_8b81019a23bc24": 2,
+    "t_92f5e441119602": 2,
+    "t_975df2af3044c9": 1,
+    "t_9c9087d5f0b245": 2,
+    "t_aab182131c60c9": 2,
+    "t_bb4790909abca1": 2,
+    "t_c098fe7a614a99": 1,
+    "t_c1b8c8a874abbe": 2,
+    "t_d890a7f66eb5da": 2,
+    "t_d99a171cc161d6": 1,
+    "t_facc0202a7e873": 2,
+    "t_fbbf40d15ab690": 2
+  }
+}

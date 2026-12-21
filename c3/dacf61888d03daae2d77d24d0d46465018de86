@@ -1,0 +1,43 @@
+test/registered/unit/layers/attention/test_mla_kv_gather.py
+  s_296d3c86bb22a7::t_77b10f37b89eb1 15,75-76,78,80,82,84,95,99
+  s_296d3c86bb22a7::t_a3fd381a01e073 77,79,81,83,85-94
+  s_296d3c86bb22a7::t_caa381b520df22 98,100
+python/sglang/srt/layers/attention/mla_kv_gather.py
+  s_296d3c86bb22a7::t_a3fd381a01e073 47-48
+  s_296d3c86bb22a7::t_77b10f37b89eb1 40-46,53
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_296d3c86bb22a7::t_c1504eadca7755 217-225,233,247,254-265,269-271,278-282
+test/registered/attention/test_ling_csa_prefill_cp_sm100.py
+  s_296d3c86bb22a7::t_fd8d0165484519 19,77,184-186,189-199,201-202,234,283
+  s_296d3c86bb22a7::t_2af23a0511b273 213-215
+  s_296d3c86bb22a7::t_c8191bdd9f6e82 1,200,203-212,216-217
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_296d3c86bb22a7::t_a3fd381a01e073 223-224,794-795,799-800,802-803
+  s_296d3c86bb22a7::t_1d1751083f93f5 157,159-165,186-193,837-839,1022-1028,1091,1207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c3dacf61888d03daae2d77d24d0d46465018de86",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d1751083f93f5": 5,
+    "t_2af23a0511b273": 5,
+    "t_77b10f37b89eb1": 5,
+    "t_a3fd381a01e073": 5,
+    "t_c1504eadca7755": 5,
+    "t_c8191bdd9f6e82": 5,
+    "t_caa381b520df22": 5,
+    "t_fd8d0165484519": 5
+  }
+}

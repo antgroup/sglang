@@ -1,0 +1,58 @@
+megatron/core/fp8_utils.py
+  s_792516ced50c7b::t_62bd1fad9281c0 575-584
+tests/unit_tests/transformer/test_expert_weight_precision.py
+  s_792516ced50c7b::t_a80b6115ff554f 1,44-45,47-49,53,57,59
+  s_792516ced50c7b::t_62bd1fad9281c0 4,8-9,23,32-34,41
+  s_792516ced50c7b::t_f732069ff4d39c 5
+  s_792516ced50c7b::t_b77e13f359afec 6-7,46,50-52,55
+  s_bff3a807d5000f::t_6a2b5f7a9e1979 2-3,10-13,15-21,24-27,29,31,35-36,38-39,42-43,54,56,58,60-63
+  s_604a110f237ced::t_97831f667a3afc 14,22,28,30,37,40
+megatron/core/transformer/transformer_config.py
+  s_792516ced50c7b::t_a80b6115ff554f 2317-2319,2324,2328,2333,2337
+  s_bff3a807d5000f::t_78e13d74612b55 1057-1059,1061-1062,1064-1065
+  s_604a110f237ced::t_fc61e07d21b11e 1060,1063
+  s_792516ced50c7b::t_62bd1fad9281c0 2320-2321,2323,2325,2329-2330,2332,2334
+  s_792516ced50c7b::t_e1733ef3489157 2338
+  s_792516ced50c7b::t_b77e13f359afec 2286-2290,2300,2305,2309,2314,2322,2326-2327,2331,2335-2336
+megatron/core/transformer/moe/experts.py
+  s_604a110f237ced::t_fc8b91d55a5373 1009
+  s_792516ced50c7b::t_b5fe223c9f9915 1010-1013
+  s_bff3a807d5000f::t_78e13d74612b55 1008
+  s_792516ced50c7b::t_fe23e30fdb9a11 1007,1015
+  s_792516ced50c7b::t_62bd1fad9281c0 134
+megatron/training/arguments.py
+  s_bff3a807d5000f::t_78e13d74612b55 1716-1717,1719,1721
+  s_604a110f237ced::t_fc61e07d21b11e 1718,1720
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3d085a0f6f961b9f18881e4d53ae81a81347e6e2",
+  "prompts": {},
+  "sessions": {
+    "s_604a110f237ced": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d3c-e182-7812-a2f3-32223bf9eeb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_792516ced50c7b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21089-46c0-7921-802f-e14f2a71da7b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

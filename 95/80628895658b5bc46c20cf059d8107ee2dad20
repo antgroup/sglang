@@ -1,0 +1,48 @@
+tests/standalone/test_attention_residual_fp8_gpu.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 1-77
+megatron/core/extensions/transformer_engine.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 1995,1997
+megatron/core/transformer/transformer_block.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 986-988,990-994,997
+megatron/core/transformer/transformer_layer.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 696-698,702-706,729-731,737-741
+megatron/core/transformer/transformer_config.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 560-566,2217-2239
+tests/standalone/test_attention_residual_fp8_cpu.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 1-404
+megatron/core/fusions/fused_attnres.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 71-125,133,146,148-149,167,176-180,203-207,233,250,252-253,272,294-298,332-336,415-423,427-432,440-444,478,500-501,523,526,554,566-567
+megatron/core/transformer/attention_residual.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 646-651,963-984
+  s_05e2b0a0d6a604::t_c32524a6a8e0e5 985
+megatron/core/tensor_parallel/random.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 604-605,752-753,1097-1099
+megatron/core/pipeline_parallel/packet_communication.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 113-123,135,137,139-140,175-177,187,189,192,194,199-200,202,204,255-261,265
+docs/attention_residual_fp8.md
+  s_05e2b0a0d6a604::t_9d836832aa611c 1-161
+megatron/core/attention_residual_pipeline.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 31-33,474-481,692-697
+megatron/training/arguments.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 1980-1985
+megatron/core/transformer/attention_residual_fp8.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 1-219
+tests/standalone/test_attention_residual_block_ready_checkpoint_cpu.py
+  s_05e2b0a0d6a604::t_9d836832aa611c 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9580628895658b5bc46c20cf059d8107ee2dad20",
+  "prompts": {},
+  "sessions": {
+    "s_05e2b0a0d6a604": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b425-0e08-7882-b523-64304af6b140",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+tools/grad_trace/test_trace_defaults.py
+  s_71b8d1933fec8d::t_74b6101d60cdcd 38-57
+megatron/core/distributed/linear_nan_trace.py
+  s_71b8d1933fec8d::t_6a141c10d9e9d2 61,170-191
+megatron/core/extensions/sparse_attention/dsa_grad_trace.py
+  s_71b8d1933fec8d::t_cff5f2e6aff23f 102
+tools/grad_trace/README.md
+  s_71b8d1933fec8d::t_14e798a9805fe1 91-96
+tools/grad_trace/install_te_gemm_trace.sh
+  s_71b8d1933fec8d::t_88f596c8affeea 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b26d425be3bd2ecae2f1d739324bd0d73d1cb567",
+  "prompts": {},
+  "sessions": {
+    "s_71b8d1933fec8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17be2-4f07-74e1-ac4e-f20375d93947",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "hanxudong.hxd <hanxudong.hxd@antgroup.com>"
+    }
+  }
+}

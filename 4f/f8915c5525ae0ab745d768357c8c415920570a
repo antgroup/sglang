@@ -1,0 +1,36 @@
+python/sglang/srt/distributed/parallel_state.py
+  h_1c061c07072f6a 487-500,504
+python/sglang/srt/environ.py
+  h_1c061c07072f6a 1601-1609
+python/sglang/srt/layers/attention_residual.py
+  h_1c061c07072f6a 859-867,869-875
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1c061c07072f6a 44-46,243,254-268
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1c061c07072f6a 1793-1800
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1c061c07072f6a 1112-1118
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1c061c07072f6a 31,151,153,212-215,237-248,250-253,301-316,320,325-328,344-348,371-377,383-385,463-465,1347-1370,1374-1377,1389-1396,1939-1945,1977-1980,2213-2219,2221,2849-2862,2866-2867,3244-3249,3253-3255,3257,4584-4589,4697-4704,4706-4717,4735,4760,4762-4771,4775,5156-5164,5168,5172,5180-5186,5574-5586,5589-5592,6024-6036,6040,6049-6053
+python/sglang/srt/models/ling_v3_dspark.py
+  h_1c061c07072f6a 5,10,92,100-102,269-279
+python/sglang/srt/runtime_context.py
+  h_1c061c07072f6a 513,536
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1c061c07072f6a 238-245
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  h_1c061c07072f6a 904-909
+test/registered/unit/models/test_bailing_dspark_verify_8opt.py
+  h_1c061c07072f6a 1-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4ff8915c5525ae0ab745d768357c8c415920570a",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

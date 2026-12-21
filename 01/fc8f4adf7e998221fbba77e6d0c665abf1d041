@@ -1,0 +1,43 @@
+tests/unit_tests/test_loop_lora_debug.py
+  s_c0e32c641bd75f::t_7a68e6775fcaec 6,12,35
+  s_c0e32c641bd75f::t_b17b143a5e5dfe 1-5,7-11,13-34,36-52
+megatron/core/distributed/param_and_grad_buffer.py
+  s_c0e32c641bd75f::t_b13bc6a9e5ab96 272,902-903
+  s_c0e32c641bd75f::t_7a68e6775fcaec 271
+  s_c0e32c641bd75f::t_4ce32c5a51139b 904
+megatron/core/optimizer/optimizer_config.py
+  s_c0e32c641bd75f::t_b13bc6a9e5ab96 134-136,279-282
+  s_c0e32c641bd75f::t_521f26cd769994 283
+megatron/core/optimizer/loop_lora_debug.py
+  s_c0e32c641bd75f::t_b13bc6a9e5ab96 1-83
+megatron/core/optimizer/distrib_optimizer.py
+  s_c0e32c641bd75f::t_c54d7a3c071e6b 8,48,551,571-572,700-754,2257-2259,2587-2594,2596-2597,2616-2619
+  s_c0e32c641bd75f::t_7a68e6775fcaec 2598-2599
+megatron/training/arguments.py
+  s_c0e32c641bd75f::t_b13bc6a9e5ab96 1853-1855
+megatron/core/optimizer/muon.py
+  s_c0e32c641bd75f::t_805ed8dcd6c4b4 401,584-597,1213,1215,1319-1321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "01fc8f4adf7e998221fbba77e6d0c665abf1d041",
+  "prompts": {},
+  "sessions": {
+    "s_c0e32c641bd75f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bb3-2eb8-7172-a742-ec6c6b463438",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7a68e6775fcaec": 17,
+    "t_805ed8dcd6c4b4": 17,
+    "t_b13bc6a9e5ab96": 17,
+    "t_b17b143a5e5dfe": 17,
+    "t_c54d7a3c071e6b": 17
+  }
+}

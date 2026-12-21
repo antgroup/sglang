@@ -1,0 +1,25 @@
+python/sglang/kernels/jit/csrc/sampling/bf16_joint_nucleus.cuh
+  s_6e8ba46e49d7a5::t_59e6f55449e0fd 1-193
+python/sglang/kernels/ops/sampling/bf16_nucleus.py
+  s_6e8ba46e49d7a5::t_eb59c6ad172166 1,12-16,20,25,29-37
+python/sglang/srt/speculative/ling_block_verify.py
+  s_6e8ba46e49d7a5::t_c85a9539cb9863 23-31,190-193,251-256
+test/registered/kernels/ops/speculative/test_block_verification.py
+  s_6e8ba46e49d7a5::t_353c34472002f4 698-763
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "26e7f6ac23bf219b8a37811d38490a4aa7f7c81f",
+  "prompts": {},
+  "sessions": {
+    "s_6e8ba46e49d7a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a16-e3eb-70c1-93be-82ab67f8b585",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}
