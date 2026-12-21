@@ -1,0 +1,70 @@
+megatron/training/arguments.py
+  s_52dbbbba40df52::t_cc05150ace1902 1372-1389
+megatron/core/transformer/multi_latent_attention.py
+  s_52dbbbba40df52::t_4aea375224eeb9 481-482,497-498,511-512,525-526,539-540
+  s_52dbbbba40df52::t_f4c45e4f22dff6 206-207
+megatron/core/transformer/mlp.py
+  s_52dbbbba40df52::t_15d66086c8fd9c 189-190
+  s_52dbbbba40df52::t_ddb66884b7c22f 239-240
+  s_52dbbbba40df52::t_74fdfc4c80150d 138
+megatron/core/extensions/transformer_engine.py
+  s_52dbbbba40df52::t_39f58f97c433a6 521,524,628,631
+  s_52dbbbba40df52::t_735a7664351072 539
+  s_52dbbbba40df52::t_54c9987a699d30 305-312
+  s_52dbbbba40df52::t_f5c371aa32a6fc 646
+  s_52dbbbba40df52::t_5fb373543c8c94 734,737
+  s_52dbbbba40df52::t_30e2f160a9e5f2 484-497,506-511,595,702
+  s_52dbbbba40df52::t_4d2ce9116767b2 40
+  s_52dbbbba40df52::t_db654f712cfe4e 665-666,690-701
+  s_52dbbbba40df52::t_3c3f3fa6e0e393 559-560,582-594
+  s_52dbbbba40df52::t_42955e8deaf07f 337,357-358,361-362
+  s_52dbbbba40df52::t_f78fd56ce4c4fb 512
+megatron/core/transformer/moe/shared_experts.py
+  s_52dbbbba40df52::t_93ca2c1680be9a 47-52
+tests/unit_tests/tensor_parallel/test_cog_mixin.py
+  s_52dbbbba40df52::t_844baaab1717c0 1-230
+megatron/core/tensor_parallel/layers.py
+  s_52dbbbba40df52::t_3a70ef4d82f69f 1139-1144,1149-1150
+  s_52dbbbba40df52::t_f009fa0ec11b9f 1446-1449
+  s_52dbbbba40df52::t_71f4566babd1d3 1520,1523
+  s_52dbbbba40df52::t_e6e96ca2662f42 1265,1268
+  s_52dbbbba40df52::t_fa93ab5366a3b9 1246-1249
+  s_52dbbbba40df52::t_bef4a67152fc56 1145-1148
+  s_52dbbbba40df52::t_4c3d8b4904f4e0 1508-1510
+  s_52dbbbba40df52::t_41ba85e33b094f 771-784,787-788,791-794,812-820,828-837,839-852,859-869,871,873-885,888-890,892-894,910-917,923-930,932-936
+  s_52dbbbba40df52::t_aac08a90de65bc 1004-1005,1008-1009
+  s_52dbbbba40df52::t_a5106d95a4b3e1 1287
+  s_52dbbbba40df52::t_119c1792d70489 886-887
+  s_52dbbbba40df52::t_a81fb371e5e81f 918-922
+  s_52dbbbba40df52::t_fa66a21aad250d 1440-1445,1450-1451
+  s_52dbbbba40df52::t_3f1b801fcbcacc 785-786,789-790,795-811,821-827,838,853-858,870,872,891,895-909,931
+  s_52dbbbba40df52::t_180e1e4869a5e4 1338-1339,1342-1343
+megatron/core/transformer/transformer_config.py
+  s_52dbbbba40df52::t_10399bb1ec3bb2 735-755
+megatron/core/optimizer/muon.py
+  s_52dbbbba40df52::t_983d54e6538eab 19-25
+  s_52dbbbba40df52::t_fb3bce09b78312 1053-1055
+  s_52dbbbba40df52::t_ee83e6f57a7547 1221-1223
+  s_52dbbbba40df52::t_2566fec4317323 1346-1348
+megatron/core/transformer/moe/experts.py
+  s_52dbbbba40df52::t_964bc3ccce9ca5 1546-1554
+megatron/core/ssm/kda.py
+  s_52dbbbba40df52::t_1410a3ffb2f1f5 262-263
+  s_52dbbbba40df52::t_5258e722153212 432-433
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17ea3e8dee6c16b6db759582af0ea793a24e9b92",
+  "prompts": {},
+  "sessions": {
+    "s_52dbbbba40df52": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "a9cf2f39-5ffb-4649-b7fb-6bea86c92078",
+        "model": "glink/Kimi-K3:glink_domestic"
+      },
+      "human_author": "鑫合 <jiangxiaowen.jxw@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+megatron/training/arguments.py
+  s_a5ab90913cb255::t_116447612c36a5 3956-3960
+megatron/core/transformer/multi_latent_attention.py
+  s_a5ab90913cb255::t_116447612c36a5 232-239,247,416-422,441-442,454
+megatron/core/transformer/transformer_config.py
+  s_a5ab90913cb255::t_116447612c36a5 266-271,2996-3008
+  s_a5ab90913cb255::t_ae5e4973fdaa02 3009
+tests/standalone/test_mika_midtrain.py
+  s_a5ab90913cb255::t_d7c817b2619d6f 153-154
+  s_a5ab90913cb255::t_e9fbfd3d63a214 1-152,155-162
+megatron/core/optimizer/distrib_optimizer.py
+  s_a5ab90913cb255::t_116447612c36a5 469-472
+megatron/training/checkpointing.py
+  s_a5ab90913cb255::t_116447612c36a5 1073-1076,1744-1751,1887-1889
+  s_a5ab90913cb255::t_d7c817b2619d6f 1763,1896-1898,1954-1958
+  s_a5ab90913cb255::t_eef0685973846c 1890-1895,1899-1900
+  s_a5ab90913cb255::t_e9fbfd3d63a214 1885-1886
+  s_a5ab90913cb255::t_0a01b2b65540c3 1901
+  s_a5ab90913cb255::t_34f7c2790019b7 1959
+megatron/training/mika_checkpoint.py
+  s_a5ab90913cb255::t_a5402eb0528d33 1-45,48-60,62-72,74-89,120-128
+  s_a5ab90913cb255::t_d7c817b2619d6f 46-47,61,73,90-119,129-137
+megatron/core/transformer/attention.py
+  s_a5ab90913cb255::t_116447612c36a5 684-685,696,705,714-718
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "72324f244327f9ab2fff5cfb8dd4c3f5380a3aff",
+  "prompts": {},
+  "sessions": {
+    "s_a5ab90913cb255": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2368a-1545-7a00-a643-f4a637d3893b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

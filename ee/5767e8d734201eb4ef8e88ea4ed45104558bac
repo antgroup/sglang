@@ -1,0 +1,21 @@
+tests/unit_tests/extensions/test_cudnn_indexer_backward_hotfix.py
+  s_cc276e729fd273::t_2a14a9ba55d2d0 3,9-10,39-40,54,63-64,68
+megatron/core/extensions/sparse_attention/cudnn_patches/indexer_backward.py
+  s_cc276e729fd273::t_2a14a9ba55d2d0 3,15-16,19,46,49,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee5767e8d734201eb4ef8e88ea4ed45104558bac",
+  "prompts": {},
+  "sessions": {
+    "s_cc276e729fd273": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d408-dacc-7e92-b44e-cde6658f8be7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

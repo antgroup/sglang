@@ -1,0 +1,31 @@
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 1,10-15,86-125,145-161,194,256-384,386,426-471,479-483
+test/registered/unit/layers/quantization/test_humming_compressed_tensors_mixed.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 1-259
+python/sglang/srt/models/glm5_next.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 347-356,389,399-400,1944-1958
+python/sglang/srt/layers/quantization/compressed_tensors/utils.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 7,13-94,222-241,247
+python/sglang/srt/layers/quantization/humming.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 6,36-43,48-50,83-84,256-320,322-338,340-343,347-358,476-479,485-486,489,604-613,623,625-627,650,654-661,696,700-703,705-708,713-717,730-732,736-749,768-770,773-788,840,849-851,864
+python/sglang/srt/environ.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 1230-1231
+python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py
+  s_3e4a55f3f80e4f::t_fbdb6750d7bb28 69-70,161-162,234-236,238-245,250-272,322-323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2bab581513784de9cd0ee4d6227412aefc6fefc0",
+  "prompts": {},
+  "sessions": {
+    "s_3e4a55f3f80e4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a03c24-ee4c-7c60-879b-38244e8233f3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

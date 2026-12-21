@@ -1,0 +1,37 @@
+python/sglang/srt/layers/linear.py
+  s_aad65b39c9303e::t_4e88bb19ab889a 31,499-500,1649-1652
+python/sglang/srt/layers/quantization/humming.py
+  s_88c1d85d0861c9::t_5e23bae2a51e62 1314-1340
+python/sglang/srt/models/glm5_next.py
+  s_88c1d85d0861c9::t_edeb63712b6208 17,887-891,900-902,1219-1220,1258-1259,1282-1284,1314-1315,1343-1344,1383-1385,1399-1401
+python/sglang/srt/refill_layers.py
+  s_aad65b39c9303e::t_58a89b7dce93c5 1-59
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_aad65b39c9303e::t_6407709f0d0546 24,2017-2020,2022-2033
+test/manual/core/test_refill_layers.py
+  s_88c1d85d0861c9::t_484b88ec400219 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d1e95bd9953d881a2a192d846739c99e1a3bbc24",
+  "prompts": {},
+  "sessions": {
+    "s_88c1d85d0861c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2881b-e7dc-7581-bcdf-118149c60b49",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

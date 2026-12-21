@@ -1,0 +1,71 @@
+megatron/core/transformer/moe/lingep_fused.py
+  s_e85afcf71fb231::t_d79a18d80bde3c 53-57
+megatron/core/transformer/moe/lingep_training.py
+  s_e85afcf71fb231::t_470c3955e2b8b9 104,128-131,134-139,163
+tests/unit_tests/transformer/moe/test_lingep_admission.py
+  s_e85afcf71fb231::t_e57974c7430d46 17-19,32,34,40-49,55-65,106-121,123-124,139,142,153,168-173,183,194
+tests/unit_tests/transformer/moe/test_lingep_b200_lifecycle.py
+  s_e85afcf71fb231::t_15e413e029cbd7 29
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_ec12644680ead5 1151
+  s_92eace4103ace9::t_7e38fdb7a9012c 1157
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1157
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d111c392cf9479c2117054534a6dcc4d975887a6",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_81f993e63f0bc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_81f993e63f0bc0",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ac219b974569cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ac219b974569cd",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_e85afcf71fb231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2287a-c5c1-7d31-bb1a-0ce538431e09",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_fcd0b3cd8ac011": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fcd0b3cd8ac011",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

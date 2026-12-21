@@ -1,0 +1,26 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  h_1bc82c4a2bb6e9 413-417,423
+megatron/core/extensions/sparse_attention/dsa_global_kl.py
+  h_1bc82c4a2bb6e9 28,59
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  h_1bc82c4a2bb6e9 9,38,42-50,68-76
+megatron/training/arguments.py
+  h_1bc82c4a2bb6e9 489-499
+tests/unit_tests/test_ada_cp_plan.py
+  h_1bc82c4a2bb6e9 556-586
+tests/unit_tests/transformer/test_dsa_ada_cp.py
+  h_1bc82c4a2bb6e9 485-734
+tests/unit_tests/transformer/test_kda_dsa_hybrid_ada_cp.py
+  h_1bc82c4a2bb6e9 313-517
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4645caff9d8cc392faf9953765bc23db625810eb",
+  "prompts": {},
+  "humans": {
+    "h_1bc82c4a2bb6e9": {
+      "author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

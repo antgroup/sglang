@@ -1,0 +1,102 @@
+python/sglang/srt/layers/moe/mega_moe.py
+  s_7a64d91f26e78a::t_77032448ada478 54,65,77,117-120,122-126,128-144,163
+  s_7a64d91f26e78a::t_8694412df5313b 164-165
+  s_7a64d91f26e78a::t_9ef921088fe861 83-98,127
+  s_7a64d91f26e78a::t_b853019009b014 113-114,149-150
+  s_7a64d91f26e78a::t_69d09aeb5a1456 99-112,115-116,121-122,145-148,151-160,162
+  s_7a64d91f26e78a::t_3821401409b1bc 76,161
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_55128ec10f9861 1124-1125,1131-1132
+  s_7a64d91f26e78a::t_77032448ada478 1107-1108,1115-1123,1126-1130,1133-1134,1826-1831
+  s_7a64d91f26e78a::t_49e07a313cff4b 1109-1114
+  s_7a64d91f26e78a::t_9ef921088fe861 1136-1137,1142,1149-1152
+  s_7a64d91f26e78a::t_69d09aeb5a1456 1138-1141,1143-1144,1148
+  s_7a64d91f26e78a::t_b2d021bf1d1815 1145-1147
+  s_be1db62cd409ad::t_dfc500b769c975 7,326,2304-2310,2324
+  s_be1db62cd409ad::t_4e06ebf439a3de 137,2206-2243,2311
+  s_be1db62cd409ad::t_fc0bfbf59692f7 122
+  s_be1db62cd409ad::t_5acf2119db16f1 2278,2281-2282
+  s_be1db62cd409ad::t_f8cbcdf1d4ec9a 325,342-350
+3rdparty/deepgemm/README.md
+  s_7a64d91f26e78a::t_7311e55df4e8c2 1-2,4-7,9-10,11-14,16-21
+  s_7a64d91f26e78a::t_810222cebe9d07 22-23
+  s_7a64d91f26e78a::t_b808c7a1a400be 3
+  s_7a64d91f26e78a::t_36f813c96b4cbb 8,15
+3rdparty/deepgemm/maxvl-powlu-megamoe.patch
+  s_7a64d91f26e78a::t_36c635569b3ce8 8,31,97,99-100,118,153,155,175-183,185-190,192,211,214,250,252-253,257,278,288-289,291-437
+  s_7a64d91f26e78a::t_d704d3110f95aa 109-110
+  s_7a64d91f26e78a::t_3c7b2e215af499 2-7,9-30,32-52,60
+  s_7a64d91f26e78a::t_32d48e3c05bb65 1,53-59,61-96,98,101-108,111-117,119-152,154,156-174,184,191,193-210,212-213,215-249,251,254-256,258-277,279-287,290,438-575
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_7a64d91f26e78a::t_35f6a63c527b77 585-587
+  s_7a64d91f26e78a::t_e395bc2d640eae 578-584,589-590,1365-1370
+  s_7a64d91f26e78a::t_5f39e405dd65f9 588
+test/registered/unit/managers/test_pp_unified_cache_stream_order.py
+  s_7a64d91f26e78a::t_c617986eabf8f9 18-44
+test/manual/scheduler/test_pp_sharded_residual_transport.py
+  s_7a64d91f26e78a::t_35f6a63c527b77 23-24,49-53,64-70,75-77
+  s_7a64d91f26e78a::t_4eae4474205747 1-22,25-48,54-63,71-74,78-90
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_7a64d91f26e78a::t_69d09aeb5a1456 258-261,264-267,271
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_69d09aeb5a1456 1188
+  s_be1db62cd409ad::t_a3614f2a81a884 1544-1546
+test/registered/kernels/ops/moe/test_mega_moe_pre_dispatch.py
+  s_7a64d91f26e78a::t_22c7113446c09b 12-26,28-30,32-39
+  s_7a64d91f26e78a::t_cfa1a8c0ad1ad1 27,31
+docker/sgl-deep-gemm.Dockerfile
+  s_7a64d91f26e78a::t_b808c7a1a400be 18
+docker/Dockerfile
+  s_7a64d91f26e78a::t_3821401409b1bc 187,243-252
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_7a64d91f26e78a::t_3821401409b1bc 59-60
+python/pyproject.toml
+  s_7a64d91f26e78a::t_3821401409b1bc 78
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_7a64d91f26e78a::t_3821401409b1bc 31
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_be1db62cd409ad::t_a3614f2a81a884 675,705-706,727
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  s_be1db62cd409ad::t_fc0bfbf59692f7 1596-1598
+  s_be1db62cd409ad::t_a3614f2a81a884 1581,1586-1595,1600,1602
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_be1db62cd409ad::t_dfc500b769c975 696
+  s_be1db62cd409ad::t_f8cbcdf1d4ec9a 928
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_be1db62cd409ad::t_dfc500b769c975 273,311,367,378
+  s_be1db62cd409ad::t_f8cbcdf1d4ec9a 284,346
+test/registered/kernels/ops/gemm/test_mxfp8_oproj_out.py
+  s_be1db62cd409ad::t_63d65482238f31 1-30
+python/sglang/srt/models/kimi_linear.py
+  s_be1db62cd409ad::t_8a65f21f807f2d 557
+  s_be1db62cd409ad::t_dfc500b769c975 556
+  s_be1db62cd409ad::t_f8cbcdf1d4ec9a 555,647-648
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_rows.py
+  s_be1db62cd409ad::t_8a65f21f807f2d 317-320
+python/sglang/srt/models/deepseek_v2.py
+  s_be1db62cd409ad::t_f8cbcdf1d4ec9a 2117,2119-2120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b4d9546403bf7a139de51557b61d2d20453d1819",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

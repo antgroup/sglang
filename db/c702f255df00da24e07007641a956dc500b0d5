@@ -1,0 +1,58 @@
+MANIFEST.in
+  s_4bde9b289116e2::t_8dbd0309a1a154 3-4
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_4bde9b289116e2::t_1fbc2d21504e4b 4406-4407,4430,4436
+megatron/core/transformer/transformer_config.py
+  s_4bde9b289116e2::t_1fbc2d21504e4b 313-315
+tests/test_dsa_determinism.py
+  s_4bde9b289116e2::t_1fbc2d21504e4b 466-469,478
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_4bde9b289116e2::t_5e07d0c67b1491 200-203
+  s_4bde9b289116e2::t_4f1ebc8763d53d 96-102
+  s_4bde9b289116e2::t_116f29a85f1e8f 226-227,230
+  s_4bde9b289116e2::t_fde2183e8abfc0 6,13,18,20,33,62,64,78,86-92
+  s_4bde9b289116e2::t_2e9688b8c0dcaa 12,81-85,93-95,146,151,153,160-164,212-214
+  s_4bde9b289116e2::t_a710324b756c2e 173,189-192,204-205,215-219
+  s_4bde9b289116e2::t_8dbd0309a1a154 177-178
+  s_6f64f89b303587::t_837f3b3d6a9c79 79-80
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2_ordered.cuh
+  s_4bde9b289116e2::t_916c7a6b1dd3b4 171-179,181-186,188-189,194-195,201-203,207,217,219-220,226-229,232,236,239,241,243-244,246-248,251-255,258-261,264-269,271,273,275-276,278-281,285-287,299,303,307-308,310-311,339,458,516,651,692
+  s_4bde9b289116e2::t_226cceab4a12c2 8-9
+  s_4bde9b289116e2::t_01d1ca2ed03801 5,1209,1226,1229
+  s_4bde9b289116e2::t_6f772ad687eb86 1-4,6-7,10-170,180,187,190-193,196-200,204-206,208-216,218,221-225,230-231,233-235,237-238,240,242,245,249-250,256-257,262-263,270,272,274,277,282-284,288-298,300-302,304-306,309,312-338,340-457,459-515,517-650,652-691,693-1208,1210-1225,1227-1228,1230-1234
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_4bde9b289116e2::t_8dbd0309a1a154 474-481
+  s_4bde9b289116e2::t_b92aa062b17ba6 425,427-438,446-465,472-473,486-487
+  s_4bde9b289116e2::t_d9ddb475c369b7 426,439-445
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_4bde9b289116e2::t_5e07d0c67b1491 514-517
+  s_4bde9b289116e2::t_53242e63b9fe67 303-305,309,513,518-519,530-536
+  s_4bde9b289116e2::t_116f29a85f1e8f 499-505,507,512
+  s_4bde9b289116e2::t_f04ecf139ab341 537
+megatron/training/arguments.py
+  s_4bde9b289116e2::t_1fbc2d21504e4b 2749
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dbc702f255df00da24e07007641a956dc500b0d5",
+  "prompts": {},
+  "sessions": {
+    "s_4bde9b289116e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2071f-cfae-7a30-8de4-6ccdebf44763",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_6f64f89b303587": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7fc-9ddc-7af1-8764-420d3aaefc82",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

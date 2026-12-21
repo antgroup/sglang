@@ -1,0 +1,34 @@
+megatron/core/models/audio/whisper_model.py
+  s_64b2d3d5cc8bbc::t_4a2c2ef49d9f17 253-254
+tests/unit_tests/models/test_whisper_conv_grad_acc.py
+  s_98aaa0ea80129a::t_86020377e68e6a 3-6,53-58,211-338
+  s_64b2d3d5cc8bbc::t_4a2c2ef49d9f17 1-2,7-52,59-210
+megatron/core/models/audio/model.py
+  s_64b2d3d5cc8bbc::t_4a2c2ef49d9f17 108-156,158-187,190-196,342-345
+megatron/core/models/audio/conv_grad_acc_triton.py
+  s_64b2d3d5cc8bbc::t_4a2c2ef49d9f17 1-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee8bbcd054229ae04c563fe1b9a2bf164ac20bd8",
+  "prompts": {},
+  "sessions": {
+    "s_64b2d3d5cc8bbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed63-80ea-7901-a1ed-6917e64afdb2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "siwen <siwen@U-77P4Y2LH-2024.local>"
+    },
+    "s_98aaa0ea80129a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ecc8-1a38-76d0-8bdb-6c6038d3c681",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

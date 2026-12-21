@@ -1,0 +1,39 @@
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_8e5f84be7667a2::t_19f136a4fcd524 14-26,167,204-210,245-246,329,349,383-387,392,425-426,486,515,541-542,547,648-649,656-657,705,722-723,736,745,760,769,778
+python/sglang/srt/environ.py
+  s_8e5f84be7667a2::t_05ecb862417005 523-524
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_8e5f84be7667a2::t_7085e3b6d215ee 1287,1298-1313,1346
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_8e5f84be7667a2::t_f0e4c7bca8c2df 971-977
+python/sglang/srt/managers/scheduler.py
+  s_8e5f84be7667a2::t_e521028faf3d52 1371-1380,1390,1865-1899,1943-1957,3547,3608,4177,4317-4321
+python/sglang/srt/managers/scheduler_components/dspark_decode_pipeline.py
+  s_8e5f84be7667a2::t_2e5d95fa04b84a 1-225
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_8e5f84be7667a2::t_f00ba2992ebcd0 85,243,282,301,309-311,315-317,320,335
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_8e5f84be7667a2::t_a49191de3eda40 3,64,79,125-135,192-206,385-387,552-553,555,558-560,601-602,610-632,755,765-768,773-778,797-843,863-865,868,1039-1066,1068-1073,1104-1109,1138-1147,1172
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  s_8e5f84be7667a2::t_2e06a3906e26d7 151-200
+test/registered/unit/managers/test_dspark_pp_interleaved.py
+  s_8e5f84be7667a2::t_1b43ad3d210945 1-547
+test/registered/unit/managers/test_dspark_pp_refill.py
+  s_8e5f84be7667a2::t_4df0ff1c4e5dbf 106-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3d318335ce2e9a98f320b9e545c61fb8d9225538",
+  "prompts": {},
+  "sessions": {
+    "s_8e5f84be7667a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d7e-800b-72c3-a915-68ea7676e36d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  }
+}

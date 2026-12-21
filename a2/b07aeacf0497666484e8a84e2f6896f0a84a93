@@ -1,0 +1,23 @@
+tests/standalone/test_warmup_mtp_reporting.py
+  s_1785011c13fe10::t_b4b7a627b03494 1-60
+tests/standalone/test_real_data_warmup_cpu.py
+  s_1785011c13fe10::t_b46d09b7a1fbb3 137-166
+megatron/core/pipeline_parallel/real_data_warmup.py
+  s_1785011c13fe10::t_7e48b169295f1d 213-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a2b07aeacf0497666484e8a84e2f6896f0a84a93",
+  "prompts": {},
+  "sessions": {
+    "s_1785011c13fe10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23061-21db-7a30-8028-899458c726c0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  }
+}
