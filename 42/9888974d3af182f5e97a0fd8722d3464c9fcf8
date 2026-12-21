@@ -1,0 +1,31 @@
+docker/Dockerfile
+  s_982563a78b5037::t_cf34cdb8f10698 220,232-233,774
+docker/Dockerfile.community
+  s_982563a78b5037::t_64dd0c1fabc3a9 215,229
+test/registered/attention/test_gdn_prefill_layout.py
+  s_0dd46b0183cd70::t_ee7406f2c54f82 18,39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "429888974d3af182f5e97a0fd8722d3464c9fcf8",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+python/sglang/srt/mem_cache/page_interleave.py
+  s_c37cdff1ca50b2::t_9f04a3a3ac3a8f 185,200-202
+test/registered/unit/layers/test_interleave_kpool_inputs.py
+  s_c37cdff1ca50b2::t_4cbe704ae7514f 43,56
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_c37cdff1ca50b2::t_13b162bc27f712 143-160,1872-1883,1885-1886,1888-1898,1900-1908
+  s_c37cdff1ca50b2::t_4cbe704ae7514f 2282,2312-2313,2317,2331-2345
+  s_c37cdff1ca50b2::t_367920178d6f82 1884,1887,1899
+python/sglang/srt/disaggregation/base/conn.py
+  s_c37cdff1ca50b2::t_9f04a3a3ac3a8f 109
+python/sglang/srt/disaggregation/utils.py
+  s_c37cdff1ca50b2::t_9f04a3a3ac3a8f 1866-1867
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_c37cdff1ca50b2::t_1f89f2aecf6eb0 493-494
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  s_c37cdff1ca50b2::t_9f04a3a3ac3a8f 1220,1852,1857
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_c37cdff1ca50b2::t_9f04a3a3ac3a8f 1545,2270,2274,2481,3065,3734
+python/sglang/srt/mem_cache/memory_pool.py
+  s_c37cdff1ca50b2::t_1f89f2aecf6eb0 4749-4756
+python/sglang/srt/layers/attention/dsa/kpool_plan.py
+  s_c37cdff1ca50b2::t_1f89f2aecf6eb0 27,65,294,380,393-396,458,522,535-537,565
+python/sglang/srt/layers/cp/interleave_kpool.py
+  s_c37cdff1ca50b2::t_1f89f2aecf6eb0 15,26-27
+python/sglang/srt/mem_cache/page_interleave_pool.py
+  s_c37cdff1ca50b2::t_1f89f2aecf6eb0 1001-1002,1019-1020,1035,1067-1073,1078-1079,1082-1089
+  s_c37cdff1ca50b2::t_af721e3ebb3d92 1074-1077,1080-1081
+  s_c37cdff1ca50b2::t_3088ab24d31ffc 1034,1036,1090
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_pool_assembler.py
+  s_c37cdff1ca50b2::t_9f04a3a3ac3a8f 1609
+python/sglang/srt/layers/attention/dsa/dsa_backend_kpool.py
+  s_c37cdff1ca50b2::t_1f89f2aecf6eb0 119-123
+test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+  s_c37cdff1ca50b2::t_4cbe704ae7514f 154-155,158,162,170,172-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a1dbfa10a0ccb5a8a78abc0b7f265117b1366c3e",
+  "prompts": {},
+  "sessions": {
+    "s_c37cdff1ca50b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bfc-e257-7830-82ae-1ab6557c7228",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

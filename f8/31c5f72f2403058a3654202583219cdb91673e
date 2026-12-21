@@ -1,0 +1,41 @@
+.github/workflows/pr-test-npu.yml
+  s_0dd46b0183cd70::t_807c00c928f5fc 888-890,914
+docs/cookbook/autoregressive/GLM/GLM-5.1.mdx
+  s_fd9648b8f9b37f::t_130290e752778c 49,77
+docs/src/snippets/configs/zai-org/glm-5.1-ascend.jsx
+  s_fd9648b8f9b37f::t_516d48beaea8aa 10-15,17,187
+python/sglang/srt/disaggregation/common/conn.py
+  s_982563a78b5037::t_a946012037bd0f 821-823
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f831c5f72f2403058a3654202583219cdb91673e",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

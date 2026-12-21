@@ -1,0 +1,43 @@
+python/sglang/srt/layers/logits_processor.py
+  s_ecfab7b94fa0d5::t_d996d10ba914fc 124-125
+python/sglang/srt/layers/sampler.py
+  s_ecfab7b94fa0d5::t_ddce36f45a2da0 493,506-520,538-543
+python/sglang/srt/managers/detokenizer_manager.py
+  s_ecfab7b94fa0d5::t_acdd7eea202650 479-480
+python/sglang/srt/managers/io_struct.py
+  s_ecfab7b94fa0d5::t_0702049850f861 229,774-776,943,1041,1553-1554,1653-1654
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_ecfab7b94fa0d5::t_b47eac285640a5 256-261,388-393
+python/sglang/srt/managers/schedule_batch.py
+  s_ecfab7b94fa0d5::t_7172613f4ae5fb 1111,1137-1138
+python/sglang/srt/managers/scheduler.py
+  s_ecfab7b94fa0d5::t_b997eb4bc669ae 2674-2689
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_ecfab7b94fa0d5::t_f674275511c0c6 1046-1055
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_ecfab7b94fa0d5::t_3f70b8410aca30 339-340,374-375,574,590-593,598-599,731-732
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_ecfab7b94fa0d5::t_0759abc40a3836 2595-2596,2603-2612,2893-2899
+python/sglang/srt/managers/tokenizer_manager.py
+  s_ecfab7b94fa0d5::t_e971b7bc8dfa63 301-302,421-423,435-458,460,1622,2743-2752,2760-2762
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_ecfab7b94fa0d5::t_e5f3b88110004c 82,234-236,388-391,503-505
+test/registered/sampling/test_sampling_mask.py
+  s_ecfab7b94fa0d5::t_0531c92e5f8a49 45-75,88,122-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "09c0be4b321a130cc1944f44c3ae48cc31dd0e70",
+  "prompts": {},
+  "sessions": {
+    "s_ecfab7b94fa0d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e6-4854-7661-ad0b-982feb298085",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

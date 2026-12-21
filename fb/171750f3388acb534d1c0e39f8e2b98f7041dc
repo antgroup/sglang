@@ -1,0 +1,23 @@
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_cab16b7e8c64cd::t_1753549a1d19c0 113-117,145,184-187
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_cab16b7e8c64cd::t_046cd83ea48b8b 1014,1041-1045,1124,2230,2233,2242,2265,2272,2304-2306
+test/registered/unit/layers/test_max_decode_switches.py
+  s_cab16b7e8c64cd::t_5ebdf6e8d92051 118-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fb171750f3388acb534d1c0e39f8e2b98f7041dc",
+  "prompts": {},
+  "sessions": {
+    "s_cab16b7e8c64cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27862-5881-7c82-aaf8-445eb90924a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

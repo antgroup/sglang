@@ -1,0 +1,44 @@
+python/sglang/srt/disaggregation/encoder/server.py
+  h_0eaad948cda463 166-167
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1681-1684
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  h_0eaad948cda463 810
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 393-414,417
+python/sglang/srt/layers/quantization/qwen38_fp8_proj.py
+  h_0eaad948cda463 342-343,387,389,391-392
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 604-606,690
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_0eaad948cda463 314,365-380,383,1542-1543
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 115,5736-5745
+python/sglang/srt/models/qwen4_exp.py
+  h_0eaad948cda463 3268,3270,3272,3275-3289
+python/sglang/srt/models/qwen4_exp_mtp.py
+  h_0eaad948cda463 39,120,132-133,138-152,532
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_0eaad948cda463 34,303-305
+test/registered/unit/disaggregation/test_qwen_encoder_async_isolation.py
+  h_0eaad948cda463 39-43,81,168-173,477,655,668,677-678,702,816-818,869-871,876-878,913-914,951-953,967-969,1082-1085,1087-1090,1092-1103,1105-1115
+test/registered/unit/models/test_qwen38_decode_fp8_gdn.py
+  h_0eaad948cda463 27,32,35,38,88,104-180,388-395,580-585,593-598
+test/registered/unit/models/test_qwen38_gdn_qsa_prefill.py
+  h_0eaad948cda463 10,14,30-38,42,50-58,62-64,114-121,154-156,177-179,257-259,304-306,429,539-541,545-553,558-559,656-658,693-695,785-792
+test/registered/unit/models/test_qwen38_hc_wave78.py
+  h_0eaad948cda463 18,21,158-160,273
+test/registered/unit/models/test_qwen38_swapab_sched_vision.py
+  h_0eaad948cda463 30-34,40,48,121-123,131-133,177-179,188-189,281-284,316-355,365-372,424-426,664-765,772-774,817,837-839,921,931-939,951-959,984-987,991-993,996-998,1006-1008,1019-1021,1023-1025,1029-1031,1056-1058,1064-1070,1077-1082,1167-1172,1196-1198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "77c8ed560f44c87de515b60cc78012aff026f33d",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

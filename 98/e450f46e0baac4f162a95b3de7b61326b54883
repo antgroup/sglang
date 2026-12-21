@@ -1,0 +1,37 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  s_3d09a3e3306d12::t_3a5fb0e189bf5b 249-250
+  s_3d09a3e3306d12::t_ff9468f6a41da2 213,251
+  s_3d09a3e3306d12::t_9d000e86345d83 1-4,6-21,25-27,29-96,98-99,105-119,121-142,149,151-176,181,188,197-199,210,219,231-248,252-269,275,281-305
+  s_3d09a3e3306d12::t_5a58d5c0efd88d 5,28,120,200-209,211-212,214-218,220-230
+  s_3d09a3e3306d12::t_60adcff999ed73 143-148,150
+  s_3d09a3e3306d12::t_07af7984e25e23 22-24,97,100-104,177-180,182-187,189-196,270-274,276-280
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_3d09a3e3306d12::t_5a58d5c0efd88d 44,350-366,503-505,507-508,512-513,515,517,520
+  s_3d09a3e3306d12::t_60adcff999ed73 369
+  s_3d09a3e3306d12::t_07af7984e25e23 509-510
+  s_3d09a3e3306d12::t_e21a0a70fa3590 367
+benchmark/csa_decode/compare_csa_mla.py
+  s_3d09a3e3306d12::t_ff9468f6a41da2 190-191,224-225,253-269
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  s_3d09a3e3306d12::t_ff9468f6a41da2 14,992,996,998,1002-1003,1006,1009-1014,1018,1021-1027,1029-1043,1063-1065,1115,1118,1129-1131,1135
+  s_3d09a3e3306d12::t_07af7984e25e23 972,981,989,1073
+benchmark/csa_decode/compare_csa_candidate.py
+  s_3d09a3e3306d12::t_07af7984e25e23 139,148-149
+  s_3d09a3e3306d12::t_3a5fb0e189bf5b 1-138,140-147,150-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "98e450f46e0baac4f162a95b3de7b61326b54883",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}
