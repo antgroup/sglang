@@ -1,0 +1,41 @@
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_4bde9b289116e2::t_9b92af1b1b9773 6,12-13,18,20,33,62,64,78-106,158,164,166,173-177,186,190-191,202-206,214-219,226-233,240-241,244
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_4bde9b289116e2::t_9b92af1b1b9773 406-407,426,433-434,445,451-453,464-466,469,508,510,521,525,532,546-652,659-668,673-674,696-697,703,716-762
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2_ordered.cuh
+  s_4bde9b289116e2::t_9b92af1b1b9773 1-1538
+MANIFEST.in
+  s_4bde9b289116e2::t_9b92af1b1b9773 3-4
+tests/test_dsa_determinism.py
+  s_4bde9b289116e2::t_ac8348387d2396 523
+  s_4bde9b289116e2::t_f04f400f3a1e99 545-602
+  s_4bde9b289116e2::t_34cc0c7641c526 1392-1472
+  s_4bde9b289116e2::t_dbe8a6a6bd0cdf 1391
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_4bde9b289116e2::t_55fb090d39526b 310-312,316,506-511,513,518-522,533-539
+  s_4bde9b289116e2::t_2a0d3d809dc16c 540
+megatron/core/transformer/transformer_config.py
+  s_4bde9b289116e2::t_b82076170b48ad 330-335
+megatron/training/arguments.py
+  s_4bde9b289116e2::t_b82076170b48ad 2797-2798
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_4bde9b289116e2::t_4c3a1d97787d7d 4525-4530,4534-4548,4557-4577
+  s_4bde9b289116e2::t_ac8348387d2396 4481-4482,4505,4509-4511
+  s_4bde9b289116e2::t_e122db2c89b6b2 4531-4533,4549-4556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "114523f17737f65d3b66629501020606d383ca15",
+  "prompts": {},
+  "sessions": {
+    "s_4bde9b289116e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2071f-cfae-7a30-8de4-6ccdebf44763",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

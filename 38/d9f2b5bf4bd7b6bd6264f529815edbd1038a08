@@ -1,0 +1,27 @@
+test/registered/unit/layers/attention/test_v34_operator_uuid.py
+  s_eecbf7f757e981::t_5c5f3e4ade46c0 12-14,22-27
+  s_eecbf7f757e981::t_6f6e96d980c4ee 1-11,15-21,28-32
+test/registered/kernels/benchmark/attention/v34_gpu1_validation.py
+  s_eecbf7f757e981::t_6f6e96d980c4ee 18,25-34,416-417,421-422
+  s_eecbf7f757e981::t_5c5f3e4ade46c0 418-420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38d9f2b5bf4bd7b6bd6264f529815edbd1038a08",
+  "prompts": {},
+  "sessions": {
+    "s_eecbf7f757e981": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26951-63aa-7782-98d0-04d81d96cbed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lzp267823 <lzp267823@alibaba-inc.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5c5f3e4ade46c0": 12,
+    "t_6f6e96d980c4ee": 12
+  }
+}

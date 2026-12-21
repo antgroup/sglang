@@ -1,0 +1,47 @@
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_d6e7bb870fdc2a::t_27516f7111528d 41-49,171,177-188,210,236,239-241,349-427
+  s_d6e7bb870fdc2a::t_d870dd08386d50 38-40,449,469,475-482,484-486,513,517-520,561-562,577-579,599-659,682,693-695,697,714-715,718-721,724-725,729-733,763-764,775,788,807
+python/sglang/kernels/ops/attention/ling_csa_block_gather.py
+  s_d6e7bb870fdc2a::t_45f83348902301 1-69
+python/sglang/kernels/ops/attention/ling_csa_id_map.py
+  s_d6e7bb870fdc2a::t_6d16cc3d13ee65 1-113
+python/sglang/srt/configs/ling_csa_workspace.py
+  s_d6e7bb870fdc2a::t_eeacff5984065a 50,76,104,127
+python/sglang/srt/environ.py
+  s_d6e7bb870fdc2a::t_8145f3bc7c051c 358-360
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d6e7bb870fdc2a::t_dd679bbd0a0e17 293,307-311,313-319,321-332
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_d6e7bb870fdc2a::t_243ebd6ffe5e9d 297-318,330-334
+python/sglang/srt/layers/attention/ling/csa_row_split.py
+  s_d6e7bb870fdc2a::t_e44c07c252ef5f 7-9,65,70-71,131-141
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_d6e7bb870fdc2a::t_0d8d5b719472ac 60,77,130-139,156-162,165,194-204,209,215-222,225-232,237-246,248-250,282,286-288,315-320,330,334-340,356,382,419,421-422
+test/registered/kernels/ops/attention/test_ling_csa_block_gather.py
+  s_d6e7bb870fdc2a::t_29ec300efc3945 1-158
+test/registered/kernels/ops/attention/test_ling_csa_id_map.py
+  s_d6e7bb870fdc2a::t_ab6742ffc567ce 1-131
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_d6e7bb870fdc2a::t_c1f4f9bd37450e 118-182
+test/registered/unit/layers/test_ling_csa_workspace.py
+  s_d6e7bb870fdc2a::t_3c5ab0e3c60ef8 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "845e00271c0193e738d7c8b09835feb286efd737",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_27516f7111528d": 3
+  }
+}

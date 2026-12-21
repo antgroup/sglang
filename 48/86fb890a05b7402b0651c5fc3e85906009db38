@@ -1,0 +1,41 @@
+megatron/core/dist_checkpointing/strategies/fast_filesystem_reader.py
+  s_6fc09c719186eb::t_6033e897573cbc 570
+megatron/core/dist_checkpointing/strategies/cached_metadata_filesystem_reader.py
+  s_6fc09c719186eb::t_6033e897573cbc 40,51-57,60-62
+  s_6fc09c719186eb::t_b882a132ee22e4 63,66
+megatron/training/checkpointing.py
+  s_6fc09c719186eb::t_d1dbec2ae89eff 13,61,240,257-258,260-261,286-369,1130-1131,1151-1154,1455,1527-1528,1754-1758,1995-2002,2266-2267
+  s_6fc09c719186eb::t_c64e7e06b88275 1150,1155-1156,1165-1171
+  s_6fc09c719186eb::t_68a5e4a15c2d25 2268
+megatron/core/dist_checkpointing/strategies/checkpoint_prefetch.py
+  s_6fc09c719186eb::t_9c0cf88ad4d243 1-67,70-206,208-209,212,222-249,251,253-259
+  s_6fc09c719186eb::t_501fa48977b653 68-69,207,210-211,213-221,250
+  s_6fc09c719186eb::t_c64e7e06b88275 252
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_6fc09c719186eb::t_6033e897573cbc 1005,1042,1149,1180,1192-1197
+  s_6fc09c719186eb::t_7fab1127633453 1198
+megatron/training/arguments.py
+  s_6fc09c719186eb::t_d1dbec2ae89eff 2795-2804
+tests/unit_tests/dist_checkpointing/test_checkpoint_prefetch.py
+  s_6fc09c719186eb::t_501fa48977b653 24,32,59-60,72
+  s_6fc09c719186eb::t_ac1bb9e8287187 1-23,25-31,33-58,61-71,73-81
+megatron/training/training.py
+  s_6fc09c719186eb::t_d1dbec2ae89eff 47,2316-2319
+  s_6fc09c719186eb::t_ab52f3a818499a 2320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4886fb890a05b7402b0651c5fc3e85906009db38",
+  "prompts": {},
+  "sessions": {
+    "s_6fc09c719186eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26539-58ac-7503-bf1c-4b07c385d7fc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

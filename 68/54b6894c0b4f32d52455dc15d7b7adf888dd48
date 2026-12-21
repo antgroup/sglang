@@ -1,0 +1,31 @@
+python/sglang/kernels/ops/moe/glm53_router288.py
+  s_aad65b39c9303e::t_37ce48f92d6c09 42-51,53,191,193-203
+python/sglang/srt/models/deepseek_v2.py
+  s_aad65b39c9303e::t_d55e2679d70611 1129-1131,1205-1206
+test/registered/kernels/ops/moe/test_glm53_router288_topk.py
+  s_88c1d85d0861c9::t_5c855d9aa53afa 220-221,227,230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6854b6894c0b4f32d52455dc15d7b7adf888dd48",
+  "prompts": {},
+  "sessions": {
+    "s_88c1d85d0861c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2881b-e7dc-7581-bcdf-118149c60b49",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

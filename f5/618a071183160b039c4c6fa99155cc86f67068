@@ -1,0 +1,159 @@
+megatron/core/optimizer/__init__.py
+  s_ac7b63a0c07bdd::t_84b0a6cb889336 215-218,223-228
+  s_ac7b63a0c07bdd::t_8193304e7766f1 214,219-222,491-493
+tests/standalone/test_yoco_boundary_suffix.py
+  s_ac7b63a0c07bdd::t_509164d31352c0 1-2,4-9,11-83
+  s_ac7b63a0c07bdd::t_6927fde313cfb3 3,10,84-124
+megatron/core/models/gpt/gpt_model.py
+  s_ac7b63a0c07bdd::t_e60060912b4225 2060-2064,2081
+tests/standalone/test_yoco_stage2_resume.py
+  s_ac7b63a0c07bdd::t_5c8a2be5911682 1-126
+megatron/training/arguments.py
+  s_ac7b63a0c07bdd::t_b3207669b9b33c 2750-2753
+  s_ac7b63a0c07bdd::t_8193304e7766f1 2754-2756
+tests/standalone/test_yoco_sparse.py
+  s_ac7b63a0c07bdd::t_afac1f018fb861 208
+  s_ac7b63a0c07bdd::t_c66da2fc4292fc 132,163,178,180-207,209-214,230-232
+  s_ac7b63a0c07bdd::t_0e4bb5ac53ed4d 3-27,217
+  s_ac7b63a0c07bdd::t_0eb0593c8d46fe 98-122
+  s_ac7b63a0c07bdd::t_959db39f6b8a7e 164-177,179,243-245
+  s_ac7b63a0c07bdd::t_7117c3e8386b21 47-76
+  s_ac7b63a0c07bdd::t_acbb286d62e3f8 1-2
+  s_ac7b63a0c07bdd::t_cd0e3e4cf65938 28-30,44-46
+  s_ac7b63a0c07bdd::t_649f8c2150032b 77-79,95-97
+  s_ac7b63a0c07bdd::t_d1246cf22d9890 123-125,129-131
+  s_ac7b63a0c07bdd::t_f7dc93539b0ae9 133-135,160-162
+  s_ac7b63a0c07bdd::t_b7ea38a8ee4b7b 215-216
+  s_ac7b63a0c07bdd::t_c4153aa575f5d8 218-220,227-229
+  s_ac7b63a0c07bdd::t_2c27519ef5ce81 233-235,240-242
+  s_ac7b63a0c07bdd::t_539a35a644cabd 246-248
+megatron/core/transformer/transformer_layer.py
+  s_ac7b63a0c07bdd::t_f9bc5ca350b146 912,914
+  s_ac7b63a0c07bdd::t_b902d10604ab94 279-280,894,905-911,913
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  s_ac7b63a0c07bdd::t_28d0a811b74f3c 105-107,109-113,121,124
+tests/unit_tests/test_replica_optimizer_sync_cpu.py
+  s_ac7b63a0c07bdd::t_3224f43d6556d7 58,67-68,72-74
+  s_ac7b63a0c07bdd::t_2099462787748f 25-26,28,32,41-46,64,66,69-71
+  s_ac7b63a0c07bdd::t_84b0a6cb889336 65
+megatron/core/transformer/yoco_shared_window.py
+  s_ac7b63a0c07bdd::t_0741a709a36e09 535
+  s_ac7b63a0c07bdd::t_f9bc5ca350b146 26-34,441
+  s_ac7b63a0c07bdd::t_8193304e7766f1 41,82-95,97,99,360,364-365
+  s_ac7b63a0c07bdd::t_241e9d343d284e 42,44-47,61,64-66,75,371-374
+  s_ac7b63a0c07bdd::t_dc7452d5661074 287-292,302,306-310,324-325,330-331,333-335,455,458-463,596-598,698-700,710-711
+  s_ac7b63a0c07bdd::t_28d0a811b74f3c 321,332,464,648-649
+  s_ac7b63a0c07bdd::t_84b0a6cb889336 471-472
+  s_ac7b63a0c07bdd::t_e60060912b4225 507-530,601-603,605,609-612
+  s_ac7b63a0c07bdd::t_28d51af5bbd50a 23-25,67,101,106-110,318,351,353-359,366-370,375,384,426-427,466-470,680-687
+  s_ac7b63a0c07bdd::t_6f78ad2772c3e6 724,740-741,746-766,789-790,793-811,819,825-829
+  s_ac7b63a0c07bdd::t_b902d10604ab94 531-534,536-545,547,555,604
+  s_ac7b63a0c07bdd::t_5c8a2be5911682 49-53,62-63,112-114,116-119
+  s_ac7b63a0c07bdd::t_ac3fcf00d4c62a 96,98,361-363
+  s_ac7b63a0c07bdd::t_161bb440a9bd9b 599-600
+  s_ac7b63a0c07bdd::t_b6f74d957b9727 43,48
+megatron/core/transformer/yoco_sparse.py
+  s_ac7b63a0c07bdd::t_035cdd62a85866 1-2,5-6,8-26,30-37,75-96,99-111,114,116-117,130-142,148,152-153,158-159,169-179,185-187,189,202-204,209-212,215-223,226-240,245-247,254-262,267,293-302,314-315,319-325,329,338-340,344-348,352,354,356-357,361-370,372,374,381
+  s_ac7b63a0c07bdd::t_afac1f018fb861 112-113,115,118,149
+  s_ac7b63a0c07bdd::t_28d0a811b74f3c 263-266,268-272,274-276,279-283,285-292,316-318,371,373,375-376,379-380
+  s_ac7b63a0c07bdd::t_8b7dd7e2314e78 335
+  s_ac7b63a0c07bdd::t_161bb440a9bd9b 27-28,97-98,119-129,150,154-157,160-168,225,273,277-278,284,360
+  s_ac7b63a0c07bdd::t_9677aa935fb11a 29,38-74,143-147,151,213-214,303-313,330,336-337,342,358,377-378
+  s_ac7b63a0c07bdd::t_2eb212f0425bce 3-4,180-184,188,190-201,205-208,331-334,343
+  s_ac7b63a0c07bdd::t_2e96a018ce8a46 7,224,241-244,248-253,326-328,341,349-351,353,355,359
+tests/standalone/test_yoco_shared_window.py
+  s_ac7b63a0c07bdd::t_2f58b6ec7b1432 949,982-993,1037,1047-1051
+  s_ac7b63a0c07bdd::t_241e9d343d284e 600-601
+  s_ac7b63a0c07bdd::t_c76f92ea40082b 231,233,241-247
+  s_ac7b63a0c07bdd::t_84b0a6cb889336 574-575
+  s_ac7b63a0c07bdd::t_cac2bc674152ac 972
+  s_ac7b63a0c07bdd::t_400a9999842b65 1177-1182,1214,1218,1234-1235,1238-1244,1280-1281,1313
+  s_ac7b63a0c07bdd::t_0675d58bf41255 553-561,568-573,576-599,602-619
+  s_ac7b63a0c07bdd::t_dcc02e767b2a24 948,950-971,973-981,994-1036,1038-1046,1052-1057,1089,1121-1126
+  s_ac7b63a0c07bdd::t_3224f43d6556d7 551-552,562-567
+  s_ac7b63a0c07bdd::t_bde69e68d5640f 1058-1065
+  s_ac7b63a0c07bdd::t_4ee3440b356bf4 1090-1099
+  s_ac7b63a0c07bdd::t_8df497a26dcff2 1164,1245-1250,1252-1256,1259,1310,1316
+  s_ac7b63a0c07bdd::t_2e0f848559bb1b 1236-1237,1270-1276
+  s_ac7b63a0c07bdd::t_1d0cde9450a512 660-684,846-870,891
+  s_ac7b63a0c07bdd::t_d84e6574b637d2 1066-1088
+  s_ac7b63a0c07bdd::t_72fa7261608d2a 1251
+  s_ac7b63a0c07bdd::t_7cc66ad8c9f4e2 1100-1120
+megatron/core/transformer/transformer_block.py
+  s_ac7b63a0c07bdd::t_e60060912b4225 937,970-972,1102,1168,1171,1177-1179,1184-1195,1294-1295
+  s_ac7b63a0c07bdd::t_b902d10604ab94 1096,1100,1170,1172,1175-1176,1217-1228,1252
+  s_ac7b63a0c07bdd::t_f9bc5ca350b146 1180-1183
+  s_ac7b63a0c07bdd::t_b3207669b9b33c 1386-1387,1389-1394
+megatron/core/optimizer_param_scheduler.py
+  s_ac7b63a0c07bdd::t_8193304e7766f1 240-258,268
+megatron/core/ssm/kda.py
+  s_ac7b63a0c07bdd::t_b3207669b9b33c 197
+megatron/core/transformer/transformer_config.py
+  s_ac7b63a0c07bdd::t_b3207669b9b33c 303-305
+  s_ac7b63a0c07bdd::t_8193304e7766f1 306
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_ac7b63a0c07bdd::t_bef37b95f4d5d4 113-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f5618a071183160b039c4c6fa99155cc86f67068",
+  "prompts": {},
+  "sessions": {
+    "s_ac7b63a0c07bdd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24092-106b-7a62-8034-6eacc9d3e2fc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_035cdd62a85866": 9,
+    "t_0675d58bf41255": 5,
+    "t_0741a709a36e09": 5,
+    "t_0e4bb5ac53ed4d": 5,
+    "t_0eb0593c8d46fe": 5,
+    "t_161bb440a9bd9b": 5,
+    "t_1d0cde9450a512": 9,
+    "t_2099462787748f": 5,
+    "t_241e9d343d284e": 5,
+    "t_28d0a811b74f3c": 5,
+    "t_28d51af5bbd50a": 5,
+    "t_2e0f848559bb1b": 5,
+    "t_2e96a018ce8a46": 5,
+    "t_2eb212f0425bce": 5,
+    "t_2f58b6ec7b1432": 9,
+    "t_3224f43d6556d7": 5,
+    "t_400a9999842b65": 5,
+    "t_4ee3440b356bf4": 9,
+    "t_509164d31352c0": 5,
+    "t_5c8a2be5911682": 5,
+    "t_6927fde313cfb3": 5,
+    "t_6f78ad2772c3e6": 5,
+    "t_7117c3e8386b21": 5,
+    "t_72fa7261608d2a": 9,
+    "t_7cc66ad8c9f4e2": 9,
+    "t_8193304e7766f1": 5,
+    "t_84b0a6cb889336": 5,
+    "t_8b7dd7e2314e78": 5,
+    "t_8df497a26dcff2": 9,
+    "t_959db39f6b8a7e": 5,
+    "t_9677aa935fb11a": 5,
+    "t_ac3fcf00d4c62a": 5,
+    "t_afac1f018fb861": 5,
+    "t_b3207669b9b33c": 5,
+    "t_b902d10604ab94": 5,
+    "t_bde69e68d5640f": 9,
+    "t_bef37b95f4d5d4": 5,
+    "t_c66da2fc4292fc": 5,
+    "t_c76f92ea40082b": 5,
+    "t_cac2bc674152ac": 9,
+    "t_d84e6574b637d2": 9,
+    "t_dc7452d5661074": 5,
+    "t_dcc02e767b2a24": 9,
+    "t_e60060912b4225": 9,
+    "t_f9bc5ca350b146": 5
+  }
+}

@@ -1,0 +1,25 @@
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order.py
+  s_c17a1ef0cb2088::t_7b0fd8089a825d 432-433,438-444
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order_cuda.py
+  s_c17a1ef0cb2088::t_7b0fd8089a825d 10,24-27,39-44
+docs/source/api-guide/bf16_grouped_mlp_recompute_memory.md
+  s_c17a1ef0cb2088::t_7b0fd8089a825d 94-97
+tests/unit_tests/transformer/moe/fixtures/grouped_mlp_bf16_release_fb407e21.py.txt
+  s_c17a1ef0cb2088::t_718336b35a2606 1-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9f78abc04cbd53ad4137b5c5fbd1b415ca7365bb",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

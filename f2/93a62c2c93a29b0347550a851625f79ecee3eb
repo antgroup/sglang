@@ -1,0 +1,134 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/hash_topk.cuh
+  h_0eaad948cda463 30-31,34,39-40,53-64,107,109,118-129,166-175,187-188
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm.cuh
+  h_0eaad948cda463 1-266
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_cp8.cuh
+  h_0eaad948cda463 1-253
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_decode.cuh
+  h_0eaad948cda463 1,10,16,21,47-64,76-82,85-87,99-102,159-169,316-348,391-392,408-417,433-434,442-443,468-470,476-743
+python/sglang/kernels/ops/activation/__init__.py
+  h_0eaad948cda463 284-292
+python/sglang/kernels/ops/activation/silu_mul_fp8_row_quant.py
+  h_0eaad948cda463 1-134
+python/sglang/kernels/ops/gemm/bf16_fp32.py
+  h_0eaad948cda463 3,159-178
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 1-575
+python/sglang/kernels/ops/layernorm/__init__.py
+  h_0eaad948cda463 46-63
+python/sglang/kernels/ops/layernorm/mhc_mix_sm90.py
+  h_0eaad948cda463 1-966
+python/sglang/kernels/ops/layernorm/mhc_mix_wgmma.py
+  h_0eaad948cda463 1-414
+python/sglang/kernels/ops/layernorm/mhc_post_combine.py
+  h_0eaad948cda463 1-192
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm.py
+  h_0eaad948cda463 1-153
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm_decode.py
+  h_0eaad948cda463 1-2,6-7,15,21,23,64-72,74,113,132,147,150-158,166-169,185-186,189,191-192
+python/sglang/kernels/ops/layernorm/mhc_reduce_sinkhorn.py
+  h_0eaad948cda463 1-323
+python/sglang/kernels/ops/moe/__init__.py
+  h_0eaad948cda463 222,246-254
+python/sglang/kernels/ops/moe/dsv4.py
+  h_0eaad948cda463 37,39-43,45,48,119-120,124-125,146-164
+python/sglang/kernels/ops/moe/dsv4_dp_route.py
+  h_0eaad948cda463 1-114
+python/sglang/kernels/ops/moe/fp8_row_quant.py
+  h_0eaad948cda463 1-90
+python/sglang/kernels/ops/moe/moe_align_pair.py
+  h_0eaad948cda463 1-113
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  h_0eaad948cda463 16,19,27,82-93,95,176,193-195,216-217,233,236,244,250-406
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2351-2354,2960-2963
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 5,941-948
+python/sglang/srt/layers/moe/hash_topk.py
+  h_0eaad948cda463 18,25,248,254-264,272,349-353
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 3,7,9,14,20-24,26,37-41,43,62-233,239-240,242,257-345,448,460-463,478-479,481-498,510-525,715-721,810-850,882-886,890,896-916,918-921,929-958,1012,1027,1031-1037,1041-1045,1109,1224,1395
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode.json
+  h_0eaad948cda463 1-26
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,prefill.json
+  h_0eaad948cda463 1-28
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_narrow,draft.json
+  h_0eaad948cda463 1-76
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_narrow.json
+  h_0eaad948cda463 1-86
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  h_0eaad948cda463 1-107
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/.clang-format
+  h_0eaad948cda463 1-4
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/datatype/dequant_fused.cuh
+  h_0eaad948cda463 1-94
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/gmem_writer.cuh
+  h_0eaad948cda463 1-295
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/pipeline.cuh
+  h_0eaad948cda463 1-186
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/smem_writer.cuh
+  h_0eaad948cda463 1-359
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/kernel/humming.cuh
+  h_0eaad948cda463 1-431
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_a.cuh
+  h_0eaad948cda463 1-274
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_b.cuh
+  h_0eaad948cda463 1-305
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_bs.cuh
+  h_0eaad948cda463 1-228
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_pipeline.cuh
+  h_0eaad948cda463 1-570
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/s2r_loader/loader_bs.cuh
+  h_0eaad948cda463 1-227
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/mma/wgmma.cuh
+  h_0eaad948cda463 1-369
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/scheduler.cuh
+  h_0eaad948cda463 1-425
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/utils/context.cuh
+  h_0eaad948cda463 1-221
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/utils/ptx/legacy_load.cuh
+  h_0eaad948cda463 1-274
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/utils/ptx/math.cuh
+  h_0eaad948cda463 1-28
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/kernel/humming.cuh
+  h_0eaad948cda463 1-320
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_b.cuh
+  h_0eaad948cda463 1-229
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_bs.cuh
+  h_0eaad948cda463 1-195
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_pipeline.cuh
+  h_0eaad948cda463 1-525
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/mma/wgmma.cuh
+  h_0eaad948cda463 1-369
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 1-354
+python/sglang/srt/layers/moe/moe_runner/triton_utils/moe_align_block_size.py
+  h_0eaad948cda463 32-64,148-149,151
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  h_0eaad948cda463 12,28,33,299-319
+python/sglang/srt/layers/moe/topk.py
+  h_0eaad948cda463 55,398-445,3078,3234-3240,3245-3251,3403-3404
+python/sglang/srt/layers/quantization/humming_utils.py
+  h_0eaad948cda463 11,13,107-120,122-124,223,228-229
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 24,28,96-99,137,254-256,511,539-552,611-618,646-649,689,704-742,1124-1129,1193,1199-1200,1268,1281,1293,1361,1377-1378,1383,1392-1395,1397-1399,1402-1410,1412-1425,1427-1435,1468-1479,1489,1494,1533,1599,1618-1627,1636,1639-1642,1644-1650,1652-1654,1689-1706,1725,1737,1745-1755
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 103,3422-3426,3510-3511
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 25,27-36,57,137-175,186-188,219-220,224-238,306-310,316-320,335-336,343-344,354-373,404,423,438-439,454-457,497-498,604-627,673-674,735-736,775-807,818-839,895-898,1049-1061,1161-1257
+python/sglang/srt/multimodal/dsv41/vl_routing.py
+  h_0eaad948cda463 7,14,65-67,83,97-98
+python/sglang/srt/runtime_context.py
+  h_0eaad948cda463 742-743,777-778
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f293a62c2c93a29b0347550a851625f79ecee3eb",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

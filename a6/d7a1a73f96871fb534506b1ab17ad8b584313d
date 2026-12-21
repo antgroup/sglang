@@ -1,0 +1,25 @@
+tests/standalone/probe_max_dummy_step.py
+  s_48da3e9ee2bd53::t_db5921195fbac9 108-111,141
+tests/standalone/_step_probe_cli.py
+  s_48da3e9ee2bd53::t_db5921195fbac9 1-6
+tests/standalone/test_max_step_gate.py
+  s_48da3e9ee2bd53::t_8598d7fa8d6c45 119-129
+tests/standalone/probe_max_mm_joint_step.py
+  s_48da3e9ee2bd53::t_db5921195fbac9 12-29,141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a6d7a1a73f96871fb534506b1ab17ad8b584313d",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  }
+}

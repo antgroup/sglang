@@ -1,0 +1,30 @@
+tests/unit_tests/transformer/moe/test_token_dispatcher.py
+  s_ec516b9de24445::t_961f3d4c2c0d68 478-480
+  s_ec516b9de24445::t_b0253d47912865 136,564-634,639-645
+  s_ec516b9de24445::t_64583e5fcbc0ee 635-638
+  s_20bb92c1e0a89f::t_da71747a0f54a0 646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7d470212e9a8327ff51f6310eccc24c39df68dcc",
+  "prompts": {},
+  "sessions": {
+    "s_20bb92c1e0a89f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf78-37cb-7c92-b465-8bdf96551e5a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ec516b9de24445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b39c-761c-7b93-bc1c-905ed491b89c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}
