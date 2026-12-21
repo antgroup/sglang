@@ -1,0 +1,34 @@
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_c37cdff1ca50b2::t_6dc2a3d11ce199 72,356-360,368-371,374-377,396,403-406
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_c37cdff1ca50b2::t_453f1be58a65e6 41-44,761
+  s_c37cdff1ca50b2::t_fb6bb8a3a47eb9 372-380,756-760,762-769
+test/registered/unit/disaggregation/test_pd_ttft.py
+  s_c37cdff1ca50b2::t_75ca24adf8aa6e 4,7,11,15,17,109-165
+python/sglang/srt/observability/pd_ttft.py
+  s_c37cdff1ca50b2::t_453f1be58a65e6 47,54-59,61,63-65,67-68,70-72,74-76,96-98
+  s_c37cdff1ca50b2::t_fb6bb8a3a47eb9 12-14,18,41-46,48-53,60,62,66,69,73
+python/sglang/srt/managers/detokenizer_manager.py
+  s_c37cdff1ca50b2::t_6dc2a3d11ce199 56,60,85-88,169,171-174,178-183
+  s_c37cdff1ca50b2::t_61c442fcd61ec1 184
+python/sglang/srt/managers/tokenizer_manager.py
+  s_c37cdff1ca50b2::t_f81d42a8264752 182-188,404-409,1036-1039,3293-3296,3644,3656-3665
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_c37cdff1ca50b2::t_f81d42a8264752 147,2578-2585,2768
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1eb274c151e1f9f0d4edee3bcff4631a666b7c4b",
+  "prompts": {},
+  "sessions": {
+    "s_c37cdff1ca50b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bfc-e257-7830-82ae-1ab6557c7228",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

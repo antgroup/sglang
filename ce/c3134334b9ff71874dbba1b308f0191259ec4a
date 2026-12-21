@@ -1,0 +1,42 @@
+python/sglang/dflash_config.py
+  h_93c0cedf8b5841 36-37,62-68,74-83
+python/sglang/kernels/ops/communication/glm53_moe_finalize.py
+  h_93c0cedf8b5841 89
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_93c0cedf8b5841 1169,1791
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_93c0cedf8b5841 664
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_93c0cedf8b5841 293
+python/sglang/srt/mem_cache/memory_pool.py
+  h_93c0cedf8b5841 739
+python/sglang/srt/models/dflash.py
+  h_93c0cedf8b5841 14,137,677,1159
+python/sglang/srt/models/glm5_next.py
+  h_93c0cedf8b5841 490-492
+python/sglang/srt/speculative/dflash_info_v2.py
+  h_93c0cedf8b5841 150
+python/sglang/srt/speculative/dflash_utils.py
+  h_93c0cedf8b5841 409-411,429-430,433
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_93c0cedf8b5841 267,709,726,2027,2157-2158,2368,2460,2634,2643,2695
+python/sglang/srt/speculative/spec_utils.py
+  h_93c0cedf8b5841 124
+test/registered/kernels/test_dflash_paged_rope.py
+  h_93c0cedf8b5841 4,23-40,42-44
+test/registered/kernels/test_dflash_ring_slot.py
+  h_93c0cedf8b5841 60
+test/registered/kernels/test_dflash_walk16.py
+  h_93c0cedf8b5841 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cec3134334b9ff71874dbba1b308f0191259ec4a",
+  "prompts": {},
+  "humans": {
+    "h_93c0cedf8b5841": {
+      "author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

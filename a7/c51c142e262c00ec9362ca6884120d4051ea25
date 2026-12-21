@@ -1,0 +1,52 @@
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_1f940cd96f2dab 755,1108-1109,1114-1115,1117-1119,1236-1237,1244,1254-1255
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 1066-1068
+python/sglang/srt/eplb/expert_distribution.py
+  h_1f940cd96f2dab 264-265
+python/sglang/srt/eplb/expert_location.py
+  h_1f940cd96f2dab 159,161,165-168,170-172,174-178
+python/sglang/srt/eplb/expert_location_updater.py
+  h_1f940cd96f2dab 148-160
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1f940cd96f2dab 671-672,678-720,741-742,819-820
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_1f940cd96f2dab 249-250
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_ep2_h20_ns3.json
+  h_1f940cd96f2dab 1-72
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_ep4_h20_ns3.json
+  h_1f940cd96f2dab 5,39,72
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_1f940cd96f2dab 865-875,899-999,1437-1439,1449
+python/sglang/srt/layers/moe/moe_runner/humming_tuning_profiles.py
+  h_1f940cd96f2dab 102-133
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 1229-1237
+python/sglang/srt/managers/long_prompt_tokenizer.py
+  h_1f940cd96f2dab 1-217
+python/sglang/srt/managers/tokenizer_manager.py
+  h_1f940cd96f2dab 654-663,1052-1057,1059-1062
+python/sglang/srt/mem_cache/pool_host/base.py
+  h_1f940cd96f2dab 5,30-42
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 251-257,382-383,912-916,1329,1331-1332,1334-1338,1340-1349,1352-1366,1973-1991,2077-2085,2559-2562
+python/sglang/srt/models/bailing_sp_prefill.py
+  h_1f940cd96f2dab 1-1130
+python/sglang/srt/models/deepseek_v2.py
+  h_1f940cd96f2dab 2279-2281,2320-2332
+python/sglang/srt/models/kimi_linear.py
+  h_1f940cd96f2dab 544-564
+python/sglang/srt/runtime_context.py
+  h_1f940cd96f2dab 530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a7c51c142e262c00ec9362ca6884120d4051ea25",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

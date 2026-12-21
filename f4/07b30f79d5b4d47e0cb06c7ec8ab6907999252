@@ -1,0 +1,46 @@
+test/registered/unit/disaggregation/test_common_sender_lifecycle.py
+  s_da5baba6055a76::t_3882a58ff76a38 9,32-37,98-101,117
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_da5baba6055a76::t_ae5496754be8cf 369-374,1948-1997,2069-2107,2357,2546,2655-2686,2690,2727,2884
+  s_da5baba6055a76::t_4e319689b3d5e9 2646-2648
+  s_da5baba6055a76::t_ca894836699aef 366-368
+  s_da5baba6055a76::t_de688421b2514c 64,170-175
+test/registered/kernels/ops/moe/test_nvfp4_moe_lowm_sm120.py
+  s_da5baba6055a76::t_07ca95341cfae4 15-114,120,125-132,136,145-164,169,171,180-181,184,188,191,208-209
+  s_da5baba6055a76::t_04228cc7147d78 137-144
+  s_da5baba6055a76::t_879011b81f6509 115-119,121-124,133-135
+  s_da5baba6055a76::t_882e0064d4ef06 1-14,165-168,170,172-179,182-183,185-187,189-190,192-207,210-228
+python/sglang/srt/layers/moe/fused_moe_triton/fused_marlin_moe.py
+  s_da5baba6055a76::t_be1d60bc5be24d 520-524
+  s_da5baba6055a76::t_070deb3631f726 535-536
+  s_da5baba6055a76::t_7f87c8c4be2a5f 517-519
+  s_da5baba6055a76::t_982dca56c73dc6 525-527,532-534
+  s_da5baba6055a76::t_d0a8b05eae7e8b 537-539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f407b30f79d5b4d47e0cb06c7ec8ab6907999252",
+  "prompts": {},
+  "sessions": {
+    "s_da5baba6055a76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9a-5a87-7983-86cc-05e9f50412a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04228cc7147d78": 1,
+    "t_070deb3631f726": 1,
+    "t_07ca95341cfae4": 1,
+    "t_3882a58ff76a38": 1,
+    "t_4e319689b3d5e9": 1,
+    "t_879011b81f6509": 1,
+    "t_ae5496754be8cf": 1,
+    "t_be1d60bc5be24d": 1,
+    "t_ca894836699aef": 1
+  }
+}

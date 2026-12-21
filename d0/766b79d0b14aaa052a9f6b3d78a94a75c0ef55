@@ -1,0 +1,39 @@
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/decoding.py
+  s_fd9648b8f9b37f::t_0d4d57c0d80f8f 438
+python/sglang/srt/hardware_backend/npu/moe/activation.py
+  s_0dd46b0183cd70::t_a22f0df3c9df2b 2
+python/sglang/srt/models/qwen3_5.py
+  s_982563a78b5037::t_b53843ea5bb4c6 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d0766b79d0b14aaa052a9f6b3d78a94a75c0ef55",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

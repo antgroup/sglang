@@ -1,0 +1,54 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_0eaad948cda463 29-44,362-363,389,399-400
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_0eaad948cda463 9,613-626,667-676
+python/sglang/kernels/ops/kimi_k3/glm53_gate_bmm.py
+  h_0eaad948cda463 116-117
+python/sglang/kernels/ops/layernorm/fused_kda_output_quant.py
+  h_0eaad948cda463 26-27,32,63,71-72,78-80,103-111,125-126
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_0eaad948cda463 23-41,440-761,776,906-945,957-1046,1076,1093,1115,1118-1120,1135
+python/sglang/kernels/ops/quantization/fused_moe_activation_quant.py
+  h_0eaad948cda463 140,146,149
+python/sglang/srt/arg_groups/glm53_h20_defaults.py
+  h_0eaad948cda463 63-64,72-74,77-79
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_cp_ag.py
+  h_0eaad948cda463 122-178,187,303-461,487-488,587,596-605
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1709
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_0eaad948cda463 18,40,112-114,136-137,173,261,386
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_0eaad948cda463 41,1755-1756,1765-1772,1783,1805,1807-1829
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 2316-2326
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 74-77,1046-1054,1087-1091
+python/sglang/srt/models/kimi_linear.py
+  h_0eaad948cda463 52,633-637
+test/manual/test_glm53_b4_decode_kernels.py
+  h_0eaad948cda463 4-5,8,69,74,83,85,87-92,95-98,119,122,124-126,130-133,136,516-714,721-722
+test/registered/kernels/test_glm53_gate_bmm.py
+  h_0eaad948cda463 45,73
+test/registered/unit/kernels/test_causal_conv1d_fast_cpu.py
+  h_0eaad948cda463 1-410
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  h_0eaad948cda463 430-431,448-450
+test/registered/unit/test_glm53_b4_decode_kernels_cpu.py
+  h_0eaad948cda463 69-75,78-80,83,143-148,1789-1979
+test/registered/unit/test_glm53_h20_defaults.py
+  h_0eaad948cda463 103-104,113,123-157
+test/unit/test_glm53_cp4_comm_opt.py
+  h_0eaad948cda463 653-777,1072-1438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ebf431178d0c2b4693b3f31d3853b3397db0f8de",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

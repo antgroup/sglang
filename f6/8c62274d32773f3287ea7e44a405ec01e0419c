@@ -1,0 +1,26 @@
+python/sglang/srt/model_executor/runner_backend/breakable_cuda_graph_backend.py
+  s_0fd27f1208db54::t_99139eacb5961f 117-120,131-139
+python/sglang/srt/model_executor/runner/base_runner.py
+  s_0fd27f1208db54::t_99139eacb5961f 290-291,293,298-299,301,306,311
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_0fd27f1208db54::t_99139eacb5961f 412,574,1416,1424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f68c62274d32773f3287ea7e44a405ec01e0419c",
+  "prompts": {},
+  "sessions": {
+    "s_0fd27f1208db54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2371f-bede-76e2-9967-d0db8db450b7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_99139eacb5961f": 9
+  }
+}

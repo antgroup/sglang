@@ -1,0 +1,42 @@
+megatron/core/distributed/distributed_data_parallel_config.py
+  h_283ce2169356b7 78-109,189-210
+megatron/core/distributed/param_and_grad_buffer.py
+  h_283ce2169356b7 339-383,386,388-394,396,399-407,410-411,413-417,420,424-443,540,686-689,757-793,801,808-1134,1171-1174,1183-1184,1189-1193,1195-1208,1210-1211,1213-1215,1243-1245,1250-1253
+megatron/core/optimizer/layer_wise_muon.py
+  h_283ce2169356b7 2269
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 252-259,261,267,310-311,418-421,449-508,655-670,689,691,693,745,789-825,873-878
+megatron/core/optimizer/optimizer_config.py
+  h_283ce2169356b7 295-299
+megatron/training/arguments.py
+  h_283ce2169356b7 864-896,3739-3764
+megatron/training/training.py
+  h_283ce2169356b7 2309-2311,2316-2318
+tests/unit_tests/distributed/test_layerwise_expert_reduce_scatter.py
+  h_283ce2169356b7 48-50
+tests/unit_tests/distributed/test_layerwise_param_gather_memory.py
+  h_283ce2169356b7 1,5,13,29-39,70,76-78,92-136,162-184,186,188-190,194-202,205-303,564-763
+tests/unit_tests/distributed/test_layerwise_resident_slab_resume_nccl.py
+  h_283ce2169356b7 1-335
+tests/unit_tests/distributed/test_param_and_grad_buffer.py
+  h_283ce2169356b7 119,121,131,157-161,171-173
+tests/unit_tests/distributed/test_separated_encoder_param_sync.py
+  h_283ce2169356b7 50-52,105-117,125-126,133-135,152-174,176-184,186-206,209-251,253,256,258-301
+tests/unit_tests/distributed/test_single_vision_param_buckets.py
+  h_283ce2169356b7 36-59,94-102
+tests/unit_tests/optimizer/test_optimizer_state_slab.py
+  h_283ce2169356b7 180-256
+tests/unit_tests/test_optimizer_muon.py
+  h_283ce2169356b7 789-791,816-817,822-824,839-840,884-887,891-892,898,904-906,911-912,937-938,941,945-947
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f7928501705d397a4bb83da150ecf7fc657afb78",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

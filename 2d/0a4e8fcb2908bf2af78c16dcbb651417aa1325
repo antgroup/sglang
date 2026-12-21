@@ -1,0 +1,25 @@
+tests/unit_tests/transformer/test_dspark_dt_unequal_cp.py
+  s_5259a8f86af81e::t_eb40d2376e5370 236-237
+  s_5259a8f86af81e::t_f153f0202e59bb 112,157
+  s_5259a8f86af81e::t_d21995f4959d34 3,5,7,199-235,238-252
+  s_5259a8f86af81e::t_4b4f3618c43d4e 79-80,85,95,98,174
+  s_5259a8f86af81e::t_4bb4e621c4f193 253-254
+megatron/core/distributed/dt_pool_server.py
+  s_5259a8f86af81e::t_f153f0202e59bb 44,71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2d0a4e8fcb2908bf2af78c16dcbb651417aa1325",
+  "prompts": {},
+  "sessions": {
+    "s_5259a8f86af81e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a217cc-c822-7e92-b19d-a687393ba94e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xiangwan <longlingkun.llk@antgroup.com>"
+    }
+  }
+}

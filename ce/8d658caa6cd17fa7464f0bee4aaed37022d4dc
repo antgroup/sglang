@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/wo_a_fused.cuh
+  h_4b260d30a53a95 212,221-223
+python/sglang/kernels/jit/csrc/distributed/fused_all_reduce/push/mhc_post.cuh
+  h_4b260d30a53a95 12,25,44-45,63
+python/sglang/kernels/ops/attention/dsv4/wo_a.py
+  h_4b260d30a53a95 8,14,19-24,26,51
+python/sglang/kernels/ops/communication/fused_all_reduce/push.py
+  h_4b260d30a53a95 13,195,206,213,246,263,274,309,327,345,363,382,402
+python/sglang/srt/arg_groups/overrides.py
+  h_4b260d30a53a95 1210,1230-1237,1242
+python/sglang/srt/configs/deepseek_v41.py
+  h_4b260d30a53a95 5-18
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2554-2565
+python/sglang/srt/layers/communication/ar_fusion.py
+  h_4b260d30a53a95 18,202-209,234,262,297
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_4b260d30a53a95 44
+test/registered/kernels/ops/attention/test_wo_a_fused.py
+  h_4b260d30a53a95 3-4,8-12,84-90,99-101,123,129-130,136-152
+test/registered/kernels/ops/communication/test_fused_all_reduce_push.py
+  h_4b260d30a53a95 1,6,280,282-283,298-307,328,351,361,398-440,539
+test/registered/unit/models/test_deepseek_v41_tp8_decode.py
+  h_4b260d30a53a95 1-321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ce8d658caa6cd17fa7464f0bee4aaed37022d4dc",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

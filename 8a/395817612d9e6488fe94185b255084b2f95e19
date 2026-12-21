@@ -1,0 +1,52 @@
+python/sglang/kernels/jit/csrc/gemm/per_token_group_quant.cuh
+  h_c57971d5160727 218-229,410-506,592-931,1092-1095,1097,1109-1374
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_c57971d5160727 38-39,49-50,71-73,81-83,99-108,198-200,221-226,250-251,261-262,266-272,361-405
+python/sglang/kernels/ops/attention/linear/kda_ptx_prefill/__init__.py
+  h_c57971d5160727 18-60,195
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_c57971d5160727 465-472
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  h_c57971d5160727 1057-1097,1111-1159,1339-1413,1466-1509
+python/sglang/kernels/ops/moe/router_weight.py
+  h_c57971d5160727 29-73,89-106
+python/sglang/kernels/ops/quantization/_per_token_group_quant_jit.py
+  h_c57971d5160727 140-148,240,271-484
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  h_c57971d5160727 543-544,609-610,623-624,666-667
+python/sglang/srt/afd/afd_config.py
+  h_c57971d5160727 85-91,354,356
+python/sglang/srt/afd/afd_scheduler.py
+  h_c57971d5160727 778,784-785,787,790-798,801,804-847
+python/sglang/srt/afd/comm/p2p_nvlink.py
+  h_c57971d5160727 1-316
+python/sglang/srt/afd/ffn/cohort.py
+  h_c57971d5160727 119-120,141-166,168,173,971-973,1002-1007,1009-1031,1706-1716,1721-1726,1730-1752,1754,1758-1806,1808-1811,1813-1816,1818-1839,1841-1844,1988,1994,2003,2038-2046
+python/sglang/srt/afd/ffn/compute.py
+  h_c57971d5160727 303-306
+python/sglang/srt/afd/ffn/scheduler.py
+  h_c57971d5160727 269,275,280,282-284
+python/sglang/srt/afd/microbatch_overlap.py
+  h_c57971d5160727 140,142,225,230-231,234,237-238,256,259,349-351,623-783,801-912,914-919,921,934-1051,1055,1057,1062,1064-1065,1068-1069,1071,1073,1075,1077-1087,1089,1092,1094-1095,1097,1100-1106,1109-1115,1117,1119,1121,1124,1126-1127,1129,1132-1138,1142,1153-1160,1164,1166-1173,1494,1554
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_c57971d5160727 2153-2185,2187,2195-2197
+python/sglang/srt/layers/attention/linear/kernels/kda_ptx.py
+  h_c57971d5160727 98-120,299-320
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c57971d5160727 4,644-663,665-671,673-695,697-698,700-711,1746-1769,1772-1773,1775-1776,1778-1782,1784-1792,1794,1805,1811-1847,1850-1918
+python/sglang/srt/managers/scheduler.py
+  h_c57971d5160727 1836-1850,1856,1858,1871-1877,1881-1888,1892-1907,1910-1938,1940-1947,1952-1957,1960-1961,1973-1977,1983-1987,1989-2007
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c57971d5160727 1436-1451
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8a395817612d9e6488fe94185b255084b2f95e19",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

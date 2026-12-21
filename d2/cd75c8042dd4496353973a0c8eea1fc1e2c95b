@@ -1,0 +1,85 @@
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  h_693faa404bd2d9 1-407,1-14,15,16-29,30,31-118,119-124,125-188,189-190,191-407
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  h_693faa404bd2d9 1-195
+megatron/training/yaml_arguments.py
+  h_693faa404bd2d9 427
+megatron/training/arguments.py
+  h_693faa404bd2d9 4262,4263
+megatron/core/transformer/csrc/mxfp8_sm100.cu
+  h_693faa404bd2d9 1-166,246-259,264-318,264-281,282-292,293-318,319-325,319-321,322,323,324,325,329-583,329-400,401-415,416-468,469-471,472,473-479,480-489,490,491,492,493-583
+megatron/core/transformer/mxfp8_sm100_ext.py
+  h_693faa404bd2d9 1-148
+megatron/core/ssm/kda_opt.py
+  h_693faa404bd2d9 1,2-3,4,5-6,7-8,9-74,75-87,160-173,175-210,213-221,227,231,235-237,238-306,307-309,310-311
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 40-41,43,44,45,46-47,540-546,554-562,563-572,573-586,609-638,820-832,932,1090,1101-1102,1103,1104,1105,1107,1138,1139-1141,1142-1150,1151,1159-1196,1382,1406-1410,1486,1581-1584,1586,1630-1633,1658-1660
+megatron/core/transformer/transformer_config.py
+  h_693faa404bd2d9 541,542-544,545,1844,1846-1847
+megatron/core/transformer/mxfp8_linear.py
+  h_693faa404bd2d9 6-9,119-121,230-235,420-421,467-469,531-532,536-537,539-547,587-590,592-602,604-618,708
+MANIFEST.in
+  h_693faa404bd2d9 4
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_693faa404bd2d9 1-93,1-32,34-37,39-93,107-268,107-246,249-269,283-398,284-339,341,343,345,347-397,399-400,399,401-594,401-404,406-451,453-459,461-463,465-466,468-473,476-538,541-594,611,613-616,618-619,621-628,630-654,651-654
+  h_693faa404bd2d9 94-106,269-282,595-610,612,617,620,629
+megatron/core/parallel_state.py
+  h_693faa404bd2d9 531,1058-1071,1079-1090,2507-2509,2510-2512
+megatron/core/ssm/kda_cp_conv_fast.py
+  h_693faa404bd2d9 1-272
+megatron/core/ssm/kda_cp_conv_fused.py
+  h_693faa404bd2d9 1-138,145,147-336
+megatron/core/ssm/kda_cp_halo.py
+  h_693faa404bd2d9 1,2,3-4,5,6,7-8,9,10-24,25-51,52-54,55-63,64-115,116-124,126-141,142-143,144-148,149,150,152-163,164-170,171-172,173-179,180-185,186-190,191,192-202,203,204,205,206-248,249-333
+megatron/core/transformer/transformer_layer.py
+  h_693faa404bd2d9 815-822
+tests/unit_tests/ssm/test_kda_halo_conv.py
+  h_693faa404bd2d9 1-463
+tests/unit_tests/ssm/verify_pr2_halo_conv_8gpu.py
+  h_693faa404bd2d9 1-146
+megatron/core/ssm/cudnn_kda_cp.py
+  h_693faa404bd2d9 62,205-214,389,423-425,456,495-497,525,547,563,632,722,744,799
+megatron/core/ssm/kda_cp_state_8rail.py
+  h_693faa404bd2d9 1-31,34-103
+  s_173c3431c3b4e2::t_81600f3007d4b1 32-33
+tests/unit_tests/ssm/test_kda_cp_state_8rail.py
+  s_173c3431c3b4e2::t_81600f3007d4b1 149-151
+  s_173c3431c3b4e2::t_eb2a4d5f0e26cf 84-85,148,157
+  s_173c3431c3b4e2::t_090ab37c6f0ad5 79-82,152-154
+  h_693faa404bd2d9 1-78,83,86-147,155-156,158-178
+megatron/core/ssm/kda_cp_state.py
+  s_173c3431c3b4e2::t_090ab37c6f0ad5 50
+  s_173c3431c3b4e2::t_9fa359bd1803f2 154,208,274,323-324
+  h_693faa404bd2d9 1-49,51-153,155-207,209-273,275-322,325-384
+megatron/core/ssm/kda_cp_state_8rail_kernels.py
+  h_693faa404bd2d9 1-26,28-33,35,52-59,61-90,92-111,115-133,141-149,151-162,164-178,180-183,191-199,206-207
+  s_173c3431c3b4e2::t_9fa359bd1803f2 60,91
+  s_173c3431c3b4e2::t_090ab37c6f0ad5 112-114,187,190,200,203-205
+  s_173c3431c3b4e2::t_2939848cd2558f 179,184-186,188-189,201-202
+  h_693faa404bd2d9 27,34,36-51,134-140,150,163
+tests/unit_tests/ssm/verify_pr3_8rail_8gpu.py
+  s_173c3431c3b4e2::t_aeddf7a4ae8a92 23,67
+  s_173c3431c3b4e2::t_523deb6ddc3a14 3,171-172,175,177,243,247,295,304-308,317-324
+  h_693faa404bd2d9 1-2,4-22,24-66,68-170,173-174,176,178-242,244-246,248-294,296-303,309-316
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d2cd75c8042dd4496353973a0c8eea1fc1e2c95b",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  },
+  "sessions": {
+    "s_173c3431c3b4e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a218ae-08c3-7642-9dc3-bc717fb6007b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

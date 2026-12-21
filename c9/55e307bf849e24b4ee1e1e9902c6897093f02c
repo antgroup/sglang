@@ -1,0 +1,29 @@
+megatron/core/transformer/attention_residual.py
+  s_7e23cc162b8fd5::t_b2b292b9b653cd 972
+megatron/core/transformer/memory_context_gate.py
+  s_7e23cc162b8fd5::t_bf23c1bec3788c 7,23-27,29-36,50-54
+megatron/core/transformer/transformer_config.py
+  s_7e23cc162b8fd5::t_c1efa17eefa52c 386-390,1427-1439
+megatron/training/arguments.py
+  s_7e23cc162b8fd5::t_ce5320dde66b3a 1672-1674
+tests/cpu/check_query_norm_zero_bias.py
+  s_7e23cc162b8fd5::t_992ead7bf36712 1-60
+tests/cpu/test_query_norm_gate.py
+  s_7e23cc162b8fd5::t_7cfc2a511b8d13 1-320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c955e307bf849e24b4ee1e1e9902c6897093f02c",
+  "prompts": {},
+  "sessions": {
+    "s_7e23cc162b8fd5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19d23-443b-7a13-a272-b60cab4fa3d8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  }
+}

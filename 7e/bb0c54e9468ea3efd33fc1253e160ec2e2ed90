@@ -1,0 +1,40 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_1f940cd96f2dab 4287,4309-4327,4344,4379-4405
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  h_1f940cd96f2dab 17-194
+test/registered/unit/speculative/test_dspark_post_verify_graph.py
+  h_1f940cd96f2dab 1-176
+python/sglang/kernels/ops/attention/fla/fused_kda_conv_recurrent_verify.py
+  h_1f940cd96f2dab 85-94,302-341,420-425,455-458,490-505,566-575,579
+  h_1f940cd96f2dab 461-470
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 524-527,1283-1286,1383-1386,1681-1683
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1f940cd96f2dab 395,605-636,1066-1068,1072-1073,1077-1085,1087-1098
+python/sglang/kernels/ops/attention/fla/kda_verify_wy.py
+  h_1f940cd96f2dab 1-300,303,305,308,310-374
+  h_1f940cd96f2dab 301-302,304,306-307,309
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1f940cd96f2dab 481,491-500,1059-1061,1063-1072,1102,1177-1209,1254,1258,1267-1268,1320-1326,1335-1338,1356-1364,1384-1388
+  h_1f940cd96f2dab 786-787
+python/sglang/srt/speculative/dspark_components/dspark_post_verify_graph.py
+  h_1f940cd96f2dab 1-383
+test/registered/unit/kernels/test_kda_verify_wy.py
+  h_1f940cd96f2dab 1-200,208-233
+  h_1f940cd96f2dab 201-207
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_1f940cd96f2dab 315-326
+test/registered/unit/layers/attention/test_csa_fast_verify_meta.py
+  h_1f940cd96f2dab 1-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7ebb0c54e9468ea3efd33fc1253e160ec2e2ed90",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

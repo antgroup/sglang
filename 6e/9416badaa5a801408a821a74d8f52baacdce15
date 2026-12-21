@@ -1,0 +1,67 @@
+python/sglang/srt/layers/communication/glm53_prefill_overlap/activation.py
+  s_285d03a3c1e643::t_600da43ba8f094 1-54
+test/manual/test_glm53_prefill_overlap.py
+  s_285d03a3c1e643::t_12e2f0f25e2ecc 38,56-66,73-94,96,101-108
+  s_285d03a3c1e643::t_72c0a631756ebb 4,11-14,67-72,95,97-100
+  s_285d03a3c1e643::t_9f36d461ea034b 1-2,5-10,15-37,39-55,109-335,338-380
+  s_285d03a3c1e643::t_51ac9e800dfd1e 3,336-337
+python/sglang/srt/layers/communication/glm53_prefill_overlap/humming_ready.py
+  s_285d03a3c1e643::t_72c0a631756ebb 11,247,316
+  s_285d03a3c1e643::t_fb27e108fafb7e 300-301,303,317-322
+  s_285d03a3c1e643::t_fcb8e70df8c30f 1-10,12-246,248-299,302,304-315,323-333
+python/sglang/srt/layers/layer_boundary/prepare.py
+  s_285d03a3c1e643::t_fb27e108fafb7e 604-606
+python/sglang/srt/layers/communication/glm53_prefill_overlap/fp8_mainloop.py
+  s_285d03a3c1e643::t_12e2f0f25e2ecc 89
+  s_285d03a3c1e643::t_beb7c67d0b6f53 1-88,90-273
+python/sglang/srt/models/deepseek_v2.py
+  s_285d03a3c1e643::t_fb27e108fafb7e 1161-1167,1169,1208-1213
+python/sglang/srt/layers/communication/glm53_prefill_overlap/mega.py
+  s_285d03a3c1e643::t_20130af94a1b3b 13
+  s_285d03a3c1e643::t_06ecd12d82fe13 1-12,14-638
+python/sglang/srt/layers/quantization/humming.py
+  s_285d03a3c1e643::t_fb27e108fafb7e 1269-1274
+python/sglang/srt/layers/communication/glm53_prefill_overlap/__init__.py
+  s_285d03a3c1e643::t_72c0a631756ebb 183
+  s_285d03a3c1e643::t_a0e68268f7b401 1-182,184-236,238-295,302-321,323-328,330-332
+  s_285d03a3c1e643::t_20130af94a1b3b 237,296-301,322,329
+python/sglang/srt/layers/communication/glm53_prefill_overlap/verify.py
+  s_285d03a3c1e643::t_c724fdb7ed5914 1-3,5-104
+  s_285d03a3c1e643::t_72c0a631756ebb 4
+python/sglang/srt/environ.py
+  s_285d03a3c1e643::t_fb27e108fafb7e 1406-1409
+python/sglang/srt/models/glm5_next.py
+  s_285d03a3c1e643::t_4e48c5f5fafffb 1045,1364-1369,1410-1420,1424-1431,1440-1447,1516-1520
+  s_285d03a3c1e643::t_20130af94a1b3b 1421-1423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6e9416badaa5a801408a821a74d8f52baacdce15",
+  "prompts": {},
+  "sessions": {
+    "s_285d03a3c1e643": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27488-fcec-7672-be58-7407d096d05b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06ecd12d82fe13": 9,
+    "t_12e2f0f25e2ecc": 9,
+    "t_20130af94a1b3b": 9,
+    "t_4e48c5f5fafffb": 9,
+    "t_51ac9e800dfd1e": 9,
+    "t_600da43ba8f094": 9,
+    "t_72c0a631756ebb": 9,
+    "t_9f36d461ea034b": 9,
+    "t_a0e68268f7b401": 9,
+    "t_beb7c67d0b6f53": 9,
+    "t_c724fdb7ed5914": 9,
+    "t_fb27e108fafb7e": 9,
+    "t_fcb8e70df8c30f": 9
+  }
+}

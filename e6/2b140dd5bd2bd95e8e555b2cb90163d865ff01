@@ -1,0 +1,21 @@
+tests/standalone/probe_csa_tp2_fused.py
+  s_48da3e9ee2bd53::t_df3166b20b00a3 10,34-36,38-43,45,52-53,55,66-67,97,108-109
+tests/unit_tests/extensions/test_csa_tp2_exact.py
+  s_48da3e9ee2bd53::t_09be8b920c3869 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e62b140dd5bd2bd95e8e555b2cb90163d865ff01",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  }
+}
