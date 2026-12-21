@@ -1,0 +1,49 @@
+megatron/core/transformer/moe/fused_moe_transport.py
+  s_938b49c580341f::t_fa01fd6dde9f6f 114
+  s_938b49c580341f::t_45df24700f8a89 115-116
+  h_283ce2169356b7 17-29,117-123,285,287,293-299,312,315,343,345,347,350-356,359,361
+  h_283ce2169356b7 8,13-16,30-47,286,300-311,313-314,316-317,339-342,346
+tests/unit_tests/memory/test_handoff.py
+  h_283ce2169356b7 942-970
+  h_283ce2169356b7 835-836,847-941,971-1163
+megatron/core/transformer/moe/fused_a2a.py
+  s_938b49c580341f::t_285b20b635f5ef 175
+  h_283ce2169356b7 143,145-147,149-153,160-174,1724-1733
+  s_7555cd677fd3be::t_7fbae4fe38137e 74,129-142,154-155
+  s_938b49c580341f::t_31ff811dba6074 176-191
+  s_938b49c580341f::t_f35d84b3a27690 192-194
+  h_283ce2169356b7 10,144,148,156-159,195-220,309,1710-1723,1734-1745,1767,1795,1800,1812,1817,1828,1832-1848,1851
+tests/unit_tests/memory/test_memory_hygiene.py
+  h_283ce2169356b7 1,5,7-9,23,27-29,32,45,49-53,55,61,67-75,83-85,88-89,92-95,98-103,106-107,109-112,117,122-147,150-152,155-157,159-160,162-164,166,169-177,180-183,185-214,216-217,219-221,223-224,226-227,230-261,263-339
+tests/unit_tests/memory/test_optimizer_state_slab.py
+  h_283ce2169356b7 1,5-6,19,22,37,39-42,51,65-66,69,72,74,79,81-82,84,90-91,94-96,106-114,116-121,123,127-128,130-135,138-145,151,155-173,175,177-226,228-230,233-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6aa982b9fd170395cb105422df387ad5b874d94b",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_7555cd677fd3be": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a269eb-6ce5-766b-8207-814b870c002e",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "s_938b49c580341f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a26a1a-2d4e-7488-913b-0efd68024558",
+        "model": "claude-fable-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

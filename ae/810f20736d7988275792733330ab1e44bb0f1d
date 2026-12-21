@@ -1,0 +1,83 @@
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-337
+tests/unit_tests/transformer/moe/test_deepep_capacity.py
+  s_1a1e291cc8cce3::t_155759019fa58f 10,29-32,34
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_1a1e291cc8cce3::t_155759019fa58f 12,179,191-193,238-240
+tests/unit_tests/transformer/moe/test_deepep_timeout.py
+  s_1a1e291cc8cce3::t_155759019fa58f 9,20-23,61
+megatron/core/transformer/moe/README.md
+  s_1a1e291cc8cce3::t_155759019fa58f 201-212
+  s_1a1e291cc8cce3::t_545bb480cf353b 213-215
+megatron/core/parallel_state.py
+  s_1a1e291cc8cce3::t_155759019fa58f 2384-2408,2411
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_1a1e291cc8cce3::t_155759019fa58f 12,59-63,80,437-439
+megatron/training/arguments.py
+  s_1a1e291cc8cce3::t_155759019fa58f 487-489,3808-3814
+tests/unit_tests/transformer/moe/test_step_memory.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-232
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_1a1e291cc8cce3::t_155759019fa58f 16,2830,4127,4297
+megatron/core/transformer/moe/fused_a2a.py
+  s_1a1e291cc8cce3::t_155759019fa58f 31-34,189-193,214-224,1151,1192,1207
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_1a1e291cc8cce3::t_155759019fa58f 10,29-32,48-51
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  s_1a1e291cc8cce3::t_155759019fa58f 386-387
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_1a1e291cc8cce3::t_155759019fa58f 10-11,728-730,778-780,846-848,941-1156
+megatron/training/training.py
+  s_1a1e291cc8cce3::t_155759019fa58f 94,1925-1926,3830
+tests/unit_tests/transformer/moe/test_fused_moe_latent_recompute_order.py
+  s_1a1e291cc8cce3::t_155759019fa58f 129-131
+tests/unit_tests/tensor_parallel/test_checkpoint_manager.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1363-1384
+megatron/core/transformer/transformer_config.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1151-1158,1526-1533,1538-1540,1639-1641
+megatron/core/pipeline_parallel/schedules.py
+  s_1a1e291cc8cce3::t_edb66ee9fe5ad5 4253,4290,4328,4337,4342,4420
+  s_1a1e291cc8cce3::t_155759019fa58f 13,18,45-65,1326,1630,1969,4068,4212-4221,4223-4225,4227-4250,4252,4254-4275,4277-4278,4280-4289,4291,4293-4295,4297-4303,4305-4320,4322-4327,4330-4333,4335-4336,4338-4341,4345-4368,4370-4381,4383-4401,4403-4419,4422-4440,4449-4450,4452-4455,4457,4459-4474,4477-4478,4480-4481,4483-4488,4491-4495
+tests/unit_tests/pipeline_parallel/test_noninterleaved_ep_recompute.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-395
+megatron/core/distributed/finalize_model_grads.py
+  s_1a1e291cc8cce3::t_155759019fa58f 16,495-497
+megatron/core/tensor_parallel/checkpoint_manager.py
+  s_1a1e291cc8cce3::t_155759019fa58f 748-755,757,767,811-842
+megatron/core/transformer/moe/step_memory.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-167
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_1a1e291cc8cce3::t_155759019fa58f 19,23-24,69,1145-1175,1336
+megatron/core/diagnostics/external_cuda_memory.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-236
+megatron/core/transformer/moe/moe_layer.py
+  s_1a1e291cc8cce3::t_155759019fa58f 975
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  s_1a1e291cc8cce3::t_155759019fa58f 56
+megatron/core/diagnostics/__init__.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-2
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-257,259-271,274-279,286-291,299-301,305-314,316-317,322,324-368
+  s_1a1e291cc8cce3::t_545bb480cf353b 258,272-273,280-285,297-298,302-304,315,318-321,323
+  s_1a1e291cc8cce3::t_39d09d994820fd 292-296
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_1a1e291cc8cce3::t_155759019fa58f 58
+tests/unit_tests/transformer/moe/test_step_memory_distributed.py
+  s_1a1e291cc8cce3::t_155759019fa58f 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ae810f20736d7988275792733330ab1e44bb0f1d",
+  "prompts": {},
+  "sessions": {
+    "s_1a1e291cc8cce3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14eef-2499-7673-89b2-7acd29ceffd3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "葳睿 <ruihao.wrh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+megatron/core/ssm/cudnn_kda_cp.py
+  h_283ce2169356b7 10-11,14,16,25-26,67-68,72,79,82,87-446,475-479,481,735-759,774,777,779,782-786,792-801,803-900,919-926,944,949,954-1014,1018,1026-1029,1033-1050,1084-1085,1098,1106,1122,1125,1130-1170,1172-1198,1200-1230,1236-1240,1243,1247-1278,1281-1351,1367,1393-1408,1422-1423,1445-1446,1488-1508,1522-1523,1528-1536
+megatron/core/ssm/kda.py
+  h_283ce2169356b7 130-199,606-618,666,670,688,696,699,1724-1728,1730-1739,1757-1758,1773
+megatron/core/ssm/kda_cp_state.py
+  h_283ce2169356b7 116,123-124,142-143,145,147-149,152-153,156-164,166-174,178-181,415,433-434,443-448
+megatron/core/ssm/kda_cp_state_overlap.py
+  h_283ce2169356b7 1-537
+megatron/core/ssm/kda_cp_state_window.py
+  h_283ce2169356b7 567-592
+megatron/core/ssm/kda_opt.py
+  h_283ce2169356b7 21
+megatron/core/tensor_parallel/checkpoint_manager.py
+  h_283ce2169356b7 19,728-735,738-744,746-760,771
+megatron/core/tensor_parallel/random.py
+  h_283ce2169356b7 681-689
+megatron/core/transformer/transformer_block.py
+  h_283ce2169356b7 575,584-604,656,658-659,679-682,806-808,817-837,894-895,897,899-900,925-926,928-929
+megatron/core/transformer/transformer_layer.py
+  h_283ce2169356b7 678-695,920-948,980
+megatron/core/weight_grad_store.py
+  h_283ce2169356b7 9-38,106-112,119-261
+megatron/training/training.py
+  h_283ce2169356b7 1682-1691,2578-2591
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  h_283ce2169356b7 423,459-461,490,501-502,577-1090
+tests/unit_tests/ssm/test_cudnn_kda_cp_recompute_in_advance.py
+  h_283ce2169356b7 1-1614
+tests/unit_tests/ssm/test_cudnn_kda_cp_state_bridge.py
+  h_283ce2169356b7 1-809
+tests/unit_tests/ssm/test_kda_cp_state.py
+  h_283ce2169356b7 943-1024,1114,1338-1340
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_lifecycle.py
+  h_283ce2169356b7 343,346-366,368-371
+tests/unit_tests/ssm/test_kda_cp_state_overlap.py
+  h_283ce2169356b7 1-1643
+tests/unit_tests/ssm/test_kda_opt_common.py
+  h_283ce2169356b7 106,112,117-119,133-136,146,149-154,169,221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "131a323a5394d17cfe72fe3651188fd1f67ed47e",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

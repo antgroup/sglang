@@ -1,0 +1,32 @@
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_e31027ecb8d425::t_6e6ae756cae239 161-162,291-295
+megatron/core/transformer/mxfp8_linear.py
+  s_e31027ecb8d425::t_6e6ae756cae239 172-176,178,459-463,465
+tests/unit_tests/transformer/moe/test_fused_mlp.py
+  s_e31027ecb8d425::t_6e6ae756cae239 194-197,223-225
+megatron/core/transformer/moe/experts.py
+  s_e31027ecb8d425::t_6e6ae756cae239 2423
+tests/unit_tests/ssm/test_kda_module_split_accuracy.py
+  s_e31027ecb8d425::t_8e3a5d7abf41a9 62-64
+  s_e31027ecb8d425::t_6e6ae756cae239 118-124
+tests/unit_tests/transformer/moe/test_fused_grouped_gemm.py
+  s_e31027ecb8d425::t_6e6ae756cae239 318-322,353-355
+megatron/core/transformer/mlp.py
+  s_e31027ecb8d425::t_6e6ae756cae239 813-816
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "baa4381b62c3f8491fdb8afba3f7b21bc0959cb6",
+  "prompts": {},
+  "sessions": {
+    "s_e31027ecb8d425": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0e2-b514-7f52-aba3-464a0ee039b7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

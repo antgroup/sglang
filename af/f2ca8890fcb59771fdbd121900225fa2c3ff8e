@@ -1,0 +1,55 @@
+test/registered/unit/managers/test_output_streamer_customized_info.py
+  s_c4cb603d35bc5d::t_c8b320178ccd9f 737-739,756-758,774-777,787,812-813
+  s_c4cb603d35bc5d::t_d7b5dfd22ab38d 717-736,740,744-755,759,770-773,778-786,788-811,814-815
+  s_c4cb603d35bc5d::t_f9cfa9ad1c82f5 741-743
+  s_c4cb603d35bc5d::t_57dee4111c9c47 760-769
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_c4cb603d35bc5d::t_359c2bd01d0a29 594-595,621-626,635,646-647,651-652,655-656,658-670,675-676
+  s_c4cb603d35bc5d::t_57dee4111c9c47 612,615,638,642-644
+  s_c4cb603d35bc5d::t_f9cfa9ad1c82f5 639-641
+  s_c4cb603d35bc5d::t_c8b320178ccd9f 671-674
+  s_c4cb603d35bc5d::t_345530981cf4fc 645
+python/sglang/srt/managers/scheduler.py
+  s_c4cb603d35bc5d::t_57dee4111c9c47 5453-5455,5465-5466,5472-5473,5477
+  s_c4cb603d35bc5d::t_f9cfa9ad1c82f5 2643-2644
+  s_c4cb603d35bc5d::t_91386035c6ea92 154,2579-2584,2640-2642,2645-2648,5456-5464,5467-5471
+  s_c4cb603d35bc5d::t_586d3dc948afed 2649
+python/sglang/srt/session/streaming_session.py
+  s_c4cb603d35bc5d::t_91386035c6ea92 136-137,145,148
+test/registered/unit/mem_cache/test_mamba_queue_protection.py
+  s_c4cb603d35bc5d::t_359c2bd01d0a29 104-115
+test/registered/unit/managers/test_routing_prefix_longchain.py
+  s_c4cb603d35bc5d::t_359c2bd01d0a29 711-730,734
+python/sglang/srt/managers/schedule_policy.py
+  s_c4cb603d35bc5d::t_57dee4111c9c47 254-255
+  s_c4cb603d35bc5d::t_91386035c6ea92 242-243
+  s_c4cb603d35bc5d::t_f9cfa9ad1c82f5 239-241
+docs/docs/advanced_features/hyperparameter_tuning.mdx
+  s_c4cb603d35bc5d::t_57dee4111c9c47 88-93
+python/sglang/srt/managers/tokenizer_manager.py
+  s_c4cb603d35bc5d::t_91386035c6ea92 919-938,966-970
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aff2ca8890fcb59771fdbd121900225fa2c3ff8e",
+  "prompts": {},
+  "sessions": {
+    "s_c4cb603d35bc5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c388-d41a-7a20-9572-ac6b34f59b03",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "清声 <fw222241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_359c2bd01d0a29": 35,
+    "t_57dee4111c9c47": 35,
+    "t_91386035c6ea92": 35,
+    "t_c8b320178ccd9f": 35,
+    "t_d7b5dfd22ab38d": 35,
+    "t_f9cfa9ad1c82f5": 35
+  }
+}

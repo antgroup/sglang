@@ -1,0 +1,26 @@
+test/registered/kernels/ops/attention/test_qsa_mxfp8_block32.py
+  s_59896c2b2b9265::t_a5d00af6362d38 95-99,122,124-134
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_59896c2b2b9265::t_a5d00af6362d38 261-264,267-268,270-271,1911-1913,1916-1917,1936-1937,1940-1942
+python/sglang/srt/models/bailing_moe_v3.py
+  s_59896c2b2b9265::t_a5d00af6362d38 467-469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "750c393a66f9ba66725b380e1fa3a597657d7581",
+  "prompts": {},
+  "sessions": {
+    "s_59896c2b2b9265": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a260ad-c626-77f2-b069-a800329c22eb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a5d00af6362d38": 21
+  }
+}

@@ -1,0 +1,26 @@
+python/sglang/kernels/jit/csrc/bailing_v3/powlu_and_mul_masked_post_quant.cuh
+  h_c57971d5160727 112,208-213,215,237,241,244
+python/sglang/kernels/ops/moe/bailing_powlu.py
+  h_c57971d5160727 22,31,60,80
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c57971d5160727 2308
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_c57971d5160727 426-427,639-644,646,1002,1108,1110-1114,1226-1238,1308-1314,1355
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c57971d5160727 3215-3224
+test/registered/unit/distributed/test_pp_token_relay.py
+  h_c57971d5160727 114,143,153,203,205-211,574,643-644,652-655,687,695,704-726,1144-1149
+test/registered/unit/layers/test_max_decode_switches.py
+  h_c57971d5160727 61-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5c69551cf5f3271f24099584a51960d96fa7da6d",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

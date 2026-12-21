@@ -1,0 +1,28 @@
+test/registered/kernels/test_dflash_tree_commit12.py
+  s_17d34898ca0204::t_ef0fb862ea6817 83-144
+  s_17d34898ca0204::t_c024741b66bbc0 1-82
+python/sglang/srt/speculative/dflash_tree/commit.py
+  s_17d34898ca0204::t_c024741b66bbc0 56-143,178,195
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  s_17d34898ca0204::t_ef0fb862ea6817 99,122,156,195,217,243,314
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7b73686b8aa4982e4483e9efa1493b4f53ee3450",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c024741b66bbc0": 1674,
+    "t_ef0fb862ea6817": 1674
+  }
+}

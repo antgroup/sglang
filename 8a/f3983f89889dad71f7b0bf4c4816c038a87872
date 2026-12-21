@@ -1,0 +1,25 @@
+tools/compare_whisper_mbs.py
+  s_98aaa0ea80129a::t_ccd099ca647c83 1-174,177-188
+  s_98aaa0ea80129a::t_76b653564ce29e 175-176
+tests/unit_tests/models/test_whisper_conv_grad_acc.py
+  s_98aaa0ea80129a::t_6aaf4dce5d1231 3-4,141-179,183-190
+  s_98aaa0ea80129a::t_e19b29a2157ce6 180-182
+tools/probe_cudnn_conv_grad_acc.py
+  s_98aaa0ea80129a::t_ccd099ca647c83 1-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8af3983f89889dad71f7b0bf4c4816c038a87872",
+  "prompts": {},
+  "sessions": {
+    "s_98aaa0ea80129a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ecc8-1a38-76d0-8bdb-6c6038d3c681",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "siwen <siwen@U-77P4Y2LH-2024.local>"
+    }
+  }
+}

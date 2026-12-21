@@ -1,0 +1,51 @@
+tests/unit_tests/dist_checkpointing/test_rl_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-447
+megatron/training/checkpointing.py
+  s_6b1d161f0b183a::t_5b337353e72006 23,451,489-510,547-548
+tests/unit_tests/dist_checkpointing/test_rl_cpu_snapshot.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-197
+megatron/core/dist_checkpointing/rl_optimizer_checkpoint.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-94
+megatron/core/dist_checkpointing/external_cpu_snapshot.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-284
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_6b1d161f0b183a::t_5b337353e72006 796-803,805-806,808-810,813-821,827-834,877-878,912,914-925,945,948-949,971-972
+megatron/core/dist_checkpointing/core.py
+  s_6b1d161f0b183a::t_5b337353e72006 6,9,66-68,74,82-95
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  s_6b1d161f0b183a::t_5b337353e72006 16,146-156,173,207-220,342-375,526-542,556-561,776
+megatron/core/dist_checkpointing/strategies/state_dict_saver.py
+  s_6b1d161f0b183a::t_5b337353e72006 51-52,170-176,182-189
+megatron/core/dist_checkpointing/rl_cpu_validation_reader.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-311
+megatron/core/dist_checkpointing/strategies/fast_filesystem_reader.py
+  s_6b1d161f0b183a::t_5b337353e72006 421,426,443
+megatron/core/dist_checkpointing/external_cpu_checkpoint_writer.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-94
+megatron/core/dist_checkpointing/rl_cpu_validation.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-372
+tests/unit_tests/dist_checkpointing/test_checkpointing_helpers.py
+  s_6b1d161f0b183a::t_5b337353e72006 152,192
+megatron/core/dist_checkpointing/strategies/fully_parallel.py
+  s_6b1d161f0b183a::t_5b337353e72006 98-108
+megatron/core/dist_checkpointing/external_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-283
+megatron/training/rl_checkpointing.py
+  s_6b1d161f0b183a::t_5b337353e72006 1-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5fe081eba240e6816344411ceb498edd5eb97ac3",
+  "prompts": {},
+  "sessions": {
+    "s_6b1d161f0b183a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee46-e3fc-73c0-b295-889a711bb1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}

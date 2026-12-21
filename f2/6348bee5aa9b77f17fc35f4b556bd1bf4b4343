@@ -1,0 +1,48 @@
+python/sglang/kernels/jit/csrc/bailing_v3/skinny_bf16_moe.cuh
+  h_1d635ecd767a49 1-263
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_1d635ecd767a49 29,240,269-271,277-285,287-289,291-292,294,296-299,301-303,395-396,398-399,401-412,414-420,422-431,433,448,712-715,719-734,740,743,745-763,776,778-780,783,785,787,809-811,830-832,853,861
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_fusion.cuh
+  h_1d635ecd767a49 152-232,714-816,1285-1385
+python/sglang/kernels/jit/csrc/kimi_k3/comm/gemm_ag.cuh
+  h_1d635ecd767a49 197-536,887-1000
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1350-1355,1382-1383,1405-1410
+python/sglang/kernels/ops/kimi_k3/all_reduce.py
+  h_1d635ecd767a49 71-72,328-374
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  h_1d635ecd767a49 49-50,69-70
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 31-33
+python/sglang/kernels/ops/kimi_k3/gemm_ag.py
+  h_1d635ecd767a49 87-88,144-203
+python/sglang/kernels/ops/moe/bailing_skinny_bf16_moe.py
+  h_1d635ecd767a49 1-63
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1d635ecd767a49 257-263
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1600-1607
+python/sglang/srt/layers/attention_residual.py
+  h_1d635ecd767a49 794,796-798,821,833-836,845,856,861-897,901-904,923-924
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1d635ecd767a49 36-38,60-61,119-121,123-129,411-415,423-441,453-454
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 1060-1061,1798-1801,1803-1804,1806-1827,1829-1841
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 145-146,1698-1721,1754-1759,1810-1816,1886-2001,2022,2026-2027,2030,2037-2039,2041-2043,2046,2051-2071,2079,2164-2183,2338-2339,2343-2345,2347-2348,2360-2412,2423-2432,2559-2564,2583-2591,2593-2598,2600-2650,2655-2683,2849-2851,2866-2976,2980,2992-2993,4767-4768,4802-4805,5171-5191
+test/registered/kernels/ops/kimi_k3/test_bailing_latent_moe_comm.py
+  h_1d635ecd767a49 1-359
+test/registered/kernels/ops/moe/test_bailing_skinny_bf16_moe.py
+  h_1d635ecd767a49 1-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f26348bee5aa9b77f17fc35f4b556bd1bf4b4343",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

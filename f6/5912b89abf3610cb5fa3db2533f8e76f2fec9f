@@ -1,0 +1,35 @@
+tests/unit_tests/ssm/test_kda_cp_state.py
+  h_693faa404bd2d9 943-1024
+tests/unit_tests/ssm/test_cudnn_kda_cp_state_bridge.py
+  s_a3d4c6137f0ce1::t_03c4a6d3e5fb7d 41,206,451-452
+  h_693faa404bd2d9 42,85,109,121-125,156,180,205,238-239,250,262-267,282,293,323,335-340,355,380,431,491,509,548-806
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  h_693faa404bd2d9 423,459-461,490,501-502,577-1090
+megatron/core/ssm/cudnn_kda_cp.py
+  h_693faa404bd2d9 22-23,65,87-109,435,440,443-447,461-463,467-469,471-478,483,486-489,504-507,524-530,544-549,580-587,605,638-646,650-669,679,687-690,694-711,746,767,783,791-803,816,818-828,832-833,844,853-865,868,888,897-899,911-912,914,934,951,977-979,994,1017,1059-1061,1076
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 130-141,1624-1626,1645,1660
+megatron/core/ssm/kda_cp_state.py
+  h_693faa404bd2d9 116,123-124,142-143,145,147-149,152-153,156-159,161-174,178-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f65912b89abf3610cb5fa3db2533f8e76f2fec9f",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  },
+  "sessions": {
+    "s_a3d4c6137f0ce1": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a239ec-8c67-7708-b6c9-eecedd695bb7",
+        "model": "DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

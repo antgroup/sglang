@@ -1,0 +1,99 @@
+python/sglang/srt/entrypoints/engine.py
+  s_19f72065af5d15::t_041fcc23589690 849,872-873,919-926
+python/sglang/srt/entrypoints/tp_context_warmup.py
+  s_19f72065af5d15::t_6608d74a2d72ff 1-70
+python/sglang/srt/environ.py
+  s_19f72065af5d15::t_2deddd2c42ec53 361
+python/sglang/srt/managers/scheduler.py
+  s_19f72065af5d15::t_7048741e2a71d3 1738-1745
+test/registered/unit/entrypoints/test_tp_context_warmup.py
+  s_19f72065af5d15::t_bd7522436652d2 1-80
+benchmark/glm53_flash_humming/test_prompt_lookup.py
+  h_93c0cedf8b5841 1-107
+python/sglang/srt/speculative/dflash_tree/__init__.py
+  h_93c0cedf8b5841 1
+python/sglang/srt/speculative/dflash_tree/commit.py
+  h_93c0cedf8b5841 1-56,58,60,62-67,82,93-106,113-120
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  h_93c0cedf8b5841 1-387
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  h_93c0cedf8b5841 1-2,3-7,9-10,14,15-16,19-101,103-129,131-137,139-160,161-188,190-192,199,201
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  h_93c0cedf8b5841 1646-1656
+  s_dc5f47692d0dfc::t_bf3542bc01e641 739,752-755
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  h_93c0cedf8b5841 1-192
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  h_93c0cedf8b5841 1-162,201-277,278,279,281-282,290-293,294-300,308-380
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  h_93c0cedf8b5841 1-315
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_93c0cedf8b5841 3266-3271,3461-3462,4154-4155,4158-4167,4169
+python/sglang/srt/mem_cache/index_key_cache.py
+  h_93c0cedf8b5841 45,48
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  h_93c0cedf8b5841 74,168-178,319-321,365-372,404,445-463,570
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  h_93c0cedf8b5841 83,136-139,284,366,372-376,386,415,417-420
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_93c0cedf8b5841 1241-1325,1327,1328-1356
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_93c0cedf8b5841 1355,1402,1406-1407
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_93c0cedf8b5841 1074-1098,1200-1212,1225,1226,1227,1277-1278
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_93c0cedf8b5841 206
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_dc5f47692d0dfc::t_5d601e71e11896 375-382,384-385,1268-1271,1375-1380,1645-1649
+python/sglang/srt/speculative/dflash_info.py
+  s_dc5f47692d0dfc::t_603b1e04bf17e5 3,19,50-52,67-68,123-126
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_dc5f47692d0dfc::t_8be9aca19d8133 228-229,231,599,630,640,1825,2302,2308,2327,2330-2331,2354-2355,2357-2358,2360,2368,2416,2423-2431,2515-2520,2546-2547,2549-2551,2578,2581-2582
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_dc5f47692d0dfc::t_457f5d49384d76 1-159
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_db7ec08135fc0e 1447-1454
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_dc5f47692d0dfc::t_77acbfd63df8b1 330-337
+python/sglang/srt/layers/quantization/humming.py
+  s_dc5f47692d0dfc::t_8ce6b5dc0d4867 1303-1314
+python/sglang/dflash_config.py
+  s_dc5f47692d0dfc::t_b38248e9752de4 18-38
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_dc5f47692d0dfc::t_3c1c64cc623178 26-36
+python/sglang/kernels/ops/moe/glm53_router288.py
+  s_dc5f47692d0dfc::t_f6b9d46c4ed842 11-15,41-55,105,122-126,130-136,139,172,186-197,215
+python/sglang/srt/models/deepseek_v2.py
+  s_dc5f47692d0dfc::t_f06b6df22e5c35 1088,1094-1095,1107,1112,1124-1130,1132-1135,1137,1140-1157,1194-1211,1220-1221,1230-1231
+test/registered/kernels/ops/moe/test_glm53_router288_topk.py
+  s_dc5f47692d0dfc::t_972a74c17468a5 178-180,217-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bb6f008de73be76f593418f411b5fe166cfb93d1",
+  "prompts": {},
+  "humans": {
+    "h_93c0cedf8b5841": {
+      "author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_19f72065af5d15": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282a2-6008-7fa0-b57d-44e398110b04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

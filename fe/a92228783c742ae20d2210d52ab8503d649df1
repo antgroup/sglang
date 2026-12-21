@@ -1,0 +1,39 @@
+tests/cpu/test_ngram_root_head_context_rms_preserve.py
+  s_52357a0f43e3ed::t_8fdc06c3a13496 359
+megatron/core/models/common/embeddings/engram_utils.py
+  s_52357a0f43e3ed::t_ddbdcc9a0b4436 61,71-72,75-77,80,349-354,356-365,367-378
+megatron/core/models/common/embeddings/engram_language_model_embedding.py
+  s_52357a0f43e3ed::t_0bb0fb4675d578 151
+  s_52357a0f43e3ed::t_2a32ce4af6548f 3,82-85,190-191,509,683-684,687
+  s_52357a0f43e3ed::t_42840451b2b0c4 677-679
+  s_52357a0f43e3ed::t_ddbdcc9a0b4436 646-647
+tests/cpu/test_ngram_root_order_blockdiag.py
+  s_52357a0f43e3ed::t_8fdc06c3a13496 298
+tests/cpu/test_ngram_root_context_input_basis_gate.py
+  s_52357a0f43e3ed::t_8fdc06c3a13496 169
+tests/cpu/test_engram_migration.py
+  s_52357a0f43e3ed::t_8fdc06c3a13496 277-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fea92228783c742ae20d2210d52ab8503d649df1",
+  "prompts": {},
+  "sessions": {
+    "s_52357a0f43e3ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f20-9e8e-7660-9b55-c4cec334f170",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0bb0fb4675d578": 7,
+    "t_2a32ce4af6548f": 7,
+    "t_42840451b2b0c4": 7,
+    "t_8fdc06c3a13496": 7,
+    "t_ddbdcc9a0b4436": 7
+  }
+}

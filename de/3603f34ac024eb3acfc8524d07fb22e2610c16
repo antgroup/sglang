@@ -1,0 +1,64 @@
+python/sglang/kernels/jit/csrc/elementwise/fused_metadata_copy.cuh
+  h_4b260d30a53a95 125-145,394-504,858-1006
+python/sglang/kernels/jit/csrc/elementwise/rmsnorm_group_quant.cuh
+  h_4b260d30a53a95 1-412
+python/sglang/kernels/ops/attention/dsa/fused_metadata_copy.py
+  h_4b260d30a53a95 92-117,343-446
+python/sglang/kernels/ops/layernorm/rmsnorm_group_quant.py
+  h_4b260d30a53a95 1-206
+python/sglang/srt/arg_groups/cuda_graph_hook.py
+  h_4b260d30a53a95 7,554-556,560
+python/sglang/srt/disaggregation/common/conn.py
+  h_4b260d30a53a95 81-84,840-869,874-880,892-895,899-901,904-906,1094-1116,1118-1124,1157-1162,1164-1174,1176-1192,1194-1198,1200-1204,1209-1216,1222-1225,1247-1250,1253-1254,1279-1287,1305-1314,1318-1320,2687-2693,2695,2745-2749,2753,2756-2765,2851-2866,3284-3292,3296-3313
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_4b260d30a53a95 28,3052-3055,3089-3090,3435-3437,3447-3456,3458-3472
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_4b260d30a53a95 164-167,5414,5417-5419,5421-5429,5431-5434,5436-5437,5443-5444,5451-5473,5476-5481,5490,5498,5503-5504,5510,5522-5523,5533-5534
+python/sglang/srt/layers/layernorm.py
+  h_4b260d30a53a95 166-177,192-196,570-647,657-668
+python/sglang/srt/layers/moe/mega_moe.py
+  h_4b260d30a53a95 333,356-365,399-406,452-459
+python/sglang/srt/layers/quantization/fp8.py
+  h_4b260d30a53a95 9,60,68,76,83,87-88,137,172-507,627,636,657,1223-1275,1279-1370,2018-2040
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_4b260d30a53a95 4,2393-2551
+python/sglang/srt/managers/data_parallel_controller.py
+  h_4b260d30a53a95 18,20,124-138,144-145,151-152,154-157,160-174,382-384,386,389-395,402,423,429,905-957,959-965,980-1042
+python/sglang/srt/managers/scheduler.py
+  h_4b260d30a53a95 456-459,666-679
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_4b260d30a53a95 153-189,192-193,208-222,797-800
+python/sglang/srt/managers/tokenizer_manager.py
+  h_4b260d30a53a95 262-271,1194-1202
+python/sglang/srt/mem_cache/common.py
+  h_4b260d30a53a95 61,338-378,398,400-404,448-449
+python/sglang/srt/mem_cache/cpu_backup_budget.py
+  h_4b260d30a53a95 1-113
+python/sglang/srt/mem_cache/kv/layout/mla.py
+  h_4b260d30a53a95 491-493
+python/sglang/srt/mem_cache/memory_pool.py
+  h_4b260d30a53a95 5257-5259,5877-5892
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_4b260d30a53a95 74-77,517-532,536-539,544-547,606-608,612,649-652,660
+python/sglang/srt/models/deepseek_v2.py
+  h_4b260d30a53a95 922-931,936,939,1070-1128,1173,1210,1255,1267,1283,1393-1403,1405-1407,1411,1489,1508-1517,1526,1620-1629,1633,2795-2845,2857-2862,3117-3161,3208-3232,3251-3263
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_4b260d30a53a95 158-161,732-745,747-750,1853-1858,2163-2186
+test/registered/unit/disaggregation/test_glm53_pd_sched_opt.py
+  h_4b260d30a53a95 19,37-38,288,318,684-687,729-730,755-758,2691-2971
+test/registered/unit/managers/test_glm53_dp_affinity.py
+  h_4b260d30a53a95 1-1100
+test/registered/unit/speculative/test_glm53_decode_opt.py
+  h_4b260d30a53a95 713,735-736,3814-5175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de3603f34ac024eb3acfc8524d07fb22e2610c16",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+python/sglang/kernels/ops/speculative/spec_tree.py
+  s_54c5c0a766cacd::t_bf7eaa0f61b323 51-52
+test/registered/unit/spec/test_ngram_corpus.py
+  s_54c5c0a766cacd::t_e02defb37bb136 19
+python/sglang/srt/speculative/ngram_info.py
+  s_54c5c0a766cacd::t_d4098bf4a5eb2c 127-131
+  s_54c5c0a766cacd::t_bbbd028eeded83 132
+python/sglang/srt/speculative/ngram_worker.py
+  s_54c5c0a766cacd::t_e02defb37bb136 434-439
+  s_54c5c0a766cacd::t_9cb63f81002042 429
+  s_54c5c0a766cacd::t_d4098bf4a5eb2c 12,17,25,122,321-322,427,449-450,524,526-530,554,562,579-584
+  s_54c5c0a766cacd::t_bf7eaa0f61b323 442-443,568-570
+test/registered/unit/managers/test_overlap_seq_lens_policy.py
+  s_54c5c0a766cacd::t_e02defb37bb136 3,29-34,36-39,44,49,54,60,66
+  s_54c5c0a766cacd::t_bf7eaa0f61b323 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d005c77e61c65304e3eee65dd60c47cb4a5a9a7",
+  "prompts": {},
+  "sessions": {
+    "s_54c5c0a766cacd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ed480-e716-7d90-9189-96688f9eb54f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02c1d8bed8d595": 1,
+    "t_269ea6b4b49b82": 1,
+    "t_27554a33afc242": 1,
+    "t_407f6a173b5e8a": 1,
+    "t_9cb63f81002042": 2,
+    "t_a0abfc32400c7f": 1,
+    "t_bf7eaa0f61b323": 2,
+    "t_d4098bf4a5eb2c": 1,
+    "t_e02defb37bb136": 1
+  }
+}
