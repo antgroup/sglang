@@ -1,0 +1,52 @@
+.github/workflows/_docker-build-and-publish.yml
+  s_6f9d67036befc1::t_beddb3bf7db3aa 57,70-71,133,226,276,296-297,307
+  s_6f9d67036befc1::t_6eaf73aad9eeba 158,240,284
+.github/workflows/release-docker-runtime.yml
+  s_6f9d67036befc1::t_92ff5b2d6a8695 54
+.github/workflows/release-docker.yml
+  s_6f9d67036befc1::t_92ff5b2d6a8695 54
+test/registered/xpu/test_xpu_gdn_tree_verify.py
+  s_6f9d67036befc1::t_beddb3bf7db3aa 53-54,68-69
+.github/workflows/patch-docker-dev.yml
+  s_6f9d67036befc1::t_6eaf73aad9eeba 11,83
+test/registered/cpu/test_qkv_proj_with_rope.py
+  s_6f9d67036befc1::t_a9193d809f4916 35-36
+  s_6f9d67036befc1::t_5a5ddc4a7dcce8 37-38
+test/registered/cpu/test_moe.py
+  s_6f9d67036befc1::t_a9193d809f4916 38-40
+  s_6f9d67036befc1::t_ab451503e0e03f 135-137,432,458,503,516-642,649-650,670,673
+  s_6f9d67036befc1::t_854d53b46d4912 41-42
+.github/workflows/retag-docker.yml
+  s_6f9d67036befc1::t_6eaf73aad9eeba 7,20
+test/registered/cpu/test_norm.py
+  s_6f9d67036befc1::t_a9193d809f4916 20-21
+  s_6f9d67036befc1::t_d291723cbacf03 22-23
+.github/workflows/release-docker-ci.yml
+  s_6f9d67036befc1::t_6eaf73aad9eeba 93,134,187
+.github/workflows/release-docker-dev.yml
+  s_6f9d67036befc1::t_92ff5b2d6a8695 4,15,32,36,62-63,65-67,69-70,72-76,78,80-81,83,85,88-89,94-97,175,196-197,202,207,213
+  s_6f9d67036befc1::t_6eaf73aad9eeba 189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "46f52b3f24ea3bd0306c732089499c5582ebff70",
+  "prompts": {},
+  "sessions": {
+    "s_6f9d67036befc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2967b-17ad-7b01-8bae-522421267645",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6eaf73aad9eeba": 3,
+    "t_92ff5b2d6a8695": 3,
+    "t_a9193d809f4916": 3,
+    "t_ab451503e0e03f": 3,
+    "t_beddb3bf7db3aa": 3
+  }
+}

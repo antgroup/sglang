@@ -1,0 +1,35 @@
+tests/unit_tests/ssm/test_kda_cp_conv_fused.py
+  s_d1b8f528828d7a::t_125ca4abe96b3d 230-569
+  s_d1b8f528828d7a::t_b279df0f205e15 93-123
+  s_d1b8f528828d7a::t_c4b1c5547c003d 90-92
+  s_d1b8f528828d7a::t_a4828e92aff297 124-126,227-229
+  s_d1b8f528828d7a::t_467272bc092aa1 570-572
+megatron/core/models/gpt/gpt_model.py
+  s_d1b8f528828d7a::t_e9de383374b726 1356-1369,1371,1373
+  s_d1b8f528828d7a::t_ca830c7c357ed7 1350,1374-1376,1453-1454,1519-1522
+megatron/core/ssm/kda_cp_conv_fused.py
+  s_d1b8f528828d7a::t_6da49c58a709cb 7,169-171,179-214
+  s_d1b8f528828d7a::t_67b768a0c391de 178
+  s_d1b8f528828d7a::t_16aea88a4a984f 9
+  s_d1b8f528828d7a::t_7ab44b938bbd4d 4-6
+  s_d1b8f528828d7a::t_7a735fbdf309a9 8
+  s_d1b8f528828d7a::t_c8874d2a8f3e05 10-12,166-168
+  s_d1b8f528828d7a::t_16fe31e7f14547 172-177
+  s_d1b8f528828d7a::t_d4d576476d23ed 215-217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "444a86b1930aac5d94ec4f75e5a22c00f0756715",
+  "prompts": {},
+  "sessions": {
+    "s_d1b8f528828d7a": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a274cd-bdfe-7239-a533-e4be75ad9bbc",
+        "model": "claude-opus-5"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

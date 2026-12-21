@@ -1,0 +1,38 @@
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_a7b0e1f94fcbf9::t_6d964d3a9474fe 1581-1586,1588-1594,1596-1606,1608-1611,1613-1668
+megatron/core/transformer/moe/dy_offload_buffer.py
+  s_a7b0e1f94fcbf9::t_70921b5e427c36 20-25,29-30,40,43-47,49-64,68
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_a7b0e1f94fcbf9::t_6d964d3a9474fe 47,50,52-53,55,65,79,84,94,98,111,125,133,135,145,147,149,159,241
+  s_a7b0e1f94fcbf9::t_6e56425411e69c 3,41,71,99-100,112-113,121,138,160-166,218,261,263,275-279
+  s_0878c435df71ef::t_40b2a0d30058a9 232
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_a7b0e1f94fcbf9::t_70921b5e427c36 71-80
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_a7b0e1f94fcbf9::t_6e56425411e69c 86-94
+  s_a7b0e1f94fcbf9::t_6d964d3a9474fe 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "af0000c3fb1bf6f32f7c1adbe4e3598db50e89bc",
+  "prompts": {},
+  "sessions": {
+    "s_0878c435df71ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c3d-8d05-7222-8511-881a64ca7df2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    },
+    "s_a7b0e1f94fcbf9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c4b-3d7c-7b02-9a22-ed6bde8acfaf",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

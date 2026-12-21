@@ -1,0 +1,40 @@
+megatron/core/ssm/kda_cp_conv_fused.py
+  h_693faa404bd2d9 1-62,65-336
+  h_693faa404bd2d9 63-64
+megatron/core/ssm/kda_opt.py
+  h_693faa404bd2d9 1,4,7-8,75-224,294-296
+megatron/core/transformer/transformer_layer.py
+  h_693faa404bd2d9 815-822
+megatron/core/ssm/kda_cp_halo.py
+  h_693faa404bd2d9 1-26,29-87,89-174
+  h_693faa404bd2d9 27-28,88
+megatron/training/arguments.py
+  h_693faa404bd2d9 4264
+tests/unit_tests/ssm/verify_pr2_halo_conv_8gpu.py
+  h_693faa404bd2d9 1-41,59-70,72-163
+  h_693faa404bd2d9 42-58,71
+tests/unit_tests/ssm/test_kda_halo_conv.py
+  h_693faa404bd2d9 1-17,19-129,138,141-148,150,152-156,159,167-168,171-195,219-523
+  h_693faa404bd2d9 18,130-137,139-140,149,151,157-158,160-166,169-170,196-218
+megatron/core/transformer/transformer_config.py
+  h_693faa404bd2d9 542-544,1853-1854
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 42-43,45,540-562,810-822,1080,1091-1093,1095-1102,1126-1163,1165-1189,1375,1399-1403
+  h_693faa404bd2d9 1164
+megatron/core/ssm/kda_cp_conv_fast.py
+  h_693faa404bd2d9 1-272
+megatron/core/parallel_state.py
+  h_693faa404bd2d9 531,1063-1076,1084-1090,1092-1095,2512-2514
+  h_693faa404bd2d9 670-674,1091
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b43607e219a695aa0419dee3fbac181a1b4273e",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

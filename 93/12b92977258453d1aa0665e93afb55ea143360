@@ -1,0 +1,32 @@
+python/sglang/srt/layers/dcp/prefill_workspace.py
+  h_1d635ecd767a49 7-42
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 254-263
+python/sglang/srt/managers/schedule_policy.py
+  h_1d635ecd767a49 532,542,929-930,1072,1267-1272
+python/sglang/srt/managers/scheduler.py
+  h_1d635ecd767a49 3441
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_1d635ecd767a49 1802
+python/sglang/srt/model_executor/model_runner.py
+  h_1d635ecd767a49 410
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_1d635ecd767a49 12,18,434-453,460-468,471-485,560-561,595,692-734
+python/sglang/srt/model_executor/model_runner_components/kv_pool_runtime.py
+  h_1d635ecd767a49 58
+python/sglang/srt/server_args.py
+  h_1d635ecd767a49 807-812,857-866,5298-5305
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9312b92977258453d1aa0665e93afb55ea143360",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

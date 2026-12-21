@@ -1,0 +1,39 @@
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_c8fad000d9717b 2,103-121,125-135,138,148-149
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_c8fad000d9717b 13,1298-1311,1338-1872,1959-1966,1971-2000,2002-2032,2034-2041,2043-2070,2085-2087,2338-2354,2377-2392
+python/sglang/srt/layers/dcp/metadata.py
+  h_c8fad000d9717b 41,43-49
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_c8fad000d9717b 7,330-331,523-565,567-578,580-586,589-590,592-608,616-617,624-626,710-711,785-786,798,800
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_c8fad000d9717b 291,299,303-307,865-897
+python/sglang/srt/layers/dcp/planner.py
+  h_c8fad000d9717b 21,123-132,142,163
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_c8fad000d9717b 12-13,17,30-33,91-101,112-113,115-165,267,587-680,723-727,730,732-764,775,777-780,782-790,792-825,833,836,840,842,844,848,866,869,871,880-910
+  h_c8fad000d9717b 89-90,114,729,731,776,781
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 6,10,416-418,420-481,500-513,530-531,898-905
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_prefill_p2p.cuh
+  h_c8fad000d9717b 1-1035
+python/sglang/srt/layers/dcp/comm.py
+  h_c8fad000d9717b 23-24,26,35,40-42,287,295,298,301,306-313,315,317-319,321-324,326-340,342-364,366-367,369-391,393-480
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_prefill_p2p.py
+  h_c8fad000d9717b 1-209
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  h_c8fad000d9717b 367-798
+test/registered/dcp/test_csa_dcp_prefill_opt.py
+  h_c8fad000d9717b 1-783
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "49eec63d8e77a31ef7b1a8a5a73314bcfb282ee2",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

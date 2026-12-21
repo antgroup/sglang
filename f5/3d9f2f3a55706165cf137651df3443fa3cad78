@@ -1,0 +1,32 @@
+tests/unit_tests/tensor_parallel/test_engram_dim1_parallel.py
+  s_52357a0f43e3ed::t_8e20e83ded7270 56-60,193-194,324,450,577-578,698,700,775,777,862,864,955,959
+megatron/core/models/common/embeddings/engram_language_model_embedding.py
+  s_52357a0f43e3ed::t_5aad90a6685e9e 645
+  s_52357a0f43e3ed::t_c05292dfeb8f12 467-469,529,624,676-677,718-729,731,749-750,756,765
+megatron/core/models/common/embeddings/engram_utils.py
+  s_52357a0f43e3ed::t_5aad90a6685e9e 203,217
+tests/cpu/test_engram_migration.py
+  s_52357a0f43e3ed::t_aed8258d71883b 266-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f53d9f2f3a55706165cf137651df3443fa3cad78",
+  "prompts": {},
+  "sessions": {
+    "s_52357a0f43e3ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f20-9e8e-7660-9b55-c4cec334f170",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5aad90a6685e9e": 7,
+    "t_8e20e83ded7270": 7,
+    "t_aed8258d71883b": 7,
+    "t_c05292dfeb8f12": 7
+  }
+}

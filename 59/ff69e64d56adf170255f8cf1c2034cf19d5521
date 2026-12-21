@@ -1,0 +1,41 @@
+tests/unit_tests/fusions/test_fused_attnres.py
+  s_b128fa02f29431::t_0b4bf5423b13cf 560-564,595
+megatron/core/fusions/fused_powlu.py
+  s_b128fa02f29431::t_79344bbfaafa90 7
+  s_b128fa02f29431::t_0b4bf5423b13cf 9,692-697
+tests/unit_tests/transformer/test_attention_residual.py
+  s_b128fa02f29431::t_0b4bf5423b13cf 64-65
+megatron/core/triton_utils.py
+  s_b128fa02f29431::t_0b4bf5423b13cf 1-12,23-44,46-86
+  s_b128fa02f29431::t_3277d5f55b792f 13-22,45
+tests/unit_tests/transformer/test_powlu_deterministic_dispatch.py
+  s_b128fa02f29431::t_1d20a366acdbd3 9-17
+tests/unit_tests/test_triton_utils.py
+  s_b128fa02f29431::t_ae8358d117d68b 126,129-130,136-144
+  s_b128fa02f29431::t_f90610b20ee35d 124-125,127-128,131-135
+  s_b128fa02f29431::t_1dc31905aeaecb 80-103
+  s_b128fa02f29431::t_0b4bf5423b13cf 1-25,30-79,104-123
+  s_b128fa02f29431::t_3277d5f55b792f 26-29
+megatron/core/optimizer/muon.py
+  s_b128fa02f29431::t_ae8358d117d68b 21-24
+  s_b128fa02f29431::t_2af348edf6fc21 20
+megatron/core/fusions/fused_attnres.py
+  s_b128fa02f29431::t_0b4bf5423b13cf 16-17,55,58-59,61,155-156,158,287-288,290,436,439-440,450,472,561-562
+  s_b128fa02f29431::t_3564d23341a581 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "59ff69e64d56adf170255f8cf1c2034cf19d5521",
+  "prompts": {},
+  "sessions": {
+    "s_b128fa02f29431": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b67e-2734-7b81-bf2e-0967019d522a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

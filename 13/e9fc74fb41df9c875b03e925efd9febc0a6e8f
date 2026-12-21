@@ -1,0 +1,36 @@
+tests/unit_tests/models/test_whisper_model.py
+  s_2aa1246b047ab9::t_842fde1a708f3b 140
+  s_2aa1246b047ab9::t_2f7d786759cdf9 141,149,349,371
+megatron/core/models/audio/whisper_model.py
+  s_2aa1246b047ab9::t_f06d346acf3520 193-200,202,204-205,485,487-488,490-494
+  s_2aa1246b047ab9::t_96e578478973a0 137-145,147,155-161,164,168,179,182-186,192,201,455,486,489,523,541,666,687,824,834,846,892-893
+  s_2aa1246b047ab9::t_8a1f943d378a54 505
+  s_2aa1246b047ab9::t_892d6b101f885f 203
+  s_2aa1246b047ab9::t_842fde1a708f3b 504,817-823,839-845
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_2aa1246b047ab9::t_bca80d248f9a5c 133-138,185,241,283,607
+  s_2aa1246b047ab9::t_8af1f56a7e255e 47-51,597-599,601,605,608-611,614-615,627,654,666,671-672
+  s_2aa1246b047ab9::t_892d6b101f885f 3,596,600,617-618,628-629,649,651-653,655-657,665,667-670,673-679
+  s_2aa1246b047ab9::t_7f4ac3c7743926 680-681
+  s_2aa1246b047ab9::t_b896d6a0f05368 52-73
+tools/benchmark_whisper_dense_fa4.py
+  s_2aa1246b047ab9::t_8a1f943d378a54 42-43,52,54-70
+  s_2aa1246b047ab9::t_f5eacfdd1b98ab 141
+  s_2aa1246b047ab9::t_4b5fe1cf47c1b6 1-41,44-51,53,71-140,142-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "13e9fc74fb41df9c875b03e925efd9febc0a6e8f",
+  "prompts": {},
+  "sessions": {
+    "s_2aa1246b047ab9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec90-f668-7962-b513-2ac8199d571c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}
