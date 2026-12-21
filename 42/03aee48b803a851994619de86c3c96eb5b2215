@@ -1,0 +1,47 @@
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  s_d57a58068f90b2::t_9d6bdc2314adc0 66-78,87,91-92,112-141
+  s_d57a58068f90b2::t_dbf3fd36384c55 142-148
+python/sglang/srt/environ.py
+  s_d57a58068f90b2::t_55f1ee56108aa1 1698-1699
+python/sglang/srt/layers/attention/ling/csa_dosa_decode.py
+  s_d57a58068f90b2::t_7fcd1d15d773a1 20-37,167-171
+  s_d57a58068f90b2::t_12d048e9b2ea58 38-115
+  s_d57a58068f90b2::t_1e880dcae3baa4 131-132,135,139
+  s_d57a58068f90b2::t_ad45ae48e13dbf 141,163-166,177,179-183
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard_kernels.py
+  s_d57a58068f90b2::t_4cac62f68993b0 224,235-247
+  s_d57a58068f90b2::t_e01b3f86c7b17b 106-108
+test/manual/attention/test_ling_csa_dosa_prefill.py
+  s_d57a58068f90b2::t_1340f96e573ba0 19-53
+  s_d57a58068f90b2::t_33ee6e049fb3f2 54-67
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  s_d57a58068f90b2::t_d3b4531bb0b8fe 35-38,366-368
+  s_d57a58068f90b2::t_c0c1eb555fe47d 22,30-34,39-56,65,136,156-165,325-329,337,361-365,369-373,376,380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "4203aee48b803a851994619de86c3c96eb5b2215",
+  "prompts": {},
+  "sessions": {
+    "s_d57a58068f90b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2936d-43a7-7b61-9b72-5c766eac765e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12d048e9b2ea58": 14,
+    "t_1340f96e573ba0": 15,
+    "t_1e880dcae3baa4": 11,
+    "t_4cac62f68993b0": 15,
+    "t_55f1ee56108aa1": 15,
+    "t_7fcd1d15d773a1": 11,
+    "t_9d6bdc2314adc0": 15,
+    "t_c0c1eb555fe47d": 15,
+    "t_d3b4531bb0b8fe": 15
+  }
+}

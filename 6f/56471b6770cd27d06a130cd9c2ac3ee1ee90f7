@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/gemm/ozaki_bf16_fp32.py
+  s_8bffb3a2cd7264::t_4a0094224ce360 1-284
+python/sglang/kernels/ops/kimi_k3/kda_decode_mtp.py
+  s_8bffb3a2cd7264::t_16f7d3021b15d9 168,485-500,784,873,1114-1115,1125-1126,1141-1142
+python/sglang/srt/environ.py
+  s_8bffb3a2cd7264::t_8102dedee5d581 549-550,1594-1597
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_8bffb3a2cd7264::t_e03b271bc68fb2 945-955,967-969,1107-1109
+python/sglang/srt/layers/attention/triton_backend.py
+  s_8bffb3a2cd7264::t_dd245856bee0e1 26,174-187
+python/sglang/srt/layers/logits_processor.py
+  s_8bffb3a2cd7264::t_4d73d07383f4f4 809-829,847-866
+python/sglang/srt/models/dspark.py
+  s_8bffb3a2cd7264::t_7d1f53bdc6fc02 44-137,492-502,513-548,561
+python/sglang/srt/models/ling_v3_dspark.py
+  s_8bffb3a2cd7264::t_82b36f6ad0f8d1 26,29,31,103-113,286,293-321
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  s_8bffb3a2cd7264::t_f27d4ae3ccc235 70-73,124-126,129-200,205
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_8bffb3a2cd7264::t_2b4e9bc2e5440d 910-917,919,1009-1019,1023-1024
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  s_8bffb3a2cd7264::t_dfbdda4bb381fe 44-58,71,79-81,108-112,797-812
+test/registered/unit/models/test_bailing_dspark_r2_opts.py
+  s_8bffb3a2cd7264::t_0f5dbe5fc453c1 1-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6f56471b6770cd27d06a130cd9c2ac3ee1ee90f7",
+  "prompts": {},
+  "sessions": {
+    "s_8bffb3a2cd7264": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2883a-a74a-7e50-8677-922c637a39fa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

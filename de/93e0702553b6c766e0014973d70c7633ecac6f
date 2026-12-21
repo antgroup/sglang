@@ -1,0 +1,24 @@
+tests/unit_tests/pipeline_parallel/test_dt_continuous_boundaries_cpu.py
+  s_2f780800d78529::t_6c732cafcd00d1 6-7,9,60-113
+megatron/core/pipeline_parallel/dt_async_forward.py
+  s_2f780800d78529::t_6c732cafcd00d1 161,176-178,282-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "de93e0702553b6c766e0014973d70c7633ecac6f",
+  "prompts": {},
+  "sessions": {
+    "s_2f780800d78529": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2128b-bcb8-7cb2-878e-3f1357a8fa62",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xiangwan <longlingkun.llk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6c732cafcd00d1": 45
+  }
+}

@@ -1,0 +1,52 @@
+tests/unit_tests/models/test_whisper_conv_triton_wgrad.py
+  s_64b2d3d5cc8bbc::t_19876caca37920 109-118,120-134,137-142
+  s_64b2d3d5cc8bbc::t_60370527bf853e 24-26,69-73,89-91
+  s_64b2d3d5cc8bbc::t_1ab82f47844176 119,135-136
+  s_64b2d3d5cc8bbc::t_909b8dd8072970 1-23,27-68,74-88,92-108
+tools/probe_cudnn_conv_grad_acc.py
+  s_98aaa0ea80129a::t_b6396db23b77a6 171-176
+  s_98aaa0ea80129a::t_19ffae6d53d5fc 208-213,263-267,285-295
+  s_98aaa0ea80129a::t_f99bb63bb7c0ac 206
+  s_98aaa0ea80129a::t_686d3399c2dc5a 1-5,7-127,129-170,177-189,192-195,197-205,207,214-262,268-284,296-320
+  s_98aaa0ea80129a::t_191e2e62afab09 128,190-191,196
+  s_98aaa0ea80129a::t_d65637c885d3e4 6
+tools/compare_whisper_mbs.py
+  s_98aaa0ea80129a::t_436ab90642f53f 9,57-61,137,143,151,155,158,178-185
+  s_98aaa0ea80129a::t_1d3b62ca5a6c80 1-8,10-56,65-82,84-89,92-93,112-121,123-136,138-142,144-145,147-150,156-157,159-172,186,188,193-195
+  s_98aaa0ea80129a::t_35adbd8729964f 62-64
+  s_98aaa0ea80129a::t_555b5d8e455ed6 83,90-91,94-111,122,146,173-177,187,189-192,196
+  s_98aaa0ea80129a::t_78fb2427524e9f 152-154
+megatron/core/models/audio/model.py
+  s_64b2d3d5cc8bbc::t_899ff22539ee68 133
+megatron/core/models/audio/conv_grad_acc_triton.py
+  s_64b2d3d5cc8bbc::t_e627633b97cd05 34,64,78
+  s_64b2d3d5cc8bbc::t_909b8dd8072970 46
+  s_64b2d3d5cc8bbc::t_60370527bf853e 69,79,93-95,124-143
+  s_64b2d3d5cc8bbc::t_899ff22539ee68 1-33,35-45,47-63,65-68,70-77,80-92,96-123,144
+tests/unit_tests/models/test_whisper_conv_grad_acc.py
+  s_64b2d3d5cc8bbc::t_909b8dd8072970 195,208,213-214,217,225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9f176f8aa47390548f9de1f9381c9756d6f08573",
+  "prompts": {},
+  "sessions": {
+    "s_64b2d3d5cc8bbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed63-80ea-7901-a1ed-6917e64afdb2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "siwen <siwen@U-77P4Y2LH-2024.local>"
+    },
+    "s_98aaa0ea80129a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ecc8-1a38-76d0-8bdb-6c6038d3c681",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "siwen <siwen@U-77P4Y2LH-2024.local>"
+    }
+  }
+}

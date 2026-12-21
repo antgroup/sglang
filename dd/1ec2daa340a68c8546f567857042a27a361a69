@@ -1,0 +1,44 @@
+megatron/core/transformer/moe/experts.py
+  s_4be100bc007cb8::t_eb0af8c9961348 1082-1114
+megatron/core/model_parallel_config.py
+  s_4be100bc007cb8::t_eb0af8c9961348 261-266
+megatron/core/transformer/moe/moe_layer.py
+  s_4be100bc007cb8::t_14e9d1016524f0 393-404,473-474,527-529
+  s_4be100bc007cb8::t_f8b3ebe6040347 45,1409
+  s_4be100bc007cb8::t_eb0af8c9961348 1388,1401-1408,1410-1431,1433
+  s_4be100bc007cb8::t_409a3dfa144c19 476-477,1387
+  s_4be100bc007cb8::t_bf971f80b9f4c4 1432
+  s_4be100bc007cb8::t_3d5794a8aaf737 1434
+megatron/training/arguments.py
+  s_4be100bc007cb8::t_eb0af8c9961348 1620-1621
+megatron/training/dspark_dt.py
+  s_4be100bc007cb8::t_eb0af8c9961348 74-77
+megatron/core/transformer/moe/dt_target_moonep.py
+  s_4be100bc007cb8::t_f8b3ebe6040347 98-100,111,134,141-142
+  s_4be100bc007cb8::t_c006a0d7ab74df 14,21-22,88,97,101,151-152,155-157
+  s_4be100bc007cb8::t_f2745a5007471f 124,143-145
+  s_4be100bc007cb8::t_bf971f80b9f4c4 6,115
+  s_4be100bc007cb8::t_7bada921f7f283 1-5,7-13,15-20,23-87,89-96,102-110,112-114,116-123,125-133,135-140,146-150,153-154,158
+tests/unit_tests/transformer/moe/test_dt_target_moonep.py
+  s_4be100bc007cb8::t_f2745a5007471f 41-51,54-58,63-66,100-122,124,138-143,145-147
+  s_4be100bc007cb8::t_82d0cd9ce97419 149-161
+  s_4be100bc007cb8::t_b348c2ad1c50be 1-40,52-53,59,61-62,68-78,80-85,87-99,123,125-126,130-137,144,148,162-167
+  s_4be100bc007cb8::t_3ee302ab24b271 60,67,79,86
+  s_4be100bc007cb8::t_d922208d74314b 127-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dd1ec2daa340a68c8546f567857042a27a361a69",
+  "prompts": {},
+  "sessions": {
+    "s_4be100bc007cb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21fea-213b-7092-a5c3-bd62881a1275",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

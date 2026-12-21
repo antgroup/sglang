@@ -1,0 +1,37 @@
+python/sglang/srt/environ.py
+  s_c37cdff1ca50b2::t_b6c2d97b09a7ea 1571
+python/sglang/srt/models/glm5_next.py
+  s_c37cdff1ca50b2::t_1e1e67c40fa44e 817-819
+  s_c37cdff1ca50b2::t_15faf29d39902a 14,61-64,669-676,810-816,820-831,837,843-857
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_c37cdff1ca50b2::t_b6c2d97b09a7ea 1632-1645,1653,1663,1665,1675
+test/registered/kernels/ops/attention/test_kda_mtp_cutedsl_replayssm_ring.py
+  s_c37cdff1ca50b2::t_1e1e67c40fa44e 28-31,355-360
+  s_c37cdff1ca50b2::t_dfe2d95cbb63d3 33,71-72,133,136,139-143,150,174,344-346,348-354,361-376
+  s_c37cdff1ca50b2::t_391867801b7137 26,347
+  s_c37cdff1ca50b2::t_9cbeb1738a088c 377-378
+python/sglang/srt/layers/radix_linear_attention.py
+  s_c37cdff1ca50b2::t_b6c2d97b09a7ea 97-98,154-158,165
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  s_c37cdff1ca50b2::t_1e1e67c40fa44e 20,1411-1413,1420-1422
+  s_c37cdff1ca50b2::t_40b0f5ccd84210 357-363,365-368
+  s_c37cdff1ca50b2::t_9ebed75cde16a4 13-14,21-68,226-227,243,305,356,364,369-371,718,738,896-898,931-945,950-981,983-1021,1052-1053,1066,1119-1123,1152-1153,1169,1281,1299-1300,1409-1410,1414-1416,1418-1419,1423-1430,1459-1460,1478,1503,1517-1518
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_c37cdff1ca50b2::t_b6c2d97b09a7ea 1116-1125,1309,1400-1402,1404,1921-1922,1953-1955,1998
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5cbbfabba842cf3de61f77af4d2bd0e1c8a7e33d",
+  "prompts": {},
+  "sessions": {
+    "s_c37cdff1ca50b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bfc-e257-7830-82ae-1ab6557c7228",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}
