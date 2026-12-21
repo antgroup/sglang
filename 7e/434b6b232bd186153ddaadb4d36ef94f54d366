@@ -1,0 +1,43 @@
+rust/sglang-processor/src/openai/chat.rs
+  s_6f9d67036befc1::t_930d72cff52def 531-541,1958-1985
+  s_6f9d67036befc1::t_a32492aa1c5bdf 1986
+test/registered/unit/entrypoints/openai/test_protocol.py
+  s_6f9d67036befc1::t_3c1d8a38efca16 967-1040
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  s_6f9d67036befc1::t_3c1d8a38efca16 285-304
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_6f9d67036befc1::t_3c1d8a38efca16 2987-3000
+test/registered/unit/entrypoints/openai/test_serving_tokenize.py
+  s_6f9d67036befc1::t_3c1d8a38efca16 117-125
+test/registered/unit/multimodal/test_media_url_security.py
+  s_6f9d67036befc1::t_930d72cff52def 5,8-9,43-54,57,186-187,196-296
+  s_6f9d67036befc1::t_0ac81b20b3ac0f 297
+rust/sglang-server/src/api_server/http/openai/tokenize.rs
+  s_6f9d67036befc1::t_4c7f4a13a464b2 251-253,259,261-263,351,583,589,594-605,607
+  s_6f9d67036befc1::t_f224617abacb51 444,584-588,590-593,606,611-623
+  s_6f9d67036befc1::t_b1cb8775220ec8 608-610,624
+  s_6f9d67036befc1::t_f60e7c40463616 625-626
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "7e434b6b232bd186153ddaadb4d36ef94f54d366",
+  "prompts": {},
+  "sessions": {
+    "s_6f9d67036befc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2967b-17ad-7b01-8bae-522421267645",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3c1d8a38efca16": 4,
+    "t_4c7f4a13a464b2": 4,
+    "t_930d72cff52def": 4,
+    "t_b1cb8775220ec8": 4,
+    "t_f224617abacb51": 4
+  }
+}
