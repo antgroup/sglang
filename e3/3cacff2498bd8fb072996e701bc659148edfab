@@ -1,0 +1,43 @@
+megatron/core/transformer/moe/deepep_overlap.py
+  s_08372465618507::t_d9565688696c6c 254,257
+  s_08372465618507::t_5878636b5838c9 259-273
+tests/unit_tests/transformer/moe/test_latent_shared_dispatch_overlap.py
+  s_08372465618507::t_196ab4f91f7cdc 86,88-100,104,109,270,287,296,333-343,357-359,370,372-376,382-384,389
+  s_08372465618507::t_b3268172d55935 352,371,409-411,417,421-423
+  s_08372465618507::t_40d4f3952500e7 215,380-381,437-454,461-492,496-506,510-515,528,533
+  s_08372465618507::t_08b9b6baf70a18 264-269,377-379,455-460,493-495,507-509
+  s_08372465618507::t_6a79539eb1a1ae 121
+  s_08372465618507::t_dff7ea265f32dc 122-138
+tests/unit_tests/transformer/moe/test_latent_shared_dispatch_overlap_distributed.py
+  s_08372465618507::t_e9be4fa0027778 366-368,498-503,507-512
+  s_08372465618507::t_a7595509664223 60,78-79,132,181-188,447,449-461,466,504-506,513
+tests/unit_tests/transformer/moe/test_hybridep_dispatch_permute_recompute.py
+  s_08372465618507::t_5878636b5838c9 13,472
+tests/unit_tests/transformer/moe/test_dispatch_recompute_release.py
+  s_08372465618507::t_b49a652cd48684 128-153,155-180
+  s_08372465618507::t_5878636b5838c9 154,233
+megatron/core/transformer/moe/token_dispatcher.py
+  s_08372465618507::t_fe7abfb889c92d 1552-1553,1555-1556
+megatron/core/tensor_parallel/random.py
+  s_08372465618507::t_d9565688696c6c 638-641,730-732,749-751,786,868
+megatron/core/transformer/moe/moe_layer.py
+  s_08372465618507::t_5878636b5838c9 1213,1220-1221
+  s_08372465618507::t_d9565688696c6c 1151-1155,1219,1222-1223,1279-1290,1320,1328
+  s_08372465618507::t_fe7abfb889c92d 824-825,1329-1333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e33cacff2498bd8fb072996e701bc659148edfab",
+  "prompts": {},
+  "sessions": {
+    "s_08372465618507": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2186f-4926-7963-89ab-ece3abfe8e28",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

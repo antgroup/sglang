@@ -1,0 +1,63 @@
+python/sglang/kernels/ops/activation/vision_swiglu.py
+  s_d5b5ff47b07c2a::t_9386d81bf9cb78 1-43
+python/sglang/kernels/ops/attention/vision_rope_half.py
+  s_f32c46ccfbc025::t_66a67f5fb1cfad 1-90
+python/sglang/kernels/ops/embeddings/vision_span.py
+  s_d5b5ff47b07c2a::t_1f9e3fb7d3ac55 1-64
+python/sglang/srt/disaggregation/encoder/http_server.py
+  s_d62b06b9fc3e62::t_2d9247aaee9be9 25,29-32,76-85,165-198,209-220,226-231,272-285,310-318,380,465-528,731-740
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_d62b06b9fc3e62::t_58535b3fdff1c6 41-42,53,74,442-446,470-500,543-545
+python/sglang/srt/mem_cache/storage/shm/shm_embedding_store.py
+  s_f32c46ccfbc025::t_997d1fe234679a 1-378
+python/sglang/srt/multimodal/deepseek_v41_mm_inputs.py
+  s_ceb0b6914ee56e::t_980eea40e5caba 1-319
+test/registered/kernels/ops/activation/test_vision_swiglu.py
+  s_d5b5ff47b07c2a::t_8540db17f6f559 1-36
+test/registered/kernels/ops/attention/test_vision_rope.py
+  s_f32c46ccfbc025::t_8573589410e59e 1,12-13,17,63-131
+test/registered/kernels/ops/embeddings/test_vision_span.py
+  s_d5b5ff47b07c2a::t_e16532a6ba291c 1-47
+test/registered/unit/disaggregation/test_deepseek_v41_encoder_mode.py
+  s_ceb0b6914ee56e::t_4ab9b9014292ac 1-551
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2a7ecf58d798355bc8ef66e2d655679222c6234e",
+  "prompts": {},
+  "sessions": {
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d5b5ff47b07c2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22be7-ae3e-7d03-8f53-fd553874429f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_d62b06b9fc3e62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27020-48b3-7cc1-9b12-2f38ccb88738",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

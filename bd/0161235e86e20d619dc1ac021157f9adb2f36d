@@ -1,0 +1,27 @@
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  s_cab16b7e8c64cd::t_1a33ffeec69a60 32,52-55,58,60-61,64-96,364,375,380-385,402,410-418
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  s_cab16b7e8c64cd::t_9f768985b74d20 98,270
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_cab16b7e8c64cd::t_bc1e23d8041c57 11-15,40-55,59,70
+test/registered/kernels/ops/attention/test_qsa_lamport_decode.py
+  s_cab16b7e8c64cd::t_bb7c160f397e77 1-92
+test/registered/unit/layers/test_dcp_symmetric_gather.py
+  s_cab16b7e8c64cd::t_96b527aa36fac9 65-67,76,87,93,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bd0161235e86e20d619dc1ac021157f9adb2f36d",
+  "prompts": {},
+  "sessions": {
+    "s_cab16b7e8c64cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27862-5881-7c82-aaf8-445eb90924a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

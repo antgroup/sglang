@@ -1,0 +1,22 @@
+megatron/core/extensions/sparse_attention/determinism.py
+  s_00f927b749736e::t_d1d7272217c3b6 513,516-517
+tests/test_dsa_determinism.py
+  s_00f927b749736e::t_6d2c7ae0fdb36d 348-350,357-363
+  s_00f927b749736e::t_d1d7272217c3b6 343-347,351-356,364-368
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a3e7ce8614ef82f80c3d149c1996d371e296d4be",
+  "prompts": {},
+  "sessions": {
+    "s_00f927b749736e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ced6-1d22-72b0-90da-a7d2e2f52ba8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

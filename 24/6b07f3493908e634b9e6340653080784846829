@@ -1,0 +1,22 @@
+tests/standalone/test_real_data_warmup_pp.py
+  s_1785011c13fe10::t_05a440192cef64 17,29-30,62-67,81-85
+tests/standalone/test_real_data_warmup_cpu.py
+  s_1785011c13fe10::t_05a440192cef64 226-228,237,261,270-292
+  s_1785011c13fe10::t_de5dcc68aea65b 293-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "246b07f3493908e634b9e6340653080784846829",
+  "prompts": {},
+  "sessions": {
+    "s_1785011c13fe10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23061-21db-7a30-8028-899458c726c0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+tests/test_checkpoint_registration.py
+  s_c2df0ad27c5935::t_fd3e65d44d399b 18,31-35,67,78-80,166-168
+  s_c2df0ad27c5935::t_09186714930d8e 25-27,56-61,95,128-129,163-165
+  s_c2df0ad27c5935::t_abf2a91af1765a 169
+model_conversion_script.py
+  s_c2df0ad27c5935::t_1baf0e2d5216ea 74-98,101,148,188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb1869bacbf5a35935e99cf458c9d7bd8ff2949c",
+  "prompts": {},
+  "sessions": {
+    "s_c2df0ad27c5935": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a240ae-8bb5-7eb1-b0e7-769d7d2a033c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "祝迪 <liqiumao.lqm@antgroup.com>"
+    }
+  }
+}

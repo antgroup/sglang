@@ -1,0 +1,44 @@
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_2aa1246b047ab9::t_02309f55f28f62 48-60,62-63,65-70,73-75,86,149,155,164,202,213-214,260,262-264,267-268,279,281,285,287,289,291-293,295,297,301,334,366-369,384-386,565-566,668,678-685
+  s_2aa1246b047ab9::t_b896d6a0f05368 64,77,79-83,85,87-88
+  s_2aa1246b047ab9::t_8af1f56a7e255e 47,61,609-611,613,617,620-623,626-627,639,666
+  s_2aa1246b047ab9::t_bca80d248f9a5c 148,153-154,619
+  s_2aa1246b047ab9::t_ffd56944ac1bdd 72,76,78
+  s_2aa1246b047ab9::t_7f4ac3c7743926 686-687
+  s_2aa1246b047ab9::t_4bd184add17418 280,365
+  s_2aa1246b047ab9::t_892d6b101f885f 3,608,612,629-630,640-641,661,663-665,667,669-670
+  s_2aa1246b047ab9::t_4c446281fa3633 150-152,475,478
+  s_2aa1246b047ab9::t_b58a9084df9f5b 84
+  s_2aa1246b047ab9::t_be5ae0438b478e 71
+tests/unit_tests/fusions/test_whisper_audio_model_copy.py
+  s_2aa1246b047ab9::t_3c23e4f2e8643c 549-553
+tests/unit_tests/models/test_whisper_model_cp.py
+  s_2aa1246b047ab9::t_b81f3b9ae034d5 91-92,158-159
+tests/unit_tests/models/test_whisper_model.py
+  s_2aa1246b047ab9::t_9f0f2919006d32 139,337
+  s_2aa1246b047ab9::t_2f7d786759cdf9 144,356
+megatron/core/models/audio/whisper_model.py
+  s_2aa1246b047ab9::t_96e578478973a0 187-188,441,497,514,638,657,799,846-847
+  s_2aa1246b047ab9::t_e94c3dce411fdc 184
+  s_2aa1246b047ab9::t_157c11de9e4870 139-143,145-148
+  s_2aa1246b047ab9::t_b32878ada9be8b 137,152-154,156-157,160-163,178-179,189-190,193-194,200,266,698-704,708-714,792,803
+  s_2aa1246b047ab9::t_0fe5b351964a72 144,471
+  s_2aa1246b047ab9::t_6784f0a62b3956 164-172
+  s_2aa1246b047ab9::t_7c7f2afb5e4408 173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eba5bcf06081dc121137335732f2d0d83daee25c",
+  "prompts": {},
+  "sessions": {
+    "s_2aa1246b047ab9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec90-f668-7962-b513-2ac8199d571c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

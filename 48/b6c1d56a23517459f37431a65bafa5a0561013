@@ -1,0 +1,40 @@
+tests/standalone/mok_routed_ab_ep4.py
+  s_c5e210a20be6c0::t_7bec946df8244d 1-205
+megatron/core/transformer/moe/mok_routed.py
+  s_c5e210a20be6c0::t_52370165ad6efb 2-4,11-35,66-76,84-86,97-102,106
+megatron/core/transformer/transformer_config.py
+  s_c5e210a20be6c0::t_52370165ad6efb 733-738,2657,2659-2661
+megatron/training/arguments.py
+  s_c5e210a20be6c0::t_52370165ad6efb 3931-3934
+tests/standalone/mok_mxfp8_ep4.py
+  s_c5e210a20be6c0::t_7bec946df8244d 27-28,61,70-71,187-188,208,210
+  s_c5e210a20be6c0::t_52b31c8524d745 209
+tools/mok_367507391/run_routed_ab_ep4.sh
+  s_c5e210a20be6c0::t_144caef8d03ad8 1-32
+tests/standalone/test_mok_backend_cpu.py
+  s_c5e210a20be6c0::t_52b31c8524d745 64-81
+  s_c5e210a20be6c0::t_dc91bbeaf4d6d3 20-30,39-44,82-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "48b6c1d56a23517459f37431a65bafa5a0561013",
+  "prompts": {},
+  "sessions": {
+    "s_c5e210a20be6c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f5a-82c2-71c2-bbd3-3bd169799634",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_144caef8d03ad8": 25,
+    "t_52370165ad6efb": 25,
+    "t_52b31c8524d745": 25,
+    "t_7bec946df8244d": 25,
+    "t_dc91bbeaf4d6d3": 25
+  }
+}

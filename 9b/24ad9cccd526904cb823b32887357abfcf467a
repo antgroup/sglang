@@ -1,0 +1,31 @@
+megatron/core/extensions/csrc/mxfp4_to_mxfp8.cu
+  s_bff3a807d5000f::t_20cdde039eca0c 102-104,106-108,110,112-117,136,146,150,155,176,225,261-271
+  s_bff3a807d5000f::t_b1a84ff983a5e3 49-56,71-73,77
+  s_bff3a807d5000f::t_80746e9340e578 28-48,78-101,105,109,111,118-135,137-145,147-149,151-154,156-175,177-224,226-227,260
+  s_bff3a807d5000f::t_a614086497ae64 26-27,57,66-67,76,255
+tests/unit_tests/transformer/moe/test_mxfp4_to_mxfp8.py
+  s_bff3a807d5000f::t_b1a84ff983a5e3 43-50,107-113,196-218
+  s_bff3a807d5000f::t_a614086497ae64 62-67,144-181
+  s_bff3a807d5000f::t_20cdde039eca0c 182-195
+docs/mxfp4_direct_mxfp8.md
+  s_bff3a807d5000f::t_b1a84ff983a5e3 82-83,92-106,148-151
+  s_bff3a807d5000f::t_20cdde039eca0c 63-65,134-140,156
+  s_bff3a807d5000f::t_a614086497ae64 14,54-62,66-81,84-85,155
+  s_bff3a807d5000f::t_30102670616518 152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9b24ad9cccd526904cb823b32887357abfcf467a",
+  "prompts": {},
+  "sessions": {
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}
