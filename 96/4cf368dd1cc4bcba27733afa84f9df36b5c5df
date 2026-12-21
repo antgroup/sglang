@@ -1,0 +1,27 @@
+python/sglang/srt/environ.py
+  s_296d3c86bb22a7::t_912cb6a4a5aa64 530-534
+python/sglang/srt/layers/communicator.py
+  s_296d3c86bb22a7::t_2f5ad63608e112 735-738
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_296d3c86bb22a7::t_63afe631925d85 189-213
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_296d3c86bb22a7::t_4a195964b7f4b1 33,314-323,616-624,1044-1059
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_296d3c86bb22a7::t_11c1dcc93e6949 27,1104-1178,1350,1358-1364,1372,1440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "964cf368dd1cc4bcba27733afa84f9df36b5c5df",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

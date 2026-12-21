@@ -1,0 +1,31 @@
+tests/unit_tests/transformer/moe/test_cudnn_mxfp8_grouped_gemm.py
+  s_0e8ea7101fe574::t_425130dc3c164f 7,32,38,41,60,77,81,96
+megatron/core/transformer/moe/cudnn_grouped_gemm.py
+  s_0e8ea7101fe574::t_44b081fbd6f076 18,36,38,40-41,99,128
+  s_0e8ea7101fe574::t_2e04121783e577 104
+megatron/core/transformer/moe/experts.py
+  s_0e8ea7101fe574::t_ccef5367163fab 2620-2630
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "77d9c7b87ae2765f2d6e6594646f3a6f6e229171",
+  "prompts": {},
+  "sessions": {
+    "s_0e8ea7101fe574": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2539a-7d8f-7dc1-b1cb-7fa9f453ecbe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2e04121783e577": 5,
+    "t_425130dc3c164f": 5,
+    "t_44b081fbd6f076": 5,
+    "t_77a7fe0163a246": 5,
+    "t_ccef5367163fab": 5
+  }
+}

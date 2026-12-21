@@ -1,0 +1,87 @@
+python/sglang/kernels/ops/activation/silu_mul_fp8_row_quant.py
+  s_60212b924e20fc::t_028a036027b081 1-134
+python/sglang/kernels/ops/gemm/bf16_fp32.py
+  s_60212b924e20fc::t_98fc566a242017 3,159-178
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode.json
+  s_60212b924e20fc::t_709185fec425df 1-256
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode_split_v5.json
+  s_60212b924e20fc::t_8a080293ac0680 1-157
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,decode.json
+  s_60212b924e20fc::t_68fd64734876ae 1-69
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,mix.json
+  s_60212b924e20fc::t_0078299d3c5deb 1-41
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e.json
+  s_60212b924e20fc::t_cd8441fd504a56 1-130
+python/sglang/kernels/ops/gemm/configs/block32_triton_small_m,device_name=NVIDIA_H20-3e.json
+  s_60212b924e20fc::t_adc8796a5862f7 1-116
+python/sglang/kernels/ops/gemm/fp8_kernel.py
+  s_60212b924e20fc::t_523cd8e4e1906c 281-296,472-512,627,629-630,632,634-639,674-675,689-691,701-725,727-732,789-794
+python/sglang/kernels/ops/moe/__init__.py
+  s_60212b924e20fc::t_4a86471625a94e 222,246-254
+python/sglang/kernels/ops/moe/fp8_row_quant.py
+  s_60212b924e20fc::t_8f055c34425575 1-90
+python/sglang/kernels/ops/moe/moe_align_pair.py
+  s_60212b924e20fc::t_e6a791ac9e795c 1-113
+python/sglang/kernels/ops/moe/moe_fused_mul_sum.py
+  s_60212b924e20fc::t_d70e0e21899547 16,19,27,82-93,95,176,193-195,216-217,233,236,244,250-406
+python/sglang/kernels/ops/quantization/fp8_block32_qdq.py
+  s_60212b924e20fc::t_7e28b871f68efe 1-132
+python/sglang/srt/layers/dp_sharded_lm_head.py
+  s_60212b924e20fc::t_2017754273a1e9 1-40
+python/sglang/srt/layers/moe/hash_topk.py
+  s_60212b924e20fc::t_da34e46cb15887 18,25,248,254-264,272,349-353
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode.json
+  s_60212b924e20fc::t_d5e29f82106072 1-27
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v3.json
+  s_60212b924e20fc::t_562784262e58c0 1-26
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v4.json
+  s_60212b924e20fc::t_d4c396c68642fd 1-26
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v5.json
+  s_60212b924e20fc::t_d4bd76c398b750 1-26
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,prefill_v3.json
+  s_60212b924e20fc::t_864a8a9e799e7c 1-28
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,prefill_v5.json
+  s_60212b924e20fc::t_bf14dbfa235840 1-28
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_narrow,draft.json
+  s_60212b924e20fc::t_eeab0a5295bfcd 1-76
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_narrow.json
+  s_60212b924e20fc::t_38aead61b970f4 1-86
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  s_60212b924e20fc::t_189b47d0f32a47 1-97
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/.clang-format
+  s_60212b924e20fc::t_2c369a1c07ca7f 1-4
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/kernel/humming.cuh
+  s_60212b924e20fc::t_789ec82dc51476 1-320
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_b.cuh
+  s_60212b924e20fc::t_1adcbfb5591fc3 1-229
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_bs.cuh
+  s_60212b924e20fc::t_399c0cea3182a0 1-195
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_pipeline.cuh
+  s_60212b924e20fc::t_02584302303219 1-525
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/mma/wgmma.cuh
+  s_60212b924e20fc::t_1c3cb9e9874bfb 1-369
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_60212b924e20fc::t_74c79c7b38a8ff 1-179
+python/sglang/srt/layers/moe/moe_runner/triton_utils/moe_align_block_size.py
+  s_60212b924e20fc::t_8a5882f050a908 32-64,148-149
+python/sglang/srt/layers/quantization/humming_utils.py
+  s_60212b924e20fc::t_f9a0203646b9b8 11,13,107-120,122-124,223,228-229
+python/sglang/srt/layers/vocab_parallel_embedding.py
+  s_60212b924e20fc::t_a397fbfbc741e6 586-588
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9986ad7c1e0b4197161dcb93082317e5314dd1ce",
+  "prompts": {},
+  "sessions": {
+    "s_60212b924e20fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fdc-896f-7021-8b8f-9eb7aae465ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

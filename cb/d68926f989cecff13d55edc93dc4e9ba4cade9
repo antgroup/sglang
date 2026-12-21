@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_e4f6b4e83692e9::t_f91afae6525259 190-191,360
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_f91afae6525259 971
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_b9a8823ecf510f 245-246,283
+python/sglang/srt/managers/scheduler.py
+  s_e4f6b4e83692e9::t_f91afae6525259 1380,3487,3548,4262
+python/sglang/srt/layers/attention_residual.py
+  s_e4f6b4e83692e9::t_b9a8823ecf510f 630
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_e4f6b4e83692e9::t_f91afae6525259 321,327,345
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_e4f6b4e83692e9::t_f91afae6525259 1287,1289,1298-1303
+test/registered/kernels/ops/communication/test_ling_latent_up.py
+  s_e4f6b4e83692e9::t_b9a8823ecf510f 231
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e4f6b4e83692e9::t_f91afae6525259 3,573,576,755,760,779,804-808,984,1014-1023,1025-1035,1039-1048,1074-1079,1112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "cbd68926f989cecff13d55edc93dc4e9ba4cade9",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_79fd09aa29c990": 2793,
+    "t_b9a8823ecf510f": 2793,
+    "t_eec0e1b3de343d": 2793,
+    "t_f5afe96407c69f": 2793
+  }
+}

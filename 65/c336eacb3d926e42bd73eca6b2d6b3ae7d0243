@@ -1,0 +1,32 @@
+tests/unit_tests/extensions/test_dsa_cp_fp32_reduce_scatter.py
+  s_1dee4f0d5b0cde::t_d8ec94133ad8c3 61-64,113,229
+tests/test_dsa_global_kl_integration.py
+  s_92eace4103ace9::t_13c2608f18a185 326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "65c336eacb3d926e42bd73eca6b2d6b3ae7d0243",
+  "prompts": {},
+  "sessions": {
+    "s_1dee4f0d5b0cde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e8e-3763-7441-8a92-d127f8e92acd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d8ec94133ad8c3": 4
+  }
+}

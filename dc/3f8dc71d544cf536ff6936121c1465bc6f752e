@@ -1,0 +1,48 @@
+python/sglang/srt/disaggregation/encoder/http_server.py
+  h_0eaad948cda463 47,74
+python/sglang/srt/disaggregation/encoder/server.py
+  h_0eaad948cda463 56,136,1309-1310,1312-1313
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2170-2172,2898-2906
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  h_0eaad948cda463 1,675-681,697-699,733,744-761,810-817,821,824,832,834,1052-1060
+python/sglang/srt/layers/attention/qsa/prefill_metadata.py
+  h_0eaad948cda463 30-31
+python/sglang/srt/layers/attention/vision.py
+  h_0eaad948cda463 119
+python/sglang/srt/layers/hc_prefill_tp.py
+  h_0eaad948cda463 220-224
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 360-361,428-431,731-735
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 274-279,286-293,346-351,356-357,369-375,398
+python/sglang/srt/layers/quantization/qwen38_fp8_proj.py
+  h_0eaad948cda463 38-41,375,380
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 243,595-606,677-681,687-690,753-755,757
+python/sglang/srt/models/qwen4_exp_mtp.py
+  h_0eaad948cda463 114-136,505-507,510,523,549-566
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_0eaad948cda463 34,303
+test/registered/unit/disaggregation/test_qwen_encoder_async_isolation.py
+  h_0eaad948cda463 47-51,1048-1084
+test/registered/unit/models/test_qwen38_decode_fp8_gdn.py
+  h_0eaad948cda463 33-35,376-516
+test/registered/unit/models/test_qwen38_gdn_qsa_prefill.py
+  h_0eaad948cda463 30-34
+test/registered/unit/models/test_qwen38_hc_wave78.py
+  h_0eaad948cda463 18,20-22
+test/registered/unit/models/test_qwen38_swapab_sched_vision.py
+  h_0eaad948cda463 30,36,38-43,462,473,499,575-600,679,693,699,817-818,821,909
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc3f8dc71d544cf536ff6936121c1465bc6f752e",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

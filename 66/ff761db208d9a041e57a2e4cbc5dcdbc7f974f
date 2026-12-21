@@ -1,0 +1,27 @@
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_696a6684806bab 56,75-76
+python/sglang/srt/layers/moe/moe_runner/ling_h20_tuning.py
+  s_f5a50be0fc3a60::t_9fd575415b53ca 89-100,104-107
+  s_f5a50be0fc3a60::t_696a6684806bab 77-88,101-103,108-113,178-186
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_696a6684806bab 35
+test/registered/unit/layers/moe/test_humming_runner.py
+  s_f5a50be0fc3a60::t_9fd575415b53ca 121-126
+  s_f5a50be0fc3a60::t_696a6684806bab 118,120,127,169-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "66ff761db208d9a041e57a2e4cbc5dcdbc7f974f",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

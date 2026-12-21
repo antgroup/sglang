@@ -1,0 +1,33 @@
+megatron/core/pipeline_parallel/real_data_warmup.py
+  s_1785011c13fe10::t_d4d4ab845c1703 146-155,182
+megatron/core/models/gpt/gpt_model.py
+  s_1785011c13fe10::t_a6348b7af86843 1553-1556
+  s_1785011c13fe10::t_d4d4ab845c1703 1657-1660
+tests/standalone/test_real_data_warmup_cpu.py
+  s_1785011c13fe10::t_a6348b7af86843 390,404,408-434
+  s_86a2dfbe9938c6::t_9997ab4a3332bd 435-436
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cab4ff5a7e84e01057f20eabdbf861a4c56f8557",
+  "prompts": {},
+  "sessions": {
+    "s_1785011c13fe10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23061-21db-7a30-8028-899458c726c0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    },
+    "s_86a2dfbe9938c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18847-67f2-75a0-bb78-71dc319d899f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  }
+}
