@@ -1,0 +1,50 @@
+docs/moe_scheduler_lingep.md
+  h_11c2160c4efe2b 11-12,15-20,22-40,81-84,98
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 6,65,67-69,71,111-113,373-374
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 4,181,259-262,324,327-330,409-410,419,425-428,444-445,462,484,486,489-490,495-498,513-514,519,522-525,535-539,553-554,558,577,596,598,755-765,769,791,805,807
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 1750,1752-1753,1756,1758-1759,1761-1762,1764-1765
+megatron/training/arguments.py
+  h_11c2160c4efe2b 4355-4357,4359-4365
+megatron/training/yaml_arguments.py
+  h_11c2160c4efe2b 425-431,436
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  h_11c2160c4efe2b 19,77-78,80,89-91,94,106-125,127-129,131-132,137-141,169-171,230,233-235,279,297-299,319,332,364,372,382
+tests/unit_tests/transformer/moe/test_lingep_dispatch_overlap.py
+  h_11c2160c4efe2b 40,61-63,69-70,72,74-76
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  h_11c2160c4efe2b 6,103-106,108-199,207-211,390,427,551-554,812,950-953,955,958,991,1097,1536-1537,1570,1572,1603-1604,1607,1639-1643,1650-1657,1659,1663-1668,1676,1891
+megatron/core/transformer/moe/lingep/bf16.py
+  h_11c2160c4efe2b 21
+megatron/core/transformer/moe/lingep/blockwise.py
+  h_11c2160c4efe2b 100-107
+megatron/core/transformer/moe/lingep/mxfp8.py
+  h_11c2160c4efe2b 14-17,371-380
+megatron/training/training.py
+  h_11c2160c4efe2b 74,2225
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  h_11c2160c4efe2b 190-194
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  h_11c2160c4efe2b 327-329,333-338
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  h_11c2160c4efe2b 164-166,170
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  h_11c2160c4efe2b 1022-1026
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  h_11c2160c4efe2b 766,768-769,772-773,778-779
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  h_11c2160c4efe2b 14,57-58,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b7e7d9e6c5bf332b54e1fa8f4ce0d9556385cdc",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

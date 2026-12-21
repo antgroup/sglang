@@ -1,0 +1,30 @@
+tests/test_dsa_global_kl_cp_overlap.py
+  s_92eace4103ace9::t_4de9a7497e4a7e 101,120,132-134,171-186
+  s_92eace4103ace9::t_45b815a18f5f62 187-188
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 8,16-17,19
+  s_92eace4103ace9::t_1ba4a2a11e32d0 6,9,18
+megatron/core/extensions/transformer_engine.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1099,1101
+  s_92eace4103ace9::t_1ba4a2a11e32d0 1100
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_1ba4a2a11e32d0 1287,1289-1295,1297
+  s_92eace4103ace9::t_fbb30ddbf750e7 1288
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1296,1298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a4831fe73b518922a2dd421645592dd057a54e0d",
+  "prompts": {},
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

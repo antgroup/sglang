@@ -1,0 +1,32 @@
+tests/unit_tests/transformer/moe/lingep/test_training.py
+  s_10ab1c1c8bd414::t_d9b77220d6ecef 468-471
+  s_10ab1c1c8bd414::t_c7d516b8311ab6 200-203,206-225,238,361-362,376-383,430-432,467,512-519
+  s_10ab1c1c8bd414::t_46409d9f59dde0 435,442
+  s_9a5ad9a8428e0f::t_a5c01758223fd5 520-521
+megatron/core/transformer/moe/lingep/training.py
+  s_10ab1c1c8bd414::t_46409d9f59dde0 187,306,311-316,318,331-333,353-371,374,440-442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "451431d31267ab928ac6cdabe01bf02973a7a6d9",
+  "prompts": {},
+  "sessions": {
+    "s_10ab1c1c8bd414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2275f-becc-7d01-928f-7bf8041654d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_9a5ad9a8428e0f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d72-6538-79b3-a191-e627a6954002",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

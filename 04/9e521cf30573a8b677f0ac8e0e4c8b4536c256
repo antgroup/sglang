@@ -1,0 +1,52 @@
+megatron/core/transformer/moe/token_dispatcher.py
+  s_e1100aff5c1da1::t_b4839373c5a701 1317-1318,1321
+  s_e1100aff5c1da1::t_e5eee1915f4741 1245,1260,1315-1316,1319-1320,1322,2228,2230
+megatron/core/transformer/moe/fused_a2a.py
+  s_e1100aff5c1da1::t_e5eee1915f4741 1521-1523,1542,1653-1654
+megatron/core/transformer/moe/lingep_training.py
+  s_e1100aff5c1da1::t_86a67377ae4b1c 1,9,28,36,67-68,80,83,103-107,136,138
+megatron/core/transformer/moe/moe_layer.py
+  s_e1100aff5c1da1::t_e5eee1915f4741 391-393,1694-1703
+tests/unit_tests/transformer/moe/test_lingep_b200_lifecycle.py
+  s_e1100aff5c1da1::t_7a6c85a8b065fc 1,56,60-61,66-73,131-162
+  s_e1100aff5c1da1::t_b1410476dfbf29 11,94-102
+  s_e1100aff5c1da1::t_b4989fc7202f80 74-75
+  s_e1100aff5c1da1::t_4f63adff77513c 103-104
+  s_e1100aff5c1da1::t_b751915768982b 163-164
+megatron/core/transformer/moe/lingep_mxfp8.py
+  s_e1100aff5c1da1::t_e3918171de9db5 1,3,12-13,15-18,20-21,24-25,28-62,65-67,69,72-81,84-87,89-111,114-115
+tests/unit_tests/transformer/moe/test_lingep_mxfp8_graph.py
+  s_e1100aff5c1da1::t_72f85f7c9d2ee3 43,47,57-58
+  s_e1100aff5c1da1::t_7a6c85a8b065fc 1-42,44-46,48-56,59-60
+megatron/core/transformer/moe/lingep_fused.py
+  s_e1100aff5c1da1::t_e5eee1915f4741 15
+  s_e1100aff5c1da1::t_b4839373c5a701 1,246,250
+  s_e1100aff5c1da1::t_da4136f29ef871 11,16-19,31-32,38-39,41-44,115-133,165,241,247-248,260-264
+megatron/core/transformer/moe/experts.py
+  s_e1100aff5c1da1::t_f94c04caadebed 2808-2823,3056,3117
+megatron/core/transformer/moe/router.py
+  h_3a4b0b9da4f93f 1386
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "049e521cf30573a8b677f0ac8e0e4c8b4536c256",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_e1100aff5c1da1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a226e9-db3c-7122-902a-56b67a8ae309",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

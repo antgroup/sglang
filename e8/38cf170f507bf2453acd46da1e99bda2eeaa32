@@ -1,0 +1,32 @@
+megatron/core/distributed/distributed_data_parallel.py
+  h_b538d7179643b0 529-530,533-541,691-696,709-718,728-737,776-779,817-820
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_b538d7179643b0 93-98
+megatron/core/optimizer/optimizer_config.py
+  h_b538d7179643b0 154-159
+megatron/core/optimizer/vision_param_buckets.py
+  h_b538d7179643b0 1,2-8,9-13,14-17,18-83,84-97,98-103,104-121,122-142,143,144,145-148,149-156,157-167,168-179,180-194,195-215,216-238
+megatron/training/arguments.py
+  h_b538d7179643b0 491-493,494-495,496-499,500-507,508-517,697,3225-3227,3228,3229,3230
+tests/unit_tests/distributed/test_single_vision_param_buckets.py
+  h_b538d7179643b0 1-16,17-19,20,21-23,24-26,27,28-163,189-209,210-214,215-227
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  h_b538d7179643b0 310-311,315-316
+docs/multi_pp_vision_encoder.md
+  h_b538d7179643b0 172-203
+megatron/core/optimizer/replica_sync.py
+  h_b538d7179643b0 2,22-24,35-40,56-61,67-69,72,82
+tests/unit_tests/distributed/test_multi_vision_param_buckets.py
+  h_b538d7179643b0 1-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e838cf170f507bf2453acd46da1e99bda2eeaa32",
+  "prompts": {},
+  "humans": {
+    "h_b538d7179643b0": {
+      "author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+python/sglang/kernels/ops/gemm/dsv41_wo_a_fp8.py
+  s_907bf771064a6b::t_704517e75a4e6d 84-106,108-146
+  s_907bf771064a6b::t_7f05f28775d96e 107
+python/sglang/srt/layers/attention/dsv4/wo_a_fp8_block32.py
+  s_907bf771064a6b::t_8c2c78886cbace 12,28,127,134,136-141
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_907bf771064a6b::t_ebdc80bf242d8e 152,198
+test/registered/kernels/ops/gemm/test_dsv41_wo_a_fp8.py
+  s_907bf771064a6b::t_e69d276d07207d 142-187,191-192
+  s_907bf771064a6b::t_8a53170fb0b920 188-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9e456a397291d0d48a12be3629e11883ee111cd6",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_704517e75a4e6d": 488,
+    "t_7f05f28775d96e": 488,
+    "t_8a53170fb0b920": 488,
+    "t_8c2c78886cbace": 488,
+    "t_e69d276d07207d": 488,
+    "t_ebdc80bf242d8e": 488
+  }
+}

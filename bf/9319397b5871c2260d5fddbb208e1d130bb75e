@@ -1,0 +1,40 @@
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_be1db62cd409ad::t_a70b55e71e8dd5 38
+test/registered/spec/dspark/test_ling_dspark_mla_protocol.py
+  s_be1db62cd409ad::t_9051e9390debe3 425
+  s_be1db62cd409ad::t_a70b55e71e8dd5 456
+test/registered/unit/mem_cache/test_ling_csa_hicache_l2.py
+  s_be1db62cd409ad::t_a70b55e71e8dd5 1301
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_be1db62cd409ad::t_900dec57581986 861-868,914-915
+test/registered/unit/layers/test_ling_csa_metadata.py
+  s_be1db62cd409ad::t_69f5e6ea7677ee 380-387
+test/registered/kernels/ops/attention/test_ling_csa_kernels.py
+  s_be1db62cd409ad::t_900dec57581986 824
+  s_be1db62cd409ad::t_43bd3f8ea50ac0 593,595-604,609-615,627,631
+  s_be1db62cd409ad::t_f8f6772ba155d1 575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bf9319397b5871c2260d5fddbb208e1d130bb75e",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_43bd3f8ea50ac0": 228,
+    "t_69f5e6ea7677ee": 228,
+    "t_900dec57581986": 228,
+    "t_9051e9390debe3": 228,
+    "t_a70b55e71e8dd5": 228,
+    "t_f8f6772ba155d1": 228
+  }
+}
