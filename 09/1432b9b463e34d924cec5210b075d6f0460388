@@ -1,0 +1,42 @@
+megatron/training/yaml_arguments.py
+  s_1904d95f7ca721::t_4276b13685a672 412-413
+tests/unit_tests/transformer/test_attention_residual.py
+  s_1904d95f7ca721::t_5e5fd5fb09e39a 171,180,186-187,198,203,219,229,239,260,270-271,282-283
+  s_1904d95f7ca721::t_765b74666e4d29 134-137,161-165
+  s_1904d95f7ca721::t_ef41876756aea9 71-76,130,141,143-148,157
+  s_1904d95f7ca721::t_1aefcf0b737b66 138-140
+  s_1904d95f7ca721::t_cec5aef721a0e3 166
+megatron/training/arguments.py
+  s_1904d95f7ca721::t_07acc3d784d106 1645-1646
+  s_1904d95f7ca721::t_4276b13685a672 1643-1644,1647
+  s_1904d95f7ca721::t_b0873a77639158 1642
+tests/unit_tests/transformer/test_attention_residual_pipeline.py
+  s_1904d95f7ca721::t_765b74666e4d29 55-60
+megatron/core/transformer/attention_residual.py
+  s_1904d95f7ca721::t_01589e3d547f8d 668-670,674-678,680-684,695-698,708,710-712,719-720,722-723,734
+  s_1904d95f7ca721::t_fe94229072dd3a 721
+  s_1904d95f7ca721::t_2cfbe634e32111 667,881,964
+tests/unit_tests/distributed/test_param_and_grad_buffer.py
+  s_1904d95f7ca721::t_92fd427d1d5b57 163,165,175
+  s_1904d95f7ca721::t_5c94e3550a235e 164,167,171,177-178
+  s_1904d95f7ca721::t_0b7cc236103aec 176
+megatron/core/transformer/transformer_config.py
+  s_1904d95f7ca721::t_4276b13685a672 332-333,1262-1268
+  s_1904d95f7ca721::t_65e68c0f7e98dc 1269
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "091432b9b463e34d924cec5210b075d6f0460388",
+  "prompts": {},
+  "sessions": {
+    "s_1904d95f7ca721": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23192-6b7c-74d3-87e3-7f3fbfe90ac8",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "yyfs <yyfs@U-FX02F77F-0217.local>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+test/registered/unit/managers/test_schedule_policy.py
+  s_0b0ee2176077bc::t_1358596a40fd81 3,6,148-187,191-201,203-206,208-210,220
+  s_0b0ee2176077bc::t_5806ee431040c2 188-190,202,207,211-219
+  s_0b0ee2176077bc::t_2e222e2b01c4a7 221
+test/manual/q38p/bench_kv_pack.py
+  s_0b0ee2176077bc::t_0f21e64f43e813 1-34,38-86,90,97-111
+  s_0b0ee2176077bc::t_51d33ea630615e 35-37,87-89,91-96
+test/registered/kernels/ops/attention/test_qsa_prefill_compressed_pack.py
+  s_0b0ee2176077bc::t_39d5e282d256b9 255-257,262-266,281-289,293-301
+  s_0b0ee2176077bc::t_dd76b46ddd6589 10-11,13,214-254,258-261,267-280,290-292,302-308
+python/sglang/srt/managers/schedule_policy.py
+  s_0b0ee2176077bc::t_5806ee431040c2 992-994
+  s_0b0ee2176077bc::t_9e97a903f18a87 947-949
+  s_0b0ee2176077bc::t_4879e1e4d0529f 4,399-407,410,413-414,426,490,498,939-946,952,960-962,967,991,1001
+python/sglang/srt/layers/attention/qsa/sparse_attn.py
+  s_0b0ee2176077bc::t_088f68cf8ffbdc 52-56,1079-1083,1093,1095-1096
+  s_0b0ee2176077bc::t_5806ee431040c2 66,86,150,152-170,173,1067-1068,1073-1076
+python/sglang/srt/environ.py
+  s_0b0ee2176077bc::t_5806ee431040c2 348-350
+  s_0b0ee2176077bc::t_4879e1e4d0529f 891-894
+test/registered/unit/models/test_qwen38_gdn_qsa_prefill.py
+  s_0b0ee2176077bc::t_088f68cf8ffbdc 456-477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0e779b9beb7130e96fa17836f498733c8c10cb50",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  }
+}

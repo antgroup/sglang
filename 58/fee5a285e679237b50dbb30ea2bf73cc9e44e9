@@ -1,0 +1,47 @@
+test/registered/unit/layers/test_ling_csa_runtime.py
+  s_d6e7bb870fdc2a::t_41628c4a219aca 84-88,95,102-108
+  s_d6e7bb870fdc2a::t_7b0605ada95aa6 89-94,96-101
+test/registered/unit/layers/quantization/test_mixed_mxfp8_mxfp4.py
+  s_d6e7bb870fdc2a::t_7b0605ada95aa6 45-47
+  s_d6e7bb870fdc2a::t_41628c4a219aca 42-44,48-54,61-65,74-78,97-100
+  s_d6e7bb870fdc2a::t_49a23a6fffebfa 20-41
+python/sglang/srt/layers/quantization/humming_utils.py
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 233-234,296-298,317-322
+  s_d6e7bb870fdc2a::t_41628c4a219aca 214,219,232,250
+test/registered/unit/layers/moe/test_humming_w2_scale_pad.py
+  s_d6e7bb870fdc2a::t_41628c4a219aca 16,28-29,45-47
+  s_d6e7bb870fdc2a::t_37950b82984fbb 48
+python/sglang/srt/configs/ling.py
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 253-260
+python/sglang/srt/layers/quantization/humming.py
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 764
+python/sglang/srt/model_loader/loader.py
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 240,244,274
+python/sglang/srt/layers/quantization/fp8.py
+  s_d6e7bb870fdc2a::t_7b0605ada95aa6 1918-1919
+  s_d6e7bb870fdc2a::t_41628c4a219aca 862-866
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 292,348-355,1916-1917
+python/sglang/srt/arg_groups/overrides.py
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 1968-1972
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_d6e7bb870fdc2a::t_7b0605ada95aa6 306-310
+  s_d6e7bb870fdc2a::t_fff5ab0fa7eefe 305,508-512
+test/registered/kernels/ops/moe/test_humming_w4a8_unaligned_intermediate.py
+  s_d6e7bb870fdc2a::t_314a064e37ee85 47,67,95-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "58fee5a285e679237b50dbb30ea2bf73cc9e44e9",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  }
+}

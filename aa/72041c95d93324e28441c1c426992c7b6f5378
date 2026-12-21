@@ -1,0 +1,26 @@
+python/sglang/kernels/jit/csrc/elementwise/attnres_prefill_fused.cuh
+  h_c57971d5160727 1-409
+python/sglang/kernels/ops/elementwise/attnres_prefill_fused.py
+  h_c57971d5160727 1-58
+python/sglang/srt/distributed/parallel_state.py
+  h_c57971d5160727 822-828
+python/sglang/srt/layers/attention_residual.py
+  h_c57971d5160727 1067,1106-1115,1117-1175
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_c57971d5160727 191-194,213-222
+python/sglang/srt/layers/moe/topk.py
+  h_c57971d5160727 19,2243-2251,2271
+python/sglang/srt/layers/quantization/fp8.py
+  h_c57971d5160727 1309-1326,1333,1343,1734,1736-1739,1741-1745,1759-1760,1763-1767,1769,1776,1779-1784
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "aa72041c95d93324e28441c1c426992c7b6f5378",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

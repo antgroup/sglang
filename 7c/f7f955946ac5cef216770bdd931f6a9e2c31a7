@@ -1,0 +1,38 @@
+megatron/core/fusions/mla_rope_layout_fusion.py
+  h_6d666fcaf87fe6 1,3-6,8,136-167
+megatron/core/fusions/multi_rope_cat_fusion.py
+  h_6d666fcaf87fe6 5-11,14-16,215-949
+megatron/core/models/common/embeddings/rotary_pos_embedding.py
+  h_6d666fcaf87fe6 292-293,308-323,355,358
+megatron/core/models/gpt/gpt_model.py
+  h_6d666fcaf87fe6 1883-1887
+megatron/core/transformer/multi_latent_absorb_attention.py
+  h_6d666fcaf87fe6 109,764-817,1044-1054,1119,1152-1156,1199-1206,1365-1400,1767,1769-1796,1887-1889,1891-1894,1932-1939,2012
+megatron/core/transformer/multi_latent_attention.py
+  h_6d666fcaf87fe6 523,567,841-855,1063,1194,1199-1201,1224-1239
+megatron/core/transformer/transformer_config.py
+  h_6d666fcaf87fe6 640,769-777,1601,1607,1684-1711,2962-2969,2972,2984,3318-3320
+megatron/training/arguments.py
+  h_6d666fcaf87fe6 4045-4051
+megatron/training/yaml_arguments.py
+  h_6d666fcaf87fe6 425
+tests/test_dsa_multimodal_rope.py
+  h_6d666fcaf87fe6 43
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  h_6d666fcaf87fe6 3-4,17,19-20,27,29,268-591
+tests/unit_tests/fusions/test_multi_rope_cat_fusion.py
+  h_6d666fcaf87fe6 1-15,26,29-30,33,38,43-44,47,49,55,117-123,125-131,673-1859,1863-1865,1886-1889
+tests/unit_tests/transformer/test_rope.py
+  h_6d666fcaf87fe6 128-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cf7f955946ac5cef216770bdd931f6a9e2c31a7",
+  "prompts": {},
+  "humans": {
+    "h_6d666fcaf87fe6": {
+      "author": "思闻 <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

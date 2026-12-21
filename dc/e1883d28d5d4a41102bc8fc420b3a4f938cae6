@@ -1,0 +1,29 @@
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_d6e7bb870fdc2a::t_ef845e36a4edea 285-323
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_d6e7bb870fdc2a::t_23065f50372520 836,844-845,926,928-933
+python/sglang/srt/environ.py
+  s_d6e7bb870fdc2a::t_23065f50372520 362
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_d6e7bb870fdc2a::t_23065f50372520 154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "dce1883d28d5d4a41102bc8fc420b3a4f938cae6",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_23065f50372520": 156,
+    "t_ef845e36a4edea": 156
+  }
+}

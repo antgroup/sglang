@@ -1,0 +1,35 @@
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  s_1c7e9fdf359280::t_1906044e33c079 1,8,25-34,221,316-328,516-518,600,654-697,815-816,818
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  s_1c7e9fdf359280::t_b65c01d39297c8 74,127-130,275,336,342-350,361,390,392-397
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_1c7e9fdf359280::t_3914eaf884fb80 1279-1394
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_1c7e9fdf359280::t_39cb0de31a0219 1-159
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_1c7e9fdf359280::t_efa30b75659c5b 2319-2324,2542-2543,3385-3386,3389-3398,4050-4051,4058-4060,4073-4077,4131-4132
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_1c7e9fdf359280::t_282f5034b7fbda 9-10,220,1712-1748
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_1c7e9fdf359280::t_f281f2a3029d58 215
+python/sglang/srt/speculative/dflash_tp_sync.py
+  s_1c7e9fdf359280::t_219740a8554cf7 57-92
+test/registered/attention/test_dflash_rope_window.py
+  s_1c7e9fdf359280::t_9adc470778014c 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d67470556210466c1a3b8a9bb977356b5570a704",
+  "prompts": {},
+  "sessions": {
+    "s_1c7e9fdf359280": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2729e-13c5-7502-a4aa-f83fa4d3787b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "连良 <lianliang.yz@antgroup.com>"
+    }
+  }
+}

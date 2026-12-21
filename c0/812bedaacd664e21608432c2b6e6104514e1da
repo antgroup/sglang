@@ -1,0 +1,53 @@
+python/sglang/kernels/ops/attention/dsa/qsa_mxfp8_mqa.py
+  s_8394f868e2a325::t_1e85c0d54fe9b7 492
+  s_8394f868e2a325::t_580f7ddfe33fce 518
+  s_8394f868e2a325::t_dec2fed75c880e 526-530,526-527
+  s_8394f868e2a325::t_61a26719d537ed 516
+  s_8394f868e2a325::t_fad92d95c9af29 482-483
+  s_8394f868e2a325::t_5cef351a8ec5b4 533-535
+  s_8394f868e2a325::t_522c9f1ed183b4 520-523
+  s_8394f868e2a325::t_6440230c40014e 478-479,540
+  s_8394f868e2a325::t_0ea81ea89e570d 485
+  s_8394f868e2a325::t_97ff36f2d4f440 500-501
+  s_8394f868e2a325::t_2e4de3fbf192a5 506-510,506-507,509-510
+  s_8394f868e2a325::t_f6ace3e88683de 1-477,1-405,7-10,12-17,42-43,48-50,53,54,58,60-61,64,66-68,69,73,78-81,83,169,263,264,286,301,409-417,419-421,437-438,440-443,459-471,459-468,469,470,473-474,475,480-481,480-482,484,486-491,487-491,491-503,493-495,499,502-505,502-503,504,505,506,509,511-512,512,517,519,520-521,524-525,531-532,534-538,539,539-541,541,543
+  s_8394f868e2a325::t_9723901a42847f 496-498
+  s_8394f868e2a325::t_225b3d689c8b25 513-515
+  s_8394f868e2a325::t_04b85cd1192ced 536-538
+  s_8394f868e2a325::t_a211b3bccf1c61 504
+python/sglang/srt/environ.py
+  s_8394f868e2a325::t_b2a20136580473 268
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  s_8394f868e2a325::t_6ba5633115966d 16,25,51-53,55-63,65-75,88,93-102,111,120,123-124
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_8394f868e2a325::t_4e0cec75c92787 324-329,449,458,464,508-509,515,1910-1912,1918-1919
+  s_8394f868e2a325::t_90554f73b547b7 284-285
+  s_8394f868e2a325::t_875f92c20c451e 284-285
+  s_8394f868e2a325::t_aaf513bcdc7cf1 284-285
+  s_8394f868e2a325::t_38fee83b19bb0c 284-285
+test/registered/kernels/ops/attention/test_qsa_mxfp8_block32.py
+  s_8394f868e2a325::t_e398b686087c83 2,4-13,14-17,23
+python/sglang/kernels/ops/attention/dsa/qsa_cache.py
+  s_8394f868e2a325::t_ac3a10fa7864ea 32
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8394f868e2a325::t_9502cce7dd830e 458-462,463,464-466,468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c0812bedaacd664e21608432c2b6e6104514e1da",
+  "prompts": {},
+  "sessions": {
+    "s_8394f868e2a325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-40c6-75b2-b4f4-321fb70de3b0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f6ace3e88683de": 72
+  }
+}

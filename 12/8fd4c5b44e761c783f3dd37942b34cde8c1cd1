@@ -1,0 +1,33 @@
+docs/teacher_gtp.md
+  s_418dae2e4e481b::t_6ce12cacc5e890 1-28
+megatron/core/distributed/distributed_data_parallel.py
+  s_418dae2e4e481b::t_51a4b87fadfc28 525-543,569-570,891-901,917-918
+megatron/core/distributed/teacher_gtp.py
+  s_418dae2e4e481b::t_67b72a012e0305 1-112
+megatron/core/parallel_state.py
+  s_418dae2e4e481b::t_b5125f1d9a78a4 121,532,671-674,960-965,967-973,1726-1732,2530-2531
+megatron/core/transformer/transformer_config.py
+  s_418dae2e4e481b::t_573c071d974cf4 546-548
+megatron/training/arguments.py
+  s_418dae2e4e481b::t_fe5e7e93d2882d 1931-1932
+megatron/training/initialize.py
+  s_418dae2e4e481b::t_7864b1f76d7e47 663
+tests/unit_tests/distributed/test_teacher_gtp.py
+  s_418dae2e4e481b::t_cc2cfb9833bd69 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "128fd4c5b44e761c783f3dd37942b34cde8c1cd1",
+  "prompts": {},
+  "sessions": {
+    "s_418dae2e4e481b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27577-2371-77a1-ba5b-71523fb539d0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

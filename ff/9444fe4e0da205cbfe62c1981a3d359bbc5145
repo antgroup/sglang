@@ -1,0 +1,39 @@
+MANIFEST.in
+  s_4be100bc007cb8::t_e58f6221996872 4
+megatron/core/model_parallel_config.py
+  s_4be100bc007cb8::t_c0fa1aeae3026e 270-272
+megatron/core/transformer/moe/README.md
+  s_4be100bc007cb8::t_42eb3af6fe8e7b 608-624
+megatron/core/transformer/moe/experts.py
+  s_4be100bc007cb8::t_00e66c6f5586ae 2053-2056
+megatron/core/transformer/moe/mslk_mxfp8/LICENSE
+  s_4be100bc007cb8::t_270fefa552eccb 1-30
+megatron/core/transformer/moe/mslk_mxfp8/__init__.py
+  s_4be100bc007cb8::t_5861316f23fc06 1-55
+megatron/core/transformer/moe/mslk_mxfp8/grouped_common.cuh
+  s_4be100bc007cb8::t_99c187aded5990 1-309
+megatron/core/transformer/moe/mslk_mxfp8/grouped_mm.cu
+  s_4be100bc007cb8::t_29245867237d9a 1-44
+megatron/core/transformer/moe/mslk_mxfp8/mx8mx8bf16_grouped_common.cuh
+  s_4be100bc007cb8::t_35e2d0a8de7d4c 1-420
+megatron/training/dspark_dt.py
+  s_4be100bc007cb8::t_119287096aa59b 80-81
+tests/unit_tests/transformer/moe/test_mslk_mxfp8.py
+  s_4be100bc007cb8::t_7ed24ac67c4533 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff9444fe4e0da205cbfe62c1981a3d359bbc5145",
+  "prompts": {},
+  "sessions": {
+    "s_4be100bc007cb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21fea-213b-7092-a5c3-bd62881a1275",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

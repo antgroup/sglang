@@ -1,0 +1,30 @@
+megatron/core/extensions/sparse_attention/cudnn_patches/__init__.py
+  s_cc276e729fd273::t_97c35a243ae801 1-7
+megatron/core/extensions/sparse_attention/cudnn_patches/indexer_backward_sm100.py
+  s_cc276e729fd273::t_d4280c883303cc 1-67,71-187,200-1035,1038-1157,1159-1195,1197-1441,1444-1511,1519-1520,1523-1642,1644-1675,1677-1754,1756-1977,1980-2054,2056-2091,2093-2257,2259-2620,2622-2671,2673-2702,2704-3026,3029-4145
+  s_cc276e729fd273::t_be832211a0093e 68-70,188-199,1036-1037,1158,1196,1442-1443,1512-1518,1521-1522,1643,1676,1755,1978-1979,2055,2092,2258,2621,2672,2703,3027-3028
+tests/unit_tests/extensions/test_cudnn_indexer_backward_hotfix.py
+  s_cc276e729fd273::t_e8a6b2e315d0e0 1-4,6-9,22,24-37,39-60,62-71
+  s_cc276e729fd273::t_ab03552242217c 5,10-21,23,38,61
+megatron/core/extensions/sparse_attention/cudnn_patches/indexer_backward.py
+  s_cc276e729fd273::t_818a0d9edf955a 70
+  s_cc276e729fd273::t_97c35a243ae801 1-69,71-72
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_cc276e729fd273::t_97c35a243ae801 2387-2391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78ee0c4308c54494d1c3d95c8fbf9fb2113cb3ca",
+  "prompts": {},
+  "sessions": {
+    "s_cc276e729fd273": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d408-dacc-7e92-b44e-cde6658f8be7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}
