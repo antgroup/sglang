@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  h_1f940cd96f2dab 117,195
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 521-522,1148-1149,1590-1591
+python/sglang/srt/layers/attention/ling/csa_tp_projection.py
+  h_1f940cd96f2dab 1-103
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  h_1f940cd96f2dab 33,105-141,821-831
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 323-335
+python/sglang/srt/models/ling_v3_dspark.py
+  h_1f940cd96f2dab 74,158,165,179,227,229-243,245-247
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_1f940cd96f2dab 130-136,145
+python/sglang/srt/speculative/dspark_components/ling_prefill_kv.py
+  h_1f940cd96f2dab 1-105
+test/registered/moe/test_triton_moe_block_fp8_tail.py
+  h_1f940cd96f2dab 130-159
+test/registered/unit/layers/attention/test_csa_tp_projection.py
+  h_1f940cd96f2dab 1-62
+test/registered/unit/speculative/test_dspark_dcp_context.py
+  h_1f940cd96f2dab 212-237
+test/registered/unit/speculative/test_ling_prefill_kv.py
+  h_1f940cd96f2dab 1-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "55af1e8ca78c9e50d80d81aa1501d8592664f4bd",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

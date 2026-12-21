@@ -1,0 +1,39 @@
+megatron/core/model_parallel_config.py
+  s_761aa55732094b::t_8ccecdc20ffe21 270
+megatron/core/transformer/moe/README.md
+  s_761aa55732094b::t_f102935520b013 586,596-604
+  s_761aa55732094b::t_e61105ca84dfba 605
+megatron/core/transformer/moe/moe_layer.py
+  s_761aa55732094b::t_8ccecdc20ffe21 1440-1446
+megatron/training/dspark_dt.py
+  s_761aa55732094b::t_8ccecdc20ffe21 80-81
+megatron/core/transformer/moe/dt_target_moonep.py
+  s_761aa55732094b::t_6ba2af62e9003b 71,332
+  s_761aa55732094b::t_8ccecdc20ffe21 99,151,165,173-177,255-256,281-298,300-302,309-316,320-321,324-331,338-349,353-356
+  s_761aa55732094b::t_8886489cd34170 219,236-243,303-306,322-323,333-337,350-352
+  s_761aa55732094b::t_09b9b31de036aa 131,272-280,299,307-308,317-319
+  s_761aa55732094b::t_aada405b2efbb6 357-358
+tests/unit_tests/transformer/moe/test_dt_target_moonep.py
+  s_761aa55732094b::t_1af7d5f0e6a632 314-331
+  s_761aa55732094b::t_f102935520b013 299-313,332-333
+megatron/core/transformer/moe/experts.py
+  s_761aa55732094b::t_09b9b31de036aa 1126-1127,1131-1147,1154,2026-2039
+  s_761aa55732094b::t_8ccecdc20ffe21 1121-1125,1128-1130,1148-1153,1155
+  s_761aa55732094b::t_84329bb7246a2e 2040-2041
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6b4b9f7d543088c48e567283598f662a3f0b8f56",
+  "prompts": {},
+  "sessions": {
+    "s_761aa55732094b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22290-00d5-7c80-aafd-3829c6dca876",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+megatron/core/dist_checkpointing/flash_shard/state_dict.py
+  s_680e56ec206d56::t_e15a4f960c1bb7 124-125,133,135,140-164,166-180
+  s_680e56ec206d56::t_9c8cb483017ed2 108-123
+  s_680e56ec206d56::t_7430f46151fdf4 134,136-139
+megatron/core/dist_checkpointing/flash_shard/layout.py
+  s_680e56ec206d56::t_3e1eacb8c88722 110-132
+megatron/core/dist_checkpointing/flash_shard/runtime.py
+  s_680e56ec206d56::t_bc20f7eab35809 172-174
+megatron/core/dist_checkpointing/flash_shard/writer.py
+  s_680e56ec206d56::t_8d7622e14fc619 110-123
+  s_680e56ec206d56::t_64abe260b2f447 109
+tests/flash_shard_cpu/flash_shard_test_env.py
+  s_680e56ec206d56::t_55ebdecf2e08b7 1-112
+tests/flash_shard_cpu/test_flash_shard_args_v2.py
+  s_680e56ec206d56::t_269c2a95419014 1-98
+tests/flash_shard_cpu/test_flash_shard_local_logic_v2.py
+  s_680e56ec206d56::t_54e4796418bfa1 1-271
+tests/flash_shard_cpu/test_flash_shard_roundtrip_v2.py
+  s_680e56ec206d56::t_99a92f6f58f695 1-241
+tests/flash_shard_cpu/test_flash_shard_state_dict_v2.py
+  s_680e56ec206d56::t_99e15d029462f1 1-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a05d70263d86c72b99e7bfb3ccac7ffc560f98ff",
+  "prompts": {},
+  "sessions": {
+    "s_680e56ec206d56": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "a59a1e5e-a5ef-4d04-b8bc-7d2583bc8ec1",
+        "model": "glink/GLM-5.3:glink_domestic"
+      },
+      "human_author": "Ma Jie Yue <jieyue.majy@antgroup.com>"
+    }
+  }
+}

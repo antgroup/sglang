@@ -1,0 +1,36 @@
+python/sglang/srt/models/bailing_loop_lora.py
+  s_11f91062f63f0c::t_22684ca3812aff 1,8-63,101,110-111,114-121,133,137,145,243-246,256-260,274-283,302,306,309-320,334-340
+python/sglang/srt/models/bailing_moe_v3.py
+  s_11f91062f63f0c::t_f9d2a770595d07 1418-1420,1930,1952,2113,2211-2217,2225,2263,2851-2852,2862-2863
+  s_11f91062f63f0c::t_52231cbbff61dd 102,104-105,1416,1557,1559,1585,1929,1931-1932,1934,1941,1992,1995,2006,2014-2024,2037,2114-2116,2218-2224,2226,2237-2241,2264-2267,2853
+tests/test_bailing_loop_lora.py
+  s_11f91062f63f0c::t_52231cbbff61dd 108,120-121
+python/sglang/srt/configs/model_config.py
+  s_11f91062f63f0c::t_52231cbbff61dd 330-334,337
+python/sglang/srt/model_loader/megatron_dcp_loader.py
+  s_11f91062f63f0c::t_52231cbbff61dd 250
+tests/test_bailing_loop_fusion.py
+  s_11f91062f63f0c::t_05742ecbeb34a0 1-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8ce95bf6533c7bee9df39b6ce9a857088e1163d6",
+  "prompts": {},
+  "sessions": {
+    "s_11f91062f63f0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2784f-d083-7be1-a1f2-9c0b2e60244b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05742ecbeb34a0": 5,
+    "t_22684ca3812aff": 5,
+    "t_52231cbbff61dd": 5,
+    "t_f9d2a770595d07": 5
+  }
+}

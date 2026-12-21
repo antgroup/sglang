@@ -1,0 +1,34 @@
+tests/standalone/bench_csa_bf16_indexer.py
+  s_9b1546e04ec031::t_72e0aafe4c194f 87-104,166-171,186
+  s_9b1546e04ec031::t_8ffe74e0aeb123 147-149
+  s_9b1546e04ec031::t_ace400d00debad 139,152,154-163,165
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_9b1546e04ec031::t_abba67229fe163 3066-3083,3086-3091,3361-3362,3366,4431,4435
+  s_9b1546e04ec031::t_81f2d6784fa506 3084-3085
+  s_9b1546e04ec031::t_0589e5c889fb2e 3365
+  s_9b1546e04ec031::t_0d52c30250aab9 3367-3375,4427-4430,4432-4434,4436-4442
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_9b1546e04ec031::t_bcd73c7b1e443a 2280-2333
+megatron/core/extensions/sparse_attention/dsa_cudnn_plan.py
+  s_9b1546e04ec031::t_40b215cad54ef0 13,138-146
+  s_9b1546e04ec031::t_6e298f6e07184d 147
+megatron/core/extensions/sparse_attention/dsa_index_ops.py
+  s_9b1546e04ec031::t_27958016b4ba93 39-40,69
+  s_9b1546e04ec031::t_30af4409a68e7a 1-38,41-68,70-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cb8c5085a52a5d1aa635145cce8721b8cf8205f",
+  "prompts": {},
+  "sessions": {
+    "s_9b1546e04ec031": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215db-804d-7911-8951-2b13fb820ca7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

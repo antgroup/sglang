@@ -1,0 +1,26 @@
+docs/vision_encoder_tail_param_sync.md
+  h_b538d7179643b0 1-42
+megatron/core/distributed/distributed_data_parallel.py
+  h_b538d7179643b0 510-514,771
+megatron/core/optimizer/optimizer_config.py
+  h_b538d7179643b0 154-156
+megatron/core/optimizer/replica_sync.py
+  h_b538d7179643b0 20-37,56-61,68-73,75-76
+megatron/training/arguments.py
+  h_b538d7179643b0 360-361,387-389
+tests/unit_tests/test_multi_pp_vision_hooks_cpu.py
+  h_b538d7179643b0 147-159
+tests/unit_tests/test_vision_tail_param_sync_cpu.py
+  h_b538d7179643b0 1,26-53,84-137,147,151-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "46dbaa5d90342eae074cbd00242a28961c243d8e",
+  "prompts": {},
+  "humans": {
+    "h_b538d7179643b0": {
+      "author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

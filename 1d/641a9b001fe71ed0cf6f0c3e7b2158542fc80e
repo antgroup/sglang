@@ -1,0 +1,59 @@
+megatron/core/asystem/layers_fp32.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 317,859,863-864
+megatron/core/tensor_parallel/layers.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 589,1111,1113-1114
+  s_48da3e9ee2bd53::t_38d4dfff63ec7a 591-597
+  s_48da3e9ee2bd53::t_f08bff2b75e6a1 542-544
+  s_48da3e9ee2bd53::t_af0aea5c799a73 633-634,636-651
+  s_48da3e9ee2bd53::t_301a957a59be39 635
+megatron/core/models/common/language_module/language_module.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 120,122
+megatron/core/max_csa_precision.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 19-23,29
+megatron/core/fusions/fused_attnres.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 498-499,503,506
+tests/standalone/probe_max_dummy_step.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 65,69,74,471
+  s_48da3e9ee2bd53::t_665cd8b8b6cdcd 126-127,294-296,299,301,303
+  s_48da3e9ee2bd53::t_cb852b3517ecf6 281-282,308-318
+megatron/core/transformer/attention_residual.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 985-986
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 343,391,3352-3355,3367,3376-3378,3382,3388,3393,3395,4175,4178,4185-4186,4194,4196,4198
+megatron/core/extensions/sparse_attention/strict_tp.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 6,16,20,31,73-75,110-111,114,118,136,162,176-177,188,191-193,199
+  s_48da3e9ee2bd53::t_38d4dfff63ec7a 65
+megatron/core/extensions/transformer_engine.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 158-159,352-353,357-358,539-540,543,749,751-753
+tests/unit_tests/extensions/test_csa_tp2_exact.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 47,52-53
+megatron/core/extensions/sparse_attention/reference_plan.py
+  s_48da3e9ee2bd53::t_f08bff2b75e6a1 21,47-56
+  s_48da3e9ee2bd53::t_d18ee8b5acde45 32-37
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_48da3e9ee2bd53::t_9fca06f6feff9f 143-154,652,1069
+  s_48da3e9ee2bd53::t_d18ee8b5acde45 125-142,1075,1773
+tests/unit_tests/test_muon_tp_fc1_layout.py
+  s_48da3e9ee2bd53::t_89e519f8f01347 8
+tests/standalone/bench_max_lm_head.py
+  s_48da3e9ee2bd53::t_89e519f8f01347 21,29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1d641a9b001fe71ed0cf6f0c3e7b2158542fc80e",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c84e4509ff209a": 162
+  }
+}

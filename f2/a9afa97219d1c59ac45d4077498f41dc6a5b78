@@ -1,0 +1,27 @@
+examples/ling_csa/check_sparse_partition.py
+  s_c60274260fcfce::t_4de0c11a106542 32-33,35,37,43
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_c60274260fcfce::t_5d20f195aee1b8 2593-2595,2621-2624
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_c60274260fcfce::t_36d45861b74d84 404
+python/sglang/srt/layers/attention/ling/qsa_dcp_kernels.py
+  s_c60274260fcfce::t_21879bcf195c35 1460,1473-1474,1477,1499,1501,1516
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_c60274260fcfce::t_541d05896106d9 1674-1676,1682,1769
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f2a9afa97219d1c59ac45d4077498f41dc6a5b78",
+  "prompts": {},
+  "sessions": {
+    "s_c60274260fcfce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e9f-d2ea-79d2-b51e-976e94077e58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  }
+}

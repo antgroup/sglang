@@ -1,0 +1,49 @@
+python/sglang/srt/arg_groups/field_order.py
+  s_be4af498711e82::t_26f86d0a0ff446 447
+python/sglang/srt/arg_groups/fields/disagg.py
+  s_be4af498711e82::t_82cbdd461a3002 181-184
+python/sglang/srt/disaggregation/encoder/http_server.py
+  s_be4af498711e82::t_079a526c70caa8 101-102,467-489,553,609,650-653,707-709,880,883-884
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_be4af498711e82::t_13a6aaf4afa913 1258-1272,1495-1496,1498-1500,1644-1647,1660,2053-2059,2152,2157-2159,2166-2169,3369,3372,3383,3386-3388,3401-3413,3467-3472,3653,3658,3719-3726,3770,3983,4056-4065,4067,4069,4071-4073,4076,4432,4442-4444,4452-4455,4458,4463-4466,4468-4480,4483-4492,4589-4592,4603-4613
+python/sglang/srt/disaggregation/encoder/runtime.py
+  s_be4af498711e82::t_0b6a95ee86e4c1 24,159-162,209-214,350-351,452-456,978-982,2058
+python/sglang/srt/disaggregation/encoder/server.py
+  s_be4af498711e82::t_f2105e56849364 27,563,964-965,1032,1034-1035,1056-1057,1060-1061,1079-1080,1091-1095
+python/sglang/srt/managers/data_parallel_controller.py
+  s_be4af498711e82::t_2bce3a03308ae9 56,965,967,1536
+python/sglang/srt/managers/io_struct.py
+  s_be4af498711e82::t_fcc4a02ec7840b 1891,2705
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  s_be4af498711e82::t_782479363c3699 33,378-379,390
+python/sglang/srt/managers/tokenizer_manager.py
+  s_be4af498711e82::t_2958974472bf8c 72,181-182,385,2628-2629,3344-3346,4945-4948,4961-4966,5612-5618,5638,5670,5680-5699,5702,5713-5714,5728-5734
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_be4af498711e82::t_2b1fc7b34165cd 11,44,142-167,279-280,355,526-547,852-905
+test/registered/unit/disaggregation/test_encoder_meta_retry.py
+  s_be4af498711e82::t_37c86193733d07 11,20,67-70,72-78,82-108,110,114,116-118,121,123-126,128,130,137,141,151
+test/registered/unit/disaggregation/test_encoder_preload_isolation.py
+  s_be4af498711e82::t_313a115d11a72c 127-129,273-276,415-417,495-497,745,810-812,829-842,1019,1126-1128,1257-1260,1487-1488,1505-1507,1547-1549,1570-1572
+test/registered/unit/disaggregation/test_epd_fault_injection.py
+  s_be4af498711e82::t_98cbb7457008cb 1-261
+test/registered/unit/managers/test_data_parallel_controller.py
+  s_be4af498711e82::t_6fbf49da956ad0 46,1140-1142,1146,1160
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_be4af498711e82::t_6854017e7221cd 531-596
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c0690efe2020e1cbdf50bbb24901428483b93396",
+  "prompts": {},
+  "sessions": {
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

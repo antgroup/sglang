@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/moe/glm53_shared_act_quant.py
+  h_0eaad948cda463 11,13-16,22,26,28,33-34
+python/sglang/srt/environ.py
+  h_0eaad948cda463 3069
+python/sglang/srt/layers/moe/moe_runner/glm53_shared_input_quant.py
+  h_0eaad948cda463 8-9,12-13,35,43-47,102-105
+python/sglang/srt/layers/quantization/humming.py
+  h_0eaad948cda463 1280-1285,1289,1356
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 2545-2549,2555-2557,2560
+test/registered/kernels/ops/moe/test_glm53_shared_act_quant.py
+  h_0eaad948cda463 27,29-31
+test/registered/unit/test_glm53_b5_kernel_unlocks_cpu.py
+  h_0eaad948cda463 473-531
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "07a1e44815a0a75190290fbedee4955c480a4778",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
