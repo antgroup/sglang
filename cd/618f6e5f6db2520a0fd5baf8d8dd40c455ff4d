@@ -1,0 +1,32 @@
+tests/unit_tests/distributed/test_vision_fp64_grads_cpu.py
+  s_1dcebbc6b1417a::t_c9f052ef15553b 1-132
+  s_1dcebbc6b1417a::t_c44652c0537fe3 1-132
+megatron/core/distributed/vision_fp64_grads.py
+  s_1dcebbc6b1417a::t_c9f052ef15553b 1-146
+  s_1dcebbc6b1417a::t_b4500133f8fb35 1-143,146
+megatron/core/distributed/distributed_data_parallel.py
+  s_1dcebbc6b1417a::t_c9f052ef15553b 4,444-448,857-860,897-898
+  s_1dcebbc6b1417a::t_4faab42cdaec81 4,444-448,857-860,897-898
+megatron/core/models/vision/qwen3_vit_model.py
+  s_1dcebbc6b1417a::t_c9f052ef15553b 968
+  s_1dcebbc6b1417a::t_538f53b1d72812 968
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cd618f6e5f6db2520a0fd5baf8d8dd40c455ff4d",
+  "prompts": {},
+  "sessions": {
+    "s_1dcebbc6b1417a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258bf-3116-7d51-8555-eeac44a2b0bc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "liguangyan <liguangyan@U-6CFYYW25-2304.local>"
+    }
+  },
+  "trace_turns": {
+    "t_c9f052ef15553b": 88
+  }
+}

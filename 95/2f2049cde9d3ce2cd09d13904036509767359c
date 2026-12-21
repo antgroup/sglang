@@ -1,0 +1,40 @@
+megatron/core/extensions/mxfp4_weight_qdq.py
+  s_eff4a0a87436c8::t_bee86084d40a09 1-17,19-22
+  s_eff4a0a87436c8::t_8ad14255c6cc10 23-27
+  s_eff4a0a87436c8::t_98c011badc5ae3 28
+  s_eff4a0a87436c8::t_4fa75447798bf2 18,29
+megatron/core/transformer/transformer_config.py
+  s_eff4a0a87436c8::t_5fe247bdff7c3e 1747
+  s_eff4a0a87436c8::t_76eeb883d31df1 1735-1739
+  s_eff4a0a87436c8::t_bee86084d40a09 890-891,1729,1731,1741,1743,1745
+  s_eff4a0a87436c8::t_23e1b1453eabd1 889,1728,1730,1732,1734,1740,1742,1744,1746
+megatron/core/transformer/moe/experts.py
+  s_eff4a0a87436c8::t_5efd172733a050 2241-2242,2831-2833,2909-2911,3115-3117
+  s_eff4a0a87436c8::t_23e1b1453eabd1 914-915,995,2219,2231,2549-2550
+  s_eff4a0a87436c8::t_bee86084d40a09 994,996,2010,2014-2017,2043,2048-2051,2126,2232-2239,2246,2252,2261,2366,2551,2553-2554,2574,2690
+megatron/training/arguments.py
+  s_eff4a0a87436c8::t_bee86084d40a09 3940
+  s_eff4a0a87436c8::t_23e1b1453eabd1 3939
+tests/unit_tests/transformer/moe/test_mxfp4_weight_qdq.py
+  s_eff4a0a87436c8::t_a985257f900cb9 176-177,187-208,210-231,233-234
+  s_eff4a0a87436c8::t_18c49757020d83 1-23,25-64,84-175,178-186
+  s_eff4a0a87436c8::t_23e1b1453eabd1 24,209,232
+  s_eff4a0a87436c8::t_4fa75447798bf2 65,67-76,82-83
+  s_eff4a0a87436c8::t_8ad14255c6cc10 66,77-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "952f2049cde9d3ce2cd09d13904036509767359c",
+  "prompts": {},
+  "sessions": {
+    "s_eff4a0a87436c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee6b-d71a-76d1-8cb7-996aca939299",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

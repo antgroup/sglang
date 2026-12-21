@@ -1,0 +1,27 @@
+rsi_benchmark/how_to_run.md
+  s_211ae6572a8379::t_da677f397b73e5 19,57,92,158
+rsi_benchmark/source_identity.json
+  s_211ae6572a8379::t_da677f397b73e5 31,58,77-90
+rsi_benchmark/tests/test_benchmark.py
+  s_211ae6572a8379::t_da677f397b73e5 126-135
+rsi_benchmark/configs/baseline.yaml
+  s_211ae6572a8379::t_da677f397b73e5 9
+rsi_benchmark/prepare_config.py
+  s_211ae6572a8379::t_da677f397b73e5 102-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "949ecbb2921ed493722fc2d12d72d19e576d1eaf",
+  "prompts": {},
+  "sessions": {
+    "s_211ae6572a8379": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba49-793e-7211-b418-6e5da9afde4f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  }
+}

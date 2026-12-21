@@ -1,0 +1,25 @@
+megatron/core/dist_checkpointing/lw_shard/restore.py
+  s_8b7aa76f4098c9::t_d3cfeccbe744e9 1-3,10-12,16-21,23-25,28-31,37-38,41-44,49-58
+  s_8b7aa76f4098c9::t_d97516582e17bb 4-9,13-15,22,26-27,32-36,39-40,45-48
+megatron/core/dist_checkpointing/lw_shard/state_dict.py
+  s_8b7aa76f4098c9::t_2af92dbdc3512e 7-12,14-18,21,49,59-60,90-93,96,102,108-111,115-120,126-149
+  s_8b7aa76f4098c9::t_9434fff1aef263 112-114
+megatron/core/dist_checkpointing/lw_shard/__init__.py
+  s_8b7aa76f4098c9::t_4e93e012eb0573 4-7,21,25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "58c69f5e8777194e7e64751afb62e842a1925851",
+  "prompts": {},
+  "sessions": {
+    "s_8b7aa76f4098c9": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "73dee21c-0cda-4f9b-b60f-b2f332bd194d",
+        "model": "glink/GLM-5.3:glink_domestic"
+      },
+      "human_author": "Ma Jie Yue <jieyue.majy@antgroup.com>"
+    }
+  }
+}

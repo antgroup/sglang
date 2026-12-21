@@ -1,0 +1,40 @@
+python/sglang/kernels/jit/utils/compile/loader.py
+  h_0eaad948cda463 114-136
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 21,196,204,206-216,882-934
+python/sglang/srt/distributed/dsv41_shm_ipc.py
+  h_0eaad948cda463 1-5,7-975
+python/sglang/srt/entrypoints/warmup.py
+  h_0eaad948cda463 3-4,6-10,13,18,20,45-193,199-204,207-211,213-220,313-318,323-325,327-357,371-474
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2356-2357
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_0eaad948cda463 25,67-71,76-88
+python/sglang/srt/mem_cache/storage/mmap/mmap_allocator.py
+  h_0eaad948cda463 12,16,193-229,232-236,241-278,314-319,476,480-483,486
+python/sglang/srt/model_loader/loader.py
+  h_0eaad948cda463 684-685,689-692
+python/sglang/srt/utils/jit_manifest.py
+  h_0eaad948cda463 1-929
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  h_0eaad948cda463 1-40,43-96,107,112-401,403-557,584-1855
+python/sglang/srt/utils/pinned_staging.py
+  h_0eaad948cda463 1-270
+test/registered/unit/entrypoints/test_server_warmup.py
+  h_0eaad948cda463 1-316
+test/registered/unit/layers/deep_gemm_wrapper/test_warmup_memory.py
+  h_0eaad948cda463 1-211
+test/registered/unit/utils/test_jit_manifest.py
+  h_0eaad948cda463 1-555
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c2d69f05d5bdad8fd9b40013e9b9cd780835009e",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

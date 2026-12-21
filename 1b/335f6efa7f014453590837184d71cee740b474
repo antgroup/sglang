@@ -1,0 +1,54 @@
+test/registered/kernels/ops/moe/test_ling_deepgemm_owner_route.py
+  s_e4f6b4e83692e9::t_c8b098d397f2d9 1-25,29-34,38-39,43,47,56-60,65-86,90-94
+  s_e4f6b4e83692e9::t_bfffa0435b50b9 26-28,35-37,40-42,44-46,48-55,61-64,87-89
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_ce9b39b3c29eaa 1211-1212
+test/registered/unit/layers/moe/test_ling_deepgemm_owner_route.py
+  s_e4f6b4e83692e9::t_bfffa0435b50b9 26-28,33,42-44,60,66-70
+  s_e4f6b4e83692e9::t_40c906d7862994 1-25,29-32,34-41,45-59,61-65,71-77
+python/sglang/srt/layers/moe/ling_owner_route.py
+  s_e4f6b4e83692e9::t_ce9b39b3c29eaa 1,15,47,50-65
+python/sglang/srt/layers/moe/ling_deepgemm_owner_route.py
+  s_e4f6b4e83692e9::t_ea68808f9423ca 1-76,78-79,81-116,120-124,126-151,156-158,164-166
+  s_e4f6b4e83692e9::t_46fa9c9ae3a7e3 77,80,117-119,125
+  s_e4f6b4e83692e9::t_bfffa0435b50b9 152-155,159-163
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_8c4c9b90d851b9 1699,1703,1708,1721,1766,1770-1776
+  s_e4f6b4e83692e9::t_793ea751cb9f18 1705-1707,1767-1769,3687-3689
+  s_e4f6b4e83692e9::t_2a4b5e29cdfbeb 2868,2986-2989,3670-3686,3690
+  s_e4f6b4e83692e9::t_46fa9c9ae3a7e3 3669,3691-3692,3744
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  s_e4f6b4e83692e9::t_46fa9c9ae3a7e3 75-76
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_e4f6b4e83692e9::t_343b38ab9439f6 967-969,1087-1094
+  s_e4f6b4e83692e9::t_57ba99f9bc50af 970-996,1084-1086,1138,1142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1b335f6efa7f014453590837184d71cee740b474",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a4b5e29cdfbeb": 2527,
+    "t_2dd3e397286e72": 2527,
+    "t_40c906d7862994": 2527,
+    "t_46fa9c9ae3a7e3": 2527,
+    "t_57ba99f9bc50af": 2527,
+    "t_8c4c9b90d851b9": 2527,
+    "t_91486021fc962d": 2527,
+    "t_930ec68a065407": 2527,
+    "t_c8b098d397f2d9": 2527,
+    "t_ce9b39b3c29eaa": 2527,
+    "t_ea68808f9423ca": 2527
+  }
+}

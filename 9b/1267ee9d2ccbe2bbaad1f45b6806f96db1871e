@@ -1,0 +1,140 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_0cfdde98a50013::t_5315784ad4295b 78-83,87-93,107-122,902-1012,1050,1077-1081,1097,1161,1710-1714,1737,2439-2440,2443,2452,2475,2482,2484-2487,2517,2519-2521
+python/sglang/kernels/jit/csrc/bailing_v3/powlu_and_mul_masked_post_quant.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 112,124-126,207-215,218,237,241,244
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_0cfdde98a50013::t_5315784ad4295b 358-360,405-461
+  s_0cfdde98a50013::t_681f39316ca0db 462-463
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_0cfdde98a50013::t_5315784ad4295b 74,136-173,359-361,384,402-404,420-421,447,455-463,470,483-484,542-550,557,592-593,636-640,642-643,726-736,824-828,842,856,859-861,866-867,957-961,963-972,978,996,1006-1011,1017,1019-1020,1024,1027-1032,1034,1157
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  s_0cfdde98a50013::t_5315784ad4295b 18,100-145,160-178
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_0cfdde98a50013::t_5315784ad4295b 9,85-162,176,179,215-218,282
+test/registered/kernels/ops/kimi_k3/test_max_decode_prefetch.py
+  s_0cfdde98a50013::t_5315784ad4295b 1-62
+python/sglang/srt/server_args.py
+  s_0cfdde98a50013::t_5315784ad4295b 3141
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 240,269-271,277-285,287-289,291-292,294,296-299,434-437,696-702,708,714-721,752-753,812-850
+python/sglang/srt/models/bailing_moe_v3.py
+  s_0cfdde98a50013::t_5315784ad4295b 6,33-37,291-371,699-792,1007-1008,1013-1016,2097-2118,2120,2122-2138,2237-2242,2399-2400,2403-2404,2449-2450,2452-2453,2463,2466,2470,2585,2599-2614,2616-2621,2634,2638,2640-2642,2682-2687,2700,2704,2713-2715,3034-3035,3055-3059,3064-3067,3069-3070,3106,3215-3222,3264,3273-3275,3322-3336,3428-3487,3508-3515,3523-3534,3546-3559,3589-3612,3792-3801,3810,3813-3817,4196-4213,4219-4220,4228-4230,4494-4495,4561-4562,5168-5181,5499-5500,5701-5704
+python/sglang/kernels/jit/csrc/kimi_k3/comm/paired_cache.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 1-53
+python/sglang/srt/model_executor/model_runner.py
+  s_0cfdde98a50013::t_5315784ad4295b 978-979,1004-1005
+test/registered/kernels/test_dcp_lse_combine.py
+  s_0cfdde98a50013::t_5315784ad4295b 548-592,621-643
+  s_0cfdde98a50013::t_29537dd15b6a6f 644
+test/registered/kernels/test_jit_cache.py
+  s_0cfdde98a50013::t_5315784ad4295b 348-374
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 495,542-545,550-554,592,625-627,631,645-659,702-705,731-741,788,790,804-818,831,911,990-991,1010-1011,1027,1119-1123,1134-1138
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  s_0cfdde98a50013::t_5315784ad4295b 29,1351-1361,1412-1417,1760-1821,1823,1830-1833,1836,1850,1860,1868,1879,2019,2040-2044,2096,2098-2103,2131,2142-2147,2150,2157-2176,2180,2187,2199,2205-2222,2225,2235,2238,2240,2244-2267,2342-2391
+python/sglang/kernels/ops/kimi_k3/l2_prefetch.py
+  s_0cfdde98a50013::t_5315784ad4295b 47-95
+test/manual/kernels/test_max_w13_history.py
+  s_0cfdde98a50013::t_5315784ad4295b 1-91
+python/sglang/srt/layers/quantization/fp8.py
+  s_0cfdde98a50013::t_5315784ad4295b 1742-1761
+test/registered/dcp/test_bailing_qsa_collective.py
+  s_0cfdde98a50013::t_5315784ad4295b 242-243,252-526,592
+python/sglang/kernels/ops/moe/bailing_powlu.py
+  s_0cfdde98a50013::t_5315784ad4295b 22,31,60,80
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 4-6,372-1143
+  s_0cfdde98a50013::t_604625289c78a9 1144
+test/registered/kernels/ops/gemm/test_cutedsl_bf16_gemm.py
+  s_0cfdde98a50013::t_5315784ad4295b 54-62,104-107,113
+python/sglang/kernels/jit/csrc/kimi_k3/comm/w13_history.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 1-60
+python/sglang/srt/layers/dcp/comm.py
+  s_0cfdde98a50013::t_5315784ad4295b 515,527-531,561,585,619
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_0cfdde98a50013::t_5315784ad4295b 3-4,113-164,170-186
+  s_0cfdde98a50013::t_f358ebf2877405 187
+python/sglang/kernels/ops/attention/rotary_triton.py
+  s_0cfdde98a50013::t_5315784ad4295b 164,166,203-204,225-228,231-234,248-259,276,278
+python/sglang/kernels/jit/utils/compile/cache.py
+  s_0cfdde98a50013::t_5315784ad4295b 472-473
+python/sglang/kernels/ops/attention/dsa/dcp_sparse_indices.py
+  s_0cfdde98a50013::t_5315784ad4295b 288,305,308-309,317,334
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_0cfdde98a50013::t_5315784ad4295b 44-45,132-133,147-149
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_0cfdde98a50013::t_5315784ad4295b 386-468,1727-1728,1750-1762,1773-1802,1846-1848,1856-1860,1873-1890
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  s_0cfdde98a50013::t_5315784ad4295b 232-245
+test/registered/dcp/test_bailing_qsa_cache.py
+  s_0cfdde98a50013::t_5315784ad4295b 553-607
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 727,730-846,868,877-880,977-978,1073-1081,1086,1095-1096,1257-1260,1269-1271
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  s_0cfdde98a50013::t_5315784ad4295b 18,57-60,81-85,95
+test/registered/unit/layers/test_max_decode_switches.py
+  s_0cfdde98a50013::t_5315784ad4295b 1-193
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_0cfdde98a50013::t_5315784ad4295b 6,476-484,490-504,521-526,577-578,583,585,589,626,632-635,648-661
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_0cfdde98a50013::t_5315784ad4295b 7,38-72,87-88,192,292,296,303,306-312,368,457,461,470,477-483,533
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_0cfdde98a50013::t_5315784ad4295b 171-184,426-443,457-462,653-660,744-746,1016,1240-1252,1322-1328,1369
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_0cfdde98a50013::t_5315784ad4295b 581,597,613-624,631,640,645-648,654-655,664-672,680,696
+test/registered/kernels/ops/attention/test_qsa_decode_bitexact.py
+  s_0cfdde98a50013::t_5315784ad4295b 620,631,688-733,854-867
+  s_0cfdde98a50013::t_2a4cc36dac59ed 868
+test/registered/unit/distributed/test_pp_token_relay.py
+  s_0cfdde98a50013::t_5315784ad4295b 50,53-64,116-130,150-152,160-161,175,197-200,205,210-219,507,574,581,584,646-647,650-652,657-687,689,693-694,707,714-717,722,731-753,1162-1209,1212-1214,1216,1238-1247,1250,1252,1255-1256,1268-1270
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  s_0cfdde98a50013::t_5315784ad4295b 28-31,52,57-59
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  s_0cfdde98a50013::t_5315784ad4295b 300-497
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_0cfdde98a50013::t_5315784ad4295b 262,281,316-317,366-384
+test/registered/unit/mem_cache/test_mamba_path_state_cap.py
+  s_0cfdde98a50013::t_5315784ad4295b 88,91,98-105,226-227
+python/sglang/srt/environ.py
+  s_0cfdde98a50013::t_4147942b22fe77 1024-1026
+  s_0cfdde98a50013::t_5315784ad4295b 1059-1065,1616-1618,1621-1628,1851-1857
+python/sglang/srt/layers/k3_ar_fusion.py
+  s_0cfdde98a50013::t_5315784ad4295b 423-472
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  s_0cfdde98a50013::t_5315784ad4295b 58-59,69-93
+python/sglang/kernels/jit/csrc/kimi_k3/comm/kda_prefetch.cuh
+  s_0cfdde98a50013::t_5315784ad4295b 1-46
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_0cfdde98a50013::t_5315784ad4295b 4,2233,2241-2242,2294-2301,2303-2319
+test/registered/kernels/ops/kimi_k3/test_bailing_fp32_gate_router_quant.py
+  s_0cfdde98a50013::t_5315784ad4295b 12,80,127,129,148,171,173-174,182-183,195-234
+  s_0cfdde98a50013::t_cc7e1c87c64da4 235-236
+python/sglang/srt/layers/attention_residual.py
+  s_0cfdde98a50013::t_5315784ad4295b 843,845-847,854,871,877,880-881,884-885,887-888,890-891,900,916-954,958-959,969,979
+test/registered/unit/models/test_bailing_latent_down_tp.py
+  s_0cfdde98a50013::t_5315784ad4295b 67-68
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_0cfdde98a50013::t_5315784ad4295b 567
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  s_0cfdde98a50013::t_5315784ad4295b 208-209,231-266,270-289,308,311-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9b1267ee9d2ccbe2bbaad1f45b6806f96db1871e",
+  "prompts": {},
+  "sessions": {
+    "s_0cfdde98a50013": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e73-2461-7793-87d5-990f91829b51",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4147942b22fe77": 27,
+    "t_5315784ad4295b": 27
+  }
+}

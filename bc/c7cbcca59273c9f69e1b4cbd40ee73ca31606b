@@ -1,0 +1,30 @@
+docker/ant/README.md
+  s_be4af498711e82::t_7b7f8d55e26b13 39
+  s_be4af498711e82::t_acbb89d261282a 37,165-166
+  s_be4af498711e82::t_daec22e482c5b6 38
+docker/Dockerfile
+  s_be4af498711e82::t_983dd2cae81134 823-824,827,833-834,842-853,855-857,859-861,864-896,899,901
+docker/ant/aci/sglang_runtime.aci.yml
+  s_be4af498711e82::t_1340cc605028a6 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bcc7cbcca59273c9f69e1b4cbd40ee73ca31606b",
+  "prompts": {},
+  "sessions": {
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7b7f8d55e26b13": 269,
+    "t_983dd2cae81134": 269,
+    "t_acbb89d261282a": 269
+  }
+}

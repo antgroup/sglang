@@ -1,0 +1,40 @@
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_907bf771064a6b::t_af277951822503 21-24,117
+python/sglang/kernels/ops/activation/silu_mul_fp8_row_quant.py
+  s_907bf771064a6b::t_af277951822503 24,120-130
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/datatype/dequant_fused.cuh
+  s_907bf771064a6b::t_af277951822503 5,23-25
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/datatype/h20_selector.cuh
+  s_907bf771064a6b::t_af277951822503 1-3
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  s_907bf771064a6b::t_af277951822503 34,54,61-63,75-77,119-123
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_907bf771064a6b::t_af277951822503 19,468-471
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_selector/humming/datatype/h20_selector.cuh
+  s_907bf771064a6b::t_af277951822503 1-3
+test/registered/unit/utils/test_jit_manifest.py
+  s_907bf771064a6b::t_af277951822503 492-527
+test/registered/kernels/ops/activation/test_h20_silu_fp8_row_quant.py
+  s_907bf771064a6b::t_af277951822503 1-61
+python/sglang/srt/environ.py
+  s_907bf771064a6b::t_af277951822503 710-711
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "0a1b01815028ecef00f469c156b4516f45d74228",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_af277951822503": 498
+  }
+}

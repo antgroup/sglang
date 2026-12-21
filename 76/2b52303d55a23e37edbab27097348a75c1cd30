@@ -1,0 +1,94 @@
+megatron/core/transformer/moe/token_dispatcher.py
+  s_10ab1c1c8bd414::t_a2c46de3621a46 1509,1530,1632,1977,1987,2160,2176,2189,2207
+megatron/core/transformer/moe/moe_layer.py
+  s_10ab1c1c8bd414::t_a2c46de3621a46 440
+  s_10ab1c1c8bd414::t_d340635d1193e7 469-471,478,1011-1012,1019-1020,1112-1115,1358,1361,1415-1419,1469,1687-1693,1700
+megatron/core/transformer/moe/lingep_training.py
+  s_10ab1c1c8bd414::t_d8f31a482bc11a 60-65,68-76,128,131
+megatron/core/transformer/moe/lingep_fused.py
+  s_10ab1c1c8bd414::t_d8f31a482bc11a 20,33,38-39,43-64
+  s_10ab1c1c8bd414::t_a2c46de3621a46 18,24,26-27,29-30,34,36-37
+  s_10ab1c1c8bd414::t_ac1860ce66e57f 65-66
+megatron/core/transformer/moe/experts.py
+  s_10ab1c1c8bd414::t_d8f31a482bc11a 866-870,1022-1024,1093-1094,1166-1167,1170-1173,1187,1202-1209
+tests/unit_tests/transformer/moe/test_lingep_b200_lifecycle.py
+  s_10ab1c1c8bd414::t_6bf8e091fccf6c 1,6-8,11-49,56-79
+  s_10ab1c1c8bd414::t_369005963be3ca 10,50-55,80-142,144-168
+  s_10ab1c1c8bd414::t_977698f40d8300 143
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1157
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "762b52303d55a23e37edbab27097348a75c1cd30",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_10ab1c1c8bd414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2275f-becc-7d01-928f-7bf8041654d1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_81f993e63f0bc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_81f993e63f0bc0",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ac219b974569cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ac219b974569cd",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "s_c410cde8502075": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c410cde8502075",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_fcd0b3cd8ac011": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fcd0b3cd8ac011",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  s_8323ef13e3123f::t_6a07157496aba9 22,333,362-393,422
+python/sglang/srt/managers/prefill_delayer.py
+  s_8323ef13e3123f::t_6a07157496aba9 95,133,135,157,161,182,191-198,200,281-284,291-295,377,386,400-420,422-425,490
+test/registered/unit/layers/test_ling_gate32.py
+  s_8323ef13e3123f::t_f8a11fc133986f 8,34,37-40,47-140,166-425,435-443,455-459,469,485,522-527
+test/manual/moe/test_ling_w2_verify_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-174
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  s_8323ef13e3123f::t_6a07157496aba9 8,21-52,56,58-59,70-80,130-134,139-142,151,154-158,161-174
+test/manual/attention/test_ling_conv_qk_norm_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-96
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_8323ef13e3123f::t_6a07157496aba9 1104-1128,1135-1136,1389-1391,1468-1470
+python/sglang/kernels/jit/csrc/moe/ling_tf32_gate.cuh
+  s_8323ef13e3123f::t_6a07157496aba9 1-94
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_8323ef13e3123f::t_6a07157496aba9 235-245,254,259
+python/sglang/srt/managers/mm_data_processor.py
+  s_8323ef13e3123f::t_6a07157496aba9 70-88,140-142
+python/sglang/srt/managers/mm_utils.py
+  s_8323ef13e3123f::t_6a07157496aba9 1335-1425,1431,1511-1516,1518
+test/registered/unit/managers/test_prefill_deadline.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-126
+test/registered/unit/multimodal/test_mm_worker_threads.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-88
+test/manual/moe/test_ling_verify_router_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 73-75,78,88-102
+test/registered/unit/multimodal/test_mm_private_view.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-185
+python/sglang/srt/layers/moe/ling_router_row_split.py
+  s_8323ef13e3123f::t_6a07157496aba9 50-109,112,136-154,156,161-166
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_8323ef13e3123f::t_6a07157496aba9 20,33,443-518,564-568,1073-1141,1161-1164,1166,1203-1221,1224
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8323ef13e3123f::t_6a07157496aba9 2769,2776-2789,2791,2793-2795,2802-2805,2833-2837,2839,2859-2885,2896-2901,3033-3062,3088,3097-3110,3205-3209,3215,3272-3276,3281-3284,3652-3656,3677-3679
+python/sglang/srt/managers/mm_schedule.py
+  s_8323ef13e3123f::t_6a07157496aba9 177-178,298-339,352-363,381-385,387,389-391,425-430
+  s_8323ef13e3123f::t_136e3f06537d06 431
+test/manual/attention/test_ling_prefill_norm_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 8,27-29,36-44,98-268,276-278
+python/sglang/kernels/jit/csrc/moe/ling_w2_verify.cuh
+  s_8323ef13e3123f::t_6a07157496aba9 1-184
+python/sglang/srt/managers/schedule_batch.py
+  s_8323ef13e3123f::t_6a07157496aba9 696-701,2070-2140,3201-3232
+test/manual/attention/test_ling_kda_prefill_tiles_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-70
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_8323ef13e3123f::t_6a07157496aba9 4-5,14-18,24,26-29,52,55-56,59-61,67-69,74-75,129-236,240,247-268,275-294,312-313,318-321,323-330,332-334
+python/sglang/kernels/ops/attention/fla/ling_conv_qk_norm.py
+  s_8323ef13e3123f::t_6a07157496aba9 1-150
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_8323ef13e3123f::t_6a07157496aba9 44-76,506-520,866,869-878,880-895,966-967,976-986
+test/registered/unit/layers/test_ling_turn_checkpoint.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-116
+test/manual/moe/test_ling_gate32_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 109-117
+test/registered/unit/layers/test_ling_kda_tiles.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-71
+python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py
+  s_8323ef13e3123f::t_6a07157496aba9 1372-1404
+python/sglang/srt/environ.py
+  s_8323ef13e3123f::t_6a07157496aba9 523-526,1340-1341,1343-1348,1355-1356,1358-1359,1615-1616,1619-1641
+python/sglang/srt/managers/scheduler.py
+  s_8323ef13e3123f::t_6a07157496aba9 199,3357-3361,3363,4579-4591
+test/registered/unit/layers/test_ling_conv_qk_norm.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-99
+test/manual/attention/test_ling_kda_ring_load_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-130
+test/manual/moe/test_ling_moe_sum9_sm90.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-79
+python/sglang/srt/models/kimi_linear.py
+  s_8323ef13e3123f::t_6a07157496aba9 656,661-670
+test/registered/unit/multimodal/test_ling_embedding_reuse.py
+  s_8323ef13e3123f::t_f8a11fc133986f 1-136
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_8323ef13e3123f::t_6a07157496aba9 1230,1255
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_8323ef13e3123f::t_6a07157496aba9 20-24,40,44,46-48,60-63,70-75,96-140,154-157,176,221,229-230,234-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "6ca508833d9829dd4b6899dca79ddfcdc6be14ab",
+  "prompts": {},
+  "sessions": {
+    "s_8323ef13e3123f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28308-b8d4-7b13-8744-44198e95cdbf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6a07157496aba9": 46,
+    "t_f8a11fc133986f": 46
+  }
+}

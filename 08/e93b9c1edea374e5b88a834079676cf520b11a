@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/moe/ling_prefill_align.py
+  s_964477be81bbf4::t_37829262693294 1-82
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_964477be81bbf4::t_53cf3a528a41c7 61-64
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_964477be81bbf4::t_46f93b6cd84bda 617-634,636-639,641-645,648
+test/registered/kernels/ops/moe/test_ling_align512.py
+  s_964477be81bbf4::t_76675c84df21bd 6,29-57
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_964477be81bbf4::t_78327f01787488 41-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "08e93b9c1edea374e5b88a834079676cf520b11a",
+  "prompts": {},
+  "sessions": {
+    "s_964477be81bbf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ad-73ae-7141-b0cb-37d602966db1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}

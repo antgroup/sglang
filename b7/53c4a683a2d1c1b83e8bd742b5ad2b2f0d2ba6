@@ -1,0 +1,22 @@
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  h_1f940cd96f2dab 78
+python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+  h_1f940cd96f2dab 61-71,176-180
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 1158
+test/registered/gemm/test_hopper_fp8_block_gemv.py
+  h_1f940cd96f2dab 60-70
+test/registered/kernels/ops/attention/test_fused_kda_output_quant.py
+  h_1f940cd96f2dab 52-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b753c4a683a2d1c1b83e8bd742b5ad2b2f0d2ba6",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
