@@ -1,0 +1,30 @@
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  h_1f940cd96f2dab 46,390-391,435-440,481-491,829-831,834,865-877,902-914,917-942,951-952,954-963,983-984,986,989-990,993-994,996-997,1000,1024-1025,1069,1112-1236
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  h_1f940cd96f2dab 38,43-44,49-52,143,170-232
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_1f940cd96f2dab 2156
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1f940cd96f2dab 624-665
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  h_1f940cd96f2dab 30-31,69-70,78-82,84-97,99,339-345
+python/sglang/srt/layers/moe/ling_router_row_split.py
+  h_1f940cd96f2dab 28-30
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 1085,1089-1091,1096,1108,1113,1118,1123-1139,1142-1172
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 153,174,2029-2031,3911-3916
+python/sglang/srt/models/kimi_linear.py
+  h_1f940cd96f2dab 473-524,687-702,704-722,724-729,731-738,740-743,745-748,756,759-761,769-772,774-782,784,787,794-853
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a3d3f923b16fdf5e3319f4a15b84acfde8f77d28",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

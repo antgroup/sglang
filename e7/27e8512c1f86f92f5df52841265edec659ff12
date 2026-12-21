@@ -1,0 +1,67 @@
+tests/unit_tests/transformer/moe/test_hybridep_dispatch_permute_recompute.py
+  s_b1b263c6d0e9ca::t_d90a7aa140892a 400,434,444,649-650
+megatron/core/transformer/moe/fused_a2a.py
+  s_b1b263c6d0e9ca::t_144168b29e8ed1 366,522,558-561,621,669-671,1185,1287-1291,1303-1311,1313-1314,1323-1329,1346-1348,1356-1360,1363,1372,1375-1376,1394-1398,1441-1445,1457-1459,1470-1472
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_b1b263c6d0e9ca::t_e8c63197a453f7 371
+  s_b1b263c6d0e9ca::t_396ede3fec51a6 106,121-122,129-130,209-216
+  s_b1b263c6d0e9ca::t_e0d97c9d4dd491 364
+megatron/core/transformer/moe/moe_layer.py
+  s_b1b263c6d0e9ca::t_68d624aff754c3 1469-1479,1605-1606,1661-1664
+  s_b1b263c6d0e9ca::t_3128e82f2f6495 1093,1096,1102,1144-1151,1461-1467
+  s_b1b263c6d0e9ca::t_a1aff80b71e566 887,890,896,1094,1097,1103
+  s_b1b263c6d0e9ca::t_28b774738c8ffb 1468
+tests/unit_tests/transformer/moe/test_latent_offload_fused.py
+  s_b1b263c6d0e9ca::t_c47e7c5f319591 268-330
+  s_b1b263c6d0e9ca::t_690e54fd83b57a 127-162
+  s_b1b263c6d0e9ca::t_7b913062d70b16 109-110,113-114,122,164-167,180,197-257
+  s_b1b263c6d0e9ca::t_f0b24901fe250e 363-370,373,395,419-425
+  s_b1b263c6d0e9ca::t_5bfa52fbae4c16 1-108,111-112,115-121,123-126,163,168-179,181-196,258-267,331-360
+  s_b1b263c6d0e9ca::t_f3d00906b43705 361-362,371-372,374-394,396-418,426-434
+tests/test_latent_offload_deepep_cuda.py
+  s_b1b263c6d0e9ca::t_853a8fa3953b2e 16-17,22,37,63,68-75,82-90
+  s_b1b263c6d0e9ca::t_048a3c30700eab 38,40-53,107-111,148,218-219
+  s_b1b263c6d0e9ca::t_12047e7842653d 4-5
+  s_b1b263c6d0e9ca::t_a3a2c7dfee87c2 114-134,136-147,158-163,166-168,170-178,181-189,191-198,201-217,220
+  s_b1b263c6d0e9ca::t_4d48b034859d06 27-30
+  s_b1b263c6d0e9ca::t_0e93f2df117a3d 135,149-157,164-165,169,179-180,190,199-200
+  s_b1b263c6d0e9ca::t_6eead95184390b 112-113
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_b1b263c6d0e9ca::t_0cd18e81b756dd 284,289-292
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_b1b263c6d0e9ca::t_a1aff80b71e566 1204-1208
+  s_b1b263c6d0e9ca::t_68d624aff754c3 1164-1172,1200-1203,1612-1619,1754-1768
+tests/test_latent_offload_policy.py
+  s_b1b263c6d0e9ca::t_1449fd0e3f9ef4 60-97
+megatron/core/transformer/moe/token_dispatcher.py
+  s_b1b263c6d0e9ca::t_e29f4ad27879fe 1998-2012,2014,2089-2093,2158-2160
+megatron/core/transformer/moe/deepep_overlap.py
+  s_b1b263c6d0e9ca::t_339131cab6fbba 149-150,184,186
+tests/test_latent_offload_deepep.py
+  s_b1b263c6d0e9ca::t_d21311d3209e68 7,223
+  s_b1b263c6d0e9ca::t_24f32f66c484ee 88-102,105-108,111-119,121,123-201
+  s_b1b263c6d0e9ca::t_0afb29245e08f8 103-104,109-110,251-289
+  s_b1b263c6d0e9ca::t_5c54be8e263b45 2,202-222,224-250
+  s_b1b263c6d0e9ca::t_ac83cb52e2ac85 120,122
+tests/test_latent_offload_moe_binding.py
+  s_b1b263c6d0e9ca::t_690e54fd83b57a 31,33,37-38,43-44,51,53,58-59,66-67,71,83,87-88,90-92,96,102,113,116
+  s_b1b263c6d0e9ca::t_f0b24901fe250e 5-6,9,14,18-19,21-25,84-86,89,93-95,97-101,103-112,114,117-130,132-146
+  s_b1b263c6d0e9ca::t_aba87bf2892195 131
+  s_b1b263c6d0e9ca::t_380c1d348afcb0 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e727e8512c1f86f92f5df52841265edec659ff12",
+  "prompts": {},
+  "sessions": {
+    "s_b1b263c6d0e9ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e788-95e4-7c80-973f-611af6923966",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1232,1245,1256-1290,1501-1636
+python/sglang/srt/arg_groups/cuda_graph_hook.py
+  h_0eaad948cda463 615
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 91-92,94-110,115,117-134,137-139,141-168,182-189,192-195,200-201,225-228,230-231,242-246,254-264,267-268,271-272,420
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 912
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 251-278,294-314,325
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 151,185-194
+python/sglang/srt/managers/long_prompt_tokenizer.py
+  h_0eaad948cda463 189-190
+python/sglang/srt/managers/scheduler_components/prefill_admission.py
+  h_0eaad948cda463 103
+python/sglang/srt/managers/tokenizer_manager.py
+  h_0eaad948cda463 951
+python/sglang/srt/models/deepseek_v4_attn_proj.py
+  h_0eaad948cda463 118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "83d2f651018875946c644ca78aa5f04d7b78648d",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

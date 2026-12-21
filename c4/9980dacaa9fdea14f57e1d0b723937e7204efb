@@ -1,0 +1,67 @@
+dcp/convert_dcp_to_bin_for_mini_vl.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-942
+dcp/vl_fp8_quant_config.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-123
+for_infer/config_vl/image_processing_bailingmm2.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-695
+for_infer/config_vl/processing_bailingmm2.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-666
+patch/gemm.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-190
+docs/hf-packaging.md
+  s_d605a3d95168e2::t_29c5f8b3a0ca8d 19-22,24-34,37-43,45-49,61-62,64-65
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-18,23,35-36,44,50-60,63
+for_infer/config_vl/chat_format.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-875
+hf_packaging.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-48
+for_infer/config_vl/special_tokens_map.json
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-22
+for_infer/config_vl/bailingmm_utils.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-518
+for_infer/config_vl/tokenization_bailing.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-1070
+dcp/convert_dcp_to_bin_for_mini.py
+  s_d605a3d95168e2::t_c7b580d8b2cbe3 1-894
+dcp/convert_dcp_to_safetensors_append.py
+  s_d605a3d95168e2::t_56dd668296eceb 442-445,465,512-550,709
+tests/test_hf_packaging.py
+  s_d605a3d95168e2::t_d43324738d5718 1,13,21-24,26-36,78-175
+  s_d605a3d95168e2::t_7e35b3fa1129c9 2-12,14-20,25,37-77,176-179
+README.md
+  s_d605a3d95168e2::t_2c0cd917858117 3,18-19,38,154-167
+tests/test_inference_preparation.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-94
+for_infer/config_vl/tokenizer_config.json
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-24
+patch/20260114/triton.patch
+  s_d605a3d95168e2::t_c7b580d8b2cbe3 1-10
+for_infer/config_vl/bailingmm_utils_video.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-720
+patch/autotuner.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-410
+inference_preparation.py
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-121
+for_infer/config_vl/preprocessor_config.json
+  s_d605a3d95168e2::t_7e35b3fa1129c9 1-26
+dcp/test_ling_fp8_alignment.py
+  s_d605a3d95168e2::t_2c0cd917858117 114-135
+for_infer/config_vl/tokenizer.json
+  s_d605a3d95168e2::t_109caf4f87a669 1-316172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c49980dacaa9fdea14f57e1d0b723937e7204efb",
+  "prompts": {},
+  "sessions": {
+    "s_d605a3d95168e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c405-72e6-77c3-a8c0-7a71bdbb681b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+python/sglang/api/v1/api_types.py
+  s_982563a78b5037::t_dd6c6f83e53a33 6893
+  s_982563a78b5037::t_86ef261ca34a02 1479,6962-6963,7032-7033
+rust/sglang-api-types/src/generated/sglang.api.v1.rs
+  s_982563a78b5037::t_d9e850d5d8dd29 1177
+  s_982563a78b5037::t_41aca73ffbd94a 1102,1174-1176,1178
+python/sglang/srt/disaggregation/common/conn.py
+  s_982563a78b5037::t_dd6c6f83e53a33 3012-3016,3018
+  s_982563a78b5037::t_7df7367c3f480f 71,1040-1073,3019-3033,3052-3053
+python/sglang/srt/monokernels/spec.py
+  s_982563a78b5037::t_4cf95afb849b6b 3
+scripts/release/bump_flashinfer_version.py
+  s_982563a78b5037::t_4cf95afb849b6b 13
+docker/Dockerfile
+  s_982563a78b5037::t_59531e8cd1a17a 215,228-229,344-348,702-703
+.github/workflows/nightly-72-gpu-gb200.yml
+  s_982563a78b5037::t_4cf95afb849b6b 197-198
+scripts/release/commit_and_pr_kernel_to_sglang.sh
+  s_982563a78b5037::t_224eb05fceaf1f 60
+docker/ant/build_runtime_wheel.py
+  s_982563a78b5037::t_59531e8cd1a17a 106,125
+  s_982563a78b5037::t_c55ea6fb6acbaf 5-6,76-87,91-99,107-111
+  s_982563a78b5037::t_a1df4d44102580 88-90
+docs/cookbook/autoregressive/MiniMax/MiniMax-M3.1.mdx
+  s_982563a78b5037::t_4cf95afb849b6b 35
+.github/workflows/release-docker-runtime.yml
+  s_982563a78b5037::t_4cf95afb849b6b 5,55
+scripts/release/bump_kernel_version_to_sglang.py
+  s_982563a78b5037::t_224eb05fceaf1f 7,90-91,108,112,129
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_982563a78b5037::t_3d55dedb1317b7 792
+docker/ant/build_sglang_wheel.sh
+  s_982563a78b5037::t_59531e8cd1a17a 87-88
+scripts/ci/cuda/ci_install_dependency.sh
+  s_982563a78b5037::t_4cf95afb849b6b 916,923,925
+  s_982563a78b5037::t_4a7a0017e9cb0e 4,51-53,124,577,583-585,604-608,670-673,750-751,779
+python/sglang/srt/managers/tokenizer_manager.py
+  s_982563a78b5037::t_dd6c6f83e53a33 1980-1983
+  s_982563a78b5037::t_ca2b52ae10cd9c 168,171,424-427,782-787,1060,1066-1068,1433-1436,1516-1543,2111,2186,2191-2199,2617-2621,2858,3010-3012,3082-3083,3258-3261,3661-3668,3677-3679
+.github/workflows/release-docker.yml
+  s_982563a78b5037::t_4cf95afb849b6b 5,55
+.github/workflows/release-docker-dev.yml
+  s_982563a78b5037::t_4cf95afb849b6b 85,89,91
+  s_982563a78b5037::t_c70c00d5bc8637 177
+python/sglang/srt/entrypoints/engine.py
+  s_982563a78b5037::t_59531e8cd1a17a 2033
+  s_982563a78b5037::t_224eb05fceaf1f 2030
+  s_982563a78b5037::t_cfa8fe303d0d96 158,1987-1989
+test/registered/unit/kernel_plugins/amd/test_mono_framework.py
+  s_982563a78b5037::t_4cf95afb849b6b 526
+rust/sglang-api-types/tests/json_contract.rs
+  s_982563a78b5037::t_d9e850d5d8dd29 12,38-40
+  s_982563a78b5037::t_894874b6c46d88 41-42
+docker/ant/aci/sglang_auto.aci.yml
+  s_982563a78b5037::t_3d55dedb1317b7 383-384,454-465,469-477,484-489,503
+  s_982563a78b5037::t_e02b73216940cc 466-468
+python/sglang/kernels/ops/diffusion/norm/native_bf16_rmsnorm_triton.py
+  s_982563a78b5037::t_dd6c6f83e53a33 272,277,279,281-282
+  s_982563a78b5037::t_424840f4bdfac4 106-107,310
+proto/sglang/api/v1/sampling.proto
+  s_982563a78b5037::t_dd6c6f83e53a33 112
+  s_982563a78b5037::t_b29712d36626ad 25,109-111
+docker/ant/build_kernel_wheel.py
+  s_982563a78b5037::t_59531e8cd1a17a 11,20
+test/registered/unit/layers/moe/test_deep_gemm_bf16_activation.py
+  s_982563a78b5037::t_3cfe2989748a14 1-2,12,14
+docker/Dockerfile.community
+  s_982563a78b5037::t_a1df4d44102580 48-49,378-381,384-389,638-639,777-778
+  s_982563a78b5037::t_224eb05fceaf1f 142-143,677,686,688-693
+  s_982563a78b5037::t_4cf95afb849b6b 1-4,15,24,46-47,50,211-213,217,233,295-299,323,699-728,775-776
+  s_982563a78b5037::t_c55ea6fb6acbaf 678
+  s_982563a78b5037::t_d804ab6d58dbce 144
+test/registered/unit/disaggregation/test_pp_hybrid_kv_transfer.py
+  s_982563a78b5037::t_dd6c6f83e53a33 16
+  s_982563a78b5037::t_159d11a49553c6 11,15,17-19,71-230,243-247,281-284
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_982563a78b5037::t_3cfe2989748a14 144
+  s_982563a78b5037::t_a851fe73964ed1 59-63,133-143,145-206,1599-1661,2018-2020,2056-2063,2178,2224,2251-2252,2266,2287,2362-2364,2368,2370,2393,2401,2478,2482-2484,2501-2502
+python/pyproject.toml
+  s_982563a78b5037::t_dd6c6f83e53a33 6
+  s_982563a78b5037::t_4313261b31d75d 86,89,91,98-99,101-104,131-144
+.github/workflows/_docker-build-and-publish.yml
+  s_982563a78b5037::t_4cf95afb849b6b 34,106,125,131,160,166,173,180,184,198,217,223,241,247,254,261,265,289-290,294-295
+scripts/release/check_kernel_version_to_sglang.py
+  s_982563a78b5037::t_224eb05fceaf1f 6,80-81,92,111,138
+docker/ant/cu130_pyproject.py
+  s_982563a78b5037::t_59531e8cd1a17a 1-29,33-36
+  s_982563a78b5037::t_224eb05fceaf1f 30-32
+python/sglang/srt/disaggregation/base/conn.py
+  s_982563a78b5037::t_c0422806a6ea4a 137-138,140-148
+python/sglang/srt/managers/load_snapshot.py
+  s_982563a78b5037::t_47d0bb7992b0e7 344-354,400-401,433-446,448-450,453,460-608,614-618,620-627
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_982563a78b5037::t_b926631b3cef50 74,77,465-474
+rust/sglang-api-types/src/generated/sglang.api.v1.serde.rs
+  s_982563a78b5037::t_a5e1f6ee5f68de 7001-7003,7042,7085,7333-7340,7379
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_982563a78b5037::t_5ad1cb99e68cee 9,20,60-70,765-766,3054-3082,3281,3285,3390-3655
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ebb0eefd01abbdaa2b38690971b4752996931670",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_224eb05fceaf1f": 1,
+    "t_3cfe2989748a14": 1,
+    "t_3d55dedb1317b7": 1,
+    "t_4cf95afb849b6b": 1,
+    "t_59531e8cd1a17a": 1,
+    "t_651105c21a3043": 1,
+    "t_a1df4d44102580": 1,
+    "t_c55ea6fb6acbaf": 1,
+    "t_d9e850d5d8dd29": 1,
+    "t_dd6c6f83e53a33": 1,
+    "t_e02b73216940cc": 1
+  }
+}

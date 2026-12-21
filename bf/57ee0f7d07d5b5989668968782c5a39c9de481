@@ -1,0 +1,33 @@
+python/sglang/kernels/jit/csrc/gemm/router_gate_gemm_fp32.cuh
+  s_da4c9a53f4bc9d::t_043b3b6cb1d094 27,93-97,99-117,136,140
+python/sglang/kernels/ops/moe/router.py
+  s_da4c9a53f4bc9d::t_043b3b6cb1d094 1,8,519-521,523-530,551-553
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  s_da4c9a53f4bc9d::t_6bcb0497cae90a 4,90-108,133,226-230,234,236-238,247,401-406
+test/manual/kernels/test_ling_router_v52.py
+  s_da4c9a53f4bc9d::t_de7cbef600dfaa 1-40,44-46,49-50,52,55-62,64-141,146-162,170-183,185-198
+  s_da4c9a53f4bc9d::t_a7514cce8d14c5 41-43,47-48,51,53-54,63,142-145,163-169,184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bf57ee0f7d07d5b5989668968782c5a39c9de481",
+  "prompts": {},
+  "sessions": {
+    "s_da4c9a53f4bc9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28afc-b02f-7f00-a723-115c2b15fdb3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_043b3b6cb1d094": 1,
+    "t_3dfe569f5f872d": 1,
+    "t_6bcb0497cae90a": 1,
+    "t_a7514cce8d14c5": 2,
+    "t_de7cbef600dfaa": 1
+  }
+}

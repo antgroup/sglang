@@ -1,0 +1,91 @@
+python/sglang/srt/entrypoints/http_server.py
+  s_6110f7171d5237::t_ea2cb413364fec 103,145,374-375,1151,2605-2606,2608,2613-2621,3169
+  s_6110f7171d5237::t_87d47906963fa1 3714-3719
+  s_6110f7171d5237::t_29bc32210a7f8f 3713
+  s_6110f7171d5237::t_c65fc93e585bac 3720-3722
+python/sglang/srt/managers/mm_utils.py
+  s_6110f7171d5237::t_6d9d00cb183664 742-770,801-810,812-815,825-832,894,2037,2064-2065
+  s_6110f7171d5237::t_6b014b296d7370 739-741
+  s_6110f7171d5237::t_0365e290c3519c 2066-2068
+python/sglang/srt/rust_server/server.py
+  s_6110f7171d5237::t_cfab67d785e139 1094-1096
+  s_6110f7171d5237::t_06ce6ca261b714 1091-1093
+  s_6110f7171d5237::t_bf5f0f6e4278ff 1097-1099
+test/registered/unit/managers/test_load_inquirer.py
+  s_6110f7171d5237::t_641908a9f71a21 175-176
+  s_6110f7171d5237::t_1525e210adaa70 172-174
+  s_6110f7171d5237::t_5e9c22d58257cf 177
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_6110f7171d5237::t_b66d4361ce845e 1433-1434,1439-1443,3525,3555
+  s_6110f7171d5237::t_fa5ef99098aa4b 3522-3524
+  s_6110f7171d5237::t_d3111066bbbd4e 3526-3528,3552-3554
+  s_6110f7171d5237::t_2d1ff7232f9dd0 3556-3558
+test/registered/unit/test_pre_publish_readers.py
+  s_6110f7171d5237::t_562c6f3622afcf 22,40-43
+python/sglang/srt/entrypoints/engine.py
+  s_6110f7171d5237::t_3982c6cedbd0b4 1363-1383,1385-1409,1411-1451,1461-1486,1488-1494,1497-1502,1504-1505,1507-1517,1547-1551,1556-1569
+  s_6110f7171d5237::t_7a8ea71b93cadd 1523-1525,1528-1533,1552-1555
+  s_6110f7171d5237::t_ea2cb413364fec 1710,2117-2130
+  s_6110f7171d5237::t_85ee395653227e 1362
+  s_6110f7171d5237::t_526a4bfea442dc 1522
+  s_6110f7171d5237::t_bac148c44e5a0a 1534-1536,1544-1546
+  s_6110f7171d5237::t_21f36d991ce2b1 1570-1572
+  s_6110f7171d5237::t_560ba7f4fa1c31 2131-2132
+test/registered/unit/observability/test_metrics_server.py
+  s_6110f7171d5237::t_8221a8d346f7fa 17-471,833,1061,1169,1174
+  s_6110f7171d5237::t_3062639b47713a 14-16
+  s_6110f7171d5237::t_22723a8d93ac65 472-474,830-832
+  s_6110f7171d5237::t_c859b62b70776c 834-836,1058-1060
+  s_6110f7171d5237::t_169575b775c8fc 1062-1064,1166-1168
+  s_6110f7171d5237::t_39f996bd19fdb8 1170-1173
+  s_6110f7171d5237::t_855c79f4653745 1175-1177
+test/registered/unit/multimodal/test_mm_feature_offload.py
+  s_6110f7171d5237::t_bdce91a7d36ddf 11-12,14,29,32,52,58,75-77,80-89
+  s_6110f7171d5237::t_ab11e94bcda870 90
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_6110f7171d5237::t_2379657529cf6c 619-638,640-645
+  s_6110f7171d5237::t_8ab9108bdbaf58 646
+python/sglang/srt/model_loader/loader.py
+  s_6110f7171d5237::t_bdce91a7d36ddf 35
+test/registered/unit/entrypoints/test_uvicorn_worker_spawn.py
+  s_6110f7171d5237::t_8221a8d346f7fa 121
+  s_6110f7171d5237::t_fa003926af0411 19,85-86,93,97,99-101,103-109
+  s_6110f7171d5237::t_7a77204268fcb3 94-96
+  s_6110f7171d5237::t_ebb9bb1d3339db 25,78-84,87-92,98,102,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1d586a7e0019c29ff1f701d6cddf53900d67085e",
+  "prompts": {},
+  "sessions": {
+    "s_6110f7171d5237": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28722-3590-7d00-8963-06aab7f87ce2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2379657529cf6c": 1,
+    "t_3982c6cedbd0b4": 1,
+    "t_562c6f3622afcf": 1,
+    "t_641908a9f71a21": 1,
+    "t_6d9d00cb183664": 1,
+    "t_730855f52b07e6": 1,
+    "t_75f00d7c1502c3": 1,
+    "t_7a77204268fcb3": 1,
+    "t_7a8ea71b93cadd": 1,
+    "t_8221a8d346f7fa": 1,
+    "t_85da1fee179b68": 1,
+    "t_87d47906963fa1": 1,
+    "t_b66d4361ce845e": 1,
+    "t_bdce91a7d36ddf": 1,
+    "t_cfab67d785e139": 1,
+    "t_ea2cb413364fec": 1,
+    "t_ebb9bb1d3339db": 1,
+    "t_fa003926af0411": 1
+  }
+}

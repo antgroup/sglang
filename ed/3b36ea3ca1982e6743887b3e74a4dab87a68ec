@@ -1,0 +1,52 @@
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 603,605-606,608
+  s_58c3e616b25a41::t_787e2af284d28a 22,32,123-126,140-141,148-166,171-177,180,205-212,221-224,228-233,235-236,281,531-532,538-539,568-569,648-651,654-656,713-716,839
+  h_2de9348b9ff0be 607
+  s_212070a12e975c::t_39132d24385fbf 17,20,127-139,142-147,169-170,220,234,306,604,627-641
+tests/unit_tests/transformer/moe/test_lingep_fp8_transport.py
+  s_58c3e616b25a41::t_a236084f08b50e 1-178
+megatron/core/transformer/moe/lingep/mxfp8.py
+  h_2de9348b9ff0be 230-234,245,251-263,275-276,286,296-302,309-312,314-339,357-363,382-385,387-395,397-409,423-424,429-433,448-497
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_2de9348b9ff0be 75,77,80-82,158-161
+  s_212070a12e975c::t_d2ca5e74da1d7e 31,76,78-79,132-136,609,923
+megatron/core/transformer/transformer_config.py
+  h_2de9348b9ff0be 1762,1764
+  s_212070a12e975c::t_43b912d0539155 1763
+megatron/training/arguments.py
+  h_2de9348b9ff0be 4367
+  s_212070a12e975c::t_8cbca05392a804 4366,4368
+docs/moe_scheduler_lingep.md
+  s_212070a12e975c::t_1abf6dc4e8d151 35
+megatron/core/extensions/fp4_mxfp8_quant.py
+  s_212070a12e975c::t_d1251e2aacf51b 50-291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ed3b36ea3ca1982e6743887b3e74a4dab87a68ec",
+  "prompts": {},
+  "humans": {
+    "h_2de9348b9ff0be": {
+      "author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_212070a12e975c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22115-c657-7ad2-8a86-fee4213aea8c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_58c3e616b25a41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed47-8fab-7a32-9a14-b82486f05fcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}

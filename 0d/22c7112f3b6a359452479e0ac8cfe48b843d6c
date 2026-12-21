@@ -1,0 +1,79 @@
+tests/unit_tests/transformer/moe/test_router_aux_loss_token_scale_source.py
+  s_63a3bdd4badaa8::t_dc2a556b0cbb5e 109-110,116,121,131
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_63a3bdd4badaa8::t_9873854d54f44f 322
+  s_63a3bdd4badaa8::t_fb444511f9b496 8,15,23,83,97,285,294,300-316,318-321,330,333-334,337-344,346-348,351-356,365,373-375,396
+  s_63a3bdd4badaa8::t_87c1e81a0bd515 84-85,295,299,366-367,370-372,379-386,397-421
+  s_63a3bdd4badaa8::t_9df21046aa46d6 88,113,134,650,652,660-661,663,679,685-687,707,709,721-722,729,745-747
+  s_63a3bdd4badaa8::t_8a06b5e3584d0a 95-96,332,335-336
+  s_63a3bdd4badaa8::t_e8a12996c9dc5c 13-14,98,279-281,288-290,357-364,368,377-378,389-394
+  s_63a3bdd4badaa8::t_b08bde4483fa66 229,233-235,249-250,264,276
+  s_63a3bdd4badaa8::t_5d2b19e26f30b1 282-284,317,323-329,331,345,349-350,422-443
+  s_63a3bdd4badaa8::t_cc440dc27d794b 291,298
+  s_63a3bdd4badaa8::t_985c4737fcbdc8 81
+  s_63a3bdd4badaa8::t_376f0671979350 228,230-232,236-248,251-263,265-275,277-278,286-287,292-293,296-297,369,376,387-388,395,444-445
+megatron/core/transformer/moe/moe_utils.py
+  s_63a3bdd4badaa8::t_cc440dc27d794b 412-414,432
+  s_63a3bdd4badaa8::t_0429367f7c44ef 440-448,456-460
+  s_63a3bdd4badaa8::t_618a358203e0b2 5,233-236,404-405,472
+  s_63a3bdd4badaa8::t_85caca441b80c0 464-465
+  s_63a3bdd4badaa8::t_87c1e81a0bd515 391
+  s_63a3bdd4badaa8::t_4efb41c53dbc43 400-401,403,407-408,473-476,483
+  s_63a3bdd4badaa8::t_cec14481d5d136 435-437
+  s_63a3bdd4badaa8::t_3fbd1e0d177513 348-349,392,402,415-424,429-430,466-467,471
+  s_63a3bdd4badaa8::t_15ae33cdc54069 406,409-411,425-428,431,433-434,438-439,449-455,461-463,468-470
+megatron/core/transformer/moe/router.py
+  s_63a3bdd4badaa8::t_cfada469569b5f 38,1312-1313,1383,1505-1506,1721
+  s_63a3bdd4badaa8::t_2cd3d38cc67812 1308,1310-1311,1314-1315,1318,1323,1331-1334,1362,1364,1368-1376,1419,1425,1435,1890,1983
+  s_7f9235763965a2::t_6e9a8e33922c2c 1347-1351
+  s_7f9235763965a2::t_025b2416df2cd9 1317,1319-1322,1324-1330,1336-1338,1340,1343-1346,1352-1361,1363,1365-1367
+  s_63a3bdd4badaa8::t_9e3462abdc547c 1309,1426-1434,1981,2029,2032,2036
+  s_63a3bdd4badaa8::t_ae24924bdc384a 1335,1339,1341-1342
+  s_63a3bdd4badaa8::t_85caca441b80c0 19,26,1388-1389,1393,1405
+  s_63a3bdd4badaa8::t_4efb41c53dbc43 37,1316,1390-1392,1507-1511,1972,1984
+  s_63a3bdd4badaa8::t_c205b8dbc5c3cf 1987,1999,2002,2014,2046,2051
+  s_63a3bdd4badaa8::t_5b5777c684b38f 1512
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  s_63a3bdd4badaa8::t_917e57bb65db89 357-364
+megatron/core/models/gpt/gpt_model.py
+  s_63a3bdd4badaa8::t_3fbd1e0d177513 70,1530-1534,2463-2464
+megatron/core/extensions/transformer_engine.py
+  s_63a3bdd4badaa8::t_85caca441b80c0 45
+  s_63a3bdd4badaa8::t_b0d4002ecd1070 1999-2001
+megatron/core/transformer/transformer_layer.py
+  s_63a3bdd4badaa8::t_5153b894d56ced 894
+tests/unit_tests/transformer/moe/test_moe_padding_mask_coverage.py
+  s_63a3bdd4badaa8::t_b08bde4483fa66 5
+  s_63a3bdd4badaa8::t_dc2a556b0cbb5e 172,175-176,212-213,217,224-227,229
+megatron/core/tensor_parallel/random.py
+  s_63a3bdd4badaa8::t_85caca441b80c0 8-9,533-537,539-545,550-571,645,792
+  s_63a3bdd4badaa8::t_b0d4002ecd1070 538
+  s_63a3bdd4badaa8::t_5d2b19e26f30b1 546-549
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_63a3bdd4badaa8::t_9df21046aa46d6 110,117,132
+  s_63a3bdd4badaa8::t_42cd81d5c6794d 548-550,554-555,557,573-574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d22c7112f3b6a359452479e0ac8cfe48b843d6c",
+  "prompts": {},
+  "sessions": {
+    "s_63a3bdd4badaa8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac3-b8a6-7ab2-bf75-dbe939ef345e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shixin.tyx <shixin.tyx@antgroup.com>"
+    },
+    "s_7f9235763965a2": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "563c6b4c-7de3-4f6a-920b-46d4c9c5a50f",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "shixin.tyx <shixin.tyx@antgroup.com>"
+    }
+  }
+}

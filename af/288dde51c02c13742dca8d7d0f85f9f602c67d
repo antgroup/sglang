@@ -1,0 +1,29 @@
+test/registered/kernels/ops/gemm/bench_v24_humming_tiles.py
+  s_1c0bef6c3463a3::t_12e14ec41338b8 430-435
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_1c0bef6c3463a3::t_604002ccddcefa 34,180-227
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_1c0bef6c3463a3::t_12e14ec41338b8 160,162,173,178,202-206,210
+  s_1c0bef6c3463a3::t_daf145b83334f1 157-159,161,163-172,174-177,179-201,207-209,211-213,224,234-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "af288dde51c02c13742dca8d7d0f85f9f602c67d",
+  "prompts": {},
+  "sessions": {
+    "s_1c0bef6c3463a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2683c-0e79-7612-aaf3-bef758a4dd65",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12e14ec41338b8": 15,
+    "t_604002ccddcefa": 15,
+    "t_daf145b83334f1": 15
+  }
+}

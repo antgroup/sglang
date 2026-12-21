@@ -1,0 +1,29 @@
+tests/standalone/test_mok_backend_cpu.py
+  s_8862fe82d2db54::t_d1f1ba8a8ebf8d 41,47-48,120-122,136-140,159-209
+  s_8862fe82d2db54::t_afc3f63c18eb93 42-46
+  s_8862fe82d2db54::t_61db55fc2ad792 210
+megatron/core/transformer/moe/mok_backend.py
+  s_8862fe82d2db54::t_50dbbc19ec66e6 156-157
+  s_8862fe82d2db54::t_d1f1ba8a8ebf8d 147
+  s_8862fe82d2db54::t_32ef6ee10a98f3 3,5,95-146,148-155,158-160,229
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_8862fe82d2db54::t_50dbbc19ec66e6 59-61,304,309-311,314-317,337,346
+megatron/core/pipeline_parallel/schedules.py
+  s_8862fe82d2db54::t_32ef6ee10a98f3 18,1931,2558,4781
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a3193bcc5384b76b0bad66b0f8d041cf7f18f6a6",
+  "prompts": {},
+  "sessions": {
+    "s_8862fe82d2db54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b6c-c849-7160-b8d1-f545d074d8b8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

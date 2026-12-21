@@ -1,0 +1,42 @@
+test/registered/kernels/test_attention_residual.py
+  s_7a64d91f26e78a::t_4ec7a72c50b269 78-112,116-122,129-132
+  s_7a64d91f26e78a::t_871283549d497f 77,113-115,123-128
+python/sglang/srt/layers/attention_residual.py
+  s_7a64d91f26e78a::t_2f24656fd016f6 76-77,105-113,301-303,361-362,366-367,613,625-633,714,716-744
+python/sglang/kernels/jit/csrc/kimi_k3/comm/sp_collective.cuh
+  s_7a64d91f26e78a::t_828847026480bc 135,156-166,180,183-197,374,376,382-387,392-402
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_2f24656fd016f6 1559
+  s_7a64d91f26e78a::t_a25ec73f86f842 1200
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_2f24656fd016f6 3408-3411
+python/sglang/kernels/ops/kimi_k3/sp_collective.py
+  s_7a64d91f26e78a::t_828847026480bc 151,159-171
+test/registered/kernels/ops/communication/test_ling_latent_up.py
+  s_7a64d91f26e78a::t_3bfb3009e2b122 26-29,169-215,345
+python/sglang/srt/layers/moe/ling_decode_row_gather.py
+  s_7a64d91f26e78a::t_a25ec73f86f842 7-8,11-39,42,46,102-107,121-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dfe67da7baa061c0ddf99c983518faf4cdaaecd2",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2f24656fd016f6": 901,
+    "t_3bfb3009e2b122": 901,
+    "t_4ec7a72c50b269": 901,
+    "t_828847026480bc": 901,
+    "t_a25ec73f86f842": 901
+  }
+}

@@ -1,0 +1,46 @@
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_863ebe7fcaf665 532-533
+python/sglang/srt/managers/scheduler_components/dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_f3f38ff1ef9de6 130,152,156-161,165-167,355-356
+  s_e4f6b4e83692e9::t_863ebe7fcaf665 12-13,117-128,131-139,142-148,294-296
+  s_e4f6b4e83692e9::t_59c405652a1991 107-108,129,140-141,149,168-174
+test/registered/unit/spec/test_dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_75c358931f681f 17,267-288,313-336
+  s_e4f6b4e83692e9::t_f3f38ff1ef9de6 289-298,301-302,312
+  s_e4f6b4e83692e9::t_59c405652a1991 299-300,303-311
+  s_be1db62cd409ad::t_4e2b1ec78c0c32 337
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e4f6b4e83692e9::t_f34b530eabbe81 819-823,1104-1107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c99b245def00c764c932a87776af3e501816eaaa",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1225fadb977ac4": 2877,
+    "t_59c405652a1991": 2877,
+    "t_75c358931f681f": 2877,
+    "t_863ebe7fcaf665": 2877,
+    "t_f34b530eabbe81": 2877,
+    "t_f3f38ff1ef9de6": 2877
+  }
+}

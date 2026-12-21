@@ -1,0 +1,35 @@
+test/registered/unit/disaggregation/test_staging_step_prefetch.py
+  s_0b0ee2176077bc::t_6772c16dfedb64 26,202-247
+  s_0b0ee2176077bc::t_40c24fc37b8ee5 248
+python/sglang/srt/disaggregation/prefill.py
+  s_0b0ee2176077bc::t_735fd977b86252 28,590-607,615-617,1576-1582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "47da9511fcc2e8e6c2ca3cc10d5702296082ceb4",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_088f68cf8ffbdc": 2,
+    "t_0f21e64f43e813": 2,
+    "t_1358596a40fd81": 2,
+    "t_39d5e282d256b9": 2,
+    "t_4879e1e4d0529f": 2,
+    "t_51d33ea630615e": 2,
+    "t_5806ee431040c2": 2,
+    "t_6772c16dfedb64": 2,
+    "t_735fd977b86252": 2,
+    "t_9e97a903f18a87": 2,
+    "t_dd76b46ddd6589": 2
+  }
+}
