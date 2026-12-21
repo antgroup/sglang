@@ -1,0 +1,239 @@
+python/sglang/multimodal_gen/test/unit/test_qwen_image21.py
+  s_e341e8ad0ece89::t_83601200117889 709-714
+python/sglang/multimodal_gen/test/unit/test_pipeline_stage_profiling.py
+  s_e341e8ad0ece89::t_efcab0340efc57 66
+  s_e341e8ad0ece89::t_b5a03d8aea8977 11
+python/sglang/multimodal_gen/test/unit/conftest.py
+  s_e341e8ad0ece89::t_83601200117889 28-40
+python/sglang/multimodal_gen/test/unit/test_flux3_image_served.py
+  s_e341e8ad0ece89::t_83601200117889 15,706,718,889
+python/sglang/multimodal_gen/test/unit/test_moss_image.py
+  s_e341e8ad0ece89::t_83601200117889 270
+python/sglang/kernels/jit/csrc/diffusion/magi2_qk_norm_rope.cuh
+  s_296d3c86bb22a7::t_935dcf3a4ee7a9 1-153
+python/sglang/kernels/jit/csrc/diffusion/magi2_residual_rmsnorm.cuh
+  s_296d3c86bb22a7::t_b45c1c0eb394f6 1-133
+python/sglang/kernels/jit/csrc/diffusion/magi2_swiglu7.cuh
+  s_296d3c86bb22a7::t_100b750a1e26b9 1-51
+python/sglang/kernels/ops/diffusion/activation/magi2_swiglu7_jit.py
+  s_296d3c86bb22a7::t_52c70f61cf81e2 1-36
+python/sglang/kernels/ops/diffusion/common/magi2_cuda.py
+  s_296d3c86bb22a7::t_c01fd0c99ae054 1-40
+python/sglang/kernels/ops/diffusion/norm/magi2_residual_rmsnorm_jit.py
+  s_296d3c86bb22a7::t_4650d92fb46974 1-56
+python/sglang/kernels/ops/diffusion/rope/magi2_qk_norm_rope_jit.py
+  s_296d3c86bb22a7::t_f76a8ab7f6f716 1-61
+python/sglang/multimodal_gen/configs/sample/wan.py
+  s_296d3c86bb22a7::t_a6b1006dfcbeaa 458
+python/sglang/multimodal_gen/runtime/disaggregation/deployment/coordinator.py
+  s_296d3c86bb22a7::t_079cf58c9ed3a6 27
+python/sglang/multimodal_gen/runtime/disaggregation/deployment/payload.py
+  s_296d3c86bb22a7::t_38d18045697b55 29,33
+python/sglang/multimodal_gen/runtime/disaggregation/orchestrator.py
+  s_296d3c86bb22a7::t_4ec9fca91094aa 49-52
+python/sglang/multimodal_gen/runtime/disaggregation/scheduler_mixin.py
+  s_296d3c86bb22a7::t_45b7e3588eecc1 67-70
+python/sglang/multimodal_gen/runtime/disaggregation/transport/request.py
+  s_296d3c86bb22a7::t_00f346ef105967 27,31
+python/sglang/multimodal_gen/runtime/entrypoints/cli/generate.py
+  s_296d3c86bb22a7::t_9d4b54a588fdd4 23,28-30
+python/sglang/multimodal_gen/runtime/entrypoints/diffusion_generator.py
+  s_296d3c86bb22a7::t_d8d7931402d1cf 34-37,61-63
+python/sglang/multimodal_gen/runtime/entrypoints/http_server.py
+  s_296d3c86bb22a7::t_f51c5e84abef12 65,75-78,498-500
+python/sglang/multimodal_gen/runtime/entrypoints/openai/utils.py
+  s_296d3c86bb22a7::t_3be8fec2d7e585 35
+python/sglang/multimodal_gen/runtime/entrypoints/utils.py
+  s_296d3c86bb22a7::t_2dc4a4c44d0018 33
+python/sglang/multimodal_gen/runtime/launch_server.py
+  s_296d3c86bb22a7::t_5a14160476bd36 31-33
+python/sglang/multimodal_gen/runtime/layers/quantization/__init__.py
+  s_296d3c86bb22a7::t_f7c05edd98307a 62
+python/sglang/multimodal_gen/runtime/layers/quantization/fp8.py
+  s_296d3c86bb22a7::t_ea2faf6d536145 92-107,566,569-598,603
+python/sglang/multimodal_gen/runtime/layers/quantization/mxfp8.py
+  s_296d3c86bb22a7::t_9c9d40be25c81c 24,79-84
+python/sglang/multimodal_gen/runtime/layers/quantization/mxfp8_online.py
+  s_296d3c86bb22a7::t_8a623c4a37c745 13,21-22,24-51,63,66-84,86-109,119-123,144,150-163,165,167-170
+python/sglang/multimodal_gen/runtime/loader/transformer_load_utils.py
+  s_296d3c86bb22a7::t_e8356953b01928 1171
+python/sglang/multimodal_gen/runtime/managers/gpu_worker.py
+  s_296d3c86bb22a7::t_2e91a0b37daf96 19,88-98,1989-1991,2021-2023
+python/sglang/multimodal_gen/runtime/managers/memory_managers/auto_residency.py
+  s_296d3c86bb22a7::t_6c1a57e858eb44 404
+python/sglang/multimodal_gen/runtime/managers/memory_managers/component_manager.py
+  s_296d3c86bb22a7::t_769908c4e29bef 32-34
+python/sglang/multimodal_gen/runtime/managers/request_watchdog.py
+  s_296d3c86bb22a7::t_45ff21eb1da4e8 163
+python/sglang/multimodal_gen/runtime/managers/scheduler.py
+  s_296d3c86bb22a7::t_c7d143f9c092da 73-77,98-100
+python/sglang/multimodal_gen/runtime/models/dits/magi2_refiner.py
+  s_296d3c86bb22a7::t_107d607c8d1e95 17-24,54-68,157-178,225,228,242-260,280-292,320-340,628-634
+python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py
+  s_296d3c86bb22a7::t_3a10f5f39bf74f 473-494,707,709,713-717,723-791,793-822,827-830,834,846-893,911,914-972,978-1054,1848
+python/sglang/multimodal_gen/runtime/pipelines_core/executors/pipeline_executor.py
+  s_296d3c86bb22a7::t_98859daed860b7 34-40
+python/sglang/multimodal_gen/runtime/pipelines_core/schedule_batch.py
+  s_296d3c86bb22a7::t_bab70eb2075cfe 28,460
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/base.py
+  s_296d3c86bb22a7::t_cb2cfd082f4082 36
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/denoising.py
+  s_296d3c86bb22a7::t_a20b940915256d 139-143
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/denoising_dmd.py
+  s_296d3c86bb22a7::t_9ec0ef962ed416 12
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/cosmos3.py
+  s_296d3c86bb22a7::t_c2aaf03f151df4 56
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/helios_denoising.py
+  s_296d3c86bb22a7::t_c809c1016c6015 21-22
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/hidream_o1_image.py
+  s_296d3c86bb22a7::t_9f0bbc68865f10 23-25
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/ideogram.py
+  s_296d3c86bb22a7::t_0e5c8ff8607a21 25-27
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/longlive2.py
+  s_296d3c86bb22a7::t_dba3a381259b80 7
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/stages/denoising.py
+  s_296d3c86bb22a7::t_43ceeaac107e0f 38-41
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/mova.py
+  s_296d3c86bb22a7::t_354d44170ed01e 51-52
+python/sglang/multimodal_gen/runtime/scheduler_client.py
+  s_296d3c86bb22a7::t_6b8561ac8cdd20 40-42
+python/sglang/multimodal_gen/runtime/server_args/server_args.py
+  s_296d3c86bb22a7::t_1bae4e1ad7fa2f 878,988
+python/sglang/multimodal_gen/runtime/warmup/__init__.py
+  s_296d3c86bb22a7::t_a0fc61d3b31cdb 1
+python/sglang/multimodal_gen/runtime/warmup/server.py
+  s_296d3c86bb22a7::t_b40a99c2ec80cb 28
+python/sglang/multimodal_gen/test/cpu/test_performance_failure_policy.py
+  s_296d3c86bb22a7::t_09d6f4a4df3489 11,226
+python/sglang/multimodal_gen/test/cpu/test_request_cancel.py
+  s_296d3c86bb22a7::t_76c9649e3dcc11 40,162
+python/sglang/multimodal_gen/test/server/common/slack.py
+  s_296d3c86bb22a7::t_4ae176a90703bf 13
+python/sglang/multimodal_gen/test/server/test_server_common.py
+  s_296d3c86bb22a7::t_20f35643f0234b 29
+python/sglang/multimodal_gen/test/server/test_server_utils.py
+  s_296d3c86bb22a7::t_e7ff07d46e77ad 31
+python/sglang/multimodal_gen/test/server/testcase_configs.py
+  s_296d3c86bb22a7::t_e97268dc28c54d 37
+python/sglang/multimodal_gen/test/test_utils.py
+  s_296d3c86bb22a7::t_b2ef8b0a7dbf3f 26,30-32
+python/sglang/multimodal_gen/test/unit/disaggregation/test_disagg_request_serialization.py
+  s_296d3c86bb22a7::t_9e28fc7c32fb71 27
+python/sglang/multimodal_gen/test/unit/distributed/test_cfg_parallel_warmup.py
+  s_296d3c86bb22a7::t_599a155606c2bf 69,81-86,155,217,231,250,264,281,295,386,421,471,475,517,547,583,608,632,660,918,1009,1112,1182,1185,1229,1233,1259,1273,1304,1342,1362,1391,1418,1439
+python/sglang/multimodal_gen/test/unit/loader/test_comfyui_checkpoint_spec.py
+  s_296d3c86bb22a7::t_75492801e1eebb 213,249
+python/sglang/multimodal_gen/test/unit/memory/test_auto_residency.py
+  s_296d3c86bb22a7::t_1851ceae5a48e1 75,4488,4608,4753
+python/sglang/multimodal_gen/test/unit/profiling/test_diffusion_profiler.py
+  s_296d3c86bb22a7::t_e678db12a75c88 16
+python/sglang/multimodal_gen/test/unit/profiling/test_diffusion_profiler_distributed.py
+  s_296d3c86bb22a7::t_71dbaec618705d 16
+python/sglang/multimodal_gen/test/unit/realtime/test_realtime_consistency_harness.py
+  s_296d3c86bb22a7::t_bf6fb75b0ae084 11
+python/sglang/multimodal_gen/test/unit/test_anima.py
+  s_296d3c86bb22a7::t_d0b26a2932209c 37,316
+python/sglang/multimodal_gen/test/unit/test_comfyui_generator.py
+  s_296d3c86bb22a7::t_417af595aeed31 473
+python/sglang/multimodal_gen/test/unit/test_cosmos3.py
+  s_296d3c86bb22a7::t_77566740cf6b6b 94,710
+python/sglang/multimodal_gen/test/unit/test_cosmos_dreams.py
+  s_296d3c86bb22a7::t_72c687f4a3dd34 101
+python/sglang/multimodal_gen/test/unit/test_cosmos_dreams_transfer.py
+  s_296d3c86bb22a7::t_064852741e758d 83
+python/sglang/multimodal_gen/test/unit/test_diffusion_generator_errors.py
+  s_296d3c86bb22a7::t_51cbad6c21b6ab 222,226,231
+python/sglang/multimodal_gen/test/unit/test_diffusion_metrics.py
+  s_296d3c86bb22a7::t_df16d41efcf38f 27
+python/sglang/multimodal_gen/test/unit/test_health_warmup_gate.py
+  s_296d3c86bb22a7::t_0aed45ed1aac53 33
+python/sglang/multimodal_gen/test/unit/test_hunyuan_size.py
+  s_296d3c86bb22a7::t_b0e4883dc18aa3 24,105
+python/sglang/multimodal_gen/test/unit/test_ideogram4.py
+  s_296d3c86bb22a7::t_5f26027a1a5afc 1775,1780
+python/sglang/multimodal_gen/test/unit/test_krea2.py
+  s_296d3c86bb22a7::t_bf9865a9d18ff1 11,79
+python/sglang/multimodal_gen/test/unit/test_load_inclusive_e2e.py
+  s_296d3c86bb22a7::t_6c5b7ce93412aa 10
+python/sglang/multimodal_gen/test/unit/test_magi2.py
+  s_296d3c86bb22a7::t_291cb60b8a975b 106,773-789
+python/sglang/multimodal_gen/test/unit/test_media_privacy.py
+  s_296d3c86bb22a7::t_6ac7671f603d88 335,338,360
+python/sglang/multimodal_gen/test/unit/test_multiple_task_types.py
+  s_296d3c86bb22a7::t_a1656104d0483a 178
+python/sglang/multimodal_gen/test/unit/test_mxfp8_online_gemm.py
+  s_296d3c86bb22a7::t_195bd49d9ac3e6 60-84
+python/sglang/multimodal_gen/test/unit/test_nvtx_pytorch_hooks.py
+  s_296d3c86bb22a7::t_b48fd9c1494a31 1,23-24
+python/sglang/multimodal_gen/test/unit/test_openai_utils.py
+  s_296d3c86bb22a7::t_bc69ab445cfa9f 41,45-46
+python/sglang/multimodal_gen/test/unit/test_perf_dump_write.py
+  s_296d3c86bb22a7::t_037a623f0c480b 13-16,21
+python/sglang/multimodal_gen/test/unit/test_performance_metrics.py
+  s_296d3c86bb22a7::t_a71b9afe87ea6f 11,27-33
+python/sglang/multimodal_gen/test/unit/test_request_watchdog.py
+  s_296d3c86bb22a7::t_1398bf2024624c 31
+python/sglang/multimodal_gen/test/unit/test_scheduler_client.py
+  s_296d3c86bb22a7::t_ac7a579d5abad6 34,200,204,208
+python/sglang/multimodal_gen/test/unit/test_sensenova_u1.py
+  s_296d3c86bb22a7::t_7fffd675eb69f5 63
+python/sglang/multimodal_gen/test/unit/test_sequential_server_requests.py
+  s_296d3c86bb22a7::t_bb821ba4d05b50 9
+python/sglang/multimodal_gen/test/unit/test_server_args.py
+  s_296d3c86bb22a7::t_5db1f2f127fcde 1300,1375
+python/sglang/multimodal_gen/test/unit/test_wan_animate_2_config.py
+  s_296d3c86bb22a7::t_895d0fbf49896e 107,112,1740,1867
+python/sglang/multimodal_gen/test/unit/test_wan_fp8_qkv_fusion.py
+  s_296d3c86bb22a7::t_40069dfd314c5c 1-841
+python/sglang/multimodal_gen/test/unit/test_wan_t2v_size.py
+  s_296d3c86bb22a7::t_41e53867d5e28d 25,118
+python/sglang/multimodal_gen/test/unit/test_wan_ti2v_size.py
+  s_296d3c86bb22a7::t_bbf9aada70d9a8 15,93
+python/sglang/multimodal_gen/test/unit/test_warmup_probe_degradation.py
+  s_296d3c86bb22a7::t_152a0038cd32db 14,272
+python/sglang/multimodal_gen/test/unit/test_warmup_step_floor.py
+  s_296d3c86bb22a7::t_6ed1076e5ce1ee 18,119,130,140
+python/sglang/multimodal_gen/test/unit/test_zimage_pipeline_config.py
+  s_296d3c86bb22a7::t_cfd90e2a27be6f 23,168
+python/sglang/srt/layers/attention/vision.py
+  s_296d3c86bb22a7::t_76961c7376aee7 1538-1581,1908-1915
+python/sglang/srt/models/kimi_k3_vl.py
+  s_296d3c86bb22a7::t_01f1c5fad5a51a 15,33,35-36,40,43-49,61-66,75-77,79-84,97-103,105-161,460-461,478-496,498-504,513,529-545,555,565,588-591,600-606,608,611,617-618,641,660-662,664,703-707,739-748,757
+test/registered/kernels/benchmark/diffusion/bench_magi2_refiner_fusions.py
+  s_296d3c86bb22a7::t_bc55b8b7f57502 1-87
+test/registered/kernels/ops/diffusion/test_magi2_refiner_fusions.py
+  s_296d3c86bb22a7::t_319b5e81eb336f 1-118
+test/registered/profiling/test_diffusion_stage_profiler_sync.py
+  s_296d3c86bb22a7::t_7f3720f8d9bcf9 12,16
+test/registered/unit/models/test_kimi_k3_vision.py
+  s_296d3c86bb22a7::t_07dcfbcb90a55a 6-7,9,12,17,23-46,69,122-604
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f9e9f64a5e54bb3be9fe605abc9d73a8caba8428",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_e341e8ad0ece89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2931d-5961-7823-932e-9151da278353",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_83601200117889": 3,
+    "t_b5a03d8aea8977": 3,
+    "t_efcab0340efc57": 3
+  }
+}

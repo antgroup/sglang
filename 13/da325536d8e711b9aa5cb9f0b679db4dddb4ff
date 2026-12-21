@@ -1,0 +1,51 @@
+megatron/training/async_utils.py
+  s_8b7aa76f4098c9::t_64cfe1ad33b424 74,77
+megatron/core/dist_checkpointing/flash_shard/snapshot.py
+  s_8b7aa76f4098c9::t_eda79378c4e1d1 225-228
+  s_8b7aa76f4098c9::t_2a15ba2c0d11f9 27-77,101-102,126-144,161,163-172,207,209-212,235,237,247-277,335,337-343
+  s_8b7aa76f4098c9::t_86f3024bae5cfa 149-155
+  s_8b7aa76f4098c9::t_5e8e6f97274c09 1-15,78-99,105-123,156,179,229,240-244,294
+megatron/core/dist_checkpointing/flash_shard/metadata.py
+  s_8b7aa76f4098c9::t_54b0ada5f71643 1-119
+tests/unit_tests/dist_checkpointing/test_flash_shard_args.py
+  s_8b7aa76f4098c9::t_87c7adab317bdd 3-88
+megatron/core/dist_checkpointing/flash_shard/restore.py
+  s_8b7aa76f4098c9::t_e435800b2f6a75 26-85,108
+  s_8b7aa76f4098c9::t_f506cb47134ad8 86
+megatron/training/checkpointing.py
+  s_8b7aa76f4098c9::t_64e241e01107a3 834-835
+  s_8b7aa76f4098c9::t_8ec8075af4b4d3 1542-1568
+  s_8b7aa76f4098c9::t_a86d69794f5e35 816
+  s_8b7aa76f4098c9::t_391a53b4202356 781-786,788-789,792
+  s_8b7aa76f4098c9::t_e86232ebc15b3e 836-841
+megatron/core/dist_checkpointing/flash_shard/__init__.py
+  s_8b7aa76f4098c9::t_27a1511b9cec2c 1-26
+megatron/core/dist_checkpointing/flash_shard/state_dict.py
+  s_8b7aa76f4098c9::t_b22356bf66026b 1-95
+megatron/core/dist_checkpointing/flash_shard/dump.py
+  s_8b7aa76f4098c9::t_dacd29e86d41fa 1-208
+megatron/training/arguments.py
+  s_8b7aa76f4098c9::t_62bd3f7773e85a 556-558
+  s_8b7aa76f4098c9::t_e15eabcf0f2f5d 547-555
+  s_8b7aa76f4098c9::t_3b72e67ae38052 559
+tests/unit_tests/dist_checkpointing/test_flash_shard_state_dict.py
+  s_8b7aa76f4098c9::t_2999965e743414 3-106
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_8b7aa76f4098c9::t_b8931a2c436a0c 418,531
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "13da325536d8e711b9aa5cb9f0b679db4dddb4ff",
+  "prompts": {},
+  "sessions": {
+    "s_8b7aa76f4098c9": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "73dee21c-0cda-4f9b-b60f-b2f332bd194d",
+        "model": "glink/GLM-5.3:glink_domestic"
+      },
+      "human_author": "Ma Jie Yue <jieyue.majy@antgroup.com>"
+    }
+  }
+}

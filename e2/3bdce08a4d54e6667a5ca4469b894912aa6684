@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  s_8394f868e2a325::t_6ba5633115966d 16,25,51-53,55-63,65-75,88,92-101,110,119,122-123
+test/registered/kernels/ops/attention/test_qsa_mxfp8_block32.py
+  s_8394f868e2a325::t_e398b686087c83 1-229,235
+  s_8394f868e2a325::t_db22144559ddf8 230-234
+  s_8394f868e2a325::t_dd39069939a6dd 236-238
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8394f868e2a325::t_9502cce7dd830e 458-471
+  s_8394f868e2a325::t_44757915796a18 472-474
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_8394f868e2a325::t_4e0cec75c92787 234,240-241,274,276-281,392,401,407,451-452,458,985-989,1231-1235,1412-1416,1678-1700,1785-1787,1839-1886,1927,1940
+  s_8394f868e2a325::t_38fee83b19bb0c 231-233
+  s_8394f868e2a325::t_3799df7f7db111 235-239
+  s_8394f868e2a325::t_9fef795414b820 242-244
+  s_8394f868e2a325::t_8655d1fb7bad13 273
+  s_8394f868e2a325::t_d618055ba12b37 1887-1889,1924-1926
+  s_8394f868e2a325::t_e9aeffe344fd65 1928-1930,1937-1939
+  s_8394f868e2a325::t_16772cb7c685d6 1941-1943
+python/sglang/kernels/ops/attention/dsa/qsa_mxfp8_mqa.py
+  s_8394f868e2a325::t_f6ace3e88683de 1-470
+python/sglang/kernels/ops/attention/dsa/qsa_cache.py
+  s_8394f868e2a325::t_ac3a10fa7864ea 31-36,39-40
+python/sglang/srt/environ.py
+  s_8394f868e2a325::t_b2a20136580473 268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e23bdce08a4d54e6667a5ca4469b894912aa6684",
+  "prompts": {},
+  "sessions": {
+    "s_8394f868e2a325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-40c6-75b2-b4f4-321fb70de3b0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  }
+}

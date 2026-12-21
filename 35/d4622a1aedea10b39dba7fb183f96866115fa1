@@ -1,0 +1,31 @@
+megatron/core/transformer/moe/experts.py
+  s_c5e210a20be6c0::t_0dd7ca5006ed79 1007-1010
+megatron/core/transformer/moe/moe_layer.py
+  s_c5e210a20be6c0::t_ce970b4a23f4c6 1537-1544
+megatron/core/transformer/moe/mok_routed.py
+  s_c5e210a20be6c0::t_b3d17fdc9fc315 8-43,53-61,79,86-100
+tests/standalone/mok_mxfp8_ep4.py
+  s_c5e210a20be6c0::t_04f7d6523cd094 27-28,56,79,87-91,109-114,131,136-137,191-192,211-212
+tests/standalone/mok_overlap_ep4.py
+  s_c5e210a20be6c0::t_418fc926860bf9 1-129
+tools/mok_367507391/build_overlap_b200.yaml
+  s_c5e210a20be6c0::t_5a26df07018d8a 1-26
+tools/mok_367507391/verify_overlap_ep4.sh
+  s_c5e210a20be6c0::t_fdfce6b5db78ba 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "35d4622a1aedea10b39dba7fb183f96866115fa1",
+  "prompts": {},
+  "sessions": {
+    "s_c5e210a20be6c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f5a-82c2-71c2-bbd3-3bd169799634",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+python/sglang/kernels/jit/csrc/attention/ling_csa_dosa.cu
+  s_d57a58068f90b2::t_9713b7416b0b82 161-162,231,271,274-277,301-303,305,328-329
+  s_d57a58068f90b2::t_90699ee74ffeed 1-160,163-228,230,233-234,236-270,272-273,278-300,304,306-327,330-335
+  s_d57a58068f90b2::t_6287952382c1c8 229,232,235
+python/sglang/srt/layers/attention/ling/csa_dosa.py
+  s_d57a58068f90b2::t_da0fbe1dfae931 1-26,31-37,44-52,56-60,64-70,77-90,94-95,105-116,133-134,142-152,156-166,174-180,192-198,200,209-214,227-231,235,247
+  s_d57a58068f90b2::t_7080ba1d5064cb 27-30,38-43,53-55,61-63,71-76,91-93,96-104,117-132,135-141,153-155,167-173,181-191,199,201-208,215-226,232-234,236-246,248-256
+benchmark/kernels/ling_csa/bench_dosa_prefill.py
+  s_d57a58068f90b2::t_de12f6a037ff46 223-262,410-413
+  s_d57a58068f90b2::t_b19b8e35bcc69a 426-427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "ef6b1180c70a4ee3ef609fd8ececd0e219502d93",
+  "prompts": {},
+  "sessions": {
+    "s_d57a58068f90b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2936d-43a7-7b61-9b72-5c766eac765e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6287952382c1c8": 10,
+    "t_7080ba1d5064cb": 10,
+    "t_90699ee74ffeed": 10,
+    "t_9713b7416b0b82": 10,
+    "t_da0fbe1dfae931": 10,
+    "t_de12f6a037ff46": 10
+  }
+}

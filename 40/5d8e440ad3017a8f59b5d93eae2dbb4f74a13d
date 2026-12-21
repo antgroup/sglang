@@ -1,0 +1,37 @@
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_63a3bdd4badaa8::t_946f83b12d022f 451
+  s_63a3bdd4badaa8::t_484248ea15fb61 8-9,18,67-71,85-86,89,96-99,103,115,135,247-380,589,599,615,625-702,720-721,735,759
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_63a3bdd4badaa8::t_946f83b12d022f 121-123,129-130,143-145,157,159,201,204-205,226,228,233,251-256,258,260-263
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_63a3bdd4badaa8::t_946f83b12d022f 24-27,32,113-114,179,394,400-404,406-407,409-410,520,524,545-546,567,585-626
+tests/unit_tests/transformer/test_dspark_loss_normalization.py
+  s_63a3bdd4badaa8::t_372a420d3792ab 61,243-245
+  s_63a3bdd4badaa8::t_d6f5aed191a1a8 6,28-40,123,157,210,273,278
+tests/unit_tests/models/test_gpt_model_aux_scale_sideband.py
+  s_63a3bdd4badaa8::t_946f83b12d022f 1,4,7,13-14,36,104-164
+megatron/core/transformer/transformer_layer.py
+  s_63a3bdd4badaa8::t_484248ea15fb61 41-48,479-485,697-702,915,1414-1417,1792-1793,1916,1928-1946
+megatron/core/transformer/transformer_block.py
+  s_63a3bdd4badaa8::t_484248ea15fb61 20,608,813
+megatron/core/transformer/moe/moe_layer.py
+  s_63a3bdd4badaa8::t_484248ea15fb61 36,1728
+megatron/core/transformer/moe/router.py
+  s_63a3bdd4badaa8::t_484248ea15fb61 37,432-433,440-449,457,1380-1386,1402-1404,1408-1414,1418,1486-1496,1805-1812,1876,1885-1886,1965,1967,1971,1973-1981,2003-2007,2031,2033-2034,2049,2053-2054
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "405d8e440ad3017a8f59b5d93eae2dbb4f74a13d",
+  "prompts": {},
+  "sessions": {
+    "s_63a3bdd4badaa8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac3-b8a6-7ab2-bf75-dbe939ef345e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shixin.tyx <shixin.tyx@antgroup.com>"
+    }
+  }
+}

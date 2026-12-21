@@ -1,0 +1,36 @@
+megatron/core/extensions/sparse_attention/ada_cp_comm.py
+  h_1bc82c4a2bb6e9 44-45,694-844
+megatron/core/extensions/sparse_attention/ada_cp_plan.py
+  h_1bc82c4a2bb6e9 25-26,34,36,42-71,247-264,273,280-290,292,294-299,301-306,308-309,315-339,341-345,349-354,535,747-748,757,759,764-774,777-780,785,789-795,818-824,826,834-840,844,847-853,859-871,1041-1054,1308-1409,1441,1450,1457-1458,1465-1471
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  h_1bc82c4a2bb6e9 100-101,394-395,431-432
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  h_1bc82c4a2bb6e9 4564-4565,4684-4686,4689,4697,4702,4738,4744-4754,4769-4771,4789-4791,4826-4827,4829,4859-4860,5036-5037
+megatron/core/extensions/transformer_engine.py
+  h_1bc82c4a2bb6e9 1088-1089,1108,1114-1128,1418-1419
+megatron/core/models/gpt/gpt_model.py
+  h_1bc82c4a2bb6e9 2045-2070
+megatron/core/packed_seq_params.py
+  h_1bc82c4a2bb6e9 59,89-92
+megatron/core/transformer/multi_latent_absorb_attention.py
+  h_1bc82c4a2bb6e9 352,357
+megatron/core/transformer/transformer_config.py
+  h_1bc82c4a2bb6e9 477-486,3712-3716
+megatron/training/arguments.py
+  h_1bc82c4a2bb6e9 4288-4293
+tests/unit_tests/test_ada_cp_plan.py
+  h_1bc82c4a2bb6e9 299,308-319,598-697
+tests/unit_tests/transformer/test_dsa_ada_cp.py
+  h_1bc82c4a2bb6e9 735-994
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2dc9671e274f3abd6f3ca5590afe56f1ab9dde42",
+  "prompts": {},
+  "humans": {
+    "h_1bc82c4a2bb6e9": {
+      "author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

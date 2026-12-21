@@ -1,0 +1,44 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_1d635ecd767a49 449,464-467
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_1d635ecd767a49 557-562,807-811,983-987,1117-1118,1123-1124,1201-1205,1228-1231,1276-1277
+python/sglang/kernels/ops/attention/fla/kda_prefill_graph_track.py
+  h_1d635ecd767a49 1-159
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_1d635ecd767a49 18-22,34,64,78-88,415,529-531,549,578,580
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1289-1295
+python/sglang/srt/layers/attention/base_attn_backend.py
+  h_1d635ecd767a49 140-143
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1d635ecd767a49 30-34,37-39,993-1002,1026-1049
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1d635ecd767a49 11,13-17,24,363-364,405-415,433-475,477,683-697
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_1d635ecd767a49 1-366
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_1d635ecd767a49 245-246
+python/sglang/srt/layers/radix_linear_attention.py
+  h_1d635ecd767a49 91-100,108
+python/sglang/srt/managers/schedule_batch.py
+  h_1d635ecd767a49 1947,2213,2539,2613,2718-2720,2724-2725,2772-2774,2836,2889,2892-2893,3345,3421
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_1d635ecd767a49 430,837
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_1d635ecd767a49 261-262,544-547,1057-1059,1104-1106,1153-1157
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_1d635ecd767a49 1-279
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  h_1d635ecd767a49 789
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9da10e39f49a16aaaacaec6b115df40d32ea0de8",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+test/registered/spec/dspark/test_dspark_pp_prefill_pipeline.py
+  s_7a64d91f26e78a::t_85ae64dc58aac2 1-14,23-116,126-167
+  s_7a64d91f26e78a::t_fd11678eaf64ad 15-22,117-125
+python/sglang/srt/managers/scheduler.py
+  s_7a64d91f26e78a::t_c0f2193d7fa2fd 1069
+  s_7a64d91f26e78a::t_2678dfb8d4923d 1788-1792,1796-1802,1804-1805,1810-1818,1833-1834,3197-3220,3279-3281,3883-3884,4024-4029
+  s_7a64d91f26e78a::t_c6a9e7a4074333 1793-1795,1832
+test/registered/scheduler/test_min_free_slots_delayer.py
+  s_7a64d91f26e78a::t_ad05a0cce2b610 21-30
+  s_7a64d91f26e78a::t_0ac28448c19dbf 31-32
+python/sglang/srt/managers/min_free_slots_delayer.py
+  s_7a64d91f26e78a::t_af4df073bb31e9 8-9
+  s_7a64d91f26e78a::t_833382a0722a7c 14
+  s_7a64d91f26e78a::t_4d0295ec822ad9 22-24
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_7a64d91f26e78a::t_ca7721e2942044 686,689-691,694-698
+  s_7a64d91f26e78a::t_06d6ddbf186ebe 663,666
+python/sglang/srt/managers/scheduler_components/dspark_prefill_pipeline.py
+  s_7a64d91f26e78a::t_b9ac0df44c43c4 1-38,40-60,66-107,110-127
+  s_7a64d91f26e78a::t_84e6b0e8ada6f2 39,61-65,108-109
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_77081545d166fb 521-522
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee1de01748955bd8293582ab18927524a0ed733e",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01676895100d7e": 961,
+    "t_06d6ddbf186ebe": 1006,
+    "t_073bc22fb29b5b": 955,
+    "t_087c8b0e2b327e": 990,
+    "t_0bb89998fb6dc1": 946,
+    "t_0c204b60248788": 936,
+    "t_1bf49d48d368d2": 936,
+    "t_237537d70c1fbf": 961,
+    "t_2664aaa56dbdbe": 964,
+    "t_2678dfb8d4923d": 1006,
+    "t_26a3da3d15801f": 946,
+    "t_28cd90c82f520b": 936,
+    "t_31baabb417db3a": 971,
+    "t_3355d49a5df605": 953,
+    "t_356d2c28c0781d": 953,
+    "t_3649a64c4de642": 969,
+    "t_384f41fc8321ff": 936,
+    "t_38b5ddde7848d4": 986,
+    "t_48b62a1e48afcd": 946,
+    "t_4d0295ec822ad9": 990,
+    "t_4ee020ae235b71": 936,
+    "t_52e85c635c4632": 946,
+    "t_60480a519a59ad": 946,
+    "t_654c8301bd5008": 953,
+    "t_6621075fc00d6c": 946,
+    "t_67d0eac82028b0": 952,
+    "t_6c2f378806cca1": 936,
+    "t_6d13e033971a61": 969,
+    "t_6e475820932db1": 936,
+    "t_6eac338d757d15": 953,
+    "t_71215ecd0df42d": 950,
+    "t_77081545d166fb": 1006,
+    "t_833382a0722a7c": 990,
+    "t_84e6b0e8ada6f2": 1006,
+    "t_85ae64dc58aac2": 1006,
+    "t_87252cb80cb54d": 936,
+    "t_8ae875c6084f2c": 971,
+    "t_92e8b1fd0fd6a5": 1002,
+    "t_9381ad22814de9": 948,
+    "t_9713b01e0780c9": 950,
+    "t_98b6137ba6eea4": 969,
+    "t_9dff255bc1cf6e": 946,
+    "t_a73c5eedee6b8b": 961,
+    "t_a81ffab1333cf5": 936,
+    "t_ad05a0cce2b610": 990,
+    "t_ad14b00582c8e7": 971,
+    "t_af10979d587026": 936,
+    "t_af4df073bb31e9": 990,
+    "t_af5a9f3b2bad00": 936,
+    "t_b26dd131e9109c": 971,
+    "t_b3b197f6fcddac": 953,
+    "t_b623b86438dd5a": 946,
+    "t_b856909fa2a533": 946,
+    "t_b9ac0df44c43c4": 1006,
+    "t_b9fd16eaad30e2": 950,
+    "t_bc7c531983cb55": 969,
+    "t_bf0c40dec77588": 971,
+    "t_c0f2193d7fa2fd": 990,
+    "t_c1b3ce269a05c6": 971,
+    "t_c32b478f5d372b": 946,
+    "t_c63b0b08ec81d3": 969,
+    "t_c6a9e7a4074333": 1006,
+    "t_c6aa4c2752aa8e": 950,
+    "t_ca7721e2942044": 1006,
+    "t_d4e47ad034b166": 1002,
+    "t_d54b6052ae8e7e": 936,
+    "t_d5bc9e6efed2e1": 936,
+    "t_d8e6c139e7abe8": 952,
+    "t_da44157052b6e9": 986,
+    "t_dacecf91a279c7": 953,
+    "t_e1f54bc0965cc6": 936,
+    "t_e417d39a03640d": 969,
+    "t_e7796abd36679d": 961,
+    "t_e8a68e8124bd75": 985,
+    "t_e9a1181b0911b9": 946,
+    "t_eb01adc1febc38": 986,
+    "t_f2df04224b9d1a": 936,
+    "t_f59b40d32190b9": 936,
+    "t_f8efb6084533db": 946,
+    "t_fc1ec5dfba598a": 936,
+    "t_fd11678eaf64ad": 1006
+  }
+}

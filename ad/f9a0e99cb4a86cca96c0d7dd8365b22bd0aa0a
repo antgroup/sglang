@@ -1,0 +1,26 @@
+docs/multi_pp_vision_encoder.md
+  h_b538d7179643b0 172-203
+megatron/core/distributed/distributed_data_parallel.py
+  h_b538d7179643b0 529-530
+megatron/core/optimizer/replica_sync.py
+  h_b538d7179643b0 2,22-24,35-40,56-61,67-69,72,82
+megatron/core/optimizer/vision_param_buckets.py
+  h_b538d7179643b0 1,9-13,18-83,98-103,122-142,144,149-156,168-179,195-215
+megatron/training/arguments.py
+  h_b538d7179643b0 494-495,500-507,3225-3227,3229
+tests/unit_tests/distributed/test_multi_vision_param_buckets.py
+  h_b538d7179643b0 1-141
+tests/unit_tests/distributed/test_single_vision_param_buckets.py
+  h_b538d7179643b0 20,210-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "adf9a0e99cb4a86cca96c0d7dd8365b22bd0aa0a",
+  "prompts": {},
+  "humans": {
+    "h_b538d7179643b0": {
+      "author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

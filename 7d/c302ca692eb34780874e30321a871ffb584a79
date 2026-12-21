@@ -1,0 +1,30 @@
+megatron/core/extensions/transformer_engine.py
+  h_3a4b0b9da4f93f 506-520,522-531
+megatron/core/fusions/fused_fp4_expert.py
+  h_3a4b0b9da4f93f 20,34,48-49,55,78,85
+megatron/core/transformer/custom_fp4.py
+  h_3a4b0b9da4f93f 156-159,238-244,304,317,566-583,714-716,1070,1080,1529-1531
+megatron/core/transformer/mlp.py
+  h_3a4b0b9da4f93f 532-545
+tests/unit_tests/determinism/kernels/manifest.py
+  h_3a4b0b9da4f93f 36-40
+tests/unit_tests/determinism/kernels/test_fp4_linear_wgrad.py
+  h_3a4b0b9da4f93f 69,72
+tests/unit_tests/determinism/kernels/test_fp4_precision_boundaries.py
+  h_3a4b0b9da4f93f 1-210
+tests/unit_tests/transformer/moe/test_custom_fp4_communication.py
+  h_3a4b0b9da4f93f 203-204,217,241
+tests/unit_tests/transformer/test_custom_fp4_migration.py
+  h_3a4b0b9da4f93f 59,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7dc302ca692eb34780874e30321a871ffb584a79",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

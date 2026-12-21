@@ -1,0 +1,46 @@
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_907bf771064a6b::t_012188997016ec 6671-6688
+python/sglang/srt/environ.py
+  s_907bf771064a6b::t_5dbbedc32fb565 707,714
+test/registered/unit/layers/attention/test_dsv41_cp_verify_metadata.py
+  s_907bf771064a6b::t_42c2bc1dc2e2e8 1-135
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  s_907bf771064a6b::t_5dbbedc32fb565 26,103-168,244-253,323,331-334
+python/sglang/srt/arg_groups/dsv41_h20_defaults.py
+  s_907bf771064a6b::t_5dbbedc32fb565 34,41
+python/sglang/kernels/ops/attention/dsv4/sm90_candidate.py
+  s_907bf771064a6b::t_5dbbedc32fb565 258-296
+test/registered/unit/layers/attention/test_dsv41_sm90_indexer.py
+  s_907bf771064a6b::t_42c2bc1dc2e2e8 176-177,413-449
+  s_3368c0157d4cd0::t_77349b6bc2c4ce 450
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "4434f0da44a5e3e6e395fcd3e6c25c5d3adaf146",
+  "prompts": {},
+  "sessions": {
+    "s_3368c0157d4cd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2964b-d42e-7183-9373-319c144cceff",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    },
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_012188997016ec": 512,
+    "t_42c2bc1dc2e2e8": 512,
+    "t_569308c342222d": 512,
+    "t_5dbbedc32fb565": 512
+  }
+}

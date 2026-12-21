@@ -1,0 +1,47 @@
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_be1db62cd409ad::t_a3614f2a81a884 675,705-706,727
+python/sglang/srt/environ.py
+  s_be1db62cd409ad::t_a3614f2a81a884 1506-1508
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  s_be1db62cd409ad::t_fc0bfbf59692f7 1586-1588
+  s_be1db62cd409ad::t_a3614f2a81a884 1571,1576-1585,1590,1592
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_be1db62cd409ad::t_dfc500b769c975 696,928-929
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_be1db62cd409ad::t_dfc500b769c975 273,284-285,313,348-349,371,382
+test/registered/kernels/ops/gemm/test_mxfp8_oproj_out.py
+  s_be1db62cd409ad::t_63d65482238f31 1-30
+python/sglang/srt/layers/linear.py
+  s_be1db62cd409ad::t_8a65f21f807f2d 1700
+  s_be1db62cd409ad::t_a52ff8d7bee415 1699
+python/sglang/srt/models/bailing_moe_v3.py
+  s_be1db62cd409ad::t_dfc500b769c975 7,291,305-313,2222-2228,2242
+  s_be1db62cd409ad::t_4e06ebf439a3de 136,2124-2161,2229
+  s_be1db62cd409ad::t_fc0bfbf59692f7 121
+  s_be1db62cd409ad::t_5acf2119db16f1 2196,2199-2200
+python/sglang/srt/models/kimi_linear.py
+  s_be1db62cd409ad::t_8a65f21f807f2d 513
+  s_be1db62cd409ad::t_dfc500b769c975 512,552-553
+python/sglang/srt/layers/quantization/fp8.py
+  s_be1db62cd409ad::t_fc0bfbf59692f7 1049-1051,1053-1055
+  s_be1db62cd409ad::t_8a65f21f807f2d 1046
+  s_be1db62cd409ad::t_a3614f2a81a884 1047-1048,1052,1056-1063
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_rows.py
+  s_be1db62cd409ad::t_8a65f21f807f2d 317-320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9fed34a3ee7afd179c95bf98777aa1f3452cc499",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

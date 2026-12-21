@@ -1,0 +1,40 @@
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  s_384816e49d6dff::t_777165a2f80aff 104-106,114,117
+megatron/training/checkpointing.py
+  s_384816e49d6dff::t_777165a2f80aff 1504-1506
+megatron/core/transformer/yoco_shared_window.py
+  s_384816e49d6dff::t_188e728ed5f360 247
+  s_384816e49d6dff::t_777165a2f80aff 246,262-264,277-278,515-516,531-532,585-586
+tests/standalone/test_yoco_shared_window.py
+  s_384816e49d6dff::t_ea66e3604d6da0 310-328,331-337
+  s_384816e49d6dff::t_06fa4702d88a87 329-330
+  s_384816e49d6dff::t_180a2b2f4aa8cb 396-405
+  s_384816e49d6dff::t_188e728ed5f360 227,236-237
+megatron/core/ssm/kda.py
+  s_384816e49d6dff::t_777165a2f80aff 196-198
+tests/test_dsa_global_kl_schedule.py
+  s_384816e49d6dff::t_ea66e3604d6da0 34-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e5ffe1295b49f771dc2bbd891dcb9c6fc7344a2d",
+  "prompts": {},
+  "sessions": {
+    "s_384816e49d6dff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa5-9d6d-7be1-b1b4-a6d974f2b928",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06fa4702d88a87": 2,
+    "t_180a2b2f4aa8cb": 2,
+    "t_188e728ed5f360": 2,
+    "t_777165a2f80aff": 2,
+    "t_ea66e3604d6da0": 2
+  }
+}
