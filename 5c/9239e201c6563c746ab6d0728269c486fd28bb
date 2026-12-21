@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  h_a106f9ff26c4f1 12-13,15,19-90,143-145,148,157-162,211-264,306,308,348,399,419-427,502-522,524-525,527-560,564-567,585-590,632-635,650-653,706-711,752-814,847-853,910-912,988-992,1011-1034,1098,1100,1108-1112,1195,1197,1277-1319,1354,1467-1468,1474-1485,1522-1551,1553,1560,1562,1586,1588
+python/sglang/kernels/ops/attention/linear/kda_compact_verify.py
+  h_a106f9ff26c4f1 14-15,64,110-139,177-188,212
+python/sglang/srt/environ.py
+  h_a106f9ff26c4f1 1329,1705-1709
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_a106f9ff26c4f1 1096-1105,1291,1411,1919,1951-1972,2015,2017-2021
+python/sglang/srt/layers/radix_linear_attention.py
+  h_a106f9ff26c4f1 18,41-50,106,169
+python/sglang/srt/models/glm5_next.py
+  h_a106f9ff26c4f1 63,668-681,687,690-691
+test/registered/kernels/ops/attention/test_kda_compact_verify.py
+  h_a106f9ff26c4f1 22,133-173,334-460
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5c9239e201c6563c746ab6d0728269c486fd28bb",
+  "prompts": {},
+  "humans": {
+    "h_a106f9ff26c4f1": {
+      "author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}

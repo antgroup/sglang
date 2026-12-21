@@ -1,0 +1,27 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_c1c277c4ebfa2e::t_77aaee9f175301 1413-1414,1421-1429,1456-1459
+  s_c1c277c4ebfa2e::t_5db5bbd6910111 6,27,1405-1412,1415-1420,1430-1450,1452-1453,1460-1462,1485,1496-1498,1502,1565,1570,1601-1604,2022-2031,2042-2045,2047,2053-2055,2528,3234-3235,3271
+  s_c1c277c4ebfa2e::t_9419474476e776 1451,1454-1455,1499-1501,1566-1569,1605
+  s_c1c277c4ebfa2e::t_14e3cb81e7ee0a 1606-1608,3236-3245
+test/registered/unit/models/test_bailing_moe_v3_loop.py
+  s_c1c277c4ebfa2e::t_3e2c233eacb9d4 5,94-129
+  s_c1c277c4ebfa2e::t_3591ec792df619 131-163
+  s_c1c277c4ebfa2e::t_5c3136f0dd64f8 1-4,6-93,130,164-165,167-173,175-183
+  s_c1c277c4ebfa2e::t_9419474476e776 166,174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "66f88717c034b9a12588e235128f62817796c61f",
+  "prompts": {},
+  "sessions": {
+    "s_c1c277c4ebfa2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b1c-fa89-7bd1-86b5-a83f06c01e49",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}
