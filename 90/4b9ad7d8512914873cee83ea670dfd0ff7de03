@@ -1,0 +1,38 @@
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  s_7804b9c13351ff::t_219edc3160fda1 241-254,258-259,262-266,268-273,275,277-279
+  s_7804b9c13351ff::t_95e698a5768787 239
+  s_7804b9c13351ff::t_3571b5624e57b2 255-257,260-261,267,274,276
+  s_7804b9c13351ff::t_046fa1d148e271 240
+megatron/core/transformer/transformer_config.py
+  s_7804b9c13351ff::t_e6b0ce28dba19a 867-868
+megatron/core/fusions/mla_rope_layout_fusion.py
+  s_7804b9c13351ff::t_2bda258d51ed48 134-200,202-215,219-238,240-267
+  s_7804b9c13351ff::t_046fa1d148e271 201,216-218,239
+megatron/core/transformer/multi_latent_attention.py
+  s_7804b9c13351ff::t_771552fc04353d 865-868,871-873
+  s_7804b9c13351ff::t_219edc3160fda1 856
+  s_7804b9c13351ff::t_e6b0ce28dba19a 841,847-855,857-864,869-870,874-879,1213,1215-1217,1245-1253
+  s_7804b9c13351ff::t_3571b5624e57b2 1214
+megatron/training/arguments.py
+  s_7804b9c13351ff::t_e6b0ce28dba19a 4222-4223
+tests/unit_tests/transformer/test_multi_latent_attention.py
+  s_7804b9c13351ff::t_219edc3160fda1 102-159,163-170,173-179
+  s_7804b9c13351ff::t_3571b5624e57b2 171-172
+  s_7804b9c13351ff::t_771552fc04353d 160-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "904b9ad7d8512914873cee83ea670dfd0ff7de03",
+  "prompts": {},
+  "sessions": {
+    "s_7804b9c13351ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ae-93c9-7f40-8624-f73030a2ec34",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

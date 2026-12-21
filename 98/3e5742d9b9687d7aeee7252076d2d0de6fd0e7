@@ -1,0 +1,27 @@
+tools/pr2252_ab/common.args
+  s_a7ab67f90c7072::t_dc83e1653e54fd 1-72
+tools/pr2252_ab/audit.py
+  s_a7ab67f90c7072::t_0ee7b112701c87 52-56
+  s_a7ab67f90c7072::t_dc83e1653e54fd 1-51,57-161
+tools/pr2252_ab/compare.py
+  s_a7ab67f90c7072::t_dc83e1653e54fd 1-33,39-44
+  s_a7ab67f90c7072::t_0ee7b112701c87 34-38
+tools/pr2252_ab/run.sh
+  s_a7ab67f90c7072::t_dc83e1653e54fd 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "983e5742d9b9687d7aeee7252076d2d0de6fd0e7",
+  "prompts": {},
+  "sessions": {
+    "s_a7ab67f90c7072": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f364-67d0-7343-acb3-5c120529e30e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hujiakai.hjk <hujiakai.hjk@antgroup.com>"
+    }
+  }
+}

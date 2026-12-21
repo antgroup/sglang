@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/quantization/act_quant_triton.py
+  s_8152015605f086::t_c69f837b2bb582 93-96,100-101,105
+python/sglang/srt/models/deepseek_common/glm53_verify_q.py
+  s_8152015605f086::t_c69f837b2bb582 129,131,185
+test/registered/unit/layers/attention/test_glm53_verify_query.py
+  s_8152015605f086::t_c69f837b2bb582 219-220,229-230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3e0313bc9263dd6d5ca7ac29d22b4fffbf60326c",
+  "prompts": {},
+  "sessions": {
+    "s_8152015605f086": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27eb3-98ec-7a73-ac3e-5fd7088d2979",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "连良 <lianliang.yz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bcb63ded0126c2": 14,
+    "t_c69f837b2bb582": 16
+  }
+}

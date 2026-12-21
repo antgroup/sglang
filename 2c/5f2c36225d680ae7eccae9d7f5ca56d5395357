@@ -1,0 +1,49 @@
+megatron/training/yaml_arguments.py
+  s_3cd534d2266df2::t_b4d0b42692998a 408
+megatron/training/arguments.py
+  s_3cd534d2266df2::t_b4d0b42692998a 1303-1304,4267-4269
+megatron/training/rank_gmv.py
+  s_3cd534d2266df2::t_b4d0b42692998a 1-151,153,158,164-165
+  s_3cd534d2266df2::t_a9eaf093964783 152,154-157,159-163
+tests/unit_tests/transformer/moe/test_rank_gmv.py
+  s_3cd534d2266df2::t_b4d0b42692998a 1-25,29-299,301-325,327-339
+  s_3cd534d2266df2::t_fb2bce00d0ef67 326
+  s_3cd534d2266df2::t_36c386ce646338 26-28,300
+megatron/core/transformer/moe/moe_utils.py
+  s_3cd534d2266df2::t_b4d0b42692998a 1325-1328
+megatron/core/transformer/moe/token_dispatcher.py
+  s_3cd534d2266df2::t_b4d0b42692998a 2174-2178,2362-2363
+docs/moe_rank_gmv.md
+  s_3cd534d2266df2::t_b4d0b42692998a 1-26,28,30-40
+  s_3cd534d2266df2::t_00b04a3320df77 27,29
+megatron/core/pipeline_parallel/schedules.py
+  s_3cd534d2266df2::t_b4d0b42692998a 55-57,59-66,1593-1596
+megatron/core/transformer/transformer_config.py
+  s_3cd534d2266df2::t_b4d0b42692998a 1569-1571,2211-2236
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_3cd534d2266df2::t_b4d0b42692998a 1307-1308
+megatron/training/global_vars.py
+  s_3cd534d2266df2::t_e50bbba77199eb 182,236-240
+megatron/training/rank_gmv_writer.py
+  s_3cd534d2266df2::t_bc7fb8ec7a0e92 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2c5f2c36225d680ae7eccae9d7f5ca56d5395357",
+  "prompts": {},
+  "sessions": {
+    "s_3cd534d2266df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a6c-09eb-7570-8917-5d0d607e6cd8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "范坤 <fankun.fan@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b4d0b42692998a": 24,
+    "t_fb2bce00d0ef67": 24
+  }
+}

@@ -1,0 +1,42 @@
+megatron/core/asystem/layers_fp32.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 317,859,863-864
+megatron/core/tensor_parallel/layers.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 542,587,1086,1088-1089
+megatron/core/models/common/language_module/language_module.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 120,122
+megatron/core/max_csa_precision.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 19-23,29
+megatron/core/fusions/fused_attnres.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 498-499,503,506
+tests/standalone/probe_max_dummy_step.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 65,69,74,454
+megatron/core/transformer/attention_residual.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 985-986
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 343,391,3352-3355,3367,3376-3378,3382,3388,3393,3395,4175,4178,4185-4186,4194,4196,4198
+megatron/core/extensions/sparse_attention/strict_tp.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 6,16,20,31,72-74,109-110,113,117,135,161,175-176,187,190-192,198
+megatron/core/extensions/transformer_engine.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 158-159,352-353,357-358,539-540,543,749,751-753
+tests/unit_tests/extensions/test_csa_tp2_exact.py
+  s_48da3e9ee2bd53::t_c84e4509ff209a 47,52-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6465f4f3ee44824ae9e8797394049c59ea39bed",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c84e4509ff209a": 162
+  }
+}

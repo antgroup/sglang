@@ -1,0 +1,39 @@
+megatron/core/transformer/moe/dy_offload_buffer.py
+  s_e70134d84e641a::t_3a59d46f71bf4a 84,86,92,94,97-104,112,154
+  s_e70134d84e641a::t_667821f24fc06d 3,23-24,81-83,85,87-91,93,95-96,105-111,113-153,155-156
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_e70134d84e641a::t_807878764236a2 10,86-89,105-113,118-119,126-130,142-145,150-152,157-158,161-163
+  s_e70134d84e641a::t_3a59d46f71bf4a 114-116,131,159-160
+  s_e70134d84e641a::t_74e1053c4d8bfb 117
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_e70134d84e641a::t_667821f24fc06d 24,26-27,258,275-277,279-281,283-291,293,301-303,396-397
+  s_e70134d84e641a::t_3a59d46f71bf4a 25,282
+megatron/training/arguments.py
+  s_e70134d84e641a::t_807878764236a2 4100-4101
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_e70134d84e641a::t_add13507412e50 39-42,76,83-84,96-105,109-114
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_e70134d84e641a::t_c9088592ba9b44 690,693,714,716
+  s_e70134d84e641a::t_25764fc83c81b4 3,5,10,356-449,452-471,482-485,487-496,498-513,515-521,523-564,566-569,571-572,574-577,580-585,609-617,619-642,644-681,683-688,692,694-696,701-713,717-720
+  s_e70134d84e641a::t_add41ddce92650 497,514,522,565,570,573,578-579,586-592,594-595,597-598,601-606,618,643,682,689,691,697-700,715
+  s_e70134d84e641a::t_e3586f4af2481d 450-451,472-481,486
+  s_e70134d84e641a::t_74e1053c4d8bfb 593,596,599-600,607-608
+megatron/core/transformer/transformer_config.py
+  s_e70134d84e641a::t_807878764236a2 733-734
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee84dd4f83a65a4bd98e3db40bd3e5b134dcb0ce",
+  "prompts": {},
+  "sessions": {
+    "s_e70134d84e641a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2116d-7313-7af2-93de-399ab911bfd0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

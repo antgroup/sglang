@@ -1,0 +1,77 @@
+megatron/core/transformer/transformer_layer.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 12-16,605,666,746,857,924,1196,1250-1251,1310-1311,1386,1392,1401,1458
+megatron/core/transformer/moe/README.md
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 202-206,222-223,225-284,298-299
+  s_d5a14357811114::t_9f7d8466c679e5 221,224
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 6,182-185,187-191,195-198,228-232,285-286,288,340-341,343,350-351,353,396-400,413-417
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 8-11,486,686-688,704-705
+megatron/core/pipeline_parallel/schedules.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 13-17,435-438,450-453,463-466,474-477,898-901,934-937,960-963,1186,1634,1973,2998-3001,3159-3162,3227-3230,3311-3314,3318-3321,3408-3411,3456-3459,3463-3466,3513-3516,3538-3541,3678-3681,3743-3746,3750-3753,3817-3820,3858-3861,3897-3900,4120
+megatron/core/transformer/moe/moe_layer.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 12-15,1394-1396,1400-1401
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 8,54-57,101,111-113,118,134,225,233,366-482
+  s_d5a14357811114::t_512f74be10f9d5 330
+megatron/core/pipeline_parallel/packet_communication.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 8-12,31,34,36,254,381-386,388-393,400-401,409-413
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 16-19,797,878,2386,4022,4518-4521
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 6,281-282,289,291-292,299,426,428-431,433-436,438-442
+megatron/core/diagnostics/external_cuda_memory.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 2,11,18,23-26,31,175,178-180,194-352,358-361,370,374-377,395,397,400-401,403-422
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 22-25,1014,1137,1281,1286-1288,1353,1401,1567
+  s_d5a14357811114::t_9f7d8466c679e5 1136,1280,1352,1400,1566
+tests/unit_tests/extensions/test_dsa_memory_probe_contracts.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 1-78
+tests/unit_tests/diagnostics/test_external_cuda_memory_context.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 1-184,186-192,195-201,204-385,390-406
+  s_d5a14357811114::t_0d2515226136bd 193-194,202-203
+  s_d5a14357811114::t_512f74be10f9d5 185,386-389
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bdfe54d0ba3f45::t_db50598d0e29ce 356
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 15-18,327-329,332-333,340-342,354-355,357,360-362,434,831,928,986-987,994-995,1046-1048,1054-1059,1064-1066,1151,1253-1255,1262-1263,1277-1278,1284-1285,1288-1289,1295-1296,1326,1365-1368,1372-1374,1377-1378,1412,1433-1434,1443-1444,1685,1767-1769,1777-1779,1790,1798-1799,1802-1807,1821-1823
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_bdfe54d0ba3f45::t_a0071dc004a6a6 92
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_d5a14357811114::t_512f74be10f9d5 58
+tests/standalone/test_padded_cpu_metadata.py
+  s_d5a14357811114::t_299d2ff973201f 198-199,206-207
+tests/test_dsa_multimodal_rope.py
+  s_d5a14357811114::t_299d2ff973201f 69-70
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_d5a14357811114::t_0d2515226136bd 857-858,868
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_d5a14357811114::t_512f74be10f9d5 699
+tests/test_dsa_global_kl_context.py
+  s_d5a14357811114::t_299d2ff973201f 160-162
+megatron/core/transformer/moe/fused_a2a.py
+  s_d5a14357811114::t_9f7d8466c679e5 162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e286a541c6a3a6eba08704bdc9c97a84b25c06be",
+  "prompts": {},
+  "sessions": {
+    "s_bdfe54d0ba3f45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18acf-8cac-74a2-ad2a-e7a386b5fe18",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "s_d5a14357811114": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a65c-01b0-7782-b41b-f5f04d02e944",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}
