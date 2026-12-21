@@ -1,0 +1,71 @@
+tests/unit_tests/transformer/test_dspark_multimodal_rope.py
+  s_1eb418fe355740::t_42b307b75567c4 30-32
+megatron/core/transformer/dspark_prediction.py
+  s_1eb418fe355740::t_42b307b75567c4 89-90,97,101,109-110,115-116,119,149-152,2130-2131
+  s_1eb418fe355740::t_44a414cdc7ac18 2415,2474-2477,3003,3053
+  s_1eb418fe355740::t_43263fa7a811e8 91-96,98-100,102-108,111-114,117-118,120-148,153-171,2056,2129,2132,2183-2197,2248-2251,3002,3005,3024
+megatron/core/transformer/transformer_config.py
+  s_1eb418fe355740::t_96669dd3cc0035 12,3797
+megatron/core/models/common/language_module/language_module.py
+  s_1eb418fe355740::t_96669dd3cc0035 14,154-155,159
+megatron/core/distributed/finalize_model_grads.py
+  s_1eb418fe355740::t_96669dd3cc0035 13,210
+megatron/core/joint_draft_inputs.py
+  s_1eb418fe355740::t_52285c7802af6f 160,175-178
+  s_1eb418fe355740::t_dbcc8afd6491d4 1-4,7-18,20-46,48-54,56,70-71,73-79,81-83,85-90,99-115,125-129,132-138,140-149,153-155,179-194,209,212-219,224-229,236-247
+  s_1eb418fe355740::t_44a414cdc7ac18 19
+  s_1eb418fe355740::t_609311ba94d99d 55,57,156-159,161-174
+  s_1eb418fe355740::t_b43d9f5e4757c4 58-63,94-97,130-131
+  s_1eb418fe355740::t_b6fb7e4fee7af0 64-69
+  s_1eb418fe355740::t_c4c350e685a488 5-6,47,72,80,84,91-93,98,116-124,139,150-152,195-208,210-211,220-223,230-235
+megatron/training/training.py
+  s_1eb418fe355740::t_690fff73ddc3be 1534-1537,1544
+megatron/core/transformer/transformer_block.py
+  s_1eb418fe355740::t_ec522fa654e2a4 565-567
+  s_1eb418fe355740::t_44a414cdc7ac18 563-564,568-569,1318
+megatron/core/models/gpt/gpt_model.py
+  s_1eb418fe355740::t_44a414cdc7ac18 512,522-531,536,2359-2360,2642
+  s_1eb418fe355740::t_96669dd3cc0035 27-28,220,246,498,516-519,521,532-535,537-538,540-545,2306-2310,2351,2514,2641
+  s_1eb418fe355740::t_690fff73ddc3be 507-511,520,2227,2347
+  s_1eb418fe355740::t_dbcc8afd6491d4 539
+  s_1eb418fe355740::t_ec522fa654e2a4 2646
+  s_1eb418fe355740::t_a8231947277c72 505-506,513-515
+tests/unit_tests/pipeline_parallel/test_joint_draft_inputs_cpu.py
+  s_1eb418fe355740::t_18267c9d36d634 1-62,66-128
+  s_1eb418fe355740::t_e52ad26a3777f7 129-139,141-151,154-169
+  s_1eb418fe355740::t_94f6e416fe2464 140,152-153
+  s_1eb418fe355740::t_4b89c3077aeac4 63-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "113691718c9687a6fb0324b1e748d9d09af668e3",
+  "prompts": {},
+  "sessions": {
+    "s_1eb418fe355740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed5-6772-7d31-a7e1-3d2f9ce24020",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18267c9d36d634": 215,
+    "t_42b307b75567c4": 215,
+    "t_43263fa7a811e8": 215,
+    "t_44a414cdc7ac18": 215,
+    "t_52285c7802af6f": 215,
+    "t_609311ba94d99d": 215,
+    "t_690fff73ddc3be": 215,
+    "t_6bc6fec9948ce3": 215,
+    "t_94f6e416fe2464": 215,
+    "t_96669dd3cc0035": 215,
+    "t_b43d9f5e4757c4": 215,
+    "t_b6fb7e4fee7af0": 215,
+    "t_dbcc8afd6491d4": 215,
+    "t_e52ad26a3777f7": 215,
+    "t_ec522fa654e2a4": 215
+  }
+}

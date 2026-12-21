@@ -1,0 +1,86 @@
+python/sglang/kernels/jit/csrc/attention/kda_replayssm_fold.cuh
+  h_0eaad948cda463 1-495
+python/sglang/kernels/jit/csrc/elementwise/fused_metadata_copy.cuh
+  h_0eaad948cda463 38,727-1492
+python/sglang/kernels/jit/csrc/gemm/glm53_h20_swapab.cu
+  h_0eaad948cda463 11
+python/sglang/kernels/ops/attention/__init__.py
+  h_0eaad948cda463 792-800
+python/sglang/kernels/ops/attention/dsa/fused_metadata_copy.py
+  h_0eaad948cda463 28-31,45,56-57,79,90-91,100-478,508-509,556-662,726-727,769-900,939-1024
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  h_0eaad948cda463 268-273,278,314-316,319,325-327,329-333,361,365,373-377
+python/sglang/kernels/ops/attention/dsa/h200_prepare.py
+  h_0eaad948cda463 47
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 20,25,28-34,47-48,52-280,482-544,579,625-694,729
+python/sglang/kernels/ops/kimi_k3/glm53_gate_bmm.py
+  h_0eaad948cda463 11-12,84-107,123
+python/sglang/kernels/ops/layernorm/mhc.py
+  h_0eaad948cda463 1425,1428
+python/sglang/kernels/ops/moe/glm53_router288.py
+  h_0eaad948cda463 7-8,13-52,87-90,94,105-108,110,112-119,168-219,224,243,250,252-253,263-305,314-316
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1690-1703
+python/sglang/srt/layers/attention/dsa/dsa_metadata_manager.py
+  h_0eaad948cda463 14,146,244-245,271-272
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_0eaad948cda463 2696-2697,2707-2708,2714-2715,4075,5350-5376,5388-5390,5393-5484,5488,5497-5589,5693
+python/sglang/srt/layers/attention/linear/glm53_gate_fusion.py
+  h_0eaad948cda463 71-74,130-132,134-141,143-144,146,148
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 1448-1465
+python/sglang/srt/layers/moe/moe_runner/glm53_h20_tuning.py
+  h_0eaad948cda463 409-466
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 349,388-399
+python/sglang/srt/layers/quantization/glm53_small_fp8_gemm.py
+  h_0eaad948cda463 66-76,99-105
+python/sglang/srt/layers/quantization/humming.py
+  h_0eaad948cda463 1336-1337,1344,1349-1360
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 781-782,784-785,794-810,814-818,825-826,828-834
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 4855,4889,4994,5002-5009,5012,5016-5017,5076,5088-5089,5263-5314,5468-5486
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_0eaad948cda463 34,129-155,210-332,348-355,406-408,421-424,430-433,475-481,518-525,601-609,618-621,662-668,796-803
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  h_0eaad948cda463 825-831
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 3904-3935
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 613,631-646,648-649,651-652,657-663,1310-1314,1330-1334,1348,1350-1355,1359,1371-1372,1377-1381,1383-1386,1398-1401,1415,1435,1497,1505,1518,1679,1744,1757,2400-2404,2407
+python/sglang/srt/models/glm53_draft_fp8_lm_head.py
+  h_0eaad948cda463 1-411
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 895,910
+python/sglang/srt/models/glm5_next_nextn.py
+  h_0eaad948cda463 17,103,106-120
+test/manual/test_glm53_b4_decode_kernels.py
+  h_0eaad948cda463 1-894
+test/manual/test_glm53_b5_kernel_unlocks.py
+  h_0eaad948cda463 1-483
+test/registered/kernels/ops/moe/test_glm53_router288.py
+  h_0eaad948cda463 5,30,35,38,47-48,52,54-62,65,85,91
+test/registered/unit/managers/test_schedule_policy.py
+  h_0eaad948cda463 1,4-7,18,548-1071
+test/registered/unit/managers/test_scheduler_dynamic_pdi.py
+  h_0eaad948cda463 894-1508
+test/registered/unit/test_glm53_b4_decode_kernels_cpu.py
+  h_0eaad948cda463 1-2127
+test/registered/unit/test_glm53_b5_kernel_unlocks_cpu.py
+  h_0eaad948cda463 1-922
+test/registered/unit/test_glm53_h20_defaults.py
+  h_0eaad948cda463 170-171,181-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "706e0b39e3b2b05db4db883e03b59827f4146e56",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

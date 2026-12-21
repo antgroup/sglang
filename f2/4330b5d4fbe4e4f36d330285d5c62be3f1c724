@@ -1,0 +1,34 @@
+tests/unit_tests/fusions/test_multi_rope_cat_fusion.py
+  s_7804b9c13351ff::t_ce777e9a8f6705 642,644-650,654
+megatron/core/transformer/transformer_config.py
+  s_7804b9c13351ff::t_daaa6b3d4dff1c 3891
+megatron/core/models/gpt/gpt_model.py
+  s_7804b9c13351ff::t_daaa6b3d4dff1c 2060-2062
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  s_7804b9c13351ff::t_daaa6b3d4dff1c 565-572,735-741
+  s_7804b9c13351ff::t_9009890b0cecde 525,529,539,542,560,676-679
+megatron/core/transformer/multi_latent_attention.py
+  s_7804b9c13351ff::t_daaa6b3d4dff1c 841-843,845,871
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f24330b5d4fbe4e4f36d330285d5c62be3f1c724",
+  "prompts": {},
+  "sessions": {
+    "s_7804b9c13351ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ae-93c9-7f40-8624-f73030a2ec34",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_9009890b0cecde": 33,
+    "t_abbd85ede6bc14": 45,
+    "t_ce777e9a8f6705": 33,
+    "t_daaa6b3d4dff1c": 40
+  }
+}

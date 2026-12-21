@@ -1,0 +1,41 @@
+megatron/core/models/common/embeddings/rotary_pos_embedding.py
+  h_6d666fcaf87fe6 292-293,308-323,355,358
+megatron/training/yaml_arguments.py
+  h_6d666fcaf87fe6 425
+megatron/training/arguments.py
+  h_6d666fcaf87fe6 4045-4051
+megatron/core/models/gpt/gpt_model.py
+  h_6d666fcaf87fe6 1883-1887
+megatron/core/fusions/multi_rope_cat_fusion.py
+  h_6d666fcaf87fe6 5-11,14-15,225-236,273-368,373-469,474-577,580,583-588,590-607,609-847,849,851-880,882,884-893
+  h_6d666fcaf87fe6 120-127,132,140-149,237-272,369-372,470-473,578-579,581-582,589,608,848,850,881,883
+megatron/core/transformer/multi_latent_attention.py
+  h_6d666fcaf87fe6 523,567,841-855,1063,1194,1199-1201,1224-1239
+tests/unit_tests/fusions/test_multi_rope_cat_fusion.py
+  h_6d666fcaf87fe6 1-15,26,29-30,33,38,43-44,47,49,55,117-123,125-131,673-690,695-921,951-1275,1277-1284,1288-1290,1292-1298,1321-1326,1333-1338,1340-1355,1357-1362,1364-1377,1382-1389,1397-1401,1404,1407,1409,1412,1414-1415,1423-1425,1428-1430,1434-1435,1458,1470-1571,1573-1576,1578-1592,1594-1607,1609-1610,1613-1616,1623-1626,1628,1630-1631,1634,1636,1647-1992,1996-1998,2019-2022
+  h_6d666fcaf87fe6 691-694,922-950,1276,1285-1287,1291,1299-1320,1327-1332,1339,1356,1363,1378-1381,1390-1396,1402-1403,1405-1406,1408,1410-1411,1413,1416-1422,1426-1427,1431-1433,1436-1457,1459-1469,1572,1577,1593,1608,1611-1612,1617-1622,1627,1629,1632-1633,1635,1637-1646
+tests/test_dsa_multimodal_rope.py
+  h_6d666fcaf87fe6 43
+megatron/core/transformer/multi_latent_absorb_attention.py
+  h_6d666fcaf87fe6 109,764-817,1044-1054,1119,1152-1156,1199-1206,1365-1400,1767,1771-1782,1871-1873,1875-1878,1916-1923,1996
+  h_6d666fcaf87fe6 1769-1770
+tests/unit_tests/transformer/test_rope.py
+  h_6d666fcaf87fe6 128-130
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  h_6d666fcaf87fe6 3-4,17,19-20,27,29,268-591
+megatron/core/transformer/transformer_config.py
+  h_6d666fcaf87fe6 640,769-777,1601,1607,1684-1711,2962-2969,2972,2984,3318-3320
+megatron/core/fusions/mla_rope_layout_fusion.py
+  h_6d666fcaf87fe6 1,3-6,8,136-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6e0cc873135fa1d16937b9195419fdb1f93d05a0",
+  "prompts": {},
+  "humans": {
+    "h_6d666fcaf87fe6": {
+      "author": "思闻 <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

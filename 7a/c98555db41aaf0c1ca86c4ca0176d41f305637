@@ -1,0 +1,58 @@
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_65b01b634cb143::t_68f89e6a8ad888 41-44,86,144-147,347-348,354-355,359-360,371-382,450-502,505,512-514,517,599,638,642-652,679-806,814-816,867,869,872-875,879-885,905-906,909-911,915,934-937,953-967,1034-1045,1050-1051,1064-1065,1068,1072-1073,1080-1095,1097-1161,1168-1205,1305,1328,1335-1338,1384,1387,1436-1438,1448,1452-1456,1528,1555-1558,1560-1561
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  s_65b01b634cb143::t_68f89e6a8ad888 129-131,134,140-144
+docs/source/api-guide/deepep-wgrad-token-threshold.md
+  s_65b01b634cb143::t_68f89e6a8ad888 1-47
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_65b01b634cb143::t_68f89e6a8ad888 113-212,280,289,346-349,409-411,418-426,428,454,496,498-510,526,572,583,588-592
+megatron/core/transformer/moe/deepep_overlap.py
+  s_65b01b634cb143::t_68f89e6a8ad888 6,65-70
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_65b01b634cb143::t_68f89e6a8ad888 1-105
+megatron/core/weight_grad_store.py
+  s_65b01b634cb143::t_68f89e6a8ad888 88-91
+  s_65b01b634cb143::t_588ae14d091625 87
+megatron/training/yaml_arguments.py
+  s_65b01b634cb143::t_68f89e6a8ad888 436,441-444
+megatron/training/arguments.py
+  s_65b01b634cb143::t_68f89e6a8ad888 3817-3824,4053-4059
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_65b01b634cb143::t_68f89e6a8ad888 120-165
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_65b01b634cb143::t_68f89e6a8ad888 224-225,248-259,269-273,275-278,280-284,286-306,308-321,323-325,327-335,337-338,340-343,345-370,372-386,688-689,692-695,699-709,730,755-769,792-794,1005-1009,1019-1022,1055-1062,1331-1335,1387-1393,1468-1477,1535,1547,1552,1559-1594,1596-1597,1599-1603,1605-1610,1656-1657,1660,1668-1669,1671-1674,1676-1679
+megatron/core/transformer/moe/experts.py
+  s_65b01b634cb143::t_68f89e6a8ad888 2067-2070,2236-2241,2278,2305-2306,2310-2315,2362-2363,2369-2370,2406-2410,2419-2438,3053-3063,3068-3070,3113-3118,3167
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_65b01b634cb143::t_68f89e6a8ad888 43,71,76,89,92-95,100,147-150,154,160-164,241-245,247-250,296-297,323
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_65b01b634cb143::t_68f89e6a8ad888 153-154
+megatron/core/transformer/transformer_config.py
+  s_65b01b634cb143::t_68f89e6a8ad888 687-698,749-755,2184-2197
+megatron/core/transformer/moe/moe_layer.py
+  s_65b01b634cb143::t_68f89e6a8ad888 1520-1523
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_65b01b634cb143::t_68f89e6a8ad888 1-135
+tests/unit_tests/transformer/moe/test_fused_moe_chunked_backward.py
+  s_65b01b634cb143::t_68f89e6a8ad888 181-182,197,199
+tests/unit_tests/transformer/moe/test_weight_grad_store.py
+  s_65b01b634cb143::t_68f89e6a8ad888 122-149
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_65b01b634cb143::t_68f89e6a8ad888 36-39,78,82-89,222,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7ac98555db41aaf0c1ca86c4ca0176d41f305637",
+  "prompts": {},
+  "sessions": {
+    "s_65b01b634cb143": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca06-31e5-7e62-9bea-140fb0bcb3cf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

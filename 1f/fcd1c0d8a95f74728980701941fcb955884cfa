@@ -1,0 +1,25 @@
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_e5916a8aabdb5a::t_e440859726ea2c 167,176
+benchmark/bailing_vl/ling_flash_h20_3e.sh
+  s_e5916a8aabdb5a::t_4b95850f956a8a 8-12,19,26,50,60-62
+  s_e5916a8aabdb5a::t_048af34ebdbdf3 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1ffcd1c0d8a95f74728980701941fcb955884cfa",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4b95850f956a8a": 23
+  }
+}

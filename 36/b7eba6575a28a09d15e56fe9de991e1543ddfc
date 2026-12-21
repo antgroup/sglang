@@ -1,0 +1,36 @@
+megatron/core/extensions/fp4_mxfp8_quant.py
+  s_31159b8a89d7a9::t_f59c0e2f89a876 14-15
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_31159b8a89d7a9::t_692243f34f6756 34-37,41-42,44-76,81-88
+  s_31159b8a89d7a9::t_3d98a923c43e69 38-40,43,77-80
+  s_31159b8a89d7a9::t_d89f97dd982757 179-182,186,224,227-229,232-233,254-257,272,321-322
+  s_31159b8a89d7a9::t_bdb8e4c4745ff1 33
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_grad_cache.py
+  s_31159b8a89d7a9::t_ecc994564ff1c5 480-495
+  s_31159b8a89d7a9::t_ee5795ea51cc2e 12,478-479,497-529
+  s_31159b8a89d7a9::t_84e64fc9f87d19 13-14,52,426-477
+  s_31159b8a89d7a9::t_2c7d38a95a3419 496
+megatron/core/transformer/moe/experts.py
+  s_31159b8a89d7a9::t_b4fe8534ed585f 2772,2774-2775,2850,2852-2853,3072-3073,3075-3076
+  s_31159b8a89d7a9::t_0024b6f2b13068 1905,1907-1913,1915-1916,1918-1919,1922-1931,1948-1949,1954-1956,2024,2125,2132,2138,2147,2266,2427-2435,2503,2515,2625,2632,2773,2851,3074
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_31159b8a89d7a9::t_b46fd381be7ce3 209-240
+tests/unit_tests/transformer/moe/test_fused_moe_latent_distributed.py
+  s_31159b8a89d7a9::t_e9428454c66505 135,139,195,581-692,694,720-722,808-823
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "36b7eba6575a28a09d15e56fe9de991e1543ddfc",
+  "prompts": {},
+  "sessions": {
+    "s_31159b8a89d7a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f375-4edf-75b0-a36a-48361d153e26",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

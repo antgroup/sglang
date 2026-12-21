@@ -1,0 +1,56 @@
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_1dee4f0d5b0cde::t_21dd87e3cf9ae9 28-42,49-50,52-54,62-69,71,81,93-98,107,109,118-121,132,140-142,147,167,170-173,177-183,209-217,220-224,302-303,311-316,322-324,385,414,423-434,443,456-461,464-469,499,548,552-553,565
+  s_1dee4f0d5b0cde::t_4010d29d1beb9c 70,345,363,405,475-476,498,512,547,575,577,579-581
+megatron/core/extensions/transformer_engine.py
+  s_1dee4f0d5b0cde::t_21dd87e3cf9ae9 1213,1241
+  s_1dee4f0d5b0cde::t_4010d29d1beb9c 1183
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1100,1102
+  s_92eace4103ace9::t_1ba4a2a11e32d0 1101
+megatron/core/transformer/transformer_config.py
+  s_1dee4f0d5b0cde::t_21dd87e3cf9ae9 710-718
+megatron/training/arguments.py
+  s_1dee4f0d5b0cde::t_21dd87e3cf9ae9 3118-3123
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_1dee4f0d5b0cde::t_4010d29d1beb9c 1315
+  s_1dee4f0d5b0cde::t_b81a2aaf9306ad 1314,1429
+  s_92eace4103ace9::t_1ba4a2a11e32d0 1301,1303-1309,1311
+  s_92eace4103ace9::t_fbb30ddbf750e7 1302
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1310,1312
+tests/unit_tests/extensions/test_dsa_cp_fp32_reduce_scatter.py
+  s_1dee4f0d5b0cde::t_21dd87e3cf9ae9 1-212
+tests/test_dsa_global_kl_cp_overlap.py
+  s_92eace4103ace9::t_4de9a7497e4a7e 101,120,132-134,171-186
+  s_92eace4103ace9::t_45b815a18f5f62 187-188
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 8,16-17,19
+  s_92eace4103ace9::t_1ba4a2a11e32d0 6,9,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb21308e8759daf58c2c2411bb93f1ccdde93b5d",
+  "prompts": {},
+  "sessions": {
+    "s_1dee4f0d5b0cde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e8e-3763-7441-8a92-d127f8e92acd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_21dd87e3cf9ae9": 10,
+    "t_4010d29d1beb9c": 10,
+    "t_b81a2aaf9306ad": 10
+  }
+}

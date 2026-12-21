@@ -1,0 +1,32 @@
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  h_af66309245b35a 1-869
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  h_af66309245b35a 1-226
+python/sglang/kernels/ops/attention/dsa/transform_index.py
+  h_af66309245b35a 141-223
+python/sglang/srt/environ.py
+  h_af66309245b35a 264,266,1790-1804
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_af66309245b35a 419,431-432,435-440,442,445-492,527-546
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_af66309245b35a 194-213
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_af66309245b35a 25-29,136-147,402-492,638-640,642-653,659-660,665-666,1760-1787,1800-1814,1819,1825,1833,1841-1867,1876-1878,1889,1896,1898,1903-1904,1910,1918-1955,1957-1960,1962-1969,1971-1980,1982-1996,1998-2027
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_af66309245b35a 261-262,273-277
+python/sglang/srt/models/bailing_moe_v3.py
+  h_af66309245b35a 567,569-590,594-621,631-636,2944-2945
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_af66309245b35a 325,362-376,389-390,580-591,761-764
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a900126b0596a28040eaddf9b76c0cfc093f4801",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

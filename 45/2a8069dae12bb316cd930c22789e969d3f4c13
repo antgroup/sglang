@@ -1,0 +1,37 @@
+megatron/core/deferred_wgrad.py
+  s_cba8bef558d756::t_97ac2d7928970d 76,79,85-86
+megatron/core/transformer/moe/deepep_overlap.py
+  s_cba8bef558d756::t_da19a93ed910ce 7-8,302-324
+  s_cba8bef558d756::t_a9c1effe16c62f 325-326
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_cba8bef558d756::t_da19a93ed910ce 12,448-531
+  s_cba8bef558d756::t_fc596268663649 532-533
+megatron/core/transformer/multi_latent_attention.py
+  s_cba8bef558d756::t_97ac2d7928970d 793
+megatron/core/ssm/kda.py
+  s_cba8bef558d756::t_97ac2d7928970d 491-493,497,499
+megatron/core/transformer/moe/experts.py
+  s_cba8bef558d756::t_da19a93ed910ce 60-63,919-948,1003,1025,1044,1049-1050,1170-1176,1178-1183,1187-1190,1219-1221,1223-1236,1245-1247,1249,1386-1388,1390,1842-1844
+  s_cba8bef558d756::t_4eac14740582f8 1063,1177,1184-1186,1191,1222
+  s_cba8bef558d756::t_66eb130f626d08 1192
+tests/unit_tests/test_selective_fp8_regions.py
+  s_cba8bef558d756::t_44e80ea1561f68 97-132
+megatron/core/extensions/transformer_engine.py
+  s_cba8bef558d756::t_da19a93ed910ce 1495,1498,1526,1528,1859,1881,1895,1929,1943
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "452a8069dae12bb316cd930c22789e969d3f4c13",
+  "prompts": {},
+  "sessions": {
+    "s_cba8bef558d756": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1586b-f112-7d40-a3e2-ce0fd788a2ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

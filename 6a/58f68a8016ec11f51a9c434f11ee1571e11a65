@@ -1,0 +1,65 @@
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  s_0dd46b0183cd70::t_52a7029d85eee0 655-658,1026,1037-1039,1041-1044,1257-1300
+python/sglang/srt/layers/communication/k3_ar_fusion.py
+  s_982563a78b5037::t_472a5a857cbe2a 21,28-33,358-460
+python/sglang/srt/mem_cache/storage/mooncake_store/mooncake_store.py
+  s_fd9648b8f9b37f::t_d67a800f7f2088 1212-1215,1217,1231-1234
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_0f1608240e131b::t_358793d0cf1d87 37,40,65,255-264,324-336,366,412-413,416-419,422-423,439-450,458-469,473-478,481-486,492-507,509,518-532,536,542-543,560-647,674,856,864,866,868-884,931,999-1001,1006-1013,1020-1025,1053-1064,1214,1241-1242,1265-1304,1309,1311,1318-1320,1323,1326-1342,1344,1348,1351-1361,1375,1378-1381,1397-1400
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_982563a78b5037::t_d17a1f1ed81f8a 153,542-544,555,563,583-592,906-908,930-937,8078-8082,8113-8116,8169-8210
+test/registered/kernels/ops/attention/test_kda_decode_mtp.py
+  s_0dd46b0183cd70::t_733b321191acae 113-123,413-623,683,734
+test/registered/unit/managers/test_schedule_policy.py
+  s_0dd46b0183cd70::t_ac136e0d330e0b 203-238
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_0dd46b0183cd70::t_ef3dcaf70e45a9 42
+test/registered/unit/managers/test_scheduler_rust_control_ack.py
+  s_0dd46b0183cd70::t_a02d33c48f8ff4 45
+test/registered/unit/managers/test_uniboost_policy.py
+  s_0dd46b0183cd70::t_c5dd69a9ff442c 61,77-79,219
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  s_0f1608240e131b::t_d085e994ab4c74 507-569,1237-1265,2088
+test/registered/unit/multimodal/test_gpu_feature_transport.py
+  s_0dd46b0183cd70::t_04d752caa35d34 469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a58f68a8016ec11f51a9c434f11ee1571e11a65",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

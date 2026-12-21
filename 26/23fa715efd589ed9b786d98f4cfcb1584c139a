@@ -1,0 +1,251 @@
+docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+  s_fd9648b8f9b37f::t_4211b76005d212 251,366
+docs/docs/sglang-diffusion/api/cli.mdx
+  s_fd9648b8f9b37f::t_8f1a0fc6ad8905 207-210
+docs/src/snippets/configs/Qwen/qwen4.jsx
+  s_fd9648b8f9b37f::t_c2a6bdc88f30cc 119-120,189-190,212-213,232-233,257-258,277-278,302-303,326-327,350-351,371-372,397-398,418-419,444-445,467-468,490-491,510-511,535-536,555-556,581-582,601-602,626-627,649-650,669-670,694-695,718-719,739-740,765-766,790-791,814-815,838-839,857-858,883-884,902-903,928-929,952-953,975-976,994-995,1013-1014,1040-1041,1066-1067,1088-1089,1116-1117,1151-1152,1177-1178,1208-1209,1247-1248,1276-1277,1300-1301,1321-1322,1341-1342,1367-1368,1392-1393,1413-1414,1440-1441,1475-1476,1509-1510,1543-1544,1577-1578
+python/sglang/multimodal_gen/runtime/layers/quantization/__init__.py
+  s_0dd46b0183cd70::t_6e18599ff49bbf 59-61,89
+python/sglang/multimodal_gen/runtime/loader/transformer_load_utils.py
+  s_0dd46b0183cd70::t_fdcf01473cd13b 23,40-44,195-198,875-881,1084-1096,1158-1162
+python/sglang/multimodal_gen/runtime/pipelines_core/composed_pipeline_base.py
+  s_fd9648b8f9b37f::t_143b05c7c1dca2 206-212
+python/sglang/multimodal_gen/test/unit/test_transformer_quant.py
+  s_0dd46b0183cd70::t_a573914e802f48 80-83,100,610,2132-2247
+test/registered/kernels/ops/moe/test_marlin_moe.py
+  s_982563a78b5037::t_ad87c1b7920a25 15
+test/registered/layers/mamba/test_mamba_ssm.py
+  s_0dd46b0183cd70::t_83c7e20eba2aee 7
+test/registered/model_loading/test_weight_cache_daemon.py
+  s_ceb0b6914ee56e::t_b048c5845650f0 38
+test/registered/rust/test_rust_extension.py
+  s_982563a78b5037::t_c9fea44868c2d5 20
+test/registered/sessions/test_streaming_session_extra.py
+  s_fd9648b8f9b37f::t_5fad51971b6244 13
+test/registered/unit/bench/test_one_batch_dp_listeners.py
+  s_fd9648b8f9b37f::t_dcfebb80141d49 19
+test/registered/unit/cli/test_serve_backends.py
+  s_fd9648b8f9b37f::t_c596c204ad8402 34,391
+test/registered/unit/disaggregation/test_decode_hicache_tree_core.py
+  s_fd9648b8f9b37f::t_29d6c516bf40a8 38
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_982563a78b5037::t_2ea03b1f486aba 76
+test/registered/unit/disaggregation/test_nixl_backend_basic.py
+  s_0dd46b0183cd70::t_623662e8369278 46
+test/registered/unit/disaggregation/test_pp_hybrid_kv_transfer.py
+  s_982563a78b5037::t_112088f4d8a6e4 25
+test/registered/unit/disaggregation/test_receiver_connection_pool.py
+  s_0dd46b0183cd70::t_8f5b6724e3fae9 5
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_fd9648b8f9b37f::t_a9c576dd1bfbb9 40
+test/registered/unit/distributed/test_pp_comm_overlap.py
+  s_fd9648b8f9b37f::t_c850c9ab7b27fc 26
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  s_fd9648b8f9b37f::t_f3d9b2b67ad9f6 46
+test/registered/unit/entrypoints/openai/test_protocol.py
+  s_ceb0b6914ee56e::t_575d3ecd6850a6 47
+test/registered/unit/entrypoints/test_ready.py
+  s_ceb0b6914ee56e::t_1c08d2083fb631 10
+test/registered/unit/kernel_plugins/amd/test_mono_framework.py
+  s_982563a78b5037::t_7052eba4b00947 43
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_runtime.py
+  s_fd9648b8f9b37f::t_74d477a261231f 34
+test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py
+  s_0f1608240e131b::t_18912cc747423d 17
+test/registered/unit/layers/attention/test_aiter_verify_metadata.py
+  s_ceb0b6914ee56e::t_c2c278f2587061 16
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  s_ceb0b6914ee56e::t_5b9d0aeacdba78 27
+test/registered/unit/layers/attention/test_linear_attn_config.py
+  s_fd9648b8f9b37f::t_cfbbec1bd08586 45
+test/registered/unit/layers/attention/test_triton_several_windows.py
+  s_0dd46b0183cd70::t_d92bb998faab17 47
+test/registered/unit/layers/attention/test_triton_verify_metadata.py
+  s_0dd46b0183cd70::t_b32e67afb5abba 18
+test/registered/unit/layers/moe/test_topk_routing_inputs.py
+  s_982563a78b5037::t_3ee351742e34ff 52
+test/registered/unit/layers/quantization/test_flashinfer_trtllm_fp8_fallback.py
+  s_79aa68980deb8f::t_99e95317c518c2 23
+test/registered/unit/layers/quantization/test_fp8_moe_weight_gating.py
+  s_79aa68980deb8f::t_7ad52f4a1591f0 12
+test/registered/unit/lora/test_lora_moe_inplace_unit.py
+  s_fd9648b8f9b37f::t_f0a5ffda090a71 10
+test/registered/unit/lora/test_lora_pp.py
+  s_0dd46b0183cd70::t_6edf99fd66aaf4 45
+test/registered/unit/lora/test_moe_lora_plan_tables.py
+  s_fd9648b8f9b37f::t_075404d74c7ec9 13
+test/registered/unit/managers/scheduler_components/test_request_retirer.py
+  s_fd9648b8f9b37f::t_f2540a2ffb3829 20
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  s_fd9648b8f9b37f::t_69411a1ae9a0f7 45
+test/registered/unit/managers/test_bounded_lpm.py
+  s_0dd46b0183cd70::t_0da767433b049e 17
+test/registered/unit/managers/test_bounded_lpm_v2.py
+  s_0dd46b0183cd70::t_de713b9b94c121 17
+test/registered/unit/managers/test_embed_overrides.py
+  s_982563a78b5037::t_c6d51d5c34afd9 29
+test/registered/unit/managers/test_flat_raw_top_logprobs.py
+  s_0f1608240e131b::t_533d4131180f53 63
+test/registered/unit/managers/test_lpm_opportunity.py
+  s_0dd46b0183cd70::t_f39620b38e6cd4 15
+test/registered/unit/managers/test_lpm_opportunity_equivalence.py
+  s_0f1608240e131b::t_9cb5d6db85288d 12
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  s_0dd46b0183cd70::t_0ca6a95dc6ba29 35
+test/registered/unit/managers/test_mix_with_running_mamba_track.py
+  s_fd9648b8f9b37f::t_d484e02bd5385b 29
+test/registered/unit/managers/test_mm_pad_input_tokens.py
+  s_fd9648b8f9b37f::t_e9039f8b703f34 14
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_0dd46b0183cd70::t_baa60f557e3f18 57
+test/registered/unit/managers/test_schedule_policy.py
+  s_0dd46b0183cd70::t_2bfbe8275ebca7 21
+test/registered/unit/managers/test_scheduler_health_check_signal.py
+  s_0dd46b0183cd70::t_e92e7b83ca3049 45
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_0dd46b0183cd70::t_1e71c92b4254bb 35
+test/registered/unit/managers/test_scheduler_rust_control_ack.py
+  s_0dd46b0183cd70::t_cc239253f00246 25
+test/registered/unit/managers/test_scheduler_sampling_mask_validation.py
+  s_fd9648b8f9b37f::t_adc4896927d3df 28
+test/registered/unit/managers/test_uniboost_policy.py
+  s_0dd46b0183cd70::t_5e6ff123983177 27
+test/registered/unit/mem_cache/kv/test_forward_state_slots.py
+  s_0dd46b0183cd70::t_cb2291d77fc47f 29
+test/registered/unit/mem_cache/kv/test_request_rows.py
+  s_fd9648b8f9b37f::t_d1b6e8f6a8d884 27
+test/registered/unit/mem_cache/test_dsv4_hicache_l3.py
+  s_fd9648b8f9b37f::t_90a03b3afc4898 34
+test/registered/unit/mem_cache/test_fcfs_waiting_prefix_refresh.py
+  s_0dd46b0183cd70::t_5e96d68a6e38fd 25
+test/registered/unit/mem_cache/test_fused_draft_placement.py
+  s_0dd46b0183cd70::t_b8ff15780c85fe 59
+test/registered/unit/mem_cache/test_hicache_sidecar_restore.py
+  s_0f1608240e131b::t_dc9a1c58b2fbb0 24
+test/registered/unit/mem_cache/test_linker_pool_assembler.py
+  s_ceb0b6914ee56e::t_d10d566e245e8c 29
+test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py
+  s_fd9648b8f9b37f::t_878c501d1ace3a 44
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_0f1608240e131b::t_19ea5398f12906 135
+test/registered/unit/mem_cache/test_page_unified_layout.py
+  s_fd9648b8f9b37f::t_e32d2c39552974 21
+test/registered/unit/mem_cache/test_streaming_session_unit.py
+  s_fd9648b8f9b37f::t_ed6f04aa51f29e 16
+test/registered/unit/mem_cache/test_unified_cache_linker.py
+  s_0f1608240e131b::t_7437b24d769a7d 80
+test/registered/unit/mem_cache/test_unified_hicache_transfer_lifecycle.py
+  s_0dd46b0183cd70::t_24a2fc0a77dedb 69
+test/registered/unit/mem_cache/test_unified_layout_golden.py
+  s_0dd46b0183cd70::t_88e3422db4b39b 36
+test/registered/unit/mem_cache/test_unified_radix_allocation_eviction.py
+  s_ceb0b6914ee56e::t_f7f57cb0356df0 23
+test/registered/unit/mem_cache/test_unified_window_sub_pools.py
+  s_0dd46b0183cd70::t_b877d9d0aac82a 36-37
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  s_fd9648b8f9b37f::t_ead1c73e4a2832 42
+test/registered/unit/model_executor/test_pool_configurator.py
+  s_0f1608240e131b::t_adc3aa3647693d 19
+test/registered/unit/model_loader/test_default_model_loader.py
+  s_982563a78b5037::t_b8af3f3f4610b6 17
+test/registered/unit/model_loader/test_presharded_loader.py
+  s_79aa68980deb8f::t_63ac147d8746e3 21
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_982563a78b5037::t_345553157cac66 52
+test/registered/unit/model_loader/test_weight_utils.py
+  s_982563a78b5037::t_98826af3616bfe 27
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  s_79aa68980deb8f::t_c74277b018e7c8 14
+test/registered/unit/models/test_minimax_m31_model.py
+  s_fd9648b8f9b37f::t_4ab69be63b130e 28
+test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py
+  s_982563a78b5037::t_0ebe6660101b33 54
+test/registered/unit/multimodal/test_base_processor_bad_input.py
+  s_fd9648b8f9b37f::t_b31716b5453e4e 9
+test/registered/unit/multimodal/test_gpu_feature_transport.py
+  s_0dd46b0183cd70::t_17f7fac9948dc6 14
+test/registered/unit/multimodal/test_kimi_k3_gpu_preprocess.py
+  s_fd9648b8f9b37f::t_69236b2c7c0d85 16
+test/registered/unit/multimodal/test_media_artifact_processor.py
+  s_0f1608240e131b::t_7688af48dd5ae4 20
+test/registered/unit/multimodal/test_nano_nemotron_vl_processor.py
+  s_79aa68980deb8f::t_757e548af9b856 25
+test/registered/unit/multimodal/test_pixtral_processor.py
+  s_ceb0b6914ee56e::t_7a3e26f63b6389 28
+test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py
+  s_c0281a5224b9a7::t_2bdeb05ac70b5d 5
+test/registered/unit/observability/test_crash_dump.py
+  s_fd9648b8f9b37f::t_4908185993fada 43
+test/registered/unit/parser/test_conversation.py
+  s_79aa68980deb8f::t_1cd7b42ef56973 35
+test/registered/unit/parser/test_template_manager.py
+  s_fd9648b8f9b37f::t_8406538a5ba182 21
+test/registered/unit/server_args/test_unified_memory_spec_gate.py
+  s_fd9648b8f9b37f::t_f3fa65dca4106d 37
+test/registered/unit/utils/test_hf_transformers.py
+  s_fd9648b8f9b37f::t_849df3d5aa1470 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2623fa715efd589ed9b786d98f4cfcb1584c139a",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

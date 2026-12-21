@@ -1,0 +1,32 @@
+test/manual/test_dcp94l_bootstrap.py
+  s_15f8448037f6d1::t_015c48fb59e22d 8,57-71,171-267
+  s_15ed10eb4de602::t_54bee78bd22402 268-269
+DCP94L_PLAN.md
+  s_15ed10eb4de602::t_91668b31885a5a 1281-1283,1342,1346,1348-1351,1370,1374-1382,1389,1391,1395-1399,1477-1617
+scripts/smoke_dcp94l_bootstrap.py
+  s_15ed10eb4de602::t_19e3202487a3fa 50,54,56,69-108,111-123,129,138,172,180,184,186,198-203,211-221,234,252,257,269-272,287,289-290,293,299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ea5f84a753a1abd68c6bbd334f8e434a13f65384",
+  "prompts": {},
+  "sessions": {
+    "s_15ed10eb4de602": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d0d-bdec-7980-b98d-45e5ca7f475b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

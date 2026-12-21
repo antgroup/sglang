@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/kda_replayssm_fold/kda_replayssm_fold.cuh
+  h_0eaad948cda463 2,4,6-19,43-45,223-230,246-254,283-470,502,509-511,541-543,546,569,574,578-589,591,621-623,625-640,643,645-646,649-650,652-689,691-692
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 229-230,249,252,255,258,264-265,270-271,276-277,281-283,286-288,292-294,296-298,302-304,309-310
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_cp_ag.py
+  h_0eaad948cda463 1862-1863
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 388,390,413,434,438,443-450
+python/sglang/srt/layers/layer_boundary/ops.py
+  h_0eaad948cda463 167-170,172-173
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 855-856,860-868
+python/sglang/srt/mem_cache/memory_pool.py
+  h_0eaad948cda463 891-901
+python/sglang/srt/models/glm53_draft_fp8_lm_head.py
+  h_0eaad948cda463 667-668
+python/sglang/srt/speculative/eagle_utils.py
+  h_0eaad948cda463 1167-1168
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_0eaad948cda463 1094,1108,1126,1134,1141
+test/registered/unit/layers/attention/test_glm53_v11_kda_fold.py
+  h_0eaad948cda463 617-620,640-643
+test/registered/unit/spec/test_glm53_v11_lm_head_pack.py
+  h_0eaad948cda463 339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3e205578a29e5b999c2fae35bc5e01dca09719c6",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

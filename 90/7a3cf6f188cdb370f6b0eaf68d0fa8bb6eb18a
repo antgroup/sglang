@@ -1,0 +1,35 @@
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_f5a50be0fc3a60::t_76ee43da472039 1592-1633
+python/sglang/srt/models/llama_eagle.py
+  s_f5a50be0fc3a60::t_d263a0215b3ac9 188,191
+  s_f5a50be0fc3a60::t_b210d47d4d040f 232-233,298-302,320
+  s_f5a50be0fc3a60::t_4e6b6dbdebb411 261-263,282,307
+  s_f5a50be0fc3a60::t_76ee43da472039 34-35,38,45-46,134-140,153,157,187,189-190,192,194-198,200-202,218-230,234,236-252,254-260,264-267,271-273,275-281,283-295,303-306,308-319,321,325-332
+  s_f5a50be0fc3a60::t_dc7dcc318aaf72 268-270
+  s_f5a50be0fc3a60::t_08af383bbe61c1 26,49,193,231,235,296-297
+  s_f5a50be0fc3a60::t_9b746734427358 33,36-37,199,253,274,322-324,333
+test/registered/unit/models/test_llama_eagle.py
+  s_f5a50be0fc3a60::t_cb98d50f50ccab 34-35,171-214,216-235,237-257
+  s_f5a50be0fc3a60::t_08af383bbe61c1 215
+  s_f5a50be0fc3a60::t_b8c10c92fde3ec 236
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_3aba3ff861b60a 37,62-67,159-161
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_f5a50be0fc3a60::t_e2195129210074 35-46,181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "907a3cf6f188cdb370f6b0eaf68d0fa8bb6eb18a",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

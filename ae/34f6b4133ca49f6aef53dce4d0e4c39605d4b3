@@ -1,0 +1,59 @@
+megatron/core/transformer/moe/moonep/vmm.py
+  s_4be100bc007cb8::t_11708b31d70776 3,79-81,97-101,108-113,151-153,158-160,186,189
+  s_4be100bc007cb8::t_79e22749962d71 180-183
+  s_4be100bc007cb8::t_64be141aee0c9b 135-145,172-175
+  s_4be100bc007cb8::t_c8d57a4ce847a1 1-2,4-78,82-96,102-107,114-134,146-150,154-157,161-171,176-179,184-185,187-188,190-220
+megatron/core/transformer/moe/moonep/LICENSE
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-21
+megatron/core/transformer/moe/moonep/dispatch_epilogue.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-415
+megatron/core/transformer/moe/moonep/_common.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-459
+megatron/core/transformer/moe/moonep/combine_prologue.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-599
+megatron/core/transformer/moe/moonep/inter_rank_sync.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-155
+megatron/core/transformer/moe/moonep/buffer.py
+  s_4be100bc007cb8::t_64be141aee0c9b 186,241,245,269,273,380,382,386-390,392-402,405,408-409,411
+  s_4be100bc007cb8::t_11708b31d70776 198,215,348-353,391,406
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-185,187-197,199-214,216-240,242-244,246-268,270-272,274-347,354-379,381,383-385,403-404,407,410
+megatron/core/transformer/moe/moonep/constants.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-17
+megatron/core/transformer/moe/moonep/planning.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-1280
+megatron/core/transformer/moe/dt_target_moonep.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1,19,48,74-76
+megatron/core/transformer/moe/moonep/grad_reduce.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-543
+megatron/core/transformer/moe/moonep/api.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-1208
+megatron/core/transformer/moe/moonep/__init__.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-9
+megatron/core/transformer/moe/moonep/dispatch.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-983
+tests/unit_tests/transformer/moe/test_dt_target_moonep.py
+  s_4be100bc007cb8::t_45b6b49b427287 127-130,132-133,135,151
+megatron/core/transformer/moe/README.md
+  s_4be100bc007cb8::t_79e22749962d71 581-582
+  s_4be100bc007cb8::t_45b6b49b427287 578-580,583
+megatron/core/transformer/moe/moonep/prefetch.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-738
+megatron/core/transformer/moe/moonep/combine.py
+  s_4be100bc007cb8::t_2b2841a5aa81ed 1-654
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ae34f6b4133ca49f6aef53dce4d0e4c39605d4b3",
+  "prompts": {},
+  "sessions": {
+    "s_4be100bc007cb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21fea-213b-7092-a5c3-bd62881a1275",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

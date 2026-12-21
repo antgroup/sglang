@@ -1,0 +1,48 @@
+python/sglang/srt/distributed/parallel_state.py
+  s_d6e7bb870fdc2a::t_f143973372b781 399,422,580-595,2343-2345,2424,2454,2965-2969,3097
+test/registered/attention/test_ling_csa_prefill_cp_sm100.py
+  s_d6e7bb870fdc2a::t_cc2a64187b2431 17-18,25,81,153
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 77-79,150-152
+  s_d6e7bb870fdc2a::t_f143973372b781 1-16,19-24,26-76,80,82-149,154-299
+test/registered/unit/distributed/test_pynccl_lifecycle.py
+  s_d6e7bb870fdc2a::t_f143973372b781 1-100,104-112
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 101-103
+test/registered/unit/distributed/test_parallel_state.py
+  s_d6e7bb870fdc2a::t_650302f62b7439 74,94-96,98,111,122
+  s_d6e7bb870fdc2a::t_f143973372b781 59-73,75-92,100-110,112-121,123-140
+  s_d6e7bb870fdc2a::t_cc2a64187b2431 93,97,99
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d6e7bb870fdc2a::t_cc2a64187b2431 7,10-16,34-44,48,54-55,93,151-153,159-165,167-182,186-190,209-215,219,240,245-249
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 17,45-47,49-53,85-92,166,183-185,194,216-218,220-222
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_d6e7bb870fdc2a::t_f143973372b781 1-165
+python/sglang/srt/distributed/device_communicators/pynccl.py
+  s_d6e7bb870fdc2a::t_f143973372b781 38,52,56,132-133,138,337-338,344-347,369-371,373-411
+  s_d6e7bb870fdc2a::t_9045c9d12603c5 120-124
+python/sglang/srt/environ.py
+  s_d6e7bb870fdc2a::t_650302f62b7439 354
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_d6e7bb870fdc2a::t_f143973372b781 1-326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fa3985db4a2692d887365999451b508bee2275e8",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_650302f62b7439": 17,
+    "t_9045c9d12603c5": 18,
+    "t_cc2a64187b2431": 18,
+    "t_f143973372b781": 17
+  }
+}

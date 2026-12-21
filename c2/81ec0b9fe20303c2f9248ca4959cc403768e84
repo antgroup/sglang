@@ -1,0 +1,62 @@
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2448-2457
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_4b260d30a53a95 1920-1923,3154-3169,3173,3201-3202,3204-3239,3886-3923
+python/sglang/srt/layers/attention/dsv4/sparse_prefill_utils.py
+  h_4b260d30a53a95 120
+python/sglang/srt/layers/attention/dsv4/v41_indexer/__init__.py
+  h_4b260d30a53a95 180-185
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sparse_table.py
+  h_4b260d30a53a95 526-527
+python/sglang/srt/layers/cp/bcg/dsv4_bcg.py
+  h_4b260d30a53a95 201,209-211
+python/sglang/srt/layers/cp/interleave.py
+  h_4b260d30a53a95 130-141,143-149,193-195,353-356,359-370
+python/sglang/srt/layers/moe/mega_moe.py
+  h_4b260d30a53a95 40,328,332-335
+python/sglang/srt/layers/moe/mega_moe_flydsl.py
+  h_4b260d30a53a95 24,349,353-356
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_4b260d30a53a95 4,8-10,15,22,28,83-186,198-203,208-209,213-222,225-229,234,239-249,266,273-274,277-279,281-288,358-376,383-390,397,402-403,410,412,449-462,465-468,486-488,500,504-505
+python/sglang/srt/models/deepseek_v4.py
+  h_4b260d30a53a95 208,4799-4802,4806-4809
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_4b260d30a53a95 16,38,181-216,224-230,240,433,437,439-459,571-584,596,606
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_4b260d30a53a95 992-995,997-1000,1004-1007
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_4b260d30a53a95 792-793,801-808
+python/sglang/srt/models/deepseek_v4_nextn.py
+  h_4b260d30a53a95 207-228,235-240
+python/sglang/srt/models/deepseek_v4_platform_stage.py
+  h_4b260d30a53a95 380
+python/sglang/srt/models/deepseek_v4_replay_tail.py
+  h_4b260d30a53a95 643-655,657-684,686-700
+python/sglang/srt/runtime_context.py
+  h_4b260d30a53a95 769-772,792
+python/sglang/srt/state_capturer/routed_experts.py
+  h_4b260d30a53a95 102-108
+test/registered/cp/test_cp_strategy_unit.py
+  h_4b260d30a53a95 854-939
+test/registered/unit/models/test_deepseek_moe_transport.py
+  h_4b260d30a53a95 3,5,340-863
+test/registered/unit/models/test_deepseek_v41_batch_invariance.py
+  h_4b260d30a53a95 408-470,1005-1047
+test/registered/unit/models/test_deepseek_v41_multimodal_cp.py
+  h_4b260d30a53a95 149-152,168-179
+test/registered/unit/models/test_deepseek_v4_boundary.py
+  h_4b260d30a53a95 283-531
+test/registered/unit/state_capturer/test_routed_experts_scattered_a2a.py
+  h_4b260d30a53a95 388-418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c281ec0b9fe20303c2f9248ca4959cc403768e84",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}
