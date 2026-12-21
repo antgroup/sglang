@@ -1,0 +1,23 @@
+benchmark/kernels/flash_ag_shared/route_a.py
+  s_971b57d19135fa::t_f3b3aee00cce90 96,133-138,153,218,239-267,290-292,296-302,305-306,315
+benchmark/kernels/flash_ag_shared/pipeline.py
+  s_971b57d19135fa::t_2a06ae537cf5f0 166,173-176,192
+benchmark/kernels/flash_ag_shared/shared_four.py
+  s_971b57d19135fa::t_55b8db8283346d 20,231,249-259,264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7039d9cc44f4d2c0f8d5232915359243a321f47f",
+  "prompts": {},
+  "sessions": {
+    "s_971b57d19135fa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27459-61e0-76f0-957d-600356c6b49f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

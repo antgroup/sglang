@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/moe/mega_gate.py
+  s_4a96c03a17d84c::t_6b5602ac62c12f 50-52,60-64
+  s_4a96c03a17d84c::t_7085a54471f5ae 23,66
+python/sglang/srt/layers/moe/mega_gate.py
+  s_4a96c03a17d84c::t_6b5602ac62c12f 19,33-53,58-60,108-112,157-161,248-253,270-274,278-283
+  s_4a96c03a17d84c::t_54c0a7b9194f22 4,305
+python/sglang/srt/layers/moe/mega_moe.py
+  s_4a96c03a17d84c::t_6b5602ac62c12f 489-491,547,627,666,684-685,692-695
+  s_4a96c03a17d84c::t_45bc44d7177422 696
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  s_4a96c03a17d84c::t_6b5602ac62c12f 926-946,991-997,1009-1017,1031-1036,1124-1128
+  s_4a96c03a17d84c::t_4bcdebb75c7005 480,918-925
+python/sglang/srt/layers/moe/mega_moe_sm90.py
+  s_4a96c03a17d84c::t_accdad36d7005e 86,90-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2e726b06cfa696593bee44329daa93bbfb4bf80a",
+  "prompts": {},
+  "sessions": {
+    "s_4a96c03a17d84c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a8f-d7e4-7041-9c79-41433b35d05a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ada26f30286b9": 4,
+    "t_66f51bacc8115a": 5,
+    "t_6b5602ac62c12f": 7
+  }
+}

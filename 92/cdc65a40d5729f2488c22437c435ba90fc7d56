@@ -1,0 +1,100 @@
+benchmark/glm53_flash_humming/test_prompt_lookup.py
+  h_93c0cedf8b5841 1-107
+python/sglang/srt/speculative/dflash_tree/__init__.py
+  h_93c0cedf8b5841 1
+python/sglang/srt/speculative/dflash_tree/commit.py
+  h_93c0cedf8b5841 1-56,64,65,66-71,91-104,105-112
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  h_93c0cedf8b5841 1-2,5-97,101-122,124-128,139-144,165-167,170-180,182-200,205-211,213-218,220-229,236,238,242-244,247-266,269-299,308-309,310-333,335-345,350-351,353-365,386-398,402-403,414,416-470,475
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  h_93c0cedf8b5841 1-2,5-10,11-12,21-22,23-25,50-57,59-60,63-66,75-85,92-100,115-118,125,141-150,152-153,156-157,173-185,193-197,199-202,207-210,218-219,226-238,255,260-264,337-354,371-374,377-386,388-389,392-393,440-450,471,474,475,640
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  h_93c0cedf8b5841 1647-1657
+  s_dc5f47692d0dfc::t_bf3542bc01e641 740,754-756
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  h_93c0cedf8b5841 1-192
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  h_93c0cedf8b5841 1-162,163-239,241,243,245-246,248-251,258-264,266-338
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  h_93c0cedf8b5841 1-299,301-316
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_93c0cedf8b5841 3266-3271,3461-3462,4154-4155,4158-4167,4169
+python/sglang/srt/mem_cache/index_key_cache.py
+  h_93c0cedf8b5841 45,48
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  h_93c0cedf8b5841 74,168-178,326-328,372-379,411,452-466,468-470,577
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  h_93c0cedf8b5841 83,136-139,284,366,372-376,386,415,417-420
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_93c0cedf8b5841 1241-1325,1327,1328-1356
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_93c0cedf8b5841 1355,1402,1406-1407
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_93c0cedf8b5841 1074-1098,1200-1212,1225,1226,1227,1277-1278
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_93c0cedf8b5841 206
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_dc5f47692d0dfc::t_5d601e71e11896 375-376,378-381,383-384,1267-1270,1374-1379,1644-1648
+python/sglang/srt/speculative/dflash_info.py
+  s_dc5f47692d0dfc::t_603b1e04bf17e5 3,19,50-52,67-68,123-126
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_dc5f47692d0dfc::t_8be9aca19d8133 228-229,231,619,650,660,1844,2321,2327,2346,2349-2350,2373-2374,2376-2377,2379,2387,2461-2469,2554-2559,2595-2596,2598-2600,2627,2630-2631
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_dc5f47692d0dfc::t_457f5d49384d76 1-10,15-49,53-57,73-76,77-88,92-125,136-137,139-140
+  s_dc5f47692d0dfc::t_921cdd4c1251c5 50-52,126-132,134-135,138,141
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_db7ec08135fc0e 1446-1449,1451-1453
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_dc5f47692d0dfc::t_77acbfd63df8b1 335-337
+python/sglang/srt/layers/quantization/humming.py
+  s_dc5f47692d0dfc::t_8ce6b5dc0d4867 1305-1311,1313
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_dc5f47692d0dfc::t_3c1c64cc623178 68-71,73-74,76-78
+python/sglang/kernels/ops/moe/glm53_router288.py
+  s_dc5f47692d0dfc::t_f6b9d46c4ed842 11-15,41-55,105,109,180,216,230-241,259
+python/sglang/srt/models/deepseek_v2.py
+  s_dc5f47692d0dfc::t_f06b6df22e5c35 1089,1095-1096,1108,1113,1125-1131,1133-1136,1138,1141-1158,1195-1196,1198-1212,1221-1222,1231-1232
+test/registered/kernels/ops/moe/test_glm53_router288_topk.py
+  s_dc5f47692d0dfc::t_972a74c17468a5 178-180,217-239
+test/registered/attention/test_dflash_rope_window.py
+  s_dc5f47692d0dfc::t_c11f5c05035224 1-58
+python/sglang/srt/entrypoints/engine.py
+  s_19f72065af5d15::t_041fcc23589690 865,888-889
+python/sglang/srt/entrypoints/tp_context_warmup.py
+  s_19f72065af5d15::t_6608d74a2d72ff 1-70
+python/sglang/srt/environ.py
+  s_19f72065af5d15::t_2deddd2c42ec53 361
+python/sglang/srt/managers/scheduler.py
+  s_19f72065af5d15::t_7048741e2a71d3 1738-1745
+test/registered/unit/entrypoints/test_tp_context_warmup.py
+  s_19f72065af5d15::t_bd7522436652d2 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "92cdc65a40d5729f2488c22437c435ba90fc7d56",
+  "prompts": {},
+  "humans": {
+    "h_93c0cedf8b5841": {
+      "author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_19f72065af5d15": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282a2-6008-7fa0-b57d-44e398110b04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

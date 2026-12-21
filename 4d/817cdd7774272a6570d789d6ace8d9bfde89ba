@@ -1,0 +1,47 @@
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_8d504324b417bd::t_8f8572aa06f76b 953
+megatron/core/transformer/moe/shared_expert_overlap.py
+  s_8d504324b417bd::t_2d071e8af8f5f6 78-82
+  s_8d504324b417bd::t_fedfadfffa5d19 75-77
+  s_8d504324b417bd::t_8b5b0981bf7fa0 83-85
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_8d504324b417bd::t_2f924356a9c0bf 563,565
+megatron/core/transformer/moe/moe_layer.py
+  s_8d504324b417bd::t_2d071e8af8f5f6 243-245,963-969,977-982,1015-1029
+  s_8d504324b417bd::t_6948eebcee2ee5 240-242
+  s_8d504324b417bd::t_bfbcad50d7dc36 1030
+tests/unit_tests/transformer/moe/test_fused_moe_latent_distributed.py
+  s_8d504324b417bd::t_302ee59d45b60c 3,7,584-585,587-596,602-616,623-630,635-654,656,682,688,692-693,779-792
+  s_8d504324b417bd::t_199a2045a8fd89 581-583,586,597-601,617-622,631-634,683-687,689-691,795
+  s_8d504324b417bd::t_74d2326d64d68b 793-794
+megatron/core/transformer/moe/fused_a2a.py
+  s_8d504324b417bd::t_2d071e8af8f5f6 779-782
+  s_8d504324b417bd::t_3fcef53f7f5d42 974-977
+  s_8d504324b417bd::t_bbc3dbddc231ca 945,1077
+  s_8d504324b417bd::t_2cc1129f2777c4 778
+  s_8d504324b417bd::t_6be8774832a68a 783
+  s_8d504324b417bd::t_06f3b6b048601a 1078-1079
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_8d504324b417bd::t_e174e5d297e325 137-166,267-275
+  s_8d504324b417bd::t_af90c0faf14f1d 27,57,66-121,127,188-266
+  s_8d504324b417bd::t_3fcef53f7f5d42 172-174
+  s_8d504324b417bd::t_2d5ba023a7cc6f 21-22,25,122-126,128-136,167-171,175-187,276-315
+megatron/core/transformer/moe/deepep_overlap.py
+  s_8d504324b417bd::t_b82dfc439ac69a 174-198,279-282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4d817cdd7774272a6570d789d6ace8d9bfde89ba",
+  "prompts": {},
+  "sessions": {
+    "s_8d504324b417bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2505e-7328-7fe2-bab0-cab31aa1c220",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

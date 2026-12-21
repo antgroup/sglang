@@ -1,0 +1,43 @@
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_17d34898ca0204::t_c4d219f54667c1 8
+python/sglang/launch_server.py
+  s_17d34898ca0204::t_a2355040cea2e7 78
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_17d34898ca0204::t_a095324f61d8ac 327-334
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_17d34898ca0204::t_c8f051f17e3150 11
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_17d34898ca0204::t_2f5fd30f89c586 9,1444-1448,1457-1459
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_17d34898ca0204::t_8dcfa297f0425a 13
+python/sglang/srt/layers/quantization/humming.py
+  s_17d34898ca0204::t_206d57672f6825 14
+python/sglang/srt/mem_cache/index_key_cache.py
+  s_17d34898ca0204::t_a6079e5244a041 9
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_17d34898ca0204::t_fb09200de58647 39
+python/sglang/srt/models/deepseek_v2.py
+  s_17d34898ca0204::t_feb5d8fe0ec84e 33
+python/sglang/srt/speculative/dflash_tree/config.py
+  s_17d34898ca0204::t_d552fdfb6277be 1,11-36,41,43
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_17d34898ca0204::t_552b5cb6f25be1 10
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_17d34898ca0204::t_21ec7702357c8f 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "16f5f9e1ac140a3cccfb88a47667ebb102aeb6a2",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  h_1f940cd96f2dab 1-108
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 530-534
+python/sglang/srt/layers/communicator.py
+  h_1f940cd96f2dab 735-738
+python/sglang/srt/layers/ling_gemm_out.py
+  h_1f940cd96f2dab 1-40
+python/sglang/srt/layers/ling_prefill_norm.py
+  h_1f940cd96f2dab 1-180
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  h_1f940cd96f2dab 33,314-323,616-624,1044-1059
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 27,1104-1181,1353,1435
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 79,2652,2765-2782,2788-2792,2803-2810,2828-2854,2995-3001,3093-3176,3525-3530,3551
+test/manual/attention/test_ling_prefill_norm_sm90.py
+  h_1f940cd96f2dab 1-91
+test/registered/unit/layers/test_ling_prefill_nvls_pipeline.py
+  h_1f940cd96f2dab 1-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1010d752670750454f30b6cbe9bb87b42f67aa9a",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
