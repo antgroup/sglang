@@ -1,0 +1,50 @@
+megatron/training/arguments.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 4093-4095
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 181
+docs/moe_scheduler_ultraep.md
+  s_92e0558f6a4089::t_7b95a69cd769c6 33-61,74-75
+megatron/core/transformer/moe/ultraep_overlap.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 109
+megatron/training/training.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 86-89,1864-1865,2539,4040
+tests/unit_tests/distributed/test_distributed_data_parallel.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 67-83
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 78
+tests/unit_tests/test_training_log_hooks.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 158-206
+megatron/core/distributed/distributed_data_parallel.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 4,162-168,709
+megatron/core/transformer/transformer_config.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 1471-1476,2620-2626
+megatron/training/yaml_arguments.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 420
+megatron/training/training_log_hooks.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 48-64
+megatron/core/transformer/moe/ultraep_layer.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 36,57-126,134,202,303-304,316-332
+  s_92e0558f6a4089::t_8c1441fe18d80a 333
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 220
+megatron/core/transformer/moe/moe_layer.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 900,1087,1406,1440,1557,1605,1639,1699,1739,1749
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  s_92e0558f6a4089::t_7b95a69cd769c6 14,324-397,522,677
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2a9284b2d50eea46eb5b7cda6c2e17871caed2dc",
+  "prompts": {},
+  "sessions": {
+    "s_92e0558f6a4089": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2303f-2e65-7570-877e-88482c65b939",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ningyi <wangrao.wang@antgroup.com>"
+    }
+  }
+}

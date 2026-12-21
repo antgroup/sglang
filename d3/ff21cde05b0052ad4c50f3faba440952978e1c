@@ -1,0 +1,33 @@
+megatron/core/extensions/transformer_engine.py
+  s_07faef4b4e6257::t_a197205c12169f 1034,1145
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_07faef4b4e6257::t_a197205c12169f 35,165-178,181-184,186-189,345-383
+  s_07faef4b4e6257::t_70b481c2dbb948 384-385
+  s_07faef4b4e6257::t_00dd1096c738a3 36
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_07faef4b4e6257::t_a197205c12169f 131-143,155-200,284,291-301,329,358
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_07faef4b4e6257::t_a197205c12169f 8,96-99,114,1459,1736-1746,1749-1757,1850-1853,1882-1883,1886-1888,1895-1896,1903-1904,1953-1971,1973-1974,1976-2000,2001-2016,2018-2019,2085-2086,2101
+  s_07faef4b4e6257::t_00dd1096c738a3 1060,1747-1748,1905,1907-1918,2017,2020,2084
+  s_07faef4b4e6257::t_0f391ee95933a3 1972,1975
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_07faef4b4e6257::t_a197205c12169f 6463-6467,6505
+tests/unit_tests/extensions/test_dsa_cp_schedule.py
+  s_07faef4b4e6257::t_a197205c12169f 1-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d3ff21cde05b0052ad4c50f3faba440952978e1c",
+  "prompts": {},
+  "sessions": {
+    "s_07faef4b4e6257": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1346f-e7f9-7a00-8cfe-52b8819f7372",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

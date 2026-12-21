@@ -1,0 +1,23 @@
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  s_1c0bef6c3463a3::t_fc6c6d822bd53b 800-822,824-832,891,927-934,1017
+test/registered/kernels/ops/gemm/bench_v24_swapab_split2.py
+  s_1c0bef6c3463a3::t_6d2e63b3aa8777 1-120
+test/registered/kernels/ops/gemm/test_wave7_h20_swapab_split_v5.py
+  s_1c0bef6c3463a3::t_02f8340acd61d5 272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d9588891a1354fd2fe2e0f75ddab59708e05c46",
+  "prompts": {},
+  "sessions": {
+    "s_1c0bef6c3463a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2683c-0e79-7612-aaf3-bef758a4dd65",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

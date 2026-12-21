@@ -1,0 +1,55 @@
+test/registered/unit/spec/test_ngram_mask.py
+  s_54c5c0a766cacd::t_15b79021770ed4 26,35-40
+python/sglang/srt/speculative/cpp_ngram/ngram_corpus.py
+  s_54c5c0a766cacd::t_15b79021770ed4 4,11-17,42,115,123-152
+python/sglang/srt/managers/overlap_utils.py
+  s_54c5c0a766cacd::t_15b79021770ed4 34-35,225,234,240,242-246,252,261,382-384,429,584-586,589,635-636,857-859
+python/sglang/kernels/jit/csrc/ngram_corpus/ngram_corpus_ffi.cpp
+  s_54c5c0a766cacd::t_15b79021770ed4 77
+python/sglang/kernels/jit/csrc/ngram_corpus/ngram.h
+  s_54c5c0a766cacd::t_15b79021770ed4 31
+test/registered/unit/spec/test_ngram_corpus.py
+  s_54c5c0a766cacd::t_15b79021770ed4 17,513-572,617-624,626-633,635-643,645-647,683,694-701,1012-1018,1022-1025,1065-1076
+python/sglang/srt/speculative/ngram_precompute.py
+  s_54c5c0a766cacd::t_15b79021770ed4 1-2,4,6-7,10-11,18-19,21,26-30,32,43,53,55,57,65-66,89,99,109,120-127,132,144,146-153,158-527
+python/sglang/kernels/ops/speculative/ngram_corpus.py
+  s_54c5c0a766cacd::t_15b79021770ed4 100,102,105-106,110,121-124,132,148,155
+python/sglang/kernels/ops/speculative/spec_tree.py
+  s_54c5c0a766cacd::t_15b79021770ed4 51,58,69-70,105,109,111,128-136,138-139,141-144,146-147,151,154
+python/sglang/kernels/jit/csrc/ngram_corpus/ngram.cpp
+  s_54c5c0a766cacd::t_15b79021770ed4 47-52,55-57,60-74,77,80-89,92,361-362,365,382-383,387,392-393,395,408,436
+python/sglang/kernels/jit/csrc/ngram_corpus/trie.cpp
+  s_54c5c0a766cacd::t_15b79021770ed4 5,18-69,393,395-399,406,408-412
+python/sglang/srt/speculative/ngram_info.py
+  s_54c5c0a766cacd::t_15b79021770ed4 29,49-50,52
+python/sglang/kernels/jit/csrc/ngram_corpus/suffix_automaton.cpp
+  s_54c5c0a766cacd::t_15b79021770ed4 4,16-67,342,344-348,354,356-360
+python/sglang/srt/managers/scheduler.py
+  s_54c5c0a766cacd::t_15b79021770ed4 6414
+python/sglang/srt/speculative/ngram_worker.py
+  s_54c5c0a766cacd::t_15b79021770ed4 2-3,39-40,63,98-103,149-155,202-206,256,314-320,328-329,331-337,431-436,439-448,450-451,453,470,472,541-549,551,553-557,559-560,563,565-566,570-589,592-599,601,603-607,610,613-618,708
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1919d03ee214fbbc3133dea915c8cfc434b7d7ec",
+  "prompts": {},
+  "sessions": {
+    "s_54c5c0a766cacd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ed480-e716-7d90-9189-96688f9eb54f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_15b79021770ed4": 1,
+    "t_2e8870e87ed25b": 1,
+    "t_a1cb84da251ac4": 1,
+    "t_a6536e704aea4e": 1,
+    "t_c310f6478e907e": 1,
+    "t_e856796c84f3ba": 1
+  }
+}

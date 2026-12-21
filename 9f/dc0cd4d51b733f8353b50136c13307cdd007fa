@@ -1,0 +1,41 @@
+python/sglang/srt/managers/scheduler.py
+  s_17d34898ca0204::t_98030a7ae7dc51 1037-1041
+python/sglang/srt/model_executor/model_runner.py
+  s_17d34898ca0204::t_98030a7ae7dc51 1473-1502,1810-1817,1829-1830,1832-1833,1855,1860
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_17d34898ca0204::t_1bf2158537f546 38,41-44,48-50
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_17d34898ca0204::t_1bf2158537f546 356,359-360
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_17d34898ca0204::t_98030a7ae7dc51 226,344-348,386,391-393
+python/sglang/dflash_config.py
+  s_17d34898ca0204::t_98030a7ae7dc51 15-16
+python/sglang/srt/mem_cache/allocation_sizing.py
+  s_17d34898ca0204::t_98030a7ae7dc51 3,55-58
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_17d34898ca0204::t_1bf2158537f546 353,704-708,1831,1843-1845,2305,2311-2320,2325,2329-2343,2361,2367,2380-2383,2435-2448,2567-2575,2638,2652,2658,2676
+python/sglang/srt/mem_cache/memory_pool.py
+  s_17d34898ca0204::t_98030a7ae7dc51 797-807,821
+python/sglang/srt/speculative/dflash_info.py
+  s_17d34898ca0204::t_98030a7ae7dc51 110-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9fdc0cd4d51b733f8353b50136c13307cdd007fa",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1bf2158537f546": 1638,
+    "t_98030a7ae7dc51": 1638
+  }
+}

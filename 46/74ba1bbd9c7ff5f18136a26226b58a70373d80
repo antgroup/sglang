@@ -1,0 +1,34 @@
+python/sglang/srt/entrypoints/warmup.py
+  h_a106f9ff26c4f1 348-352
+python/sglang/srt/environ.py
+  h_a106f9ff26c4f1 1328-1329
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_a106f9ff26c4f1 752-768,1208-1212
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  h_a106f9ff26c4f1 83-86
+python/sglang/srt/managers/io_struct.py
+  h_a106f9ff26c4f1 2137-2138
+python/sglang/srt/managers/scheduler.py
+  h_a106f9ff26c4f1 6175-6188
+python/sglang/srt/model_executor/model_runner_components/mm_memory.py
+  h_a106f9ff26c4f1 82-112
+test/registered/unit/entrypoints/test_glm5_prefill_warmup.py
+  h_a106f9ff26c4f1 128,526-566
+test/registered/unit/layers/attention/linear/kernels/test_kda_flashinfer_prefill.py
+  h_a106f9ff26c4f1 11,16-21,27-28,182-238
+test/registered/unit/managers/test_continue_generation_completion.py
+  h_a106f9ff26c4f1 73
+test/registered/unit/managers/test_scheduler_pause_generation.py
+  h_a106f9ff26c4f1 857-938
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4674ba1bbd9c7ff5f18136a26226b58a70373d80",
+  "prompts": {},
+  "humans": {
+    "h_a106f9ff26c4f1": {
+      "author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}

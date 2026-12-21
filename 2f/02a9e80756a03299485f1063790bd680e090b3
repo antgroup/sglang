@@ -1,0 +1,48 @@
+megatron/training/yaml_arguments.py
+  s_65b01b634cb143::t_8a8bb779afca8d 426,431-434
+tests/unit_tests/transformer/moe/test_fused_moe_chunked_backward.py
+  s_65b01b634cb143::t_8a8bb779afca8d 179-180,195,197
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_65b01b634cb143::t_8a8bb779afca8d 150-151
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_65b01b634cb143::t_8a8bb779afca8d 1-105
+megatron/core/transformer/transformer_config.py
+  s_65b01b634cb143::t_8a8bb779afca8d 665-666,668-669,674,2117,2119-2120,2123-2124,2129
+megatron/core/transformer/moe/moe_layer.py
+  s_65b01b634cb143::t_8a8bb779afca8d 1329-1331
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_65b01b634cb143::t_8a8bb779afca8d 342-343,349-350,354-355,366-377,443-495,505-507,509-510,577,801-802,854,860-862,866-872,896-898,902,921-924,940-954,1019-1020,1025-1028,1070-1075,1077-1078,1118-1120,1125-1132,1138,1143-1145,1148-1149,1159,1168,1173-1175,1178,1180,1285,1308,1416-1418,1428,1432-1436
+megatron/training/arguments.py
+  s_65b01b634cb143::t_8a8bb779afca8d 3999-4003
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  s_65b01b634cb143::t_8a8bb779afca8d 129-131,134,140-144
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_65b01b634cb143::t_8a8bb779afca8d 113-212,280,289,409-411,418-426,428,496,500-506,570
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_65b01b634cb143::t_8a8bb779afca8d 198-199,222-231,233,243,250-252,263-269,280,336,356,359-360,660-661,664-667,702,764-766,977-981,991-994,1027-1034,1293-1297,1422,1425-1426,1428,1487,1492-1540,1554,1602-1603,1606,1614-1615,1622-1625
+megatron/core/transformer/moe/experts.py
+  s_65b01b634cb143::t_8a8bb779afca8d 1966-1969,2177,2204,2209-2214,2299-2304,2313-2323,2327-2330
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_65b01b634cb143::t_e9fd0d49b793f6 129
+  s_65b01b634cb143::t_8a8bb779afca8d 1,5,14-15,28,30-32,42,44-46,48-66,90-94,119-126,133,135
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_65b01b634cb143::t_8a8bb779afca8d 37-39,82-84,86,88,220
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_65b01b634cb143::t_8a8bb779afca8d 43,71,76,89,92-95,100,147-150,154,160-164,240-244,248,295-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2f02a9e80756a03299485f1063790bd680e090b3",
+  "prompts": {},
+  "sessions": {
+    "s_65b01b634cb143": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca06-31e5-7e62-9bea-140fb0bcb3cf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

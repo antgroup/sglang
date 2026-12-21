@@ -1,0 +1,38 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_0cfdde98a50013::t_5bb701de416d5e 340,489,498-514,703,739,747-757,808,1673-1756
+  s_0cfdde98a50013::t_e998088bfc26c6 1757
+python/sglang/srt/models/bailing_moe_v3.py
+  s_0cfdde98a50013::t_5bb701de416d5e 100-104,1154-1168,1273-1287,4425-4432,4470-4489
+  s_0cfdde98a50013::t_9578cfe9d2ef0a 4490-4495
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_0cfdde98a50013::t_e3258e979926d1 8-9,21-36
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  s_0cfdde98a50013::t_5accb97c8b545a 1529-1530,1587-1671
+python/sglang/kernels/ops/moe/powlu.py
+  s_0cfdde98a50013::t_28966b77866f7d 103-134
+python/sglang/srt/environ.py
+  s_0cfdde98a50013::t_0b5deb92505aa0 1024-1027
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_0cfdde98a50013::t_1cff31ef69b787 1,56-77,195-196,209-212,225-230,237-243
+python/sglang/srt/runtime_context.py
+  s_0cfdde98a50013::t_c2f7079ad8d835 511-512,532-533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1306ab89440dba8e532ffacbae49206b841996dd",
+  "prompts": {},
+  "sessions": {
+    "s_0cfdde98a50013": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e73-2461-7793-87d5-990f91829b51",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5bb701de416d5e": 26
+  }
+}

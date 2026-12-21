@@ -1,0 +1,58 @@
+megatron/core/transformer/moe/moe_layer.py
+  s_c17a1ef0cb2088::t_9e60543d79b601 1002-1003,1012-1013
+  s_c17a1ef0cb2088::t_7a61d33e5ff240 999-1001,1004-1011,1014-1021
+megatron/core/transformer/moe/grad_buffer.py
+  s_c17a1ef0cb2088::t_b19e20e7d4529d 1-11,13,15-21,23,30,76,79,81-83,85-86,90-98,104-108
+  s_c17a1ef0cb2088::t_69d3f76af665b6 67-70
+  s_c17a1ef0cb2088::t_9e60543d79b601 12,14,22,24-29,31-66,71-75,77-78,80,84,87-89,99-103
+  s_c17a1ef0cb2088::t_197f08aa886ecc 109-132
+megatron/core/transformer/moe/experts.py
+  s_c17a1ef0cb2088::t_7a61d33e5ff240 1087,1202-1241
+  s_c17a1ef0cb2088::t_b19e20e7d4529d 3121-3157
+  s_c17a1ef0cb2088::t_e27bba34d5ab0d 3217-3218,3234-3236,3295-3297,3313-3316,3322-3324,3327-3329
+  s_c17a1ef0cb2088::t_0fb2177d63f781 3158-3159
+tests/unit_tests/transformer/moe/test_bf16_grad_buffer_producers.py
+  s_c17a1ef0cb2088::t_bd34f656cbe4ca 51-53
+  s_c17a1ef0cb2088::t_180b631b38b5df 40,50
+  s_c17a1ef0cb2088::t_7b7a097ad87e08 1-39,41-49,54-102
+megatron/core/transformer/moe/fused_a2a.py
+  s_c17a1ef0cb2088::t_6e64ffdd9525be 948,1304
+  s_c17a1ef0cb2088::t_9e64c3ce08f6d9 1028,1327
+  s_c17a1ef0cb2088::t_9efdeac620dd56 949-952,1029-1035,1305-1308,1328-1334
+megatron/core/transformer/moe/grouped_mlp_chunked.py
+  s_c17a1ef0cb2088::t_9e60543d79b601 24-28,159-161,172-173,175-176,180,197-198
+  s_c17a1ef0cb2088::t_b19e20e7d4529d 1-23,29-158,162-171,174,177-179,181-196,199-232
+megatron/core/transformer/moe/permute_functions.py
+  s_c17a1ef0cb2088::t_182db9dbdc53e8 289
+  s_c17a1ef0cb2088::t_aa99898f16e2a5 339,344
+  s_c17a1ef0cb2088::t_6223813f58b317 290-293,340-343,345-346
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_chunk.py
+  s_c17a1ef0cb2088::t_d2bc44ea253724 480-517
+  s_c17a1ef0cb2088::t_b0b03a70c96f15 81,212-254,274-309
+  s_c17a1ef0cb2088::t_7aee124ff1c03a 175-176,312-345,557-597,599-621
+  s_c17a1ef0cb2088::t_a1ca6492f6ebd3 82,209
+  s_c17a1ef0cb2088::t_bd34f656cbe4ca 255-273,440-441
+  s_c17a1ef0cb2088::t_cce88a11093b6d 622-658
+  s_c17a1ef0cb2088::t_171481ba2a67ff 48-50,310-311,346-439,442-479
+  s_c17a1ef0cb2088::t_711f4417a2e0c1 518-556,598
+  s_c17a1ef0cb2088::t_eeedc42c2aaffd 1-47,51-80,83-174,177-208,210-211
+  s_c17a1ef0cb2088::t_3068fd035f390b 659-689
+megatron/core/transformer/moe/moe_utils.py
+  s_c17a1ef0cb2088::t_197f08aa886ecc 556-564
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eff18697386af2a0f3d2fba9727dfadd690a9b51",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

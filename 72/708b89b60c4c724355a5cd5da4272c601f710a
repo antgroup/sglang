@@ -1,0 +1,26 @@
+components/atorch/dev/scripts/build_and_install.sh
+  s_5914e55bf33101::t_eb2c1eda788733 5,10,22-25,48-55
+dockerfile/Dockerfile.x86_64
+  s_5914e55bf33101::t_eb2c1eda788733 134,136
+install.sh
+  s_5914e55bf33101::t_eb2c1eda788733 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "72708b89b60c4c724355a5cd5da4272c601f710a",
+  "prompts": {},
+  "sessions": {
+    "s_5914e55bf33101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af1-c00f-7dd2-8036-ffcef4609d3c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_eb2c1eda788733": 24
+  }
+}

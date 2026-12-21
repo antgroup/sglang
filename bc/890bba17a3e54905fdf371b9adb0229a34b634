@@ -1,0 +1,41 @@
+test/registered/unit/plugins/test_forward_hot_reload_plugin.py
+  s_c818f598bd5972::t_71ca25da4c24a4 36-40,127-133
+test/registered/unit/npu/dsv4/test_npu_dsv4_memory_pool.py
+  s_c818f598bd5972::t_f59c884ddef65c 11,17,82-94,97
+python/sglang/test/temp.py
+  s_c818f598bd5972::t_71ca25da4c24a4 4-6,59-65
+test/registered/unit/models/test_deepseek_pp_mtp_embedding.py
+  s_c818f598bd5972::t_154147c25a407f 51
+  s_c818f598bd5972::t_f59c884ddef65c 9
+test/registered/unit/multimodal/test_processor_async_call_sites.py
+  s_c818f598bd5972::t_eb943c3162d596 54,80
+test/registered/unit/test_aci_flashinfer_cache.py
+  s_c818f598bd5972::t_7dda3921207d65 45-48,52,59
+test/registered/unit/multimodal/test_deepseek_ocr_processor.py
+  s_c818f598bd5972::t_f59c884ddef65c 7
+  s_c818f598bd5972::t_eb943c3162d596 267,282
+test/registered/unit/entrypoints/test_rust_server_dp_ports.py
+  s_c818f598bd5972::t_154147c25a407f 244-247,252,290
+test/registered/unit/layers/quantization/test_compressed_tensors_wna16_moe_gelu.py
+  s_c818f598bd5972::t_7dda3921207d65 25,113,121
+test/registered/unit/layers/moe/test_fused_moe_common_utils.py
+  s_c818f598bd5972::t_7dda3921207d65 87,94-96
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_c818f598bd5972::t_59c9b958e74e17 20,170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc890bba17a3e54905fdf371b9adb0229a34b634",
+  "prompts": {},
+  "sessions": {
+    "s_c818f598bd5972": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a14-7cb3-7351-af62-bc8edeff79f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

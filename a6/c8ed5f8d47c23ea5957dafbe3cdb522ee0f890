@@ -1,0 +1,33 @@
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_e70134d84e641a::t_10624b3d11f587 87-100,283-286,295,305-312
+  s_e70134d84e641a::t_0126445faafa1b 313-314
+megatron/core/transformer/moe/dy_offload_buffer.py
+  s_e70134d84e641a::t_83eb084c681a9e 34-35,38-39
+megatron/training/arguments.py
+  s_e70134d84e641a::t_83eb084c681a9e 4131-4133
+megatron/core/transformer/transformer_config.py
+  s_e70134d84e641a::t_83eb084c681a9e 739-741,2359-2360,2363-2366
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_e70134d84e641a::t_10624b3d11f587 84-85
+  s_e70134d84e641a::t_8ababef26b8962 86-87
+  s_e70134d84e641a::t_83eb084c681a9e 73,77-82
+  s_e70134d84e641a::t_c1cc2c3e926b18 83
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_e70134d84e641a::t_10624b3d11f587 46-48,67,87-88,140-144,149,151-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a6c8ed5f8d47c23ea5957dafbe3cdb522ee0f890",
+  "prompts": {},
+  "sessions": {
+    "s_e70134d84e641a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2116d-7313-7af2-93de-399ab911bfd0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}
