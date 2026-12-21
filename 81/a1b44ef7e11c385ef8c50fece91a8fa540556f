@@ -1,0 +1,39 @@
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_92eace4103ace9::t_03f1fc11e9b076 36,78,101,326,338-356
+  s_92eace4103ace9::t_d4258495d8b811 357-358
+megatron/core/extensions/sparse_attention/dsa_global_kl_loss.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 298
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 4629-4633
+tests/test_dsa_determinism.py
+  s_92eace4103ace9::t_d8403708e716c4 49-51,55-56,58,60,104,108-109,1305-1306,1308,1319,1367,1369,1478-1483
+  s_92eace4103ace9::t_111836ad9d25df 1484-1485
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 24-26
+megatron/core/extensions/sparse_attention/cudnn_pooling.py
+  s_92eace4103ace9::t_515fd4a97d0fc3 308-309
+megatron/training/arguments.py
+  s_92eace4103ace9::t_515fd4a97d0fc3 2778-2780
+tests/test_dsa_global_kl_integration.py
+  s_92eace4103ace9::t_d8403708e716c4 217-247
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_86d702ddf100bf 6325-6337,6355,6357,6360-6366,6373-6374,6381-6383
+tests/test_dsa_multimodal_rope.py
+  s_92eace4103ace9::t_94003685eda88a 281-282,287-294,302-304,307-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "81a1b44ef7e11c385ef8c50fece91a8fa540556f",
+  "prompts": {},
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

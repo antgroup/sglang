@@ -1,0 +1,32 @@
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  s_6843e049b60e81::t_cb310d61d388b0 104,108,115
+  s_6843e049b60e81::t_a97c8384e20918 105-107
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_6843e049b60e81::t_a97c8384e20918 587-589
+  s_6843e049b60e81::t_6e11267d93d037 560-564,567-568,575-578,581-582,586,590-593,595
+  s_6843e049b60e81::t_7ab2ce608150da 583-584
+python/sglang/srt/utils/prefill_hidden.py
+  s_6843e049b60e81::t_6e11267d93d037 1,62-64,75,77
+test/registered/unit/managers/test_prefill_hidden_chunks.py
+  s_6843e049b60e81::t_0d818517aeaf4e 224-240
+  s_6843e049b60e81::t_cb310d61d388b0 203,206-210,221,242-243,255-256,259-260,268,276-278,280,293,301,307-317,328,342,351-354,357,381-382,384-391,394,404-407,410,428,431-433,457
+  s_6843e049b60e81::t_baecae07ed12a1 281
+python/sglang/srt/managers/schedule_batch.py
+  s_6843e049b60e81::t_6e11267d93d037 1482,1799-1800
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2e3c85da1c41828fbf379a037fd71c955325d958",
+  "prompts": {},
+  "sessions": {
+    "s_6843e049b60e81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21690-9ba2-7423-8787-172d97c3b62d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  }
+}

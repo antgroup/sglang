@@ -1,0 +1,31 @@
+python/sglang/srt/managers/schedule_batch.py
+  s_c4cb603d35bc5d::t_aea2f4782e3d28 3119-3141,3159-3166
+python/sglang/srt/managers/scheduler.py
+  s_c4cb603d35bc5d::t_9eb8ab839cd6c7 213,1203-1212,3464,3500-3517,3688-3691,3706-3739
+python/sglang/srt/sampling/penaltylib/orchestrator.py
+  s_c4cb603d35bc5d::t_71ead395909add 4,47-61
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_c4cb603d35bc5d::t_97183add307f59 324-331
+python/sglang/srt/server_args.py
+  s_c4cb603d35bc5d::t_a2521fea73e82f 1079-1083
+test/manual/chunked_prefill/test_scripted_special_case.py
+  s_c4cb603d35bc5d::t_fece9f8d928304 5-8,21,23,719-920
+test/registered/unit/managers/test_schedule_batch_out_of_place.py
+  s_c4cb603d35bc5d::t_8539da73e82697 5,15-20,172-377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9f8471ea9ba38763706ff9dbc445f459ef3a5213",
+  "prompts": {},
+  "sessions": {
+    "s_c4cb603d35bc5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c388-d41a-7a20-9572-ac6b34f59b03",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "清声 <fw222241@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+python/sglang/test/pool_configurator_fixtures.py
+  s_a94c81f18acb66::t_fab2583b22e196 121
+  s_a94c81f18acb66::t_b5aa97d67051a1 1-120,122-196
+test/registered/unit/managers/test_output_streamer_customized_info.py
+  s_a94c81f18acb66::t_5c9e774f178e2e 651-652,701,744-750,753-754,756-757,759-763,765-770,794,1001
+python/sglang/srt/sampling/sampling_params_pool.py
+  s_a94c81f18acb66::t_6e64750c07e08a 177,207-210
+.github/workflows/release-docker-runtime.yml
+  s_a94c81f18acb66::t_fab2583b22e196 5,19,52,55
+  s_a94c81f18acb66::t_44ead22cd2c5f5 4
+test/registered/unit/npu/mem_cache/test_kv_cache_configurator_npu_indexer.py
+  s_a94c81f18acb66::t_5c9e774f178e2e 29-35,40,54,56,59,61,63-65,69-70,72-73,78-79,83-96,204,218-219,224,265,271,276,299,335,353,385,410,413,441,448,484
+  s_a94c81f18acb66::t_4dec4ec4b7a5ee 42-45,49
+  s_a94c81f18acb66::t_252fbc4c1985e9 57,71
+  s_a94c81f18acb66::t_4f87a82896dc28 36-39,41,46-48,50-53,55,58,60,62,66-68,74-77,80-82,105,168,174,177,217,289,295,304-305,308,313,320,326-327,330-331,348,361,440,447,456,475,499,506,513,533
+  s_a94c81f18acb66::t_66147eaaef3de9 97-99,102-104
+  s_a94c81f18acb66::t_1ad22c02cfbb82 106-108,165-167
+  s_a94c81f18acb66::t_9a37e36dfb0317 169-173
+  s_a94c81f18acb66::t_a3cf71fec92f8f 175-176
+  s_a94c81f18acb66::t_be7a2f08d0171e 178-180,201-203
+  s_a94c81f18acb66::t_acf6409a63aec0 205-207,214-216
+  s_a94c81f18acb66::t_d86522713a4f2c 220-223
+  s_a94c81f18acb66::t_fcb7d7181efa32 225-227,262-264
+  s_a94c81f18acb66::t_59880087fffd87 266-270
+  s_a94c81f18acb66::t_d83a97481b1a77 272-275
+  s_a94c81f18acb66::t_6d8445eb0df823 277
+python/sglang/srt/hardware_backend/npu/dsa_cache_layer_split.py
+  s_a94c81f18acb66::t_eb84a77e88ec25 127-129,237-246
+python/sglang/srt/model_executor/pool_configurator.py
+  s_a94c81f18acb66::t_fab2583b22e196 895
+  s_a94c81f18acb66::t_dfa61c70145fa9 583,847
+test/registered/unit/spec/test_dflash_tp_sync.py
+  s_a94c81f18acb66::t_5c9e774f178e2e 270,274-277,477-479
+  s_a94c81f18acb66::t_e4d0cb2e3f0380 296-300,405-409,451-453,489-500,506-509,609-619,698
+test/registered/unit/sampling/test_sampling_params_pool.py
+  s_a94c81f18acb66::t_6e64750c07e08a 99-102
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_a94c81f18acb66::t_fab2583b22e196 3622-3626
+  s_a94c81f18acb66::t_392e7040d71a39 767-773,3627,4049,4230-4231
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_a94c81f18acb66::t_eb84a77e88ec25 80,83,196-202,205-206,219-222
+python/sglang/srt/model_loader/loader.py
+  s_a94c81f18acb66::t_5e38c3b3b000c0 4614-4615
+  s_a94c81f18acb66::t_b4a174c280879a 4612-4613
+  s_a94c81f18acb66::t_bf50287249eb32 4616-4618
+test/registered/unit/utils/hf_transformers/test_lilicorr_gguf.py
+  s_a94c81f18acb66::t_da24079e94af36 233-235,239-240
+  s_a94c81f18acb66::t_6e64750c07e08a 236-238
+  s_a94c81f18acb66::t_6e3214c922ade3 230-232
+  s_a94c81f18acb66::t_6133711e563172 241-243
+python/sglang/srt/observability/req_time_stats.py
+  s_a94c81f18acb66::t_01cf1d0fbfdab4 773-777
+test/registered/unit/model_executor/test_pool_configurator.py
+  s_a94c81f18acb66::t_a896398afea0c3 6,17-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "35b4f9ef4dc874ad2348d68cadedec5841580451",
+  "prompts": {},
+  "sessions": {
+    "s_a94c81f18acb66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cb6-c539-7eb0-a07a-04c636c9730d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_034b3f891e3226": 1,
+    "t_252fbc4c1985e9": 1,
+    "t_4dec4ec4b7a5ee": 1,
+    "t_4f87a82896dc28": 1,
+    "t_5c9e774f178e2e": 1,
+    "t_5e38c3b3b000c0": 1,
+    "t_6e64750c07e08a": 1,
+    "t_da24079e94af36": 1,
+    "t_e4d0cb2e3f0380": 1,
+    "t_eb84a77e88ec25": 1,
+    "t_fab2583b22e196": 1
+  }
+}

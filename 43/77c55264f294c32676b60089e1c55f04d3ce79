@@ -1,0 +1,29 @@
+test/manual/dsv41_v24_shared_gate.py
+  s_4d88875bdafd8c::t_2acd6ea9ac46b1 51
+test/manual/dsv41_v24_single_p.py
+  s_4d88875bdafd8c::t_4fa546727bc196 4,6,16,145-167,191
+  s_4d88875bdafd8c::t_2ea946f3092a07 13,64-69
+  s_4d88875bdafd8c::t_0aed16da3e710f 35-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4377c55264f294c32676b60089e1c55f04d3ce79",
+  "prompts": {},
+  "sessions": {
+    "s_4d88875bdafd8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dea-876a-7763-bc32-3749488ec0be",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0aed16da3e710f": 3,
+    "t_2acd6ea9ac46b1": 3,
+    "t_2ea946f3092a07": 3,
+    "t_4fa546727bc196": 3
+  }
+}

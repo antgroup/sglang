@@ -1,0 +1,44 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e5916a8aabdb5a::t_4ba6b13e330326 2649,2762-2779,2785-2789,2824-2846,2987-2988,3080-3111,3115-3140,3477-3481,3503
+  s_e5916a8aabdb5a::t_a7bea81df1a6e0 3112-3114
+python/sglang/srt/environ.py
+  s_e5916a8aabdb5a::t_4ba6b13e330326 1586-1587
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  s_e5916a8aabdb5a::t_3e61b5c2439aee 1-108
+test/manual/attention/test_ling_prefill_norm_sm90.py
+  s_e5916a8aabdb5a::t_69bf1a785034e2 1-3,7-36,41,43-66
+  s_e5916a8aabdb5a::t_93c4072230261d 4-6,37-40,42
+benchmark/bailing_vl/ling_flash_h20_3e.sh
+  s_e5916a8aabdb5a::t_ef79488d275c67 10,21,28,57-59,62-64
+  s_e5916a8aabdb5a::t_93c4072230261d 60-61
+python/sglang/srt/layers/communicator.py
+  s_e5916a8aabdb5a::t_4ba6b13e330326 735-738
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_e5916a8aabdb5a::t_93c4072230261d 39-41
+  s_e5916a8aabdb5a::t_b403c5bcc0835b 1-38,42-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "acb312219349f3a5158d51c6d323e7b952117c4a",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3e61b5c2439aee": 28,
+    "t_4ba6b13e330326": 28,
+    "t_69bf1a785034e2": 28,
+    "t_93c4072230261d": 28,
+    "t_a7bea81df1a6e0": 28,
+    "t_b403c5bcc0835b": 28,
+    "t_ef79488d275c67": 28
+  }
+}

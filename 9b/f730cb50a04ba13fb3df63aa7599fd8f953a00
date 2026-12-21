@@ -1,0 +1,41 @@
+test/registered/unit/multimodal/test_dsv41_image_prefix.py
+  s_907bf771064a6b::t_f313892f707163 210-224
+  s_907bf771064a6b::t_8b20a5d29de190 11,75-92,97,101-126
+  s_907bf771064a6b::t_61dbc723f43827 93-96,98-100
+  s_907bf771064a6b::t_4b00da2649ee64 127-128
+python/sglang/srt/managers/mm_data_processor.py
+  s_907bf771064a6b::t_3dfe004d5c219a 390-395,403-405,487
+  s_907bf771064a6b::t_c388799f421787 396-402
+test/registered/unit/server_args/test_internal_config_migration.py
+  s_907bf771064a6b::t_25f12d92d4d8b1 74-81,84-89
+  s_907bf771064a6b::t_b2fd8f453d1618 82-83
+python/sglang/srt/multimodal/dsv41/image_prefix.py
+  s_907bf771064a6b::t_81bcc06355c785 184,187-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9bf730cb50a04ba13fb3df63aa7599fd8f953a00",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_25f12d92d4d8b1": 464,
+    "t_3dfe004d5c219a": 464,
+    "t_61dbc723f43827": 464,
+    "t_81bcc06355c785": 464,
+    "t_8b20a5d29de190": 464,
+    "t_b2fd8f453d1618": 464,
+    "t_c388799f421787": 464,
+    "t_d4a7ce9f02aec9": 464,
+    "t_f313892f707163": 464
+  }
+}

@@ -1,0 +1,41 @@
+megatron/core/attention_residual_pipeline.py
+  s_1eb418fe355740::t_14b0c097712b3a 554-557
+megatron/core/distributed/finalize_model_grads.py
+  s_1eb418fe355740::t_9ba0cfdac2f3b2 415,423-424,430-431,433-435,636-643
+megatron/core/models/gpt/gpt_model.py
+  s_1eb418fe355740::t_18d962331ad54e 5,325-337,737-740,1201,1333-1335,1650-1661,1940-1941,2178,2269-2270
+megatron/core/optimizer/__init__.py
+  s_1eb418fe355740::t_3fef30bee66bab 273-277
+megatron/core/optimizer/optimizer.py
+  s_1eb418fe355740::t_2e265ec7c87b9c 132,139-140,150,159,210,212,1320,1322,1326,1336,1458-1478
+megatron/core/optimizer/optimizer_config.py
+  s_1eb418fe355740::t_7541bc44396994 246-247
+megatron/core/pipeline_parallel/schedules.py
+  s_1eb418fe355740::t_f28ce652ea5e4f 1458
+megatron/core/transformer/dspark_prediction.py
+  s_1eb418fe355740::t_46c698f6112fd3 5,79-96,1136-1145,2175,2414,2544-2548,2900,2923-2925
+megatron/core/transformer/transformer_config.py
+  s_1eb418fe355740::t_fdc2c56e24c87d 127-132,2241-2245,3761,3795-3797
+megatron/training/arguments.py
+  s_1eb418fe355740::t_a7ad511982b4cd 2100-2105
+tests/unit_tests/transformer/test_attention_residual_pipeline.py
+  s_1eb418fe355740::t_f493d41cc759a7 1666-1680
+tests/unit_tests/transformer/test_dspark_joint_head.py
+  s_1eb418fe355740::t_1d8cb406ee9100 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9f671b572b2e387b44a1643bacbd8716d5cef7d5",
+  "prompts": {},
+  "sessions": {
+    "s_1eb418fe355740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed5-6772-7d31-a7e1-3d2f9ce24020",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

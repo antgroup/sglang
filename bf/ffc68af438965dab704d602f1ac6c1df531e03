@@ -1,0 +1,26 @@
+test/registered/unit/disaggregation/test_qwen_hicache_early_send.py
+  s_0b0ee2176077bc::t_899767bb8a9173 161,227-229,233-237,241-242,271
+  s_0b0ee2176077bc::t_e074c4cfc8f2cf 230-232
+python/sglang/srt/disaggregation/prefill.py
+  s_0b0ee2176077bc::t_899767bb8a9173 1686,1703-1705,1711
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bfffc68af438965dab704d602f1ac6c1df531e03",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_899767bb8a9173": 3,
+    "t_e074c4cfc8f2cf": 3
+  }
+}

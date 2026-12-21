@@ -1,0 +1,70 @@
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_649231eb5e720a 216-217,276
+  s_3c311e2111baef::t_fcf720d754f444 1-105,109-121,124-138,140,145,162-177,182-195,198-201,203-204,206,208,210-215,218-222,224-230,233-248,250-252,254-260,262-266,269-275,277-281,283-293,297-301,303-314,317-323
+  s_3c311e2111baef::t_943c40890cd520 302,315-316
+  s_3c311e2111baef::t_0e67d82729d036 106-108,122-123,139,141-144,146-161,178-181,196-197,202,205,207,209,223,231-232,249,253,261,267-268,282,294-296
+megatron/core/ssm/kda.py
+  s_3c311e2111baef::t_c3b381b7977db1 489-490
+  s_3c311e2111baef::t_e6f3e26ce1e1a5 485-488,491-494
+  s_3c311e2111baef::t_ade13588e05adc 922-924
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_c4846197b88001 1-72,79-128
+  s_3c311e2111baef::t_0e67d82729d036 73-78
+megatron/core/transformer/mxfp8_linear.py
+  s_3c311e2111baef::t_ade13588e05adc 86-91,273,344-346,353,362,365-375,393-394,576,676-678,685,699,703-711,728-729
+megatron/training/arguments.py
+  s_3c311e2111baef::t_943c40890cd520 863-866
+  s_3c311e2111baef::t_ade13588e05adc 857-862,867,3698-3705
+megatron/core/transformer/transformer_config.py
+  s_3c311e2111baef::t_e6f3e26ce1e1a5 57-59
+megatron/core/distributed/distributed_data_parallel_config.py
+  s_3c311e2111baef::t_e6f3e26ce1e1a5 72-74
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_3c311e2111baef::t_ade13588e05adc 137-144,385-391,412-413,415-426
+  s_3c311e2111baef::t_c3b381b7977db1 395,401-411,414
+megatron/core/distributed/finalize_model_grads.py
+  s_3c311e2111baef::t_ade13588e05adc 555-565
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_3c311e2111baef::t_ac9f0e03f5f365 357
+  s_3c311e2111baef::t_87e851a69c0e2e 1-6,8-9,11-16,18-134,286-356,358-422
+  s_3c311e2111baef::t_6f259f6b5ee82b 7,10,224-243,245-285
+  s_3c311e2111baef::t_8a770ac7461a8e 168-223
+  s_3c311e2111baef::t_0ee9373c82e127 17,135-167
+  s_3c311e2111baef::t_e8e4929fb10073 244
+megatron/core/distributed/distributed_data_parallel.py
+  s_3c311e2111baef::t_e6f3e26ce1e1a5 139-148,233-238,457-464,511-512,891-893,905-907
+megatron/core/optimizer/optimizer_config.py
+  s_3c311e2111baef::t_e6f3e26ce1e1a5 291-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7aa43cad86dc207081feda1f4f0919bae3eea488",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e67d82729d036": 19,
+    "t_0ee9373c82e127": 19,
+    "t_649231eb5e720a": 19,
+    "t_6f259f6b5ee82b": 19,
+    "t_87e851a69c0e2e": 19,
+    "t_8a770ac7461a8e": 19,
+    "t_943c40890cd520": 19,
+    "t_ac9f0e03f5f365": 19,
+    "t_ade13588e05adc": 19,
+    "t_c3b381b7977db1": 19,
+    "t_c4846197b88001": 19,
+    "t_e6f3e26ce1e1a5": 19,
+    "t_e8e4929fb10073": 19,
+    "t_fcf720d754f444": 19
+  }
+}

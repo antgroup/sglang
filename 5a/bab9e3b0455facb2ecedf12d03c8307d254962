@@ -1,0 +1,67 @@
+megatron/core/ssm/kda_cp_state_plan.py
+  s_3845695bb6a9f8::t_2bbc54eea57cf9 27,84,86-99
+tests/unit_tests/ssm/test_kda_cp_state_adaptive.py
+  s_3845695bb6a9f8::t_206de5d25b9336 233-276,386-387,389,391-392,394
+  s_3845695bb6a9f8::t_878238f0b8bddc 347-363,371-375,382,384-385,388,390,393,395,397
+  s_3845695bb6a9f8::t_e22179a48f8443 1-92,96-232,277-312,316-334,339-346,364-370,376-381,383,396,398-488
+  s_3845695bb6a9f8::t_f6e485b1accce7 93-95,313-315,335-338
+megatron/core/ssm/kda_cp_state.py
+  s_3845695bb6a9f8::t_f6e485b1accce7 605
+  s_3845695bb6a9f8::t_0d5f3a1f687c93 373-375,383
+  s_3845695bb6a9f8::t_2bbc54eea57cf9 211-247,378-382,446-447,454,536-537,544,604
+megatron/core/ssm/kda_cp_state_hierarchical.py
+  s_3845695bb6a9f8::t_f6e485b1accce7 83,131,187,189,191,241-242,324,441
+  s_3845695bb6a9f8::t_51a0b84abeb861 372
+  s_3845695bb6a9f8::t_0d5f3a1f687c93 299
+  s_3845695bb6a9f8::t_5e0e60f464daba 1-82,84-130,132-186,188,190,192-240,243-255,261-298,300-323,325-371,373-407,409-440,442-452
+  s_3845695bb6a9f8::t_878238f0b8bddc 256-260,408
+megatron/core/ssm/kda_cp_state_hierarchical_kernels.py
+  s_3845695bb6a9f8::t_2bbc54eea57cf9 1-234
+megatron/core/ssm/kda_cp_state_window.py
+  s_3845695bb6a9f8::t_2bbc54eea57cf9 1-166
+megatron/core/parallel_state.py
+  s_3845695bb6a9f8::t_878238f0b8bddc 525,545-546,1179
+  s_3845695bb6a9f8::t_bb089cce9a68c2 526-529,536,542-543,554-556,559-560,585,1116-1117,1124,1132-1133,1162-1163,1165,1167-1172,1174-1178,1180
+  s_3845695bb6a9f8::t_f6e485b1accce7 507-524,530-535,537-541,544,547-553,557-558,718-721,1118-1123,1164,1166,1173
+  s_3845695bb6a9f8::t_702f4067eeb64a 1181
+megatron/training/arguments.py
+  s_3845695bb6a9f8::t_878238f0b8bddc 4314
+  s_3845695bb6a9f8::t_bb089cce9a68c2 4319-4323
+megatron/training/yaml_arguments.py
+  s_3845695bb6a9f8::t_bb089cce9a68c2 448-449
+megatron/core/ssm/kda_cp_neighbors.py
+  s_3845695bb6a9f8::t_2bbc54eea57cf9 1-65
+tests/unit_tests/ssm/test_kda_cp_state.py
+  s_3845695bb6a9f8::t_878238f0b8bddc 1010-1014
+  s_3845695bb6a9f8::t_bb089cce9a68c2 297
+megatron/core/transformer/transformer_config.py
+  s_3845695bb6a9f8::t_bb089cce9a68c2 574-579,1870-1873
+  s_3845695bb6a9f8::t_878238f0b8bddc 567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5abab9e3b0455facb2ecedf12d03c8307d254962",
+  "prompts": {},
+  "sessions": {
+    "s_3845695bb6a9f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234f8-20a1-7bf0-a312-47f0ccc1d22d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0d5f3a1f687c93": 2,
+    "t_206de5d25b9336": 2,
+    "t_2bbc54eea57cf9": 2,
+    "t_51a0b84abeb861": 2,
+    "t_5e0e60f464daba": 2,
+    "t_878238f0b8bddc": 2,
+    "t_bb089cce9a68c2": 2,
+    "t_e22179a48f8443": 2,
+    "t_f6e485b1accce7": 2
+  }
+}

@@ -1,0 +1,24 @@
+python/sglang/kernels/ops/activation/silu_mul_token_quant.py
+  s_f5a50be0fc3a60::t_0f0ef193a12a64 105,107
+  s_f5a50be0fc3a60::t_fc3e87c9fe951e 104
+test/registered/kernels/ops/activation/test_silu_mul_token_quant.py
+  s_f5a50be0fc3a60::t_52b16c423517ce 44-46
+  s_f5a50be0fc3a60::t_0f0ef193a12a64 18-26,32,34-35,37
+  s_f5a50be0fc3a60::t_0c6c8a655f2bdf 2,27-31,33,36,38-43,47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0da4237505ff590272a8309b166c6d0baeddbd39",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}
