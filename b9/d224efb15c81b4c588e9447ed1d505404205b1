@@ -1,0 +1,23 @@
+python/sglang/kernels/ops/attention/mla_kv_pack_quantize_fp8.py
+  s_6e8ba46e49d7a5::t_108a5b1b52d131 148-204,238-239,321-355
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_6e8ba46e49d7a5::t_0ef36778798df5 324
+test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py
+  s_6e8ba46e49d7a5::t_d01cfa50886107 106-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b9d224efb15c81b4c588e9447ed1d505404205b1",
+  "prompts": {},
+  "sessions": {
+    "s_6e8ba46e49d7a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a16-e3eb-70c1-93be-82ab67f8b585",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}

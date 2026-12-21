@@ -1,0 +1,54 @@
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  s_e4f6b4e83692e9::t_67a09343cbce78 61
+docker/Dockerfile.community
+  s_e4f6b4e83692e9::t_698a7898c9b2a1 17
+docker/Dockerfile
+  s_e4f6b4e83692e9::t_698a7898c9b2a1 27
+docker/Dockerfile.cu134
+  s_e4f6b4e83692e9::t_698a7898c9b2a1 108
+test/registered/unit/layers/attention/test_ling_flashinfer_kda_prefill.py
+  s_e4f6b4e83692e9::t_bbe4ce2f89e4b8 98-110
+  s_e4f6b4e83692e9::t_2018a80f81ddd3 1-35,43-58,60-66,68-76,80-83,88-93,97,111-113
+  s_e4f6b4e83692e9::t_e99b27d69444ff 36-42,59,67,77-79,84-87,94-96
+docs/references/ling_flashinfer_kda_prefill.md
+  s_e4f6b4e83692e9::t_68efd06a93b82a 1-14,17-23
+  s_e4f6b4e83692e9::t_8702600adc882d 15
+  s_e4f6b4e83692e9::t_3f41c380c0d53e 16
+python/sglang/srt/layers/attention/linear/kernels/kda_flashinfer_prefill.py
+  s_e4f6b4e83692e9::t_3d0482cc4ff70f 1-7,11-40,43-44,52,60-72,91-97,101,105-106,112-114,129-137,144-145,153-154,161-162,166
+  s_e4f6b4e83692e9::t_e99b27d69444ff 8-10,41-42,53-59,73-90,98-100,102-104,107-111,115-128,138-143,146-152,155-160,163-165
+  s_e4f6b4e83692e9::t_1c697c15dd2e70 45-51
+python/pyproject.toml
+  s_e4f6b4e83692e9::t_698a7898c9b2a1 36,50
+  s_e4f6b4e83692e9::t_e15a9db1e3c9cc 68
+python/sglang/srt/entrypoints/engine.py
+  s_e4f6b4e83692e9::t_698a7898c9b2a1 1691
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_05018d83f4e758 467-468
+  s_e4f6b4e83692e9::t_67a09343cbce78 130-135,195,453-457,461-466,469-470,771-778
+  s_e4f6b4e83692e9::t_a4041d3799996b 458-460
+python/sglang/srt/models/kimi_linear.py
+  s_e4f6b4e83692e9::t_67a09343cbce78 52,449-452,531-533
+test/registered/kernels/test_ling_flashinfer_kda_prefill_gpu.py
+  s_e4f6b4e83692e9::t_05018d83f4e758 2,23-27,43,50-54,56-83,85-93
+  s_e4f6b4e83692e9::t_033ce9cf152c89 1,3-22,28-42,44-49,55,84,94-97
+python/sglang/kernels/ops/attention/flash_attn/cute/pyproject.toml
+  s_e4f6b4e83692e9::t_698a7898c9b2a1 25,35
+  s_e4f6b4e83692e9::t_e15a9db1e3c9cc 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "731a0817c3d481eb01ecbfb79865cdf399321127",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+python/sglang/srt/model_executor/forward_context.py
+  s_8bc7f034952cf5::t_a69d4f2b0d38f3 8
+  s_8bc7f034952cf5::t_383d6543c0a3ed 60-61
+  s_8bc7f034952cf5::t_055449a758b978 114-119
+  s_8bc7f034952cf5::t_c5fb949417589c 110-113,120-123
+test/registered/unit/layers/attention/test_mqa_logits_forward_budget.py
+  s_8bc7f034952cf5::t_eb65f70267551c 65,90,97-98,107,116,120,127
+  s_8bc7f034952cf5::t_fa125c14a60aeb 100-102
+test/registered/unit/layers/test_kpool_stream_scheduling.py
+  s_8bc7f034952cf5::t_eb65f70267551c 383-389
+python/sglang/srt/batch_overlap/operations.py
+  s_8bc7f034952cf5::t_055449a758b978 131
+test/registered/moe/test_topk_padded_region.py
+  s_8bc7f034952cf5::t_43c01de28867ff 580
+  s_8bc7f034952cf5::t_3dae553ed72454 577-579
+  s_8bc7f034952cf5::t_a9bd2ec2a55f33 581-583
+test/registered/unit/layers/moe/test_topk_routing_inputs.py
+  s_8bc7f034952cf5::t_43c01de28867ff 38,205,212
+  s_8bc7f034952cf5::t_a69d4f2b0d38f3 210-211,222-225
+docs/cookbook/diffusion/SenseNova/SenseNova-U1.5-8B-MoT.mdx
+  s_a1894ed33932ac::t_776e0c0e68dd7e 108-117
+examples/chat_template/tool_chat_template_llama4_pythonic.jinja
+  s_a1894ed33932ac::t_1a2c08da76473b 102-104
+python/sglang/kernels/jit/csrc/moe/route_warp.cuh
+  s_a1894ed33932ac::t_458283e987b6ef 58-61,165-172,373-374,427-438
+python/sglang/kernels/ops/attention/__init__.py
+  s_a1894ed33932ac::t_1d79384ee5f0b5 364-398
+python/sglang/kernels/ops/attention/step5_dsa_indexer.py
+  s_a1894ed33932ac::t_9f8fd93dbe2bef 1-744
+python/sglang/kernels/ops/attention/step5_dsa_sparse_attention.py
+  s_a1894ed33932ac::t_d437a47b774bd8 1-133
+python/sglang/kernels/ops/moe/fill_padded_rows.py
+  s_a1894ed33932ac::t_205a0495c02630 115-172
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  s_a1894ed33932ac::t_4da0856b60d737 14,30,35,57,104-109,244,278-288,307,319-320,396-398,401,432,438-439,479,484,506
+python/sglang/kernels/ops/moe/moe_route_warp.py
+  s_a1894ed33932ac::t_1ae1dbc760afa3 8-9,151,156-158,197,271
+python/sglang/multimodal_gen/runtime/models/sensenova_u1/neo_unify/generation_graph.py
+  s_a1894ed33932ac::t_a7a5e671ebbda8 1-84
+python/sglang/multimodal_gen/runtime/models/sensenova_u1/neo_unify/modeling_qwen3.py
+  s_a1894ed33932ac::t_f9f0bfd08fbe84 30,954-961,1028,1349,1354-1370,1462-1478,1480-1499
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/sensenova_u1/stages/generation.py
+  s_a1894ed33932ac::t_c5d5fdf3efdc57 9,20-22,66-86,130-132,134-151
+python/sglang/multimodal_gen/test/unit/test_sensenova_u1_backbone.py
+  s_a1894ed33932ac::t_c88e842002d046 105-200
+python/sglang/srt/configs/model_config.py
+  s_a1894ed33932ac::t_c60d3eb1fc8262 2871-2872
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_a1894ed33932ac::t_f4d3ccd90cb9d2 252-258,1961-1962,1964-2000,2017-2021,2071-2073,2223-2225
+python/sglang/srt/layers/moe/route_quant_handoff.py
+  s_a1894ed33932ac::t_3c130abd9e2160 99-101
+python/sglang/srt/layers/moe/topk.py
+  s_a1894ed33932ac::t_606168a601b282 1660,1728,1873,1964-2016,2054,2129,2310-2322,2336,2361,2650-2651,2726,2938-2949,2988-2991,3110,3149-3150,3277-3278,3289-3290
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  s_a1894ed33932ac::t_d4f0ec123630d0 932,1027-1037
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_a1894ed33932ac::t_648d45b8bcdc7d 77,111,689-692,1430-1434,1797,1998-2009,2013-2019,2027-2033,2385-2419
+python/sglang/srt/model_executor/model_runner.py
+  s_a1894ed33932ac::t_aa4d8c6ae361e9 154,1587,2864
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_a1894ed33932ac::t_179afb07a0b1b8 86-87,317-318,593-604,1251-1252,1323,1654-1665,1710,1820
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_a1894ed33932ac::t_589ba26a11772a 48-56,293-343,542-547,565,592,1057-1066,2562-2568
+python/sglang/srt/model_executor/runner_utils/buffers.py
+  s_a1894ed33932ac::t_c56d45958148ce 286,301,342-347,350,377
+python/sglang/srt/models/kimi_k3.py
+  s_a1894ed33932ac::t_0d7c1ad32a7d77 3793-3797,4378-4379
+python/sglang/srt/models/qwen3_vl.py
+  s_a1894ed33932ac::t_5b6e14972b9886 1412-1415
+python/sglang/test/kernels/step5_dsa_reference.py
+  s_a1894ed33932ac::t_f2537595819faa 1-69
+test/registered/kernels/ops/attention/test_step5_dsa.py
+  s_a1894ed33932ac::t_0b785bf515901d 1-300
+test/registered/kernels/ops/moe/test_kimi_k3_prepared_routing.py
+  s_a1894ed33932ac::t_1f33e932a0bd93 99-100,102
+test/registered/kernels/ops/moe/test_moe_route_warp.py
+  s_a1894ed33932ac::t_36681ed1016472 422-485
+test/registered/kernels/ops/moe/test_route_quant_prerequisites.py
+  s_a1894ed33932ac::t_4c8379eec043e6 13,141-170
+test/registered/unit/entrypoints/openai/test_responses_custom_tools.py
+  s_a1894ed33932ac::t_6bef54c2f302e1 14-17,190-212
+test/registered/unit/entrypoints/openai/test_serving_responses.py
+  s_a1894ed33932ac::t_8122e1a01e8436 3,15-16,35,43-47,653-839
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  s_a1894ed33932ac::t_441cca7ebc9c1a 99-100
+test/registered/unit/model_executor/runner/test_prefill_cuda_graph_padding.py
+  s_a1894ed33932ac::t_969e022d3138a5 249-251
+test/registered/unit/model_executor/test_deepstack_replay_slot.py
+  s_a1894ed33932ac::t_696e3e1f1fcd99 1-325
+test/registered/unit/model_executor/test_prefill_cuda_graph_runner_helpers.py
+  s_a1894ed33932ac::t_5920447cf18c99 83-86
+test/registered/unit/server_args/test_server_args.py
+  s_a1894ed33932ac::t_70b225c84a5c7c 4400,4425-4432,4435
+test/registered/unit/spec/test_draft_construction_isolation.py
+  s_a1894ed33932ac::t_070e527cfe9ff0 131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "27d755784bdfa1dc1051bc9bcb61a1867a113a0d",
+  "prompts": {},
+  "sessions": {
+    "s_8bc7f034952cf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a04-94d3-7ee2-90e5-c9d425931667",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_a1894ed33932ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21670-302d-7120-b208-fc60381e470d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

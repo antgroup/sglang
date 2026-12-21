@@ -1,0 +1,33 @@
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_b76d5b91c5b5be::t_dc2e11d39c53f5 2382
+  s_b76d5b91c5b5be::t_ebda8a01586196 2847
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_b76d5b91c5b5be::t_3c47ddeecc4ef8 266-267
+python/sglang/kernels/ops/attention/flash_attention_v3.py
+  s_b76d5b91c5b5be::t_d365d20eb4b0bd 74-75
+python/sglang/srt/function_call/function_call_parser.py
+  s_b76d5b91c5b5be::t_1e6e0ed08e5f19 125-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "464e681782e7309fe2e5fa0e0e2916bdd948876f",
+  "prompts": {},
+  "sessions": {
+    "s_b76d5b91c5b5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f2c-6043-7692-bf9a-e05403f3d827",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e6e0ed08e5f19": 8,
+    "t_3c47ddeecc4ef8": 8,
+    "t_d365d20eb4b0bd": 8,
+    "t_dc2e11d39c53f5": 8,
+    "t_ebda8a01586196": 8
+  }
+}

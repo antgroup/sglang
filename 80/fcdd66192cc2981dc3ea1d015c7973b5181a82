@@ -1,0 +1,35 @@
+python/sglang/srt/configs/model_config.py
+  s_15f8448037f6d1::t_feeb0271684dab 2131-2135
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_15f8448037f6d1::t_dbc4b070bc54eb 30-49,285,291-313,700-719,735,740
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_15f8448037f6d1::t_da625b4c822f3f 1029-1057,1537-1544
+python/sglang/srt/models/qwen3_vl.py
+  s_15f8448037f6d1::t_ca2fb3874fe022 1035-1041,1045
+  s_15f8448037f6d1::t_295c448dafbb41 966-984
+python/sglang/srt/layers/moe/ling_topk_align.py
+  s_15f8448037f6d1::t_7643515988e71a 226-247
+python/sglang/srt/layers/attention/vision.py
+  s_15f8448037f6d1::t_5c36c8a11df4f1 615-621,675-678,715-743,745-748,750-759,761-762,764-766,768-775,777-786,802-807
+python/sglang/srt/server_args.py
+  s_15f8448037f6d1::t_3a15fdfd6a8eb6 5024-5036,5101-5103
+python/sglang/kernels/ops/moe/moe_fused_gate.py
+  s_15f8448037f6d1::t_7643515988e71a 25-40,363-381
+  s_15f8448037f6d1::t_5de9fddd784b88 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "80fcdd66192cc2981dc3ea1d015c7973b5181a82",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
