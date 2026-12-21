@@ -1,0 +1,33 @@
+tools/compare_audio_step_traces.py
+  s_9bb6bf67fd08e8::t_24072926dd03c8 8,64,104-119
+  s_9bb6bf67fd08e8::t_f3dd3eb67ac1fa 1-7,9-63,65-103,120-130
+megatron/core/models/audio/whisper_model.py
+  s_9bb6bf67fd08e8::t_068d1cff5c7842 365,375-376,390-396,429,434-435,437-438,459-467
+megatron/training/audio_step_trace.py
+  s_9bb6bf67fd08e8::t_b1eb77fde25510 18,101,137-138,178-179
+  s_9bb6bf67fd08e8::t_c4872ab747441f 16-17
+  s_9bb6bf67fd08e8::t_cf9a76f239e549 1-15,19-100,102-114,120-136,139-167,173-177,180-205,207-216,218,222-254
+  s_9bb6bf67fd08e8::t_98ad0f67031acb 115-119,206,217,219-221
+  s_9bb6bf67fd08e8::t_667b0bf1a3133e 168-172
+megatron/training/training.py
+  s_9bb6bf67fd08e8::t_698a047a5e9bf5 1857,3549
+  s_9bb6bf67fd08e8::t_8989ce6172e727 2593-2594
+  s_9bb6bf67fd08e8::t_8a1be1df787c07 76,2476-2480,2502-2503,2545-2546
+  s_9bb6bf67fd08e8::t_5e11297a3f9cc2 2595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cdfe0ddb408ac6226afda2c68ec2f55f7efca18",
+  "prompts": {},
+  "sessions": {
+    "s_9bb6bf67fd08e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e870-2c50-72d2-a497-5492bb11c012",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  }
+}

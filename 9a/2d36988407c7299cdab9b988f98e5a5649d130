@@ -1,0 +1,52 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/moe_fused_mul_sum_p2p_scatter.cuh
+  h_623190b123231f 1-379
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm.cuh
+  h_623190b123231f 50-51,59-78,295-302,317-322,324-332,373,393-405,460,565,573-574,577-584,592,608-610,618-622,628-629,642-645,666,688-722
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm_planes.cuh
+  h_623190b123231f 1-203
+python/sglang/kernels/ops/communication/moe_scatter_mhc_decode.py
+  h_623190b123231f 1-267
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  h_623190b123231f 3,29-32,34-36,41-42,50-56,61-170,180-181,206,209-210,246,255-297
+python/sglang/srt/environ.py
+  h_623190b123231f 2503-2505
+python/sglang/srt/layers/communication/dp_moe_scatter_mhc.py
+  h_623190b123231f 1-317
+python/sglang/srt/layers/dp_fp8_topk_gather.py
+  h_623190b123231f 1-216
+python/sglang/srt/layers/dsv41_sm90.py
+  h_623190b123231f 175-180
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_623190b123231f 17-18,24-29,64-84,146,151-152,155-159,218-219,247-329,385-389,447,530-532
+python/sglang/srt/models/deepseek_v4.py
+  h_623190b123231f 6,72-75,77,91-95,97-100,105,108-109,121-125,135-139,149-152,177,188,212,215,235-244,283,631-642,843,1075-1125,1134-1135,1207-1212,1223,1238,1306-1308,1581-1584,1710-1719,1730-1736,1780-1781,1984-2426,2436-2438,2440,2442,2445-2481,2483,2486-2500,2510-2525,2527,2529,2531,2534-2553,2595,2599-2625,3026-3088,3100-3102,3104,3106-3122,3130-3183,3186,3246-3264,3425-3463,3469-3491,3516-3524,3526-3533,3566-3570,3585-3590,3659-3730,3741-3742,3763,3847-3853,3856-3857,3888-3902,3978-3980,4046-4055,4131-4146,4174-4182,4373,4447,4453-4457,4541-4542,4846-4875,4883-4909,4941-4946,4976-5002,5210-5212,5214-5224,5257-5268,5321,5410-5412,5415-5416,5420-5428,5430-5435,5529-5565,5607-5614,5649-5655,5685-5705,5736-5739,5743-5745,5818-5840,5994,6293,6331-6339,6466,6609,6612-6640,6652,6656,6697-6707,6718-6727,6730-6733,6735,6740-6747,6783,6799-6876,7010-7017,7069-7078,7173-7176,7245,7301-7303,7365-7374,7712-7716
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_623190b123231f 3,9-14,16,38-39,49,162,212-221,254-255,258-262,356-358,394-418,429-430,566-607,615-629,639-640,643-651,663-731,735,737-739,758-769
+python/sglang/srt/models/deepseek_v4_replay_tail.py
+  h_623190b123231f 66,156-164
+test/registered/kernels/ops/communication/test_wave8_decode_scatter_and_indexer.py
+  h_623190b123231f 1-477
+test/registered/kernels/ops/mhc/test_decode_fused_moe_scatter_mhc.py
+  h_623190b123231f 1-863
+test/registered/unit/distributed/test_nvlink_multimem_dp.py
+  h_623190b123231f 1-584
+test/registered/unit/layer_boundary/test_decode_fp8_topk_ag.py
+  h_623190b123231f 1-478
+test/registered/unit/models/test_deepseek_v41_sm90_early_sources.py
+  h_623190b123231f 1-201
+test/registered/unit/models/test_deepseek_v4_boundary.py
+  h_623190b123231f 10,128-288
+test/registered/unit/models/test_v24_w6_decode_3plane_nvlink.py
+  h_623190b123231f 1-1108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a2d36988407c7299cdab9b988f98e5a5649d130",
+  "prompts": {},
+  "humans": {
+    "h_623190b123231f": {
+      "author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

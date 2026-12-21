@@ -1,0 +1,35 @@
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  s_d0f01a3ac35a30::t_f476e7739f9d06 11,15,38,49,284-353,377-462
+  s_d0f01a3ac35a30::t_0f21d9742704e4 463-464
+test/registered/unit/managers/test_load_inquirer.py
+  s_d0f01a3ac35a30::t_fde6fe62b1aff2 343-423
+python/sglang/srt/managers/load_snapshot.py
+  s_d0f01a3ac35a30::t_f476e7739f9d06 161-186,286,322
+python/sglang/srt/managers/scheduler.py
+  s_d0f01a3ac35a30::t_f476e7739f9d06 3081-3084
+  s_d0f01a3ac35a30::t_fde6fe62b1aff2 3031,3037-3044,3078-3080
+python/sglang/srt/managers/data_parallel_controller.py
+  s_d0f01a3ac35a30::t_f476e7739f9d06 403-408,423-428,488-495
+  s_d0f01a3ac35a30::t_e5dd2b3c16afd3 496
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_d0f01a3ac35a30::t_fde6fe62b1aff2 57-58,199,210-214,279-280
+python/sglang/srt/disaggregation/decode.py
+  s_d0f01a3ac35a30::t_f476e7739f9d06 103,666-703
+  s_d0f01a3ac35a30::t_ab6a2c35e4e118 704
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6489f6e82630f53ee20c42905858a505140212e8",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

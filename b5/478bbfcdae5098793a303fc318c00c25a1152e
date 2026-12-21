@@ -1,0 +1,22 @@
+python/sglang/kernels/jit/csrc/elementwise/attnres_prefill_fused.cuh
+  h_c57971d5160727 16,18-21,23,26-32,34-36,39-43,64,66-68,71,75-77,80-84,86-87,89-93,95-98,101-102,107,109-116,118-119,124,126,128,131-133,135,137-138,141,146-152,155-167,170-175,177-194,197-199,202-205,210-218,220-221,223-236,241,243-247,249-252,254-260,263-266,268-272,275-277,280,282,284,288,291-297,299-300,302-314,317-320,322,363,366-381,383-387,409-412
+python/sglang/kernels/jit/csrc/gemm/per_token_group_quant.cuh
+  h_c57971d5160727 676,685-686,715,717,721,1238,1253
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_c57971d5160727 12,662-720,1291-1292,1315-1324,1329,1354-1356,1362-1363,1368,1370,1397-1398,2012-2073
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c57971d5160727 1816
+python/sglang/srt/layers/quantization/unquant.py
+  h_c57971d5160727 246-270,295-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b5478bbfcdae5098793a303fc318c00c25a1152e",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+tests/standalone/test_w4a8_deepep_route_grad.py
+  s_3e6238736197e9::t_12b8529f5d5dea 9,76,142,175-176,185-187,191,199-203
+  s_3e6238736197e9::t_794a0e7ef60d66 8,13,16,30-39
+  s_3e6238736197e9::t_243c89ff059f88 1-7,10-12,14-15,17-29,40-75,77-141,143-174,177-184,188-190,192-198,204-215
+megatron/core/train_infer_consistency/deepep.py
+  s_3e6238736197e9::t_6fa7d6ddf79fd7 412,423-424,428,430-431,435,467-472,474-476,479,481-485,492-493,905,919-920,922-925
+  s_3e6238736197e9::t_679904baac4c79 473,477-478,480,486-491
+  s_3e6238736197e9::t_a0e101bfa4532d 913-918,921
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b682f4299202d79841a4e018c21abd57c3f6a43d",
+  "prompts": {},
+  "sessions": {
+    "s_3e6238736197e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20730-687c-7a91-94ab-a1a3a91e780d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lunhengrui.lhr <lunhengrui.lhr@antgroup.com>"
+    }
+  }
+}

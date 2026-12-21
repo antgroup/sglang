@@ -1,0 +1,61 @@
+docs/decoder_loop_features.md
+  s_bdef9377d36b60::t_92c477a84ec7ba 157-239
+examples/decoder_loop/multi_exit.yaml
+  s_bdef9377d36b60::t_8d872ba98f7da5 1-15
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_bdef9377d36b60::t_8b8d6d545867c7 192-193,232-233,240
+megatron/core/extensions/transformer_engine.py
+  s_bdef9377d36b60::t_e2885fc331465c 1933-1934
+megatron/core/models/gpt/gpt_model.py
+  s_bdef9377d36b60::t_0274caab92681b 2034-2039,2059-2060,2182-2242,2284-2285
+megatron/core/pipeline_parallel/decoder_loop_schedule.py
+  s_bdef9377d36b60::t_b981fb0ef99d44 72-73
+megatron/core/tensor_parallel/random.py
+  s_bdef9377d36b60::t_9721c32e341b96 543-544,752-754,1093-1095
+megatron/core/transformer/decoder_loop.py
+  s_bdef9377d36b60::t_d486478b6da3df 34-35,59-60,257,272-277,346-347,350-358
+megatron/core/transformer/decoder_loop_context.py
+  s_bdef9377d36b60::t_27faf901ae2d90 5-26
+megatron/core/transformer/decoder_loop_metrics.py
+  s_bdef9377d36b60::t_c1d6561cd48fbf 15,297-332,334-345
+megatron/core/transformer/decoder_loop_sampling.py
+  s_bdef9377d36b60::t_1675f8aefbf122 150-151,168-169,310-313
+megatron/core/transformer/decoder_loop_supervision.py
+  s_bdef9377d36b60::t_91e0b43fcf2c36 1-86
+megatron/core/transformer/moe/expert_bias_replay.py
+  s_bdef9377d36b60::t_59b5986864d975 1-111
+megatron/core/transformer/moe/moe_utils.py
+  s_bdef9377d36b60::t_cdd9d0e78375cf 294-295,316
+megatron/core/transformer/moe/router.py
+  s_bdef9377d36b60::t_b5d8fe139d4bb0 11-13,486-487,1446,1459,1549-1551,1652,1710-1712
+megatron/core/transformer/transformer_block.py
+  s_bdef9377d36b60::t_a76ac617186e91 365-366,929,1189,1199-1205,1227-1228
+megatron/core/transformer/transformer_config.py
+  s_bdef9377d36b60::t_a11422646e0c7f 68-69
+megatron/training/arguments.py
+  s_bdef9377d36b60::t_c7b0448c1149b0 1852-1853
+tests/unit_tests/transformer/test_decoder_loop_features.py
+  s_bdef9377d36b60::t_9ca46f0f0d9b7f 446-448
+tests/unit_tests/transformer/test_decoder_loop_sampling_distributed.py
+  s_bdef9377d36b60::t_7829d17ef93cc5 96-99,133,154-160,188-196,232-264
+tests/unit_tests/transformer/test_decoder_loop_supervision.py
+  s_bdef9377d36b60::t_364c81a1fea3e6 1-264
+tests/unit_tests/transformer/test_expert_bias_checkpoint.py
+  s_bdef9377d36b60::t_186e2d03d018d2 1-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dcfb370a8126cc1d535390154613395ee1e44591",
+  "prompts": {},
+  "sessions": {
+    "s_bdef9377d36b60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec6e-0c21-7a71-98ff-de0a5e5228e3",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

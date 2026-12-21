@@ -1,0 +1,28 @@
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_08372465618507::t_f306fbb98d4f79 697-702,704-706,709,711,714
+  s_08372465618507::t_10e15b19ba98b0 543-544,610,636,680-682,687-689
+  s_08372465618507::t_bfecbb2605fb34 516,545,564,603,605-607,620,622-635,637-650,654,666-667,670-672,683-686,703,707-708,710,712-713,715-725
+  s_08372465618507::t_75d99517b6df90 726-727
+megatron/core/transformer/moe/experts.py
+  s_08372465618507::t_05d0b68c5a4678 924-925,1057-1058
+  s_08372465618507::t_254affddcc0171 926-927
+  s_08372465618507::t_f2d03e78ee178e 928-934
+tests/unit_tests/transformer/moe/test_grouped_mlp.py
+  s_08372465618507::t_8c3917ae083c75 572-660
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "632673c0d88af7b9b42db3704b575cc50b3730e9",
+  "prompts": {},
+  "sessions": {
+    "s_08372465618507": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2186f-4926-7963-89ab-ece3abfe8e28",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

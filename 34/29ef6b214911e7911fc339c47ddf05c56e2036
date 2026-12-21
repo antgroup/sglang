@@ -1,0 +1,56 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_1d635ecd767a49 4-6,372-1136
+python/sglang/kernels/jit/csrc/gemm/dsv3_fused_a_gemm.cuh
+  h_1d635ecd767a49 607
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_1d635ecd767a49 581,597,613-624,631,640,645-648,654-655,664-665,673,689,699,710-711,716-717,774-780,801-802,826-829,836,847-848,853-854
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  h_1d635ecd767a49 232-245
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  h_1d635ecd767a49 18,57-60,81-85,95
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_1d635ecd767a49 358-360,405-463
+python/sglang/kernels/ops/attention/rotary_triton.py
+  h_1d635ecd767a49 164,166,203-204,225-228,231-234,248-259,276,278
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1350-1360,1411-1416
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1600-1609
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_1d635ecd767a49 476-478,484-503,520-524
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  h_1d635ecd767a49 208-209,231-264,268-287,306,309-311
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1d635ecd767a49 386-468,1727-1728,1763-1797,1841-1843,1845-1849,1856-1860,1873-1890
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_1d635ecd767a49 4,2233,2241-2242,2294-2301,2303-2319
+python/sglang/srt/layers/dcp/comm.py
+  h_1d635ecd767a49 515-517,525-531,536-542,572,586-590,600-602,636,651-655
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_1d635ecd767a49 18,100-136,151-169
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  h_1d635ecd767a49 58-59,69-93
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 612-716,931-932,934,938-954,956-958,969-971,4921-4922
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1d635ecd767a49 342,360-362,378-379,405,488-496,503,581-585,587-588,759-763,889-898,904,922,932-937,943-960,962-963,967-969,971-973,975-980,982
+test/registered/dcp/test_bailing_qsa_cache.py
+  h_1d635ecd767a49 553-607
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_1d635ecd767a49 242-243,252-428,494
+test/registered/kernels/ops/gemm/test_cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 54-62,104-107,113
+test/registered/kernels/test_dcp_lse_combine.py
+  h_1d635ecd767a49 576-629
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3429ef6b214911e7911fc339c47ddf05c56e2036",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+megatron/training/arguments.py
+  s_d5a0daae9c8f2d::t_e3bc75a1f6c95b 78,581,583-584
+  s_d5a0daae9c8f2d::t_c35dccebde3ea1 82-84
+  s_d5a0daae9c8f2d::t_72d57fc36d01e1 79-81,85-136,1580-1581,1642-1644,2817
+megatron/training/checkpointing.py
+  s_d5a0daae9c8f2d::t_72d57fc36d01e1 881-884,1502-1503,1510-1511,2135-2137
+tests/standalone/test_yoco_stage2_resume.py
+  s_d5a0daae9c8f2d::t_c8421d55a14502 32-33,37-39,41-44,47,49,52,55-57,63-65,68,99,103,107-114,116,120-121,123,135
+megatron/training/yaml_arguments.py
+  s_d5a0daae9c8f2d::t_72d57fc36d01e1 517-518,523-526
+tests/standalone/test_yoco_shared_window.py
+  s_d5a0daae9c8f2d::t_c8421d55a14502 702-706
+  s_d5a0daae9c8f2d::t_c35dccebde3ea1 25,205-208,241,270-272,278,289,291,295,297,302,307,311-313,320-322,327,332,339,362-363,369-370,372-373,376,385,409,415,418,440,443-451,453-456,461,474,479,504-505,511,513,528,532,536-537,539-541,543-544,546-547,562-563,565-566,572,574-575,581-582,584,597-600,606-609,613-619,626,632,635,638,647,667-668,674,676,678,681,687-701,707-747,751,755-756,765-766,770,772,775,778,788-790,792,796,810,818,837,848,853,855-857,859,868,885,893-894,896,901,928-929,936,948,958,985,988,990,996,1004,1013,1024,1033-1034,1036-1037,1046,1057-1058,1075,1104,1108,1112,1143,1149,1164,1171,1176,1183,1185-1186,1200,1255,1272,1276-1277,1292,1306,1320-1321,1340,1412-1413,1415,1417,1419,1421,1423-1424,1426,1428-1429,1432,1434,1483,1485,1487,1490-1492,1529-1530,1533-1534
+megatron/training/training.py
+  s_d5a0daae9c8f2d::t_72d57fc36d01e1 2158-2165,3625-3629
+megatron/core/transformer/yoco_shared_window.py
+  s_d5a0daae9c8f2d::t_3b04cece8611db 10,140,174-176,981-990,994-998
+  s_d5a0daae9c8f2d::t_1ea534210fa6fa 35,48,50,53-54,56,62,64,67-68,70,75,93-104,121-139,141-148,150,152-153,155,161-172,177-180,182,184,186-187,194-195,197,205-211,213-217,219-221,224-226,228,232,392,401,414,432,450,460-461,463-464,466,468,470,472,474-476,478,486,488-489,495,497-498,500-502,504-509,511,513-524,526,530,534,536,538,540,542,548,553,555-561,563,565-566,568,570-574,576-577,579,583,586,591,594-595,598,600,602-603,605,608,610,622,626,628,630,632,635,649,652-653,664-665,694-695,711,751,757,768-769,784,796,801,812,815,829,831,833,840-841,848,854,858,860-861,863-867,869-870,872-873,876,878,907,911,919,925-926,931,933-945,948,950-951,954,961,969,976-980,991-993,999,1001,1004,1007,1009,1014,1035
+megatron/training/initialize.py
+  s_d5a0daae9c8f2d::t_72d57fc36d01e1 85-86
+megatron/core/dist_checkpointing/serialization.py
+  s_d5a0daae9c8f2d::t_329197ad44cf83 126-127,175-176
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_d5a0daae9c8f2d::t_d220cd61c29295 254,261,265
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  s_d5a0daae9c8f2d::t_366aa2bccb935c 105,107-108,110-111
+megatron/core/extensions/transformer_engine.py
+  s_d5a0daae9c8f2d::t_7abd7c3d95b1ab 979
+megatron/core/models/gpt/gpt_model.py
+  s_d5a0daae9c8f2d::t_f8d89ca94eb23e 2062,2064
+megatron/core/optimizer/__init__.py
+  s_d5a0daae9c8f2d::t_ae3628d9bcada9 219,222,224,226,228,234,499,503
+megatron/core/optimizer_param_scheduler.py
+  s_d5a0daae9c8f2d::t_2d331e55d5bf87 242,248,268-269
+megatron/core/ssm/kda.py
+  s_d5a0daae9c8f2d::t_ac4075a03dfc63 196-197,1282,1297-1299,1315-1316
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_d5a0daae9c8f2d::t_5de5bdea7763f7 113,329,339,1017
+megatron/core/transformer/transformer_block.py
+  s_d5a0daae9c8f2d::t_61e35c70b9fba5 351-355,937,970-971,973-976,980-981,1099,1104,1168-1169,1171-1172,1174-1177,1181,1186-1187,1200-1201,1222-1223,1226-1229,1232-1233,1235,1301,1396,1399-1400,1402-1403
+megatron/core/transformer/transformer_config.py
+  s_d5a0daae9c8f2d::t_1e719fa47de3cb 300-331,1878-1879
+megatron/core/transformer/transformer_layer.py
+  s_d5a0daae9c8f2d::t_721e3633a13bed 279,894,989,1075-1077,1079
+megatron/core/transformer/yoco_sparse.py
+  s_d5a0daae9c8f2d::t_5cc4dc6b2e9f31 65-66,68,75,78,82-83,85,623,626,637,935,1043,1228,1587,1594-1595,1650-1651,1656,1726,1757,1785,1808,1851,1854,1868,1925-1926,1957-1958,1972
+megatron/core/transformer/yoco_triton_kernels.py
+  s_d5a0daae9c8f2d::t_1946aff57730b5 6,341,610,662
+megatron/legacy/data/data_samplers.py
+  s_d5a0daae9c8f2d::t_561ccfb7d5667e 47-48
+tests/standalone/benchmark_yoco_long_context.py
+  s_d5a0daae9c8f2d::t_87f87f75e57ec4 103,171-174,185,196-197,248,272-275,278-281
+tests/standalone/benchmark_yoco_v14_distributed.py
+  s_d5a0daae9c8f2d::t_1ba091aa3e9d82 126,137-151,186,232,236,262,297,305
+tests/standalone/probe_yoco_v14_step0.py
+  s_d5a0daae9c8f2d::t_c6b159f695227d 81
+tests/standalone/test_yoco_boundary_suffix.py
+  s_d5a0daae9c8f2d::t_41f0091eaea41c 18-19,32,71-74,76,82,86,105-106,124,139,141,143,153
+tests/standalone/test_yoco_dataloader_rng.py
+  s_d5a0daae9c8f2d::t_e5fc9d69381f5f 22,42,68,87,89
+tests/standalone/test_yoco_sparse.py
+  s_d5a0daae9c8f2d::t_15a860140c625e 127,129-131,140,156,164,166-167,170,173,228,230-231,240-241,245,255,257,274,276-277,279
+tests/standalone/test_yoco_v14.py
+  s_d5a0daae9c8f2d::t_af7beea17e2987 42,55,68-85,101-102,105-107,110,112,116,120-124,130,136-137,142,149,189,214-218,222-225,227-230,233-236,238,240,243,262-263,279-280,284,307-310,381,422,454-455,463,474-476,478,565-566,575,627,634,645,687-688,697,738,743,752,804-805,807,835,839,843,939-953,996,1003,1015,1038-1041,1048,1108,1163-1175,1212-1213,1244-1246,1249-1251,1254,1353-1367,1414-1415,1449-1450,1455-1458,1461,1474-1475,1478,1481-1483,1485,1488-1489,1491-1492,1494-1495,1498,1501-1503,1505,1507,1521,1579,1581-1582,1585,1609,1632,1644,1743-1752,1766-1767,1783,1787-1791,1795-1796,1798-1804,1808,1812-1817,1828-1829,1831,1834
+tests/test_dsa_global_kl_schedule.py
+  s_d5a0daae9c8f2d::t_aba6b3f9a15a2f 34,36,41
+tests/test_dsa_multimodal_rope.py
+  s_d5a0daae9c8f2d::t_53ec0629f58560 364
+tests/unit_tests/test_replica_optimizer_sync_cpu.py
+  s_d5a0daae9c8f2d::t_a7644639d21fcd 41,44-46,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b68c309ec4994715ec66c66c2c7b3788a508d38e",
+  "prompts": {},
+  "sessions": {
+    "s_d5a0daae9c8f2d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26104-ce15-78f3-bd6b-4bb4660885d9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ea534210fa6fa": 7,
+    "t_3b04cece8611db": 7,
+    "t_72d57fc36d01e1": 7,
+    "t_c35dccebde3ea1": 7,
+    "t_c8421d55a14502": 7,
+    "t_e3bc75a1f6c95b": 7
+  }
+}

@@ -1,0 +1,63 @@
+megatron/core/ssm/kda_cp_halo.py
+  s_7c6e77043fed8a::t_b1eb733aa0d0b3 3,62,66,83,95-107
+  s_7c6e77043fed8a::t_d0cf1adc895f11 1-2,4-61,63-65,67-82,84-94,108-114,118
+  s_7c6e77043fed8a::t_dda1af39c816af 115-117
+  s_7c6e77043fed8a::t_43840e285e686a 119-121
+megatron/core/ssm/kda_cp_state_8rail_kernels.py
+  s_7c6e77043fed8a::t_e154ac187cf229 1-93,95-164
+  s_7c6e77043fed8a::t_e4c7306ca0c186 94
+megatron/core/parallel_state.py
+  s_7c6e77043fed8a::t_e4c7306ca0c186 1061,2499-2504
+  s_7c6e77043fed8a::t_88167a7805f8c6 1063,1065-1066,1069-1073,1081-1082
+  s_7c6e77043fed8a::t_63bdbb4f518d2d 531,537-539,1062,1064,1067-1068
+megatron/core/transformer/transformer_config.py
+  s_7c6e77043fed8a::t_88167a7805f8c6 547-549,3472-3474
+megatron/training/arguments.py
+  s_7c6e77043fed8a::t_88167a7805f8c6 4262-4265
+megatron/core/ssm/kda_cp_state.py
+  s_7c6e77043fed8a::t_b1eb733aa0d0b3 150-152
+  s_7c6e77043fed8a::t_8342b4ddd3d56d 96,107-108
+  s_7c6e77043fed8a::t_e4c7306ca0c186 259,265,355,478-485
+  s_7c6e77043fed8a::t_10829cf38f6b46 18-20
+  s_7c6e77043fed8a::t_ed16e7cd72e4e3 1-17,21-95,97-106,109-149,153-258,260-264,266-354,356-477
+megatron/training/yaml_arguments.py
+  s_7c6e77043fed8a::t_88167a7805f8c6 427
+tests/unit_tests/ssm/verify_pr3_8rail_8gpu.py
+  s_7c6e77043fed8a::t_7541f34ef1eaae 299-301
+  s_7c6e77043fed8a::t_1498e5aca2bbaa 1-16,18-90,114,117-157,193-225,228-232,237-239,242-244,248-272,275-298,309,320
+  s_7c6e77043fed8a::t_8342b4ddd3d56d 91-113,115-116
+  s_7c6e77043fed8a::t_84f77439ad1e0b 158-192,226-227,240-241,273-274
+  s_7c6e77043fed8a::t_f61cdbef29cffd 17,233-236,245-247
+  s_7c6e77043fed8a::t_6b90b3e9261983 302-304,306-308
+  s_7c6e77043fed8a::t_6bcd17b1385621 310-312,317-319
+  s_7c6e77043fed8a::t_04d28e79ea1002 321-323
+tests/unit_tests/ssm/test_kda_cp_state_8rail.py
+  s_7c6e77043fed8a::t_63bdbb4f518d2d 46,49,166-168
+  s_7c6e77043fed8a::t_294a07a7281ec5 1-45,47-48,50-165,169-173
+megatron/core/ssm/kda_opt.py
+  s_7c6e77043fed8a::t_d0cf1adc895f11 1-20,22-23,29-32,49
+  s_7c6e77043fed8a::t_84f77439ad1e0b 33-48
+  s_7c6e77043fed8a::t_63bdbb4f518d2d 21,24-28
+megatron/core/ssm/cudnn_kda_cp.py
+  s_7c6e77043fed8a::t_88167a7805f8c6 62,205-220,395,429-431,462,501-503,531,553,569,638,728,750,805
+megatron/core/ssm/kda.py
+  s_7c6e77043fed8a::t_88167a7805f8c6 532-545,1040-1048,1336
+megatron/core/ssm/kda_cp_state_8rail.py
+  s_7c6e77043fed8a::t_f75f073a91466b 1-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1573c91cf398bef9a0a6fc3e932a8a6d12647674",
+  "prompts": {},
+  "sessions": {
+    "s_7c6e77043fed8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a217e1-8f08-7be3-a324-f18255ae6653",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  h_d859b76f6c6cda 120-235
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_d859b76f6c6cda 26,39,50-51,104-118,210-212,261,271-272,277-278,323-337,356-358
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_d859b76f6c6cda 330-344,391-394,542,544,592,595
+python/sglang/srt/layers/attention/linear/kernels/kda_cudnn.py
+  h_d859b76f6c6cda 56,504-509
+python/sglang/srt/layers/attention_residual.py
+  h_d859b76f6c6cda 3,249-250,260-262,267-269,280,302-316,347
+python/sglang/srt/layers/quantization/fp8.py
+  h_d859b76f6c6cda 1180-1213
+test/registered/unit/layers/quantization/test_fp8_apply_into_chunked.py
+  h_d859b76f6c6cda 20-21,24,27-32,111-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "86a8d44396a329793f0aa01e8f770bdc449c16f3",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

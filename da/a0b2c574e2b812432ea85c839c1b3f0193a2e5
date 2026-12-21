@@ -1,0 +1,30 @@
+megatron/core/extensions/sparse_attention/determinism.py
+  s_b46b689e383d28::t_741faee7f7cb8a 136-137,139,261,264,268
+megatron/core/extensions/sparse_attention/cudnn_pooling.py
+  s_b46b689e383d28::t_741faee7f7cb8a 36-38,236
+  s_b46b689e383d28::t_27cd9769bdcc23 237,248,250
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b46b689e383d28::t_42822151f07652 3772
+  s_b46b689e383d28::t_741faee7f7cb8a 3345,3347,3349-3352
+  s_b46b689e383d28::t_27cd9769bdcc23 375,377,3709
+  s_b46b689e383d28::t_a2e74e201696ff 3706
+tests/test_dsa_determinism.py
+  s_b46b689e383d28::t_27cd9769bdcc23 669
+  s_b46b689e383d28::t_741faee7f7cb8a 645,663-668,670-672,674,680,1315,1809,1823
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "daa0b2c574e2b812432ea85c839c1b3f0193a2e5",
+  "prompts": {},
+  "sessions": {
+    "s_b46b689e383d28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be94-0e1c-7952-a489-f06e6f2e9943",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

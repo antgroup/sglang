@@ -1,0 +1,57 @@
+tests/unit_tests/transformer/test_mxfp8_weight_cache_policy.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 1-113
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 168-169
+tests/unit_tests/transformer/test_mxfp8_frozen_weight_cache.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 1-149
+megatron/training/training.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 22,2557-2558,2564,3767-3769,3774
+tests/unit_tests/transformer/moe/test_fused_grouped_gemm.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 318-322,353-355
+megatron/core/optimizer/distrib_optimizer.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 624-629
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_grad_cache.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 11,44,49,305-306
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 77-83
+megatron/core/transformer/mxfp8_linear.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 6-10,172-176,178,459-463,465
+megatron/core/transformer/transformer_config.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 742-744
+tests/unit_tests/ssm/test_kda_module_split_accuracy.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 62-64,118-124
+tests/unit_tests/test_layer_wise_optimizer.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 92,101
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 9,85,95,168-169,298-302
+megatron/core/optimizer/optimizer.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 686,1484,1486
+megatron/core/transformer/mlp.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 58-62,813-816
+megatron/training/checkpointing.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 524-525,527,533
+megatron/core/transformer/moe/fused_mxfp8.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 27-72
+megatron/core/transformer/moe/experts.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 78,2462-2472
+megatron/training/arguments.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 4041-4043
+tests/unit_tests/transformer/moe/test_fused_mlp.py
+  s_83fdad48a7e1f5::t_65ef94e72c59d2 194-197,223-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da738202b0b310bd569701f792f6687e63d76377",
+  "prompts": {},
+  "sessions": {
+    "s_83fdad48a7e1f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20662-0907-7022-8298-cb69aac255d5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

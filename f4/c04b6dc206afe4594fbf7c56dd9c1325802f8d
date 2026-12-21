@@ -1,0 +1,26 @@
+docker/ant/sglang-router/05-keep-stream-error-status.patch
+  s_d0f01a3ac35a30::t_de84b85100d7e0 1-11
+docker/ant/sglang-router/tests/test_midstream_timeout.py
+  s_d0f01a3ac35a30::t_696956bf5a8a36 1-61
+  s_d0f01a3ac35a30::t_757bd1eaaf3a2b 62-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f4c04b6dc206afe4594fbf7c56dd9c1325802f8d",
+  "prompts": {},
+  "sessions": {
+    "s_d0f01a3ac35a30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2348e-c26e-78d2-a0ff-028ba3eb8140",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_696956bf5a8a36": 18,
+    "t_de84b85100d7e0": 18
+  }
+}

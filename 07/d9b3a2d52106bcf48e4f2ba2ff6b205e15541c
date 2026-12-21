@@ -1,0 +1,24 @@
+experiments/20261203_v1_lingvl_yoco_256g_100steps_r1/manifest.json
+  s_8cc276929bb776::t_7a24dcc7503963 1-39,41-51
+  s_8cc276929bb776::t_6ecff03485c78e 40
+experiments/20261203_v1_lingvl_yoco_256g_100steps_r1/submit.yaml
+  s_8cc276929bb776::t_7a24dcc7503963 1-116
+experiments/20261203_v1_lingvl_yoco_256g_100steps_r1/model.yaml
+  s_8cc276929bb776::t_7a24dcc7503963 1-538
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "07d9b3a2d52106bcf48e4f2ba2ff6b205e15541c",
+  "prompts": {},
+  "sessions": {
+    "s_8cc276929bb776": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23563-6082-7911-9fe0-3ef50a123e6f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

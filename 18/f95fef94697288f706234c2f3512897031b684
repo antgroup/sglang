@@ -1,0 +1,59 @@
+test/registered/unit/spec/test_suffix_verify_cuda_graph_runner.py
+  s_840a5a60ba078c::t_06a41a1b9aa2c8 138-139,143-144
+  s_840a5a60ba078c::t_ffbc08a60213fc 1-67,71-91,95-137,140-142,145-216,228-255,286-302,641-644
+  s_840a5a60ba078c::t_7a88c6c98f1d08 498,500-506,508-512,519-520
+  s_840a5a60ba078c::t_0da7e18e61387f 256-263,272-273,276-285,303-320,327-328,332,345-348,352,360-363,365-366,382,391-400,410,416-420,435-439,443-444,451-455,495,497,524,540-546,560-563,569-581,589,598-603,630,634
+  s_840a5a60ba078c::t_064510bab28e0a 264-271,274-275,321-326,329-331,333-344,349-351,353-359,364,367-381,383-390,401-409,411-415,421-434,440-442,445-450,496,499,507,521-523,525-539,547-559,564-568,582-586,588,590-597,604-617,624-629,635-640
+  s_840a5a60ba078c::t_ca9b0f0aea5cc8 68-70,92-94,217-227,513-518
+  s_840a5a60ba078c::t_e4f6eb9f8405e7 587,618-623,631-633
+  s_840a5a60ba078c::t_39e6cf7cabc8b4 456-494
+test/registered/unit/layers/attention/test_ling_csa_verify_commit.py
+  s_840a5a60ba078c::t_4c7b14ac5906ab 428,438-440,442-444,449-450
+  s_840a5a60ba078c::t_7a88c6c98f1d08 387-427,429-437,441,445-448,451-452
+python/sglang/srt/speculative/suffix_verify.py
+  s_840a5a60ba078c::t_4c7b14ac5906ab 117-121
+test/registered/unit/model_executor/test_model_runner_decode_rows.py
+  s_840a5a60ba078c::t_ffbc08a60213fc 46-48,53-72
+  s_840a5a60ba078c::t_cfec7a9790d7a7 73-74
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_840a5a60ba078c::t_064510bab28e0a 588-592
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  s_840a5a60ba078c::t_dab49e343d6f96 3,60-72,74,79-80,82-86,96-97,112-113,122-134
+  s_840a5a60ba078c::t_064510bab28e0a 73,75-78,81,87-95,98-111,114-121
+  s_840a5a60ba078c::t_4d0bd86ceb0a8b 135-136
+python/sglang/srt/speculative/suffix_verify_cuda_graph_runner.py
+  s_840a5a60ba078c::t_d15f7126d70027 2-8,12-52,112
+  s_840a5a60ba078c::t_064510bab28e0a 1,9-11,53-111
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_840a5a60ba078c::t_06a41a1b9aa2c8 342-344,347-348,351-354
+  s_840a5a60ba078c::t_064510bab28e0a 357,1078-1083
+  s_840a5a60ba078c::t_d15f7126d70027 230-233,330-333,335-341,358-370
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  s_840a5a60ba078c::t_064510bab28e0a 51-54,83,90,98,210-236,256-261
+python/sglang/srt/model_executor/model_runner.py
+  s_840a5a60ba078c::t_d15f7126d70027 189,204-206,919-923
+  s_840a5a60ba078c::t_8748c8fdcca89e 1131-1140,1146
+  s_840a5a60ba078c::t_064510bab28e0a 382,1118-1120,1797-1805
+  s_840a5a60ba078c::t_4f1734431b0d1b 1698-1725
+test/registered/unit/spec/test_suffix_verify.py
+  s_840a5a60ba078c::t_105533dd42ab06 93-101,133,144-151,181-182,198-200,228-237,239,241-242,251,253-254,256,258-265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "18f95fef94697288f706234c2f3512897031b684",
+  "prompts": {},
+  "sessions": {
+    "s_840a5a60ba078c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b18-67d3-7790-b1ae-e5ea8e246773",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "清声 <fw222241@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4f1734431b0d1b": 13
+  }
+}

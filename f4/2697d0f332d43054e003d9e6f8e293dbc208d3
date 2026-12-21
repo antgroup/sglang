@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  s_1c0bef6c3463a3::t_a88b812e99016b 19,72-79,277-311,792,962-965,1101,1154,1215-1218,1289
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_1c0bef6c3463a3::t_f5f63ee4d3cc4f 157-173,189,201,209-225
+test/registered/kernels/ops/attention/dsv4/test_sm90_fp4_indexer.py
+  s_1c0bef6c3463a3::t_74152bffc9e834 3-4,1051-1290,1366-1367
+test/registered/unit/layers/quantization/test_h203e_wo_a_emit.py
+  s_1c0bef6c3463a3::t_322b5651e0ee48 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f42697d0f332d43054e003d9e6f8e293dbc208d3",
+  "prompts": {},
+  "sessions": {
+    "s_1c0bef6c3463a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2683c-0e79-7612-aaf3-bef758a4dd65",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

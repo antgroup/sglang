@@ -1,0 +1,62 @@
+docs/source/api-guide/deepep-wgrad-token-threshold.md
+  s_02e90cc22b003b::t_4c43616e881099 1-47
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_02e90cc22b003b::t_4c43616e881099 36-37,76
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_02e90cc22b003b::t_4c43616e881099 641-651,696-710,1295-1301
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_02e90cc22b003b::t_4c43616e881099 120-153
+megatron/core/weight_grad_store.py
+  s_02e90cc22b003b::t_39f19adef2cb1e 87
+  s_02e90cc22b003b::t_4c43616e881099 88-91
+megatron/core/transformer/moe/experts.py
+  s_02e90cc22b003b::t_4c43616e881099 2143-2148,2261-2262,2268-2269,2919-2929,2934-2936,2979-2984,3033
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_02e90cc22b003b::t_4c43616e881099 41-44,86,143-146,431,521,523,560,564-574,601-722,785,787,810-811,924-925,938-941,945-946,1130,1133,1268,1295-1298,1300-1301
+  s_54965976d2f1d8::t_fb1a0803cc6689 85
+  s_54965976d2f1d8::t_c551ae9b2e2ee7 9
+tests/unit_tests/transformer/moe/test_weight_grad_store.py
+  s_02e90cc22b003b::t_4c43616e881099 122-149
+megatron/core/transformer/moe/deepep_overlap.py
+  s_02e90cc22b003b::t_4c43616e881099 6,65-70
+megatron/training/arguments.py
+  s_02e90cc22b003b::t_4c43616e881099 3784-3791
+megatron/core/transformer/transformer_config.py
+  s_02e90cc22b003b::t_4c43616e881099 728-734
+megatron/core/distributed/finalize_model_grads.py
+  s_2563d82c56eba3::t_537b04b0b02e9c 358-360,365
+megatron/core/transformer/moe/router.py
+  s_2563d82c56eba3::t_9c1fd45bce95b1 1437,1445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9506cca18c5245e2670844a2fd733bb9f86de168",
+  "prompts": {},
+  "sessions": {
+    "s_02e90cc22b003b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9c6-3c82-7f73-ae00-f9394a354b45",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "s_2563d82c56eba3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6b6-40a8-7063-ab98-73faa824cc7e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "s_54965976d2f1d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c39b-6d11-7c00-993b-dfaa0db91f4a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}
