@@ -1,0 +1,51 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_92eace4103ace9::t_8b79e837ff6edd 397
+megatron/core/extensions/sparse_attention/dsa_global_kl.py
+  s_92eace4103ace9::t_8b79e837ff6edd 27,68-71,82
+megatron/core/extensions/sparse_attention/dsa_global_kl_loss.py
+  s_92eace4103ace9::t_8b79e837ff6edd 146,163,171,243,257-259,294-297,299,322,337-339,376
+  s_92eace4103ace9::t_f7d64d76ca14cd 15-17,254-255,360-362
+  s_92eace4103ace9::t_ec12644680ead5 359,363
+  s_92eace4103ace9::t_1cd89c9952ae3c 298
+tests/test_dsa_global_kl_integration.py
+  s_92eace4103ace9::t_abc139072fb2a8 317,319,329-333,338,341
+  s_92eace4103ace9::t_69cb40bf67584d 172-216
+  s_92eace4103ace9::t_d8403708e716c4 217-247
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_92eace4103ace9::t_03f1fc11e9b076 37,79,102,327,339,343-345,348-349,358-360,367-368,370-376
+  s_92eace4103ace9::t_d4258495d8b811 382-383
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 4770-4774
+  s_92eace4103ace9::t_032468714b8aca 3570-3575
+tests/test_dsa_determinism.py
+  s_92eace4103ace9::t_d8403708e716c4 49-51,55-56,58,60,104,108-109,1584-1585,1587,1598,1646,1648,1758-1763
+  s_92eace4103ace9::t_111836ad9d25df 1764-1765
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 24-26
+megatron/core/extensions/sparse_attention/cudnn_pooling.py
+  s_92eace4103ace9::t_515fd4a97d0fc3 308-309
+megatron/training/arguments.py
+  s_92eace4103ace9::t_515fd4a97d0fc3 3054-3056
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_86d702ddf100bf 6543-6555,6573,6575,6578-6584,6591-6592,6599-6601
+  s_92eace4103ace9::t_cdbcb4d6c1b1b5 7251-7265,7268,7271-7276,7280-7281,7290-7293
+  s_92eace4103ace9::t_1a3f681338c2ab 7250,7266-7267,7269-7270,7277-7279,7282-7289,7295-7296
+tests/test_dsa_multimodal_rope.py
+  s_92eace4103ace9::t_94003685eda88a 281-282,287-294,302-304,307-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c95a39426d546aaef597c590632904229df5ccd2",
+  "prompts": {},
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

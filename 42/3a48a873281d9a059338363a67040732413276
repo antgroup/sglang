@@ -1,0 +1,72 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 27,34,3533,3550,3564,3566,3568-3579,3581,3592,3602-3604,3615,3620,3637,3670,3674-3676,3732,3736-3742,3928,4043,4444,4554,4578,4620,4622-4628,4655-4657,4666-4671,4676,4690,4724,4752-4753,4773-4778,4906
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 43-46,58-60,318,322-331,376-378,399,411-412,447,462,476
+megatron/core/extensions/sparse_attention/determinism.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 314,375-378,403,421,443
+megatron/core/extensions/transformer_engine.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 1085,1089,1098,1186-1192,1195,1213-1214,1218-1219,1236,1392
+  s_92eace4103ace9::t_eef9c642315956 1096-1097,1099-1100
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 438,489,842,850-851,855-856,882,1199-1202,1209,1219,1221,1223-1235,1238,1250,1273,1289,1292,1294-1299,1340,1348,1368,1377,1404,1406,1408-1424
+  s_92eace4103ace9::t_eef9c642315956 1287-1288,1290-1291
+  s_92eace4103ace9::t_a9a74b5c8b085f 813,821,1212,1217,1434,1459
+tests/test_dsa_multimodal_rope.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 16,65
+  s_92eace4103ace9::t_eef9c642315956 46-52
+megatron/core/extensions/sparse_attention/cudnn_pooling.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 156-162,181,187-204,210-211,248,257,265-266,308,313,321-323,330-332,344-346
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 250
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 35-36,78,166-177,302-334
+  s_92eace4103ace9::t_88d521aac6cffd 335-336
+megatron/core/extensions/sparse_attention/deterministic_pooling.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 102-104,114-115
+megatron/core/models/common/embeddings/rope_utils.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 137-138,163-165,192-193,242,259,291-292,338,361,375-377,428,450-451,456-458,510,587,601,620
+tests/test_dsa_determinism.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 1819-1821,1838-1840
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 1-6,17-109
+  s_92eace4103ace9::t_eef9c642315956 7-16
+megatron/core/fusions/multi_rope_cat_fusion.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 200,203-204,206-207,213,222,227
+  s_92eace4103ace9::t_a9a74b5c8b085f 796-798,802-804,813,829,880,884,901
+megatron/training/arguments.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 3052-3055
+  s_92eace4103ace9::t_83d9cf30460c13 3051
+  s_92eace4103ace9::t_80dfbab703819e 3056
+megatron/core/transformer/transformer_config.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 590-592,2627-2630
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 6519-6645
+  s_92eace4103ace9::t_045cf75bf4b537 6646-6656,6663-6673
+  s_92eace4103ace9::t_4727ccc3f8ec74 6657-6662
+megatron/training/yaml_arguments.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 442
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_92eace4103ace9::t_04b54d9bd6c98d 28-30,94,187-189,374
+tests/test_dsa_global_kl_cp_overlap.py
+  s_92eace4103ace9::t_eef9c642315956 101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "423a48a873281d9a059338363a67040732413276",
+  "prompts": {},
+  "sessions": {
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04b44473ef34ee": 19,
+    "t_8a2ec6db8881c3": 19
+  }
+}

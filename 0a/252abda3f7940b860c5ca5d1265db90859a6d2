@@ -1,0 +1,29 @@
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_d11661e8f12f71::t_a6e5090792ea84 327
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_d11661e8f12f71::t_a6e5090792ea84 2161-2162,2168
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_d11661e8f12f71::t_a6e5090792ea84 307,310-319,321-344,347-351
+  s_d11661e8f12f71::t_279de7364d97a5 352
+test/registered/unit/layers/test_ling_csa_attention_guards.py
+  s_d11661e8f12f71::t_a6e5090792ea84 238,261-262,264-266,268-269,271-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0a252abda3f7940b860c5ca5d1265db90859a6d2",
+  "prompts": {},
+  "sessions": {
+    "s_d11661e8f12f71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253cc-ec01-7002-9114-b35959331f06",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_a6e5090792ea84": 51
+  }
+}

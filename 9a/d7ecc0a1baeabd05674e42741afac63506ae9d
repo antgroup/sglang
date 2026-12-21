@@ -1,0 +1,28 @@
+tests/unit_tests/extensions/test_tp_attention_teacher.py
+  s_48da3e9ee2bd53::t_7d0406e202191b 1-170
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_48da3e9ee2bd53::t_88aa16f419e38c 4663-4673
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_48da3e9ee2bd53::t_88aa16f419e38c 352-353,359-361
+  s_48da3e9ee2bd53::t_7d0406e202191b 362,3372-3419,3863,3885,3895,3902-3903,3909,3916-3917
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9ad7ecc0a1baeabd05674e42741afac63506ae9d",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7d0406e202191b": 240,
+    "t_88aa16f419e38c": 241
+  }
+}

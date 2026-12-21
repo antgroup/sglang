@@ -1,0 +1,34 @@
+.github/workflows/release-whl-flashmla.yml
+  h_1f940cd96f2dab 34-36,149,245
+docker/sgl-flash-mla.Dockerfile
+  h_1f940cd96f2dab 12,35
+python/sglang/srt/constrained/torch_ops/token_filter_torch_ops.py
+  h_1f940cd96f2dab 22,28-36,44-54
+python/sglang/srt/mem_cache/host_memory.py
+  h_1f940cd96f2dab 91
+python/sglang/srt/sampling/grammar_mask.py
+  h_1f940cd96f2dab 94-101,105-106,118-123,128,133-134,142,153
+scripts/build_sgl_flash_mla.sh
+  h_1f940cd96f2dab 11-14,16-17,22-23,35,37-45,60,66,79
+scripts/ci/rerun_test_groups.json
+  h_1f940cd96f2dab 271-275
+scripts/update_flashmla_whl_index.py
+  h_1f940cd96f2dab 3,10
+test/registered/unit/constrained/test_token_filter_ops.py
+  h_1f940cd96f2dab 8,10,12,99-145,147
+test/registered/unit/mem_cache/test_host_memory.py
+  h_1f940cd96f2dab 258-268
+test/registered/unit/sampling/test_grammar_mask_traverse_tree.py
+  h_1f940cd96f2dab 3,7,117-202,204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "274631ec47b5ffd07ddc84964f40809e315fcc6c",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

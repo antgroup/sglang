@@ -1,0 +1,40 @@
+docker/ant/modelspeed-oss/Dockerfile
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1-133
+docker/ant/modelspeed-oss/.dockerignore
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1-14
+docker/ant/modelspeed-oss/.gitignore
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1
+docker/ant/modelspeed-oss/deploy/__init__.py
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1
+docker/ant/modelspeed-oss/deploy/sglang/resolve_wheels.py
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1-10,13-40,44-63,68-90,94-102,106-154,158-160,164-189,199-206,210
+  s_f6b6162fa1d820::t_5cc706f4d24f2a 11-12,41-43,64-67,91-93,103-105,155-157,161-163,190-198,207-209
+docker/ant/modelspeed-oss/deploy/sglang/oss/prepare_modelspeed.py
+  s_f6b6162fa1d820::t_5cc706f4d24f2a 12-13,23-28,102-104,119-120,141-143,166-168,190-193,195-197,218-223
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1-11,14-22,29-101,105-118,121-140,144-165,169-189,194,198-217,224-232
+docker/ant/aci/modelspeed_oss.aci.yml
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1-107
+docker/ant/modelspeed-oss/deploy/sglang/oss/release_bundle.py
+  s_f6b6162fa1d820::t_3cd70d5abf8730 1-4,7-83,93-102,106-125,129,133-184,188-202,206,212-213,217-241,245-271,275-290,294-305,312-320,324-329,333
+  s_f6b6162fa1d820::t_5cc706f4d24f2a 5-6,84-92,103-105,126-128,130-132,185-187,203-205,207-211,214-216,242-244,272-274,291-293,306-311,321-323,330-332
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7539e8ed44f7e84979f51bc1a501d05f503436af",
+  "prompts": {},
+  "sessions": {
+    "s_f6b6162fa1d820": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225bc-3cd5-7db2-b59a-800421154953",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3cd70d5abf8730": 724,
+    "t_5cc706f4d24f2a": 724
+  }
+}

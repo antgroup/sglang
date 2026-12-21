@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_8323ef13e3123f::t_2e4d0625f1cfce 451-467
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_8323ef13e3123f::t_2e4d0625f1cfce 23-24,29-30,38-39,50-52,59,81,93-95,97-101,164
+  s_8323ef13e3123f::t_90c9f71373f437 17-18
+  s_8323ef13e3123f::t_ee082416ca6bc2 22,25-28,85-88
+  s_8323ef13e3123f::t_2762a5af1269a6 20,46,89,96,168
+  s_8323ef13e3123f::t_00155100c50e45 21
+test/manual/moe/test_ling_verify_router_sm90.py
+  s_8323ef13e3123f::t_ee082416ca6bc2 65-85
+python/sglang/kernels/ops/attention/ling_csa_mqa.py
+  s_8323ef13e3123f::t_2e4d0625f1cfce 127-129,133-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e82983a080bcbba05c934bf229c46935110dd7ff",
+  "prompts": {},
+  "sessions": {
+    "s_8323ef13e3123f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28308-b8d4-7b13-8744-44198e95cdbf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2762a5af1269a6": 16,
+    "t_2e4d0625f1cfce": 16,
+    "t_41cf090de83dbd": 16,
+    "t_90c9f71373f437": 16,
+    "t_ed8401caec1d1b": 16,
+    "t_ee082416ca6bc2": 16
+  }
+}

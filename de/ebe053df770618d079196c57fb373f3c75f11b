@@ -1,0 +1,80 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/fp4_indexer_rope.cuh
+  h_0eaad948cda463 41-42,249-251,271-272,274,277-278,280-281,360-361,363,368-369,524-526,565,569-573,599-607,610,626-631,642-646
+python/sglang/kernels/ops/attention/__init__.py
+  h_0eaad948cda463 441-457
+python/sglang/kernels/ops/attention/dsv4/dequant_k_cache.py
+  h_0eaad948cda463 35,47,59,83-84,103,132,184,190,192-239,241-242,244-295,299-308,311,318-320,328,333-334,338,345-349,356,366-368,475-483,502-503,511-513,521-522,524-526,530,534-546,567-568,577-579,587-588,590-592,595-596,598-622,633,643-644,646-658,666,668-674,676-703,706-709,711-713
+python/sglang/kernels/ops/attention/dsv4/fp4_indexer_rope.py
+  h_0eaad948cda463 104-106,118-135
+python/sglang/kernels/ops/attention/dsv4/fp4_rope_fake_quant.py
+  h_0eaad948cda463 82,96-98,101,104,106,132-135,142-148,152,161,164-165
+python/sglang/kernels/ops/attention/dsv4/q_rope_rows.py
+  h_0eaad948cda463 1-347
+python/sglang/kernels/ops/attention/dsv4/wo_a_rope_quant.py
+  h_0eaad948cda463 1-282
+python/sglang/kernels/ops/gemm/__init__.py
+  h_0eaad948cda463 723-746
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode.json
+  h_0eaad948cda463 1-256
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode_split_v5.json
+  h_0eaad948cda463 1-157
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,decode.json
+  h_0eaad948cda463 1-69
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,decode_split.json
+  h_0eaad948cda463 1-178
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,mix.json
+  h_0eaad948cda463 1-41
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e.json
+  h_0eaad948cda463 1-130
+python/sglang/kernels/ops/gemm/configs/block32_triton_small_m,device_name=NVIDIA_H20-3e.json
+  h_0eaad948cda463 1-116
+python/sglang/kernels/ops/gemm/dsv41_wo_a_fp8.py
+  h_0eaad948cda463 1-127
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1-1656
+python/sglang/kernels/ops/gemm/fp8_kernel.py
+  h_0eaad948cda463 281-296,472-516,631,633-634,636,638-643,678-679,693-695,705-729,731-736,793-798
+python/sglang/kernels/ops/gemm/fp8_lm_head_swapab.py
+  h_0eaad948cda463 1-774
+python/sglang/kernels/ops/quantization/__init__.py
+  h_0eaad948cda463 266-286
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 1-867
+python/sglang/kernels/ops/quantization/fp8_block32_qdq.py
+  h_0eaad948cda463 1-132
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2355-2361,2371-2373,2970-2971,2976-2979
+python/sglang/srt/layers/attention/dsv4/wo_a_fp8_block32.py
+  h_0eaad948cda463 1-193
+python/sglang/srt/layers/engram_staging.py
+  h_0eaad948cda463 20,31,40,45-51,79,105-106,115
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 19,46-49,76-79,463-465,531,600,611-613,651-653,866-870,1355-1361,1465-1493,1497-1501,1504-1505,1511-1514,1516-1529,1631-1654,1865-1873
+python/sglang/srt/layers/quantization/fp8.py
+  h_0eaad948cda463 37-41,155,428,551-579,600-602,655-658,661-666
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 1-860
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 1-508
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_0eaad948cda463 75,838,846-848,861-866,1998-1999,2002-2004,2060-2076
+python/sglang/srt/layers/vocab_parallel_embedding.py
+  h_0eaad948cda463 585-587
+python/sglang/srt/models/deepseek_v2.py
+  h_0eaad948cda463 511-547,1413-1422,1662-1668,2237-2330
+python/sglang/srt/models/deepseek_v4_attn_proj.py
+  h_0eaad948cda463 1-296
+python/sglang/srt/models/deepseek_v4_nextn.py
+  h_0eaad948cda463 45,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "deebe053df770618d079196c57fb373f3c75f11b",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

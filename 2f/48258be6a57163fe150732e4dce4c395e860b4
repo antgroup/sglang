@@ -1,0 +1,61 @@
+benchmark/ling_owner_route/README.md
+  s_e4f6b4e83692e9::t_6de8adf56f1515 1-18
+  s_e4f6b4e83692e9::t_83ed4d3f9e4337 20
+  s_e4f6b4e83692e9::t_fadd320b334921 21
+  s_e4f6b4e83692e9::t_46d222ae430af1 19
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_8e89dbc27a59d6 1146-1148,2170,2185-2190
+  s_e4f6b4e83692e9::t_1ce26b349c2eac 2159,2162-2169,2171-2173,2258,2261
+  s_e4f6b4e83692e9::t_fd7af7e7ce8fbb 1139,1144-1145,1150-1152,2257,2259-2260,2262,2264
+  s_e4f6b4e83692e9::t_f88347bf5aaa60 1140-1143,1149
+benchmark/ling_owner_route/request_ab.py
+  s_e4f6b4e83692e9::t_052559e7db1819 1-60
+python/sglang/srt/layers/moe/token_dispatcher/standard.py
+  s_e4f6b4e83692e9::t_f88347bf5aaa60 75-76
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_e4f6b4e83692e9::t_fd7af7e7ce8fbb 1243-1255,1261-1262,1272,1275,1277,1293-1294
+  s_e4f6b4e83692e9::t_f88347bf5aaa60 19,1266,1274
+  s_e4f6b4e83692e9::t_8e89dbc27a59d6 1278-1280
+benchmark/ling_owner_route/capture.py
+  s_e4f6b4e83692e9::t_dd45401e2133da 1-55
+python/sglang/srt/layers/attention_residual_parallel.py
+  s_e4f6b4e83692e9::t_fd7af7e7ce8fbb 38
+python/sglang/srt/layers/moe/ling_latent_down.py
+  s_e4f6b4e83692e9::t_1ce26b349c2eac 10-13,31-32,35-37,41-44
+  s_e4f6b4e83692e9::t_8e89dbc27a59d6 33-34
+benchmark/ling_owner_route/replay.py
+  s_e4f6b4e83692e9::t_9649fa0e96ac22 1-98
+python/sglang/srt/layers/moe/ling_owner_route.py
+  s_e4f6b4e83692e9::t_f88347bf5aaa60 3-4,6-12
+  s_e4f6b4e83692e9::t_e53a0ecbfca936 54-55
+  s_e4f6b4e83692e9::t_1ce26b349c2eac 61,63-67,70,75-77
+  s_e4f6b4e83692e9::t_fd7af7e7ce8fbb 1-2,5,13-53,56-60,62,68-69,71-74,78-91,105-106,113
+  s_e4f6b4e83692e9::t_7d124e81dced46 92-104,107-112,114-118
+test/registered/unit/layers/moe/test_humming_pre_quant_input.py
+  s_e4f6b4e83692e9::t_df7ce72bf2ffa9 197
+  s_e4f6b4e83692e9::t_442af3491fc7b6 103-141
+  s_e4f6b4e83692e9::t_e53a0ecbfca936 73-102
+benchmark/ling_owner_route/summarize.py
+  s_e4f6b4e83692e9::t_3d004aae25c478 1-66
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_fd7af7e7ce8fbb 1501
+test/registered/unit/layers/attention/test_ling_prefill_latent_rows.py
+  s_e4f6b4e83692e9::t_1ce26b349c2eac 58,64-69
+  s_e4f6b4e83692e9::t_8e89dbc27a59d6 59-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2f48258be6a57163fe150732e4dce4c395e860b4",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

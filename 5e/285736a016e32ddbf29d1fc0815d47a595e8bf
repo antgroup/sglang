@@ -1,0 +1,33 @@
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_4b8d795968f58e::t_583799f742bca1 1480-1483,1487-1493,1497-1502,1506-1519,1521-1550
+  s_4b8d795968f58e::t_7563ca561a9b85 1503-1505
+  s_4b8d795968f58e::t_babc91fda6c16c 1520
+  s_4b8d795968f58e::t_765cd668d22bdd 1484-1486,1494-1496
+python/sglang/srt/disaggregation/prefill.py
+  s_4b8d795968f58e::t_b963773f60631e 1081-1082,1132
+  s_4b8d795968f58e::t_758e995fc40b25 995,1028,1120-1131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5e285736a016e32ddbf29d1fc0815d47a595e8bf",
+  "prompts": {},
+  "sessions": {
+    "s_4b8d795968f58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27373-e7c0-7080-8cd5-6d102ebc5d6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_583799f742bca1": 14,
+    "t_7563ca561a9b85": 14,
+    "t_758e995fc40b25": 14,
+    "t_765cd668d22bdd": 14,
+    "t_b963773f60631e": 14,
+    "t_babc91fda6c16c": 14
+  }
+}

@@ -1,0 +1,39 @@
+python/sglang/srt/environ.py
+  s_d57a58068f90b2::t_ec3a8573421cbf 1697-1699
+test/manual/attention/test_ling_csa_dosa_prefill.py
+  s_d57a58068f90b2::t_86115ce7ce64fd 28,33-37,42,45-50,57-60,162-173,177-178,180-181,183-184,186-199,201-224,228-231,234,236-238,241-242,246-255,257,263-266
+  s_d57a58068f90b2::t_1a8e1adb6b8508 174-176,179,182,185,200,225-227,232-233,235,239-240,243-245,256,258-262
+  s_d57a58068f90b2::t_dd43bb998edade 19-27,29-32,38-41,43-44,51-56,61-77
+  s_d57a58068f90b2::t_18eebe7f8768bb 267-268
+python/sglang/srt/layers/attention/ling/csa_dosa_decode.py
+  s_d57a58068f90b2::t_57b45e388d3eac 1-105
+  s_d57a58068f90b2::t_a5523c1a640632 106-143
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  s_d57a58068f90b2::t_bd7abd7bf3cad9 301-308
+  s_d57a58068f90b2::t_029837db2d7bab 309-311
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_d57a58068f90b2::t_56bcba82a39315 336-340,342-344,346-355,358-364
+  s_d57a58068f90b2::t_5248ab3d2f801e 341,345,356-357,365-366
+  s_d57a58068f90b2::t_4fa74eba097dac 440-451,453-455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "5a28f2c2a82109a0033ca218e29aadec1cd14d2e",
+  "prompts": {},
+  "sessions": {
+    "s_d57a58068f90b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2936d-43a7-7b61-9b72-5c766eac765e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1a8e1adb6b8508": 11,
+    "t_4fa74eba097dac": 11,
+    "t_86115ce7ce64fd": 11
+  }
+}

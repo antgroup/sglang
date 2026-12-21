@@ -1,0 +1,33 @@
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  h_e94f2b5704cbef 105,107-108,115,117,163,179,184,191,438-452,454-458
+  h_e94f2b5704cbef 453
+megatron/core/transformer/mlp.py
+  h_e94f2b5704cbef 443-448,478,521
+megatron/core/transformer/moe/experts.py
+  h_e94f2b5704cbef 275-277,1108-1111,2611,2615,2829,2835,2921,2927,2934,2941,3213,3331,3334
+megatron/core/fusions/fused_powlu.py
+  h_e94f2b5704cbef 3-4,20,29-31,36-37,41-42,49,81-87,93,97-98,412-419,440,467,472,512,518,721,771-772,789-793,914,944-945,952-956,1073,1091,1255,1330,1339,1349,1368,1371,1374-1375,1383,1386-1387
+megatron/core/transformer/transformer_config.py
+  h_e94f2b5704cbef 1111-1112
+tests/unit_tests/transformer/test_powlu_deterministic_dispatch.py
+  h_e94f2b5704cbef 26,39,48
+tests/unit_tests/transformer/moe/test_powlu_router_precision.py
+  h_e94f2b5704cbef 17-19,24-71,74,85,109-110,122,125,140-141,153-154,164,169
+megatron/training/arguments.py
+  h_e94f2b5704cbef 3907
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  h_e94f2b5704cbef 194,206
+tests/unit_tests/test_training_trace_capture.py
+  h_e94f2b5704cbef 121-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4c0d7e1bba965f4a8d46af540ba12ecc6ba4d4a9",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

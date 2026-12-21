@@ -1,0 +1,27 @@
+examples/rollout_precision/MULTINODE_DESIGN.md
+  s_3e0a74f0500047::t_238fd9c60c814b 8,27
+python/sglang/srt/debug_utils/rollout_precision.py
+  s_3e0a74f0500047::t_f71086854ff957 957-962,1485,1487
+test/registered/debug_utils/test_rollout_precision_worker.py
+  s_3e0a74f0500047::t_f71086854ff957 907,912
+examples/rollout_precision/ainsight_job.yaml
+  s_3e0a74f0500047::t_238fd9c60c814b 6
+python/sglang/srt/debug_utils/comparator/__main__.py
+  s_3e0a74f0500047::t_f71086854ff957 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "89aa57bdb60af769d661df0b24aa88ecca7f1573",
+  "prompts": {},
+  "sessions": {
+    "s_3e0a74f0500047": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2306e-b04c-72a1-8ed2-6ac1898aa3b4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "灵应 <weiyipeng.wyp@antgroup.com>"
+    }
+  }
+}
