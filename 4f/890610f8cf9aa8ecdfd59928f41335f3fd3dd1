@@ -1,0 +1,32 @@
+test/registered/unit/layers/test_attention_projection_parallel_groups.py
+  s_bc085a8f881976::t_96b1bc7311a954 303-306,311,327-330,339-343
+  s_bc085a8f881976::t_9b29a32abf8cc7 32,309,331-332,334-335,337-338,347-353
+  s_bc085a8f881976::t_9a7c18380d9399 164-175,302,307-308,310,312-326,333,336,344-346
+  s_bc085a8f881976::t_0cc0543a0f2752 354
+python/sglang/srt/models/llama.py
+  s_bc085a8f881976::t_d682ad1ffe6680 34,190-192,225,234,422-431,454,459,524
+  s_bc085a8f881976::t_d1c61405cc0f2a 235,825-828,830,847-850
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f890610f8cf9aa8ecdfd59928f41335f3fd3dd1",
+  "prompts": {},
+  "sessions": {
+    "s_bc085a8f881976": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27230-340e-7482-bb75-a516df79b17d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_96b1bc7311a954": 4,
+    "t_9a7c18380d9399": 4,
+    "t_9b29a32abf8cc7": 4,
+    "t_d1c61405cc0f2a": 4,
+    "t_d682ad1ffe6680": 4
+  }
+}
