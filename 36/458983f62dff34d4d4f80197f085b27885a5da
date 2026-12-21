@@ -1,0 +1,68 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_cp8.cuh
+  h_0eaad948cda463 1-253
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 28-83
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 473-496
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1229-1232,1307-1314,1326-1330
+python/sglang/kernels/ops/gemm/fp8_kernel.py
+  h_0eaad948cda463 472-478
+python/sglang/kernels/ops/layernorm/mhc_post_combine.py
+  h_0eaad948cda463 99-192
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm.py
+  h_0eaad948cda463 36-67
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 666-724,728-730,738-740,744-746,762-767,774-810
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1082-1084,2490-2495
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 37,64-73,286-289,403-409,734-735,744,754-762
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 37-43,115-121,124,128-133,136,140-145,148,152-157
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 158
+python/sglang/srt/managers/cache_controller.py
+  h_0eaad948cda463 1534-1540,1556,1558-1561,1572
+python/sglang/srt/mem_cache/hybrid_cache/dsv4_l3_read_dedup.py
+  h_0eaad948cda463 1-169
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  h_0eaad948cda463 16,334,431-433,528,537-542,559-627,631-633,2024-2102,2104-2125,2128,2134,2138-2144,2146-2147,2149-2164,2166-2174
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 31-34,41,67,810-814,816-821,1034-1035,1042,1068,1073,1192-1194,1196,1198-1203,1205-1216,1218,1233-1243,1362-1375,1382-1391,1435-1436,1485-1486,1509-1511,1542-1550,1565-1567,1608,1733-1734,1741,1744-1745
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 1247,1252-1289
+test/manual/dsv4/check_w2_prefill_h20.py
+  h_0eaad948cda463 406-448
+test/manual/dsv4/test_lane4_cp_kernels.py
+  h_0eaad948cda463 1-102
+test/registered/kernels/ops/gemm/test_wave7_h20_swapab_split_v5.py
+  h_0eaad948cda463 267,279,494-507,509-510,512-514,718-730
+test/registered/unit/layers/moe/test_humming_sm90.py
+  h_0eaad948cda463 198-202,204,223,225-230,261-262,265-301,350
+test/registered/unit/layers/quantization/test_dsv41_v23_h20_v4_and_hist.py
+  h_0eaad948cda463 52-59
+test/registered/unit/layers/quantization/test_dsv41_wave5b_decode_swapab_and_prep.py
+  h_0eaad948cda463 449-452
+test/registered/unit/layers/quantization/test_dsv41_wave9_h20_d1_configs.py
+  h_0eaad948cda463 457-458,460-462,465,802-804,806,826,829-830,832
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  h_0eaad948cda463 98,101-102
+test/registered/unit/mem_cache/test_dsv4_mooncake_read_dedup.py
+  h_0eaad948cda463 1-291
+test/registered/unit/models/test_lane4_cp_prefill.py
+  h_0eaad948cda463 1-182
+test/registered/unit/models/test_v24_w10_decode_a4_opts.py
+  h_0eaad948cda463 842-846,849
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "36458983f62dff34d4d4f80197f085b27885a5da",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

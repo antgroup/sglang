@@ -1,0 +1,56 @@
+.aci.yml
+  s_1dee4f0d5b0cde::t_2ff769985347ea 181
+  s_1dee4f0d5b0cde::t_59e31dd2af62ee 153,182-183
+aci_pipeline/config.yaml
+  s_1dee4f0d5b0cde::t_ff610f6af7920c 173-174
+aci_pipeline/run_ut_init_a8.sh
+  s_1dee4f0d5b0cde::t_59e31dd2af62ee 20-27
+aci_pipeline/megatron_ut_config_a8.yaml
+  s_1dee4f0d5b0cde::t_59e31dd2af62ee 68-70,75,77,121
+tests/unit_tests/extensions/test_dsa_fp32_kv_writeback.py
+  s_1dee4f0d5b0cde::t_6177bced4dc1bf 3-4,13-19,21-24,28-29
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_ec12644680ead5 1270-1275,1285
+  s_92eace4103ace9::t_7e38fdb7a9012c 1276,1278-1280,1284
+  s_92eace4103ace9::t_547d3e0a8790da 1281-1283
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_7e38fdb7a9012c 72-74
+  s_92eace4103ace9::t_547d3e0a8790da 75
+  s_92eace4103ace9::t_ec12644680ead5 35-50,53-65,70-71,80-81,88
+  s_92eace4103ace9::t_69cb40bf67584d 51-52
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_57c51dc1b997b9 6617-6620,6627-6628,6631,6635-6647
+  s_92eace4103ace9::t_66e1773fe7559d 6616,6621-6626,6629-6630,6632-6634,6648-6654
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_92eace4103ace9::t_8f8a5337cd4ad4 328-329,349
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fad3bbb042684014fe24bcef9a084678079d62d9",
+  "prompts": {},
+  "sessions": {
+    "s_1dee4f0d5b0cde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e8e-3763-7441-8a92-d127f8e92acd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2ff769985347ea": 2,
+    "t_59e31dd2af62ee": 2,
+    "t_6177bced4dc1bf": 2,
+    "t_ff610f6af7920c": 2
+  }
+}

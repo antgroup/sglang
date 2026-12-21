@@ -1,0 +1,39 @@
+python/sglang/kernels/jit/csrc/sampling/argmax.cuh
+  s_6f9d67036befc1::t_427a0057bdb5b2 18,132,134-269,338-343
+python/sglang/srt/managers/detokenizer_manager.py
+  s_6f9d67036befc1::t_2e76a1855451b9 182-185,190-193,196-197,219-224,227-228
+python/sglang/srt/managers/io_struct.py
+  s_6f9d67036befc1::t_2c538da298e1bd 1976-1978
+python/sglang/srt/managers/req.py
+  s_6f9d67036befc1::t_8c27a5000d6e88 106-152,1583,1585,1589-1602
+python/sglang/srt/managers/req_types.py
+  s_6f9d67036befc1::t_14728f8e136fd3 736-742,746,755-756
+python/sglang/srt/parser/deepseek_recipe_output.py
+  s_6f9d67036befc1::t_5b5dfafd25e0b7 167-171
+test/registered/kernels/ops/sampling/test_argmax.py
+  s_6f9d67036befc1::t_d188f48ae81ba1 133-216
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  s_6f9d67036befc1::t_b9e002e9f982f5 1196-1275
+test/registered/unit/managers/test_incremental_detokenize.py
+  s_6f9d67036befc1::t_f00b6e6e8ca6b0 349-404
+test/registered/unit/managers/test_msgpack_ipc_roundtrip.py
+  s_6f9d67036befc1::t_ea9694804bb3d7 45,388-402
+test/registered/unit/managers/test_vocab_boundary_finish.py
+  s_6f9d67036befc1::t_f06a9086e427ee 73-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "6e27e14f7101d8d703e1accd7f4a232758d4458e",
+  "prompts": {},
+  "sessions": {
+    "s_6f9d67036befc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2967b-17ad-7b01-8bae-522421267645",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

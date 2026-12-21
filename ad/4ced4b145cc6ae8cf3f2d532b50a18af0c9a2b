@@ -1,0 +1,41 @@
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_09b598093cd363 1201-1202
+python/sglang/srt/layers/moe/mega_moe.py
+  s_7a64d91f26e78a::t_09b598093cd363 130-131,154-156
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_09b598093cd363 1169-1170,1175-1177,1181,1202,1227,1233,1238,1255,1903-1906,1931-1936,1952
+  s_7a64d91f26e78a::t_767a9147be1190 1178-1180,1234-1236,1902,1948-1951
+  s_7a64d91f26e78a::t_1e2a49caebdb7f 1237
+python/sglang/kernels/jit/csrc/moe/ling_megamoe_replicas.cuh
+  s_7a64d91f26e78a::t_880ca8f6506d94 1-137
+python/sglang/srt/layers/moe/ling_megamoe_replicas.py
+  s_7a64d91f26e78a::t_09b598093cd363 1-72
+test/registered/unit/layers/moe/test_ling_megamoe_replicas.py
+  s_7a64d91f26e78a::t_767a9147be1190 1-45
+python/sglang/kernels/jit/csrc/deepseek_v4/mega_moe_pre_dispatch.cuh
+  s_7a64d91f26e78a::t_b6c6e838938314 47-48,123,138-145,159-160,239,254-271,274-275,278
+python/sglang/kernels/ops/moe/ling_megamoe_replicas.py
+  s_7a64d91f26e78a::t_09b598093cd363 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad4ced4b145cc6ae8cf3f2d532b50a18af0c9a2b",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09b598093cd363": 904,
+    "t_767a9147be1190": 904,
+    "t_880ca8f6506d94": 904,
+    "t_b6c6e838938314": 904
+  }
+}

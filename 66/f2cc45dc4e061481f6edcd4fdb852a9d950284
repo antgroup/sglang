@@ -1,0 +1,29 @@
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_cec61f44157899::t_6dc85de97c281a 233-234,245,1903
+  s_cec61f44157899::t_629339d828512b 1986
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_cec61f44157899::t_629339d828512b 268,275,301
+tests/unit_tests/extensions/benchmark_dsa_compressed_segments.py
+  s_cec61f44157899::t_cfa1c4a58acfaa 1,36-39,49-50,101-104,110-116
+tests/unit_tests/extensions/test_dsa_compressed_segment_scoring.py
+  s_cec61f44157899::t_b46e47315cecd9 1,34-39,42,77-78,94,101,109-110,120-121,132,136,138,150,172,176-178,188,190,221,224,226,228-229,246,249-250,252,258,260-261,269-270,280,283,285,287-288,304
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_cec61f44157899::t_b600ed98ef4876 2228-2240,2242,2268-2277,2298,2376
+  s_cec61f44157899::t_b46e47315cecd9 2241,2291,2316
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "66f2cc45dc4e061481f6edcd4fdb852a9d950284",
+  "prompts": {},
+  "sessions": {
+    "s_cec61f44157899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f07-846b-7b02-bfd7-26cd982a36be",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

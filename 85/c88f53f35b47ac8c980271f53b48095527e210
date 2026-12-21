@@ -1,0 +1,30 @@
+docs/in_place_recovery.md
+  s_9a332105c4445b::t_ee4abd7582caf3 449
+  s_9a332105c4445b::t_ee5df951ac64db 421,425-438,443-446
+  s_9a332105c4445b::t_61ddb20960569b 74-76
+megatron/training/deepep_recovery.py
+  s_9a332105c4445b::t_076389ce67f516 44-46,52-53,81-83
+  s_9a332105c4445b::t_d5c36b8d64dec1 195,199-202
+  s_9a332105c4445b::t_57c5a845abcbed 1-16,24,30-42,48,57-63,73,76-79,94,108-111,119-145,147,152-154,157-158,164-165,179-182,189-194,196-198,206,217-219
+  s_9a332105c4445b::t_dd79b20088388e 43,159-163
+megatron/core/transformer/moe/fused_a2a.py
+  s_9a332105c4445b::t_1c0a6382b7f2ba 244-246
+  s_9a332105c4445b::t_1bf688f42b3f72 248,259
+  s_9a332105c4445b::t_18c997f19084a8 182-184,226,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "85c88f53f35b47ac8c980271f53b48095527e210",
+  "prompts": {},
+  "sessions": {
+    "s_9a332105c4445b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8af-55b0-7532-94c1-4fa8809ef08b",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "bsang <b.sang@antgroup.com>"
+    }
+  }
+}

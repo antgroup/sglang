@@ -1,0 +1,62 @@
+MANIFEST.in
+  s_1c2b88ad1b0eee::t_85e6952fa21168 4
+  h_693faa404bd2d9 4
+megatron/core/profiling.py
+  s_1c2b88ad1b0eee::t_46940e0be8e62f 16,143-148,175,225-231
+  h_693faa404bd2d9 16,143-148,175,225-231
+megatron/core/ssm/kda.py
+  s_1c2b88ad1b0eee::t_77fea3bf592b6d 39-41,50,536-554,561-594,611-670,852-858,958,1156-1180,1182,1185-1186,1189-1194,1566-1569,1571,1615-1618,1643-1645
+  h_693faa404bd2d9 40,50,536-554,611-670,958,1566-1569,1571,1615-1618,1643-1645
+megatron/core/ssm/kda_cp_halo.py
+  s_1c2b88ad1b0eee::t_1f895cb0a7e512 1-252
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  s_1c2b88ad1b0eee::t_9f96cbd51577e3 1-474
+  h_693faa404bd2d9 1-221,222-229,230-232,233-239,240-246,247,248-474
+megatron/core/transformer/csrc/mxfp8_sm100.cu
+  s_1c2b88ad1b0eee::t_b5418cb9621fae 1-571
+  h_693faa404bd2d9 1-571
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  s_1c2b88ad1b0eee::t_7722cf5488af13 1-197
+  h_693faa404bd2d9 1-197
+megatron/core/transformer/mxfp8_linear.py
+  s_1c2b88ad1b0eee::t_cc0daca912ce2b 6-9,119-121,230-235,420-421,467-469,532-551,591-594,596-606,608-622,705-706,711
+  h_693faa404bd2d9 6-9,119-121,230-235,420-421,467-469,532-541,542,543-546,547,548-551,591-594,596-606,608-622,705-706,711
+megatron/core/transformer/mxfp8_sm100_ext.py
+  s_1c2b88ad1b0eee::t_8e67c55b31023b 1-211
+  h_693faa404bd2d9 1-211
+megatron/core/transformer/transformer_config.py
+  s_1c2b88ad1b0eee::t_4380f5651e227b 566-572
+  h_693faa404bd2d9 566-568
+megatron/core/transformer/transformer_layer.py
+  s_1c2b88ad1b0eee::t_7b25e5aa42e4f5 848-855
+megatron/training/arguments.py
+  s_1c2b88ad1b0eee::t_909f3302fbb335 4313-4318
+  h_693faa404bd2d9 4313-4315
+megatron/training/yaml_arguments.py
+  s_1c2b88ad1b0eee::t_38812c08ca34e2 444-445
+  h_693faa404bd2d9 444
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_693faa404bd2d9 1-402,459-942,944-955
+  h_693faa404bd2d9 403-458,943
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "91f26150e794d9160d8c9cd9af4fad479afa93a0",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  },
+  "sessions": {
+    "s_1c2b88ad1b0eee": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2343b-2f7d-7397-bae9-51b3c47cbee1",
+        "model": "DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

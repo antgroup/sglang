@@ -1,0 +1,29 @@
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  s_907bf771064a6b::t_071bb88a4ba3d5 86-87,89-94,98-101
+  s_907bf771064a6b::t_2c8ccdd095fe4d 40-43,88
+  s_907bf771064a6b::t_b123d019cea334 95-97
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e,mix.json
+  s_907bf771064a6b::t_32d431ba932b13 2-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "90a1a1cacf70ec286dcf56a75098324357a40b50",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_071bb88a4ba3d5": 488,
+    "t_2c8ccdd095fe4d": 488,
+    "t_32d431ba932b13": 488,
+    "t_b123d019cea334": 488
+  }
+}

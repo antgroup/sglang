@@ -1,0 +1,64 @@
+python/sglang/srt/speculative/dmtp_worker.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 375-377
+python/sglang/srt/speculative/eagle_post_verify_graphs.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 184-186,494-503
+  s_c818f598bd5972::t_02428c51dd50bc 504
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 1381,1386
+  s_c818f598bd5972::t_0943213c20d801 1382-1385
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 430-436,444-445,449-470
+  s_c818f598bd5972::t_4491727462268d 471-473
+test/registered/unit/model_executor/runner_backend/test_backend_resolution.py
+  s_c818f598bd5972::t_3f526430a6a16c 15,72-73
+test/registered/unit/spec/test_spec_cuda_graph_runners.py
+  s_c818f598bd5972::t_0943213c20d801 140,185
+  s_c818f598bd5972::t_8bcd4a1df973e2 7-137,139,141-179,183-184,186-190,195-209,231,241,244,258,272
+  s_c818f598bd5972::t_92c15ebaa4c2c0 180-182,191-194
+  s_c818f598bd5972::t_4990b5d992b200 4-6
+  s_c818f598bd5972::t_ff9a33ed6a5c4c 138
+  s_c818f598bd5972::t_4163071184b5bd 210-212,228-230
+  s_c818f598bd5972::t_82144abb033878 232-234,238-240
+  s_c818f598bd5972::t_77dec1fc4baa97 242-243
+  s_c818f598bd5972::t_adfc2da9bd9875 245-247,255-257
+  s_c818f598bd5972::t_7b068b9e16daa3 259-261,269-271
+  s_c818f598bd5972::t_2e2c4705de5e7c 273-275
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 1786-1788
+  s_c818f598bd5972::t_f3eddf7f872c49 1784-1785
+  s_c818f598bd5972::t_d0fd4b615b602a 1789-1791
+test/registered/unit/model_executor/model_runner_components/test_cuda_graph_setup.py
+  s_c818f598bd5972::t_8bcd4a1df973e2 293,297-311
+  s_c818f598bd5972::t_92c15ebaa4c2c0 294-296,323
+  s_c818f598bd5972::t_7999da15a88ba2 1,5,9,14-19,280-292,312-322,324-332
+python/sglang/srt/speculative/dflash_aux_graph_runner.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 95-100
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 715-719
+python/sglang/srt/model_executor/runner/base_cuda_graph_runner.py
+  s_c818f598bd5972::t_aa04fa02a8cf7b 172-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "38da00447ddac3926c63b29bbae072fcc127726a",
+  "prompts": {},
+  "sessions": {
+    "s_c818f598bd5972": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a14-7cb3-7351-af62-bc8edeff79f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0943213c20d801": 9,
+    "t_3f526430a6a16c": 9,
+    "t_7a3da220e9f454": 8,
+    "t_8bcd4a1df973e2": 9,
+    "t_92c15ebaa4c2c0": 9,
+    "t_aa04fa02a8cf7b": 9
+  }
+}
