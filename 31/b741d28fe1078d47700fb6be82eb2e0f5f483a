@@ -1,0 +1,51 @@
+megatron/core/transformer/moe/fused_a2a.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 31-34,142,150
+  s_d5a14357811114::t_778f8011f53052 139-140,143-149,161-162,164-174,1053,1100,1131,1164
+megatron/core/transformer/moe/README.md
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 179-216,218-219,221-245
+  s_d5a14357811114::t_43aa86e22b21f7 217,220
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 16,2830,4156,4329
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 22,1312
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 699
+megatron/core/diagnostics/external_cuda_memory.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 1-236
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 1-249,251-262,265-271,273-275,282-287,289-290,291-293,305-307,312,315,320-321,323,325-359
+  s_d5a14357811114::t_43aa86e22b21f7 250,263-264,272,276-281,288,294-304,308-311,313-314,316-319,322,324
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 69
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 58
+  s_d5a14357811114::t_778f8011f53052 57
+megatron/core/pipeline_parallel/schedules.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 13,1304
+megatron/core/diagnostics/__init__.py
+  s_bdfe54d0ba3f45::t_2da68ae8da5785 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "31b741d28fe1078d47700fb6be82eb2e0f5f483a",
+  "prompts": {},
+  "sessions": {
+    "s_bdfe54d0ba3f45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18acf-8cac-74a2-ad2a-e7a386b5fe18",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "s_d5a14357811114": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a65c-01b0-7782-b41b-f5f04d02e944",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

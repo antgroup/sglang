@@ -1,0 +1,36 @@
+python/sglang/srt/layers/ling_draft_prefill.py
+  s_e5916a8aabdb5a::t_3709bad48b41fa 1,3-28,31,34-37,39-86
+  s_e5916a8aabdb5a::t_91c0668038736e 2,29-30,32-33,38
+python/sglang/srt/models/ling_v3_dspark.py
+  s_e5916a8aabdb5a::t_2fe2cd17c5f6c5 90,172-176,182,230,232-233
+  s_e5916a8aabdb5a::t_a3021053b26882 234-236
+python/sglang/srt/environ.py
+  s_e5916a8aabdb5a::t_2fe2cd17c5f6c5 521-522
+test/manual/attention/test_ling_draft_prefill_sm90.py
+  s_e5916a8aabdb5a::t_9d29d90b80e61f 27,36-37,39
+  s_e5916a8aabdb5a::t_57175a6ef6bc86 1-26,28-35,38,40-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f767dc03b33af0168fe0332703df9e96f465f372",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2fe2cd17c5f6c5": 35,
+    "t_3709bad48b41fa": 35,
+    "t_57175a6ef6bc86": 35,
+    "t_91c0668038736e": 35,
+    "t_9d29d90b80e61f": 35,
+    "t_a3021053b26882": 35
+  }
+}

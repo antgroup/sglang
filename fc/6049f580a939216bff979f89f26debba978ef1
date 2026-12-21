@@ -1,0 +1,28 @@
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_320adec19d9f7e::t_b43e3c096a56af 212-213,215-326
+  s_320adec19d9f7e::t_92ea2d05bbcd7e 115,119,126-131,160-164,184,194-198,214
+tests/unit_tests/transformer/test_dsa_config.py
+  s_320adec19d9f7e::t_996b1933bdc01f 3-6,102-152
+  s_320adec19d9f7e::t_9614033995aada 155-157,159,161-223
+  s_320adec19d9f7e::t_7460d3cd7f6016 158,160
+  s_320adec19d9f7e::t_b1548b1f59cd36 153-154
+tests/test_dsa_checkpoint_aux_loss.py
+  s_320adec19d9f7e::t_996b1933bdc01f 121-136,144-214
+  s_320adec19d9f7e::t_9614033995aada 137-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fc6049f580a939216bff979f89f26debba978ef1",
+  "prompts": {},
+  "sessions": {
+    "s_320adec19d9f7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c01e-2850-7861-ac98-1bed41172836",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

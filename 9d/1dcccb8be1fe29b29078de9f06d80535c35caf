@@ -1,0 +1,67 @@
+tests/unit_tests/transformer/moe/test_fused_moe_latent_recompute_order.py
+  s_3c311e2111baef::t_263623ad59a799 48,60-61,65-67
+  s_3c311e2111baef::t_3b029594e867b6 111-122
+megatron/core/weight_grad_store.py
+  s_3c311e2111baef::t_c022d00c76db22 32-48
+  s_3c311e2111baef::t_7dc3cad5a8892a 21-31,49-56
+  s_3c311e2111baef::t_e4c22df72eeab2 57
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_3c311e2111baef::t_3b029594e867b6 202-211
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_3c311e2111baef::t_3b029594e867b6 1205-1211,1216
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_3c311e2111baef::t_3b029594e867b6 513-519,521-522
+tests/standalone/test_kda_node_grad_reset_cpu.py
+  s_3c311e2111baef::t_7a6535b69e97e9 44
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_3c311e2111baef::t_bbb1fc243b82a3 1298,1480,1555-1560,1637-1639,1776
+megatron/core/transformer/moe/deepep_overlap.py
+  s_3c311e2111baef::t_bbb1fc243b82a3 328,332-333
+  s_3c311e2111baef::t_7dc3cad5a8892a 329-331,334-337
+tests/standalone/test_kda_node_grad_overlap_cpu.py
+  s_3c311e2111baef::t_3affa6632335f2 30,113-162
+  s_3c311e2111baef::t_43891db9c557aa 1-2,4-29,31-112,163-207,238-273
+  s_3c311e2111baef::t_968b65bc48243d 3,208-237
+megatron/core/transformer/moe/fused_a2a.py
+  s_3c311e2111baef::t_bbb1fc243b82a3 41,740-746,777,780,883-885,935-937,979-981,1025-1027
+tests/unit_tests/distributed/test_kda_node_grad.py
+  s_3c311e2111baef::t_7a6535b69e97e9 48-53,57-58,92-102,442-444
+megatron/core/transformer/mxfp8_linear.py
+  s_3c311e2111baef::t_1ac8a1d5557ee1 373-375,383,711,719
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  s_3c311e2111baef::t_3b029594e867b6 163-170,309
+  s_3c311e2111baef::t_f5ebff6411da18 310
+megatron/core/distributed/node_grad_accumulator.py
+  s_3c311e2111baef::t_7dc3cad5a8892a 4-6,16-17,110,187,212-220,234-253,256-257,259-260,262,268-269,345-346
+docs/kda_in_proj_node_grad_sharding.md
+  s_3c311e2111baef::t_3affa6632335f2 71-92
+  s_3c311e2111baef::t_968b65bc48243d 123,131-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9d1dcccb8be1fe29b29078de9f06d80535c35caf",
+  "prompts": {},
+  "sessions": {
+    "s_3c311e2111baef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25497-eaa1-7a21-b6b3-c995fad3f7ff",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "fuyue.lj <fuyue.lj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ac8a1d5557ee1": 43,
+    "t_263623ad59a799": 43,
+    "t_3affa6632335f2": 43,
+    "t_3b029594e867b6": 43,
+    "t_43891db9c557aa": 43,
+    "t_7a6535b69e97e9": 43,
+    "t_7dc3cad5a8892a": 43,
+    "t_968b65bc48243d": 43,
+    "t_bbb1fc243b82a3": 43,
+    "t_c022d00c76db22": 43
+  }
+}

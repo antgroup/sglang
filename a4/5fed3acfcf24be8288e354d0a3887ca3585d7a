@@ -1,0 +1,35 @@
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_3747675061a8d7 1505-1507
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_3747675061a8d7 1147-1154,2157,2162-2164,2198,2206-2208,2279
+  s_e4f6b4e83692e9::t_d07160011d373a 2150-2153,2158
+python/sglang/srt/layers/moe/ling_owner_route.py
+  s_e4f6b4e83692e9::t_2ab01c2f35980c 83-108,131-132,138-139
+test/registered/unit/layers/moe/test_ling_compact_owner_rows.py
+  s_e4f6b4e83692e9::t_d5540959186ff3 1-22,29-34,36-39,43-45,49-54,58-72
+  s_e4f6b4e83692e9::t_91d4d868bc3a3f 23-28,35,40-42,46-48,55-57
+test/registered/unit/layers/attention/test_ling_prefill_latent_rows.py
+  s_e4f6b4e83692e9::t_d07160011d373a 17,111-122
+python/sglang/srt/layers/attention_residual_parallel.py
+  s_e4f6b4e83692e9::t_3747675061a8d7 53
+test/registered/unit/layers/test_attention_residual_parallel.py
+  s_e4f6b4e83692e9::t_cd4f4eb6107964 92-94
+python/sglang/srt/layers/moe/ling_latent_down.py
+  s_e4f6b4e83692e9::t_d07160011d373a 10-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a45fed3acfcf24be8288e354d0a3887ca3585d7a",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

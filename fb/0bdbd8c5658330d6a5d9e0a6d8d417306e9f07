@@ -1,0 +1,57 @@
+megatron/core/transformer/moe/moe_layer.py
+  s_c1c277c4ebfa2e::t_f8ac7e8806ef37 16,1750
+  s_c1c277c4ebfa2e::t_b0e2c91274c35b 628-631,648,668,681,706,716,775,1104,1114,1118,1444,1448,1777
+  s_c1c277c4ebfa2e::t_f2e53666680eb8 850-857,1450-1451
+  s_c1c277c4ebfa2e::t_d4d4ccd1f69c47 1679
+megatron/core/transformer/transformer_config.py
+  s_c1c277c4ebfa2e::t_26e34df4909142 57-63
+  s_c1c277c4ebfa2e::t_b0e2c91274c35b 49-56,64
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_c1c277c4ebfa2e::t_aff48404fc2a2d 97,365
+megatron/core/transformer/transformer_layer.py
+  s_c1c277c4ebfa2e::t_f8ac7e8806ef37 17,683-685
+megatron/core/transformer/moe/router.py
+  s_c1c277c4ebfa2e::t_127099419d0c86 2147-2154
+  s_c1c277c4ebfa2e::t_b0e2c91274c35b 2145-2146,2155-2157
+megatron/training/arguments.py
+  s_c1c277c4ebfa2e::t_b0e2c91274c35b 1864-1874
+  s_c1c277c4ebfa2e::t_26e34df4909142 1875-1888
+megatron/core/dist_checkpointing/serialization.py
+  s_c1c277c4ebfa2e::t_64d5c85f3311ae 20
+  s_c1c277c4ebfa2e::t_8a5ae5d791af3e 121-126,168-169
+  s_c1c277c4ebfa2e::t_611234dd18e69d 170
+megatron/core/extensions/transformer_engine.py
+  s_c1c277c4ebfa2e::t_aff48404fc2a2d 1318-1319
+tests/unit_tests/transformer/test_transformer_block.py
+  s_c1c277c4ebfa2e::t_26bcad59e163c8 185-217
+megatron/core/models/gpt/gpt_model.py
+  s_c1c277c4ebfa2e::t_8a5e9e442a8290 2090-2093
+  s_c1c277c4ebfa2e::t_b0e2c91274c35b 293
+  s_c1c277c4ebfa2e::t_aff48404fc2a2d 2061-2068,2081-2089,2094
+megatron/core/transformer/transformer_block.py
+  s_c1c277c4ebfa2e::t_f8ac7e8806ef37 22,572,1080,1194
+  s_c1c277c4ebfa2e::t_26e34df4909142 931,964,1196-1200,1214-1216
+  s_c1c277c4ebfa2e::t_0484e05f0f0ef8 3,21,23,40,277,347-349,351-374,523-524,528-530,631-632,634,644,1077-1079,1081,1121-1122,1125-1126,1183,1190-1193,1195
+megatron/training/training.py
+  s_c1c277c4ebfa2e::t_64d5c85f3311ae 587-590,592-608
+  s_c1c277c4ebfa2e::t_26e34df4909142 2961-2965
+  s_c1c277c4ebfa2e::t_127099419d0c86 591
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_c1c277c4ebfa2e::t_aff48404fc2a2d 4549,4675-4680
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb0bdbd8c5658330d6a5d9e0a6d8d417306e9f07",
+  "prompts": {},
+  "sessions": {
+    "s_c1c277c4ebfa2e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b1c-fa89-7bd1-86b5-a83f06c01e49",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "kunlong.ckl <kunlong.ckl@antgroup.com>"
+    }
+  }
+}

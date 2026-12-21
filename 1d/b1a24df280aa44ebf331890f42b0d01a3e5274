@@ -1,0 +1,63 @@
+test/registered/unit/multimodal/test_host_copy.py
+  s_c0281a5224b9a7::t_cb6ba406078b7b 49,77,90-101,107,110,120,127,135,162,200,206
+  s_c0281a5224b9a7::t_2db9cbfbececcb 1-48,50-76,78-89,102-106,108-109,111-119,121-126,128-134,136-161,163-199,201-205,207-322
+test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py
+  s_c0281a5224b9a7::t_ba2ad50b9e83ad 101-104,108
+test/registered/kernels/ops/moe/test_deepgemm_clamped_activation.py
+  s_c0281a5224b9a7::t_c22694cc189ba2 129
+  s_c0281a5224b9a7::t_cb6ba406078b7b 4,6,26,99-122
+  s_c0281a5224b9a7::t_ba2ad50b9e83ad 126-128,130-135
+  s_c0281a5224b9a7::t_88fac0fc51b0b0 124-125
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  s_c0281a5224b9a7::t_c0f49804250220 693,1238
+test/registered/unit/models/test_bailing_vl_nextn.py
+  s_c0281a5224b9a7::t_d96101e9da9584 299-364
+  s_c0281a5224b9a7::t_8dc84ca2fbf61f 1-298,365-393
+test/registered/unit/layers/moe/test_clamped_swiglu_semantics.py
+  s_c0281a5224b9a7::t_d96101e9da9584 19,22,141,146-150,160-162,174-175
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_c0281a5224b9a7::t_504c377041c615 1041
+  s_c0281a5224b9a7::t_008cb7eb4bc6c1 74
+python/sglang/srt/multimodal/multimodal_processor_mixin.py
+  s_c0281a5224b9a7::t_504c377041c615 22
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_c0281a5224b9a7::t_d96101e9da9584 1144-1167
+  s_c0281a5224b9a7::t_e4ded364e1b625 477-482,649,836,842-843,1792-1794
+  s_c0281a5224b9a7::t_008cb7eb4bc6c1 650
+  s_c0281a5224b9a7::t_d8cc07231f4dc0 476,651,1789-1791,1798
+python/sglang/srt/multimodal/transport/host_copy.py
+  s_c0281a5224b9a7::t_cb6ba406078b7b 55-73
+  s_c0281a5224b9a7::t_c21bb67ed5a1c1 1-54,74-275
+test/registered/unit/layers/moe/test_deep_gemm_layout_budget.py
+  s_c0281a5224b9a7::t_d96101e9da9584 80
+python/sglang/srt/utils/video_decoder.py
+  s_c0281a5224b9a7::t_c22694cc189ba2 71-72,243-244
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_c0281a5224b9a7::t_008cb7eb4bc6c1 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1db1a24df280aa44ebf331890f42b0d01a3e5274",
+  "prompts": {},
+  "sessions": {
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_008cb7eb4bc6c1": 5,
+    "t_504c377041c615": 5,
+    "t_ba2ad50b9e83ad": 5,
+    "t_c0f49804250220": 5,
+    "t_c22694cc189ba2": 5,
+    "t_cb6ba406078b7b": 5,
+    "t_d96101e9da9584": 5,
+    "t_e4ded364e1b625": 5
+  }
+}

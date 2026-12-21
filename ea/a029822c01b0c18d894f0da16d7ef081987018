@@ -1,0 +1,35 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_a73c5eedee6b8b 2159-2171
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_7a64d91f26e78a::t_a73c5eedee6b8b 130-131,136,141-148,170,176-177
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_7a64d91f26e78a::t_a73c5eedee6b8b 642
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_7a64d91f26e78a::t_237537d70c1fbf 42,47-48,159-186,454-455,511,881,905,910,975-976,1020-1026,1085-1086
+  s_7a64d91f26e78a::t_01676895100d7e 306-307,371
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_a73c5eedee6b8b 1222-1223
+python/sglang/srt/models/kimi_linear.py
+  s_7a64d91f26e78a::t_a73c5eedee6b8b 670-675,686,688-690
+test/registered/jit/test_ling_kda_decode_quant.py
+  s_7a64d91f26e78a::t_e7796abd36679d 1-91
+python/sglang/srt/layers/radix_linear_attention.py
+  s_7a64d91f26e78a::t_2664aaa56dbdbe 104,142-147
+  s_7a64d91f26e78a::t_676df6be116fc8 148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eaa029822c01b0c18d894f0da16d7ef081987018",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

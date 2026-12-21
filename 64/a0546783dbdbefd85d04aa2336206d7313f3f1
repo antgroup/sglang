@@ -1,0 +1,31 @@
+components/antllm/antllm/utils/aistudio/experiment.py
+  s_5914e55bf33101::t_c8c73c533d6e2b 1135-1144
+components/atorch/dev/scripts/build_and_install.sh
+  s_5914e55bf33101::t_e10e7eb0f0a2aa 2-3,5-6
+components/atorch/dev/scripts/install_atorch.py
+  s_5914e55bf33101::t_890d34d5406bad 1-196
+components/atorch/setup.py.tpl
+  s_5914e55bf33101::t_312079b2c519df 179-192
+dockerfile/Dockerfile.aarch64
+  s_5914e55bf33101::t_4c1a4a3531ac1b 148
+dockerfile/Dockerfile.x86_64
+  s_5914e55bf33101::t_9aee36117ff7c2 202
+install.sh
+  s_5914e55bf33101::t_483a22a1febcac 2,6,9,11-12,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64a0546783dbdbefd85d04aa2336206d7313f3f1",
+  "prompts": {},
+  "sessions": {
+    "s_5914e55bf33101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af1-c00f-7dd2-8036-ffcef4609d3c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  }
+}

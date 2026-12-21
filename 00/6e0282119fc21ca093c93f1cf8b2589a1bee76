@@ -1,0 +1,74 @@
+python/sglang/srt/arg_groups/kv_shard_hook.py
+  h_0eaad948cda463 21,26,63-87,103-104,115-140,154,204,213
+python/sglang/srt/layers/attention/dsa/dsa_backend_kpool.py
+  h_0eaad948cda463 32,58-61,66,120-127
+python/sglang/srt/layers/attention/dsa/dsa_backend_mtp_precompute.py
+  h_0eaad948cda463 56-58,76-83,139,143-145,169,182,188,199-200,202,232,267,271,306,319,336,338,385
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  h_0eaad948cda463 1204,1206-1217,1221,1233-1234,1266-1274,2324-2335
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  h_0eaad948cda463 4,27,29,34,69,97-248,258-281,317-338,391-396,562-565,575-576,581,697-698,970,1000,1010,1026,1035-1042,1096-1158,1291-1320,1335,1373-1374,1376-1383,1387,1390-1396,1399-1427,1433,1436,1440-1466,1511-1512,1600,1662-1667,1675
+python/sglang/srt/layers/attention/dsa/dsa_metadata_manager.py
+  h_0eaad948cda463 14,103-106,114-117,150-154,179-182,188-191,209-212,242,255-256,282-283,292-301
+python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
+  h_0eaad948cda463 1,60-75,85-86,213-222,691,713,730,748,767,785,799,816,825,856,861-865,1678-1687
+python/sglang/srt/layers/attention/dsa/kpool_plan.py
+  h_0eaad948cda463 27-29,67,126,296-297,357,370-373,385,406-408,494,507-510,544-551,553,572,637,650-652,677-682,685-691,713-760,765,772,774,943-948,952-957,1020
+python/sglang/srt/layers/attention/dsa/utils.py
+  h_0eaad948cda463 236-239
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_0eaad948cda463 41-44,63,188,207,956-980,999-1000,1391-1435,1478-1482,1487,1532-1539,1542-1549,1831-1838,1939-1946,1983,1985,2141-2142,2343,2359-2366,2448,2463,2521,2611,2669-2671,2673-2692,2735,2753-2754,2764-2765,2771-2772,2777-2793,4061-4063,4122-4169,4212,5268,5339-5348,5442-5468,5480-5488,5491-5583,5587,5596-5689,5716-5721,5793-5794
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_0eaad948cda463 1420-1459
+python/sglang/srt/layers/attention/kv_shard_hooks.py
+  h_0eaad948cda463 65-71
+python/sglang/srt/layers/attention/linear/glm53_gate_fusion.py
+  h_0eaad948cda463 1-668
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_0eaad948cda463 15,492,500,508-514,519-523,673-682,699,701,717-718,795-809,1157-1166,1185-1191,1201,1287-1288,1358,1455,1996-1997,2037-2040,2074-2075
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_0eaad948cda463 17-18,40,109-114,126,129-137,172-173,188-199,213-215,261,353,357-358,388-393,395-404,471-474
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  h_0eaad948cda463 50-52
+python/sglang/srt/layers/radix_linear_attention.py
+  h_0eaad948cda463 61,82,97,112-134,139-145,183
+python/sglang/srt/mem_cache/page_interleave.py
+  h_0eaad948cda463 40,56-69,158-159,161-162,200,215-217,252,257,271-274,289-291
+python/sglang/srt/mem_cache/page_interleave_pool.py
+  h_0eaad948cda463 179,191-200,204-207,231-250,252-304,316,327,330-331,333-349,354,364-368,454-494,508-553,569-575,581,608-610,612,616,627-649,663,667-677,679,689,694-696,721-723,725-726,734-737,768,770,818-847,864,873-875,922,926-935,982,987-989,1019,1025-1038,1063,1068-1078,1086-1088,1200,1242-1243,1259-1261,1266,1270,1275,1277,1279-1280,1311-1399
+python/sglang/srt/mem_cache/pool_host/page_interleave.py
+  h_0eaad948cda463 78-80
+test/registered/unit/layers/attention/test_dsa_kpool_decode_padding.py
+  h_0eaad948cda463 1-85
+test/registered/unit/layers/attention/test_dsa_mqa_logits_chunking.py
+  h_0eaad948cda463 116-209
+test/registered/unit/layers/attention/test_glm53_sparse_mla_dispatch.py
+  h_0eaad948cda463 1-182
+test/registered/unit/layers/attention/test_glm53_v10_sparse_mla_token_pack.py
+  h_0eaad948cda463 1-1332
+test/registered/unit/layers/attention/test_glm53_v11_kda_fold.py
+  h_0eaad948cda463 1-663
+test/registered/unit/layers/attention/test_glm53_v11_sparse_mla_fast.py
+  h_0eaad948cda463 1-92
+test/registered/unit/layers/attention/test_kda_helion_dispatcher.py
+  h_0eaad948cda463 8-12,340-458
+test/registered/unit/layers/attention/test_kpool_bounded_scratch.py
+  h_0eaad948cda463 1-150
+test/registered/unit/layers/attention/test_kv_shard_hooks.py
+  h_0eaad948cda463 49,91-105
+test/registered/unit/layers/test_interleave_kpool_inputs.py
+  h_0eaad948cda463 1-112
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  h_0eaad948cda463 54,64,90,97,113,126,146-164,183-184,187,248,252-255,258-272,274,283,290,497-539,541,590,613-652,678,699-700,1616-1643,1778-1779,2067-2105,2283-2298,2392-2402,2510-2574,2681-2687,2696,2714,2749-2762,2766,2779,2783-2851
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "006e0282119fc21ca093c93f1cf8b2589a1bee76",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
