@@ -1,0 +1,193 @@
+python/sglang/srt/layers/moe/ep_moe/layer.py
+  s_79aa68980deb8f::t_4de921bbd6942c 50,62
+python/sglang/srt/layers/quantization/mxfp4.py
+  s_79aa68980deb8f::t_4de921bbd6942c 67,209
+docker/Dockerfile.cu134
+  s_79aa68980deb8f::t_4de921bbd6942c 46
+python/sglang/srt/model_executor/model_runner_components/moe_ep_setup.py
+  s_79aa68980deb8f::t_4de921bbd6942c 23-24,31
+python/sglang/srt/models/deepseek_v2.py
+  s_79aa68980deb8f::t_4de921bbd6942c 240-244,247-249
+python/sglang/srt/layers/attention/minimax_sparse_ops/minimax_sparse.py
+  s_79aa68980deb8f::t_4de921bbd6942c 27,29
+python/sglang/srt/layers/rotary_embedding/base.py
+  s_79aa68980deb8f::t_4de921bbd6942c 29,41
+test/registered/unit/layers/quantization/test_quark_config.py
+  s_79aa68980deb8f::t_4de921bbd6942c 25,479
+python/sglang/srt/layers/moe/topk.py
+  s_79aa68980deb8f::t_4de921bbd6942c 93,110
+python/sglang/srt/utils/aiter_tuned_tables.py
+  s_79aa68980deb8f::t_4de921bbd6942c 297,299
+python/sglang/srt/layers/moe/token_dispatcher/moriep.py
+  s_79aa68980deb8f::t_4de921bbd6942c 35,56
+python/pyproject.toml
+  s_79aa68980deb8f::t_4de921bbd6942c 41
+python/sglang/srt/models/qwen3_5.py
+  s_79aa68980deb8f::t_4de921bbd6942c 161,176
+python/sglang/srt/utils/aiter.py
+  s_79aa68980deb8f::t_4de921bbd6942c 21-22,26-39,49
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 47,60
+python/sglang/srt/models/minimax_m3.py
+  s_79aa68980deb8f::t_4de921bbd6942c 136,195
+python/sglang/srt/layers/quantization/quark/quark.py
+  s_79aa68980deb8f::t_4de921bbd6942c 47,1193
+python/sglang/srt/models/glm5_next.py
+  s_79aa68980deb8f::t_4de921bbd6942c 147,153
+test/registered/unit/layers/quantization/test_fp8_deterministic_rocm_dispatch.py
+  s_79aa68980deb8f::t_4de921bbd6942c 33
+python/sglang/srt/models/glm4_moe_lite.py
+  s_79aa68980deb8f::t_4de921bbd6942c 99,106
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_79aa68980deb8f::t_4de921bbd6942c 63-67,92-94,99,354,375,1397,1508,1514,3169,3480
+python/sglang/srt/layers/quantization/fp8.py
+  s_79aa68980deb8f::t_4de921bbd6942c 144,177-179
+docker/Dockerfile
+  s_79aa68980deb8f::t_4de921bbd6942c 29
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8.py
+  s_79aa68980deb8f::t_4de921bbd6942c 34,41
+python/sglang/srt/models/kimi_k3.py
+  s_79aa68980deb8f::t_4de921bbd6942c 163,1004
+python/sglang/kernels/ops/gemm/fused_a_gemm.py
+  s_79aa68980deb8f::t_4de921bbd6942c 45-46
+python/sglang/srt/layers/attention/triton_draft_hip.py
+  s_79aa68980deb8f::t_4de921bbd6942c 13,69
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 31,54
+python/sglang/srt/arg_groups/moe_hook.py
+  s_79aa68980deb8f::t_4de921bbd6942c 36,928
+test/registered/unit/layers/test_rocm_gate_env_readers.py
+  s_79aa68980deb8f::t_4de921bbd6942c 15,32-34,39,69-77
+  s_79aa68980deb8f::t_518cc32e62e753 78
+python/sglang/srt/models/deepseek_common/amd/deepseek_v4_fused_mhc.py
+  s_79aa68980deb8f::t_4de921bbd6942c 21,93
+python/sglang/srt/layers/quantization/fp8_activation.py
+  s_79aa68980deb8f::t_4de921bbd6942c 20,80,131
+python/sglang/srt/layers/quantization/unquant.py
+  s_79aa68980deb8f::t_4de921bbd6942c 66,85
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  s_79aa68980deb8f::t_4de921bbd6942c 97,105
+python/sglang/srt/layers/hyperconnection.py
+  s_79aa68980deb8f::t_4de921bbd6942c 17-18,20
+python/sglang/srt/layers/rotary_embedding/factory.py
+  s_79aa68980deb8f::t_4de921bbd6942c 31,72
+python/sglang/srt/layers/layer_boundary/residual/add_norm_hip.py
+  s_79aa68980deb8f::t_4de921bbd6942c 8-10
+python/sglang/srt/model_executor/runner/flashinfer_autotune.py
+  s_79aa68980deb8f::t_4de921bbd6942c 568-569,571-578
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla_rocm.py
+  s_79aa68980deb8f::t_4de921bbd6942c 88-92,94-96
+python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 39,53
+python/sglang/srt/arg_groups/overrides.py
+  s_79aa68980deb8f::t_4de921bbd6942c 56,571,1864
+python/sglang/srt/models/deepseek_common/amd/deepseek_v2_hip_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 10-12
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_79aa68980deb8f::t_4de921bbd6942c 39,41
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  s_79aa68980deb8f::t_4de921bbd6942c 43,78
+python/sglang/srt/layers/rotary_embedding/rope_variant.py
+  s_79aa68980deb8f::t_4de921bbd6942c 13-15,36,38
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha_rocm.py
+  s_79aa68980deb8f::t_4de921bbd6942c 39-43,45-47
+test/registered/unit/layers/test_declared_env_reads.py
+  s_79aa68980deb8f::t_4de921bbd6942c 19,25
+python/sglang/srt/layers/attention/dsa/utils.py
+  s_79aa68980deb8f::t_4de921bbd6942c 31,61,101
+python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
+  s_79aa68980deb8f::t_4de921bbd6942c 76,78
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 191-236
+test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py
+  s_79aa68980deb8f::t_6c1b64598da2d3 498-500
+  s_79aa68980deb8f::t_f1e9643cad58ae 348-349,354,456,459-460,469
+python/sglang/srt/layers/attention/dsv4/compressor.py
+  s_79aa68980deb8f::t_4de921bbd6942c 23,27
+python/sglang/srt/models/qwen2_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 129,140
+python/sglang/srt/layers/layer_boundary/residual/add_norm.py
+  s_79aa68980deb8f::t_4de921bbd6942c 49,51,56
+python/sglang/srt/layers/quantization/unquant_hip.py
+  s_79aa68980deb8f::t_4de921bbd6942c 11,14
+python/sglang/srt/models/kimi_k3_amd/moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 34-36,43
+python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 18,32
+python/sglang/srt/models/qwen3_next.py
+  s_79aa68980deb8f::t_4de921bbd6942c 87,95
+python/sglang/srt/layers/logits_processor.py
+  s_79aa68980deb8f::t_4de921bbd6942c 79,98
+python/sglang/srt/entrypoints/engine.py
+  s_79aa68980deb8f::t_4de921bbd6942c 1998
+python/sglang/srt/layers/quantization/quark/schemes/quark_w4a8_mxfp4_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 23,38
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_79aa68980deb8f::t_4de921bbd6942c 102,146,149
+python/sglang/srt/layers/activation.py
+  s_79aa68980deb8f::t_4de921bbd6942c 47,57
+python/sglang/srt/arg_groups/model_overrides/gpt_oss.py
+  s_79aa68980deb8f::t_4de921bbd6942c 14,89,101
+python/sglang/srt/models/glm4_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 99,103
+python/sglang/srt/models/minicpm5.py
+  s_79aa68980deb8f::t_4de921bbd6942c 69-70,75
+python/sglang/srt/models/gpt_oss.py
+  s_79aa68980deb8f::t_4de921bbd6942c 98,184
+python/sglang/srt/models/deepseek_v4.py
+  s_79aa68980deb8f::t_4de921bbd6942c 255,258,420
+python/sglang/srt/layers/layer_boundary/fusions/allreduce.py
+  s_79aa68980deb8f::t_4de921bbd6942c 37-38,40
+python/sglang/srt/layers/layernorm.py
+  s_79aa68980deb8f::t_4de921bbd6942c 49,57-58,318
+python/sglang/srt/layers/quantization/quark/schemes/quark_w8a8_fp8.py
+  s_79aa68980deb8f::t_4de921bbd6942c 24,30
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  s_79aa68980deb8f::t_4de921bbd6942c 70,75,457
+python/sglang/srt/layers/quantization/minimax_m3_nvfp4_hip.py
+  s_79aa68980deb8f::t_4de921bbd6942c 13,47
+python/sglang/srt/models/kimi_k3_vl.py
+  s_79aa68980deb8f::t_4de921bbd6942c 39-40,43
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_79aa68980deb8f::t_4de921bbd6942c 75,195
+python/sglang/srt/models/deepseek_common/amd/deepseek_v4_gfx95_dense.py
+  s_79aa68980deb8f::t_4de921bbd6942c 26,34
+python/sglang/srt/layers/sampler.py
+  s_79aa68980deb8f::t_4de921bbd6942c 29,67
+python/sglang/srt/models/minimax_common/amd/minimax_m3_hip.py
+  s_79aa68980deb8f::t_4de921bbd6942c 29,31,144
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_79aa68980deb8f::t_4de921bbd6942c 51,75
+python/sglang/srt/mem_cache/memory_pool.py
+  s_79aa68980deb8f::t_4de921bbd6942c 102,137
+python/sglang/srt/layers/attention/vision.py
+  s_79aa68980deb8f::t_4de921bbd6942c 38,107
+python/sglang/srt/models/qwen3.py
+  s_79aa68980deb8f::t_4de921bbd6942c 72,81
+python/sglang/srt/models/deepseek_common/utils.py
+  s_79aa68980deb8f::t_4de921bbd6942c 39-43,55,66-67
+python/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4_moe.py
+  s_79aa68980deb8f::t_4de921bbd6942c 33,51-52,54-56,284-286,572,997-1000
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b30ec11b33480f31e7b76f5850ac32737d917bb4",
+  "prompts": {},
+  "sessions": {
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4de921bbd6942c": 2,
+    "t_6c1b64598da2d3": 2,
+    "t_8be9f60adf593a": 2,
+    "t_f1e9643cad58ae": 2
+  }
+}

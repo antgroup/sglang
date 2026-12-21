@@ -1,0 +1,187 @@
+python/sglang/srt/models/qwen3_moe_mtp.py
+  s_982563a78b5037::t_d52ffc36780052 123-125
+  s_982563a78b5037::t_6dd025d8fe9e1f 126
+python/sglang/srt/model_loader/weight_utils.py
+  s_982563a78b5037::t_1d97f0d3d787f8 32,960,962
+  s_982563a78b5037::t_6dd025d8fe9e1f 959,961,963-975
+python/sglang/kernels/ops/gemm/inkling2_marlin_sm90.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 13,19-24,54-69,698-1209
+tools/sglang-simulator/src/sglang_simulator/time_predictor/aisimulate.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 39,167,169,349-395
+  s_982563a78b5037::t_7cbf6fb4377134 396
+python/sglang/kernels/jit/csrc/gemm/marlin_moe/marlin_moe_decode_sm90.cuh
+  s_982563a78b5037::t_6dd025d8fe9e1f 1-548
+docs/docs/advanced_features/model_loading.mdx
+  s_982563a78b5037::t_6dd025d8fe9e1f 254-269,273-274
+  s_982563a78b5037::t_d52ffc36780052 270-272
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/forward_timing.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 10-15,108-110,115,125-127,151-194
+  s_982563a78b5037::t_e4642df648b8f0 195-196
+tools/sglang-simulator/src/sglang_simulator/tools/train_ml_time_predictor/train.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 8,18,20,38-40,43-91,101-108,123-134,137,139-141,148-155,197-199,203-207,210-213,255-269,291,293-295,307-312,314-316,369-383,387-388,397-403,410-414,434,439,448-449,452-454,461-463
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/scheduler.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 17-21,41-79,84,93-97,288-291,309,321-329,359,364-365,369,389-504,507-520,532-533,586-588,593,616-617,664-667,697,715-716,723-725,770-793,812-815,817-846,848-850,852-854,856-858,860-866,872
+  s_982563a78b5037::t_d52ffc36780052 591
+tools/sglang-simulator/test/test_simulation_offline_blocking.py
+  s_982563a78b5037::t_d52ffc36780052 190-194
+test/registered/unit/managers/test_embed_overrides.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 12
+python/sglang/srt/models/interns2_mobius.py
+  s_982563a78b5037::t_d52ffc36780052 827-831
+python/sglang/srt/models/inkling_common/inkling2_moe.py
+  s_982563a78b5037::t_fa4e85b1933915 83,327-331,1048,1070
+  s_982563a78b5037::t_3caaddeadb0b1e 1045-1047
+  s_982563a78b5037::t_6dd025d8fe9e1f 71,817-1031,1039-1041,1043-1044,1049-1069,1071-1090,1114,1116-1117,1135-1138,1145-1150
+docs/docs/sglang-diffusion/performance-optimization.mdx
+  s_982563a78b5037::t_6dd025d8fe9e1f 328
+docs/docs/sglang-diffusion/fused_kernels.mdx
+  s_982563a78b5037::t_6dd025d8fe9e1f 79-82
+python/sglang/srt/models/qwen3_next_mtp.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 50
+  s_982563a78b5037::t_d52ffc36780052 47-49
+tools/sglang-simulator/README.md
+  s_982563a78b5037::t_6dd025d8fe9e1f 113-115,240-296
+  s_982563a78b5037::t_050fb479046037 297
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/meta_layout.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 73,99-111,120
+python/sglang/srt/layers/moe/paged_experts/expert_cache.py
+  s_982563a78b5037::t_79227e1a2df799 917
+tools/sglang-simulator/test/test_train_latency_model.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 1,6,8-10,13-14,26,40-352
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/parallel.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 1,3,15-43,47,51-53,56-66,70-71,75,95-101,138,140-141,148,151-152
+tools/sglang-simulator/src/sglang_simulator/time_predictor/replay.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 21,38,43,50,54-58,61,69-76,79-115,137-139,144-164,166-174,176,178-180,186-205,210-214,224-225,228-248,251-265,267,270,272,274-276,281-283
+python/sglang/srt/environ.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 2943
+python/sglang/kernels/jit/csrc/gemm/marlin_moe/marlin_moe_dequant.cuh
+  s_982563a78b5037::t_6dd025d8fe9e1f 1-241
+python/sglang/srt/layers/communication/k3_ar_fusion.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 3,107,111
+python/sglang/srt/models/qwen3_5.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 1716-1719,2030,2220,2398-2400,2494,2619-2621,2791
+python/sglang/srt/models/qwen3_moe.py
+  s_982563a78b5037::t_d52ffc36780052 1114-1116,1143-1144
+  s_982563a78b5037::t_6dd025d8fe9e1f 1110-1113,1117
+tools/sglang-simulator/src/sglang_simulator/simulation/manager/config.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 219-239,265,281-289,306-315
+tools/sglang-simulator/src/sglang_simulator/time_predictor/ml.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 29-30,33-38,46-47,55-100,112,116-119,122-136,138-160,162-164,166-177,179-189,191-195,197,200-214,216-227,239-241,243-290
+scripts/ci/test_diffusion_rust_gate.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 125-126,136-143,145-148
+docs/cookbook/diffusion/JoyEcho/JoyEcho.mdx
+  s_982563a78b5037::t_6dd025d8fe9e1f 237
+python/sglang/srt/models/qwen3_5_mtp.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 115-120,122-127,395,406
+tools/sglang-simulator/test/test_simulation_pp.py
+  s_982563a78b5037::t_d52ffc36780052 2,483,519-523
+  s_982563a78b5037::t_6dd025d8fe9e1f 1,3-482,484-518,524-814
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/hook_bootstrap.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 54,67-69
+  s_982563a78b5037::t_8cf9a9111f2f44 70
+python/sglang/srt/model_loader/loader.py
+  s_982563a78b5037::t_79227e1a2df799 177-178,185,590,763,769,803
+  s_982563a78b5037::t_1d97f0d3d787f8 37,589,759-762,771-773
+  s_982563a78b5037::t_6dd025d8fe9e1f 127,544-549,774-780
+  s_982563a78b5037::t_d52ffc36780052 16,554-562,578,770
+  s_982563a78b5037::t_806eb988baab16 764-768
+  s_982563a78b5037::t_3e70ab0ab6534d 550
+tools/sglang-simulator/src/sglang_simulator/tools/collect_baseline/README.md
+  s_982563a78b5037::t_6dd025d8fe9e1f 51-56,62-81
+  s_982563a78b5037::t_c23ff18e29d7f8 82
+tools/sglang-simulator/src/sglang_simulator/tools/train_ml_time_predictor/README.md
+  s_982563a78b5037::t_6dd025d8fe9e1f 28-30,33-48,83-117
+  s_982563a78b5037::t_d344427ad84eb2 118
+python/sglang/srt/models/qwen4_exp.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 2610-2612,2884
+  s_982563a78b5037::t_6f3217bc99bc86 2609
+python/sglang/srt/models/qwen3_5_text.py
+  s_982563a78b5037::t_d52ffc36780052 52-54
+  s_982563a78b5037::t_6dd025d8fe9e1f 55
+test/registered/kernels/ops/moe/test_marlin_moe_ep_opt.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 1-328,330-343,345-381
+  s_982563a78b5037::t_1d3376f9aca506 329,344
+tools/sglang-simulator/src/sglang_simulator/simulation/sglang/model_runner.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 4,12,70-117,162,203-204,206-208,210,213-216,218-220,229-230,233-243,245-267,271-273,276-281,284-286,289-291,293,295-335,337,339,342-365,367
+test/registered/kernels/ops/moe/test_marlin_moe.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 468,498-501,547-552,577,587-599
+python/sglang/kernels/jit/csrc/moe/topk_sum.cuh
+  s_982563a78b5037::t_6dd025d8fe9e1f 109-200
+docs/cookbook/diffusion/FLUX/FLUX.mdx
+  s_982563a78b5037::t_6dd025d8fe9e1f 82
+test/registered/unit/models/test_qwen3_5_gdn_gptq_unquant_fallback.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 74-81
+test/registered/unit/models/test_checkpoint_weight_selection.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 1-95,107-126
+  s_982563a78b5037::t_d52ffc36780052 96-106
+python/sglang/kernels/jit/csrc/gemm/marlin_moe/marlin_moe_ops_sm90.cuh
+  s_982563a78b5037::t_6dd025d8fe9e1f 1-1227
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_982563a78b5037::t_d52ffc36780052 1321-1350
+tools/sglang-simulator/src/sglang_simulator/time_predictor/ml_features.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 5,28-38,44-57,65-68,86-96,113-160
+test/registered/unit/models/test_inkling2_sm90.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 15,141-717,719-740,742-785,789-812,815-1010
+  s_982563a78b5037::t_fa4e85b1933915 718,741,786-788,813-814
+  s_982563a78b5037::t_2c89d1a2a61ada 1011-1012
+test/registered/amd/test_qwen35_gdn_packed_in_proj.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 118,122,149
+python/sglang/srt/weight_cache/config.py
+  s_982563a78b5037::t_d52ffc36780052 73-79,95,125,135,246
+test/registered/unit/model_loader/test_default_model_loader.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 10,22-59,73-139,143-159,161-169,187-201
+  s_982563a78b5037::t_c059588c3f6b7c 64-66
+  s_982563a78b5037::t_d52ffc36780052 140-142,160,170-186
+  s_982563a78b5037::t_79227e1a2df799 60-63,67-72
+  s_982563a78b5037::t_f2eb27084ff7eb 202-203
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 299,8707-8710,8714-8715
+python/sglang/srt/layers/moe/fused_moe_triton/fused_marlin_moe.py
+  s_982563a78b5037::t_2cbfe18c6c5d74 653-654
+  s_982563a78b5037::t_6dd025d8fe9e1f 1,64-207,480-503,507-529,557,598-602,624-626,656-661,664-668,671,683-685,705-708,726-730
+  s_982563a78b5037::t_1d3376f9aca506 638-642,651-652,662-663,669-670
+  s_982563a78b5037::t_6214ef6ccb03f6 731
+python/sglang/kernels/ops/moe/moe_topk_sum.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 45-69
+test/registered/unit/model_loader/test_weight_utils.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 14,47-99
+  s_982563a78b5037::t_c906139b2b48b3 100-101
+python/sglang/srt/models/qwen3_next.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 1172-1175,1179,1342-1343
+  s_982563a78b5037::t_d52ffc36780052 1176-1178
+tools/sglang-simulator/src/sglang_simulator/time_predictor/base.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 2,5,15-63,144-146,152-177,195-248,253-256
+  s_982563a78b5037::t_8da62dc955b892 257
+tools/sglang-simulator/src/sglang_simulator/tools/collect_baseline/hooks.py
+  s_982563a78b5037::t_6dd025d8fe9e1f 215-234,341,366-369
+  s_982563a78b5037::t_755e94edc9f000 370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75c81ce562ef734b0908c84f1f7b057a12409f89",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d3376f9aca506": 2,
+    "t_1d97f0d3d787f8": 2,
+    "t_2cbfe18c6c5d74": 2,
+    "t_3caaddeadb0b1e": 2,
+    "t_6dd025d8fe9e1f": 2,
+    "t_79227e1a2df799": 2,
+    "t_806eb988baab16": 2,
+    "t_c059588c3f6b7c": 2,
+    "t_d52ffc36780052": 2,
+    "t_fa4e85b1933915": 2,
+    "t_fba81d8fb09fad": 2
+  }
+}

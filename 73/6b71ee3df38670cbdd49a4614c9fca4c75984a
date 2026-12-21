@@ -1,0 +1,22 @@
+python/sglang/kernels/jit/csrc/gemm/per_token_group_quant.cuh
+  h_af66309245b35a 224-226,244,301-332,640-642,644
+python/sglang/kernels/ops/quantization/__init__.py
+  h_af66309245b35a 133,155
+python/sglang/kernels/ops/quantization/per_token_group_quant.py
+  h_af66309245b35a 35,50-57,107,121,185,208,235
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_af66309245b35a 306-307,799,995-996,1561,1671
+python/sglang/srt/models/bailing_moe_v3.py
+  h_af66309245b35a 1101-1106,1108-1111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "736b71ee3df38670cbdd49a4614c9fca4c75984a",
+  "prompts": {},
+  "humans": {
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

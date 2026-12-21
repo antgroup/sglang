@@ -1,0 +1,43 @@
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  s_59989ec1695445::t_64b5602c41d1ad 1009-1013
+  s_59989ec1695445::t_f6c784001eb68a 1465-1468,1473,1476-1480
+  s_59989ec1695445::t_0eb938b84026d2 1004-1008,1014-1015
+  s_59989ec1695445::t_d3268da72e2ddf 974-977,1001-1003,1021-1026,1028-1030,1032-1034,1485,1487-1494,1497-1500,1503-1506
+  s_59989ec1695445::t_d8a5d0e5dc51ae 225,227-230,918,969,990-1000,1016-1020,1027,1031,1035-1036,1459-1464,1469-1472,1474-1475,1481-1484,1486,1495-1496,1501-1502,1507
+  s_59989ec1695445::t_be9fe84948ceb8 1508
+python/sglang/srt/entrypoints/anthropic/serving.py
+  s_59989ec1695445::t_71bcd4698740c2 61,323-324
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  s_59989ec1695445::t_71bcd4698740c2 36-37,246,251-252
+python/sglang/srt/parser/deepseek_recipe_renderer.py
+  s_59989ec1695445::t_5cd8b3a6edf5a3 135-138,148-150,411-413
+  s_59989ec1695445::t_71bcd4698740c2 141,146-147,151-154,397
+python/sglang/srt/entrypoints/openai/serving_deepseek_recipe.py
+  s_59989ec1695445::t_71bcd4698740c2 187,214,216,222-224,415-417,458-460
+  s_59989ec1695445::t_5cd8b3a6edf5a3 194-198,217-221
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_59989ec1695445::t_5cd8b3a6edf5a3 1600-1603,1615-1617
+  s_59989ec1695445::t_71bcd4698740c2 83,1596-1598,1604-1605,1607-1614,1618,1673,1798,1800
+  s_59989ec1695445::t_53b6ca8774aac2 1584,1599,1606
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_59989ec1695445::t_71bcd4698740c2 2013,2027
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_59989ec1695445::t_71bcd4698740c2 92,94-102
+  s_59989ec1695445::t_c2a19bd5dd727a 93,1100,2190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "36b0eb051715da3d230a38fe10af0e685ed14e88",
+  "prompts": {},
+  "sessions": {
+    "s_59989ec1695445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c8-0725-7e90-b4b8-e1045a53822a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

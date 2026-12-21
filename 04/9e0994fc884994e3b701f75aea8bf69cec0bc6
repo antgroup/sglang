@@ -1,0 +1,31 @@
+python/sglang/srt/layers/attention/linear/kernels/gdn_flydsl.py
+  s_f32c46ccfbc025::t_2b214b083c1305 1-190
+python/sglang/srt/layers/attention/linear/utils.py
+  s_0dd46b0183cd70::t_10067ccb249a07 23,50-52
+test/registered/npu/accuracy/deepseek_v4_pro/test_npu_deepseek_v4_pro_0813_w4a8_1p1d_32p_gpqa.py
+  s_0dd46b0183cd70::t_68334e02474a8d 106,221-223,229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "049e0994fc884994e3b701f75aea8bf69cec0bc6",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_f32c46ccfbc025": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-c597-7f51-a629-541f802831b7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
