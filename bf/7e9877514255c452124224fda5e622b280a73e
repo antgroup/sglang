@@ -1,0 +1,88 @@
+python/sglang/srt/layers/engram.py
+  h_0eaad948cda463 26-27,132-289,1767-1792,2333-2334
+  s_3586d9358a7882::t_e0909688a8760a 2332
+python/sglang/kernels/ops/attention/dsv4/dequant_k_cache.py
+  h_0eaad948cda463 183,189,191-210,214-238,240-241,243-274,281,283,285-294,298-307,317-319,327,332-333,337,344-348,355,365-367,486-494,513-514,522-524,532-533,535-537,541,545-557,578-579,588-590,598-599,601-603,608-609,612-636,647,657-658,660-672,680,682-688,690-717,720-723,725-727
+  h_0eaad948cda463 58,131,211-213,275-280,282,284,310
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,prefill_v5.json
+  h_0eaad948cda463 1-28
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 33,809-829,872-873,879-881,890,893-896,913,1209-1212,1224-1227,1232-1255,1259-1263,1268-1270,1304-1314,1316,1318-1345,1347-1354
+  h_0eaad948cda463 1231,1315,1317,1346,1355-1384,1386
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 12,31-32,45-50,54-87,98-101,103-120,324-325,341-342,344-346,348,351,359-363,365,376-443,478,480-481,492-493,502-503,507,511-531,533-540,542-545
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_pipeline.cuh
+  h_0eaad948cda463 1-525
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_bs.cuh
+  h_0eaad948cda463 1-195
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e.json
+  h_0eaad948cda463 35-37
+python/sglang/kernels/ops/attention/dsv4/q_rope_rows.py
+  h_0eaad948cda463 7-10,13-15,22-23,28,41-234,255-275,294-347
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/kernel/humming.cuh
+  h_0eaad948cda463 138-141,179,181-189,210-222,235,251,258,277,286
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 214,217,307,310,312,315,323-334,338,350,422-428,431-433,687-693,718,720
+  h_0eaad948cda463 131-132,215-216,220,305-306,313-314,318,335-337,339-349,351,355,367,421,429-430,439-445,448-455,526-531,558,596-602,706-717,719,721-723,737,739,753,755
+python/sglang/srt/utils/jit_manifests/dsv41_sm90.json
+  h_0eaad948cda463 558
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  h_0eaad948cda463 14-17
+python/sglang/kernels/ops/gemm/bf16_fp32.py
+  h_0eaad948cda463 170,175
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 69-70,102,260-267,270-275,358-369
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode_split_v5.json
+  h_0eaad948cda463 1-157
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 107,112-122,175
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_narrow/humming/memory/g2s_loader/loader_b.cuh
+  h_0eaad948cda463 1-229
+python/sglang/srt/environ.py
+  h_0eaad948cda463 886-924,2058-2061,2308-2316,2432,2437-2439,2441-2442,2444,2461-2469,2498,2520-2534,3146-3150,3152-3171
+  h_0eaad948cda463 2440,2445-2447,2470-2472,2476-2484,2499-2501,2535-2537,3151,3172-3175
+python/sglang/kernels/ops/gemm/fp8_lm_head_swapab.py
+  h_0eaad948cda463 47-67,513-537,542-543,584
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v5.json
+  h_0eaad948cda463 1-26
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 12,24-70,234-300,325-351
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 18,20,27,77-295,382-398,404,408,412-415,421-422,426-482
+  s_e473c706721f57::t_cc79d7d3ac2975 399,405,409,416,423,559,566
+python/sglang/kernels/ops/activation/silu_mul_fp8_row_quant.py
+  h_0eaad948cda463 13-31,118-119,132
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 130-229,891-893,895,905,907-915,918,930,938-967
+python/sglang/srt/layers/engram_staging.py
+  s_3586d9358a7882::t_710128afd5ef62 18,27,36,41-47,75,86-87,96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bf7e9877514255c452124224fda5e622b280a73e",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_3586d9358a7882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251f2-71b7-78a0-8150-cef2bcc0e3ea",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_e473c706721f57": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "630cddd6-463e-4f1d-a608-50e7442dd767",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

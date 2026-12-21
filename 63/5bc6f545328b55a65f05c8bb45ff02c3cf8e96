@@ -1,0 +1,41 @@
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_c37cdff1ca50b2::t_841a002a44e182 146-151,2757-2763,3257
+test/registered/unit/disaggregation/test_pd_ttft.py
+  s_c37cdff1ca50b2::t_61fedd767ef7d2 69-71,84-90,96-98
+  s_c37cdff1ca50b2::t_e3ec5c47ea071f 1,10,58-68,72-83,91-95,99-103
+python/sglang/srt/observability/pd_ttft.py
+  s_c37cdff1ca50b2::t_61fedd767ef7d2 45-49
+  s_c37cdff1ca50b2::t_841a002a44e182 16,37-44,50-64
+  s_c37cdff1ca50b2::t_97c8d757984fcb 65-66
+python/sglang/srt/disaggregation/common/conn.py
+  s_c37cdff1ca50b2::t_fbd4ec860ee1cd 60-64,2669,3076-3077
+python/sglang/srt/entrypoints/openai/serving_base.py
+  s_c37cdff1ca50b2::t_841a002a44e182 51-55,112-114
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_c37cdff1ca50b2::t_841a002a44e182 1158
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_c37cdff1ca50b2::t_fbd4ec860ee1cd 77,308,3616-3620,3667-3670,3988,3991-3992,4003-4005
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_c37cdff1ca50b2::t_fddc26fca12e05 32,5193-5198,5200-5210,5214-5218,5224-5237,5241-5243,5251,5254,5260-5266,5271,5277,5285-5286,5290,5294
+  s_c37cdff1ca50b2::t_4f5910b1e6fce9 5199
+  s_c37cdff1ca50b2::t_25b00c2031e0f9 5211-5213,5219-5223,5238-5240,5244-5250,5252-5253,5255-5259,5267-5270,5272-5276,5278-5284,5287-5289,5291-5293,5295-5297
+  s_c37cdff1ca50b2::t_cc64e2372ed750 5298
+python/sglang/srt/disaggregation/decode.py
+  s_c37cdff1ca50b2::t_fbd4ec860ee1cd 453-456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "635bc6f545328b55a65f05c8bb45ff02c3cf8e96",
+  "prompts": {},
+  "sessions": {
+    "s_c37cdff1ca50b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bfc-e257-7830-82ae-1ab6557c7228",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

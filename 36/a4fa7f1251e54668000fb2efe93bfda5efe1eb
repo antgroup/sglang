@@ -1,0 +1,93 @@
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  s_0f1608240e131b::t_b442fcbf58a1d6 1294,1310-1311,2088-2089
+  s_0f1608240e131b::t_a6ee7f95c92516 1291-1292,1299,1331,2079-2082,2085-2087,2090-2093,2095
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_0f1608240e131b::t_b442fcbf58a1d6 288-295
+  s_0f1608240e131b::t_9e53b56120a33b 287,296,301-315
+test/registered/unit/managers/test_flat_raw_top_logprobs.py
+  s_0f1608240e131b::t_15362581437976 569-570,577-580,587-592
+  s_0f1608240e131b::t_b442fcbf58a1d6 524,571-576,581-586,593-598
+  s_0f1608240e131b::t_a6ee7f95c92516 511
+  s_0f1608240e131b::t_88e6009cdbf287 599
+  s_0f1608240e131b::t_dbe7c53c758804 13,46-48,422-428,433-437,440-441,509-510,512-523,525,527-529,532-559,562,600-607,609-618
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_0f1608240e131b::t_fa8963146a394a 1510
+  s_0f1608240e131b::t_09439abddbfbb8 1507-1509
+  s_0f1608240e131b::t_0df5a56e8617c9 1511-1513
+python/sglang/srt/mem_cache/static_kv_storage.py
+  s_0f1608240e131b::t_c23391af045189 21-23,437,458,1395-1396,1409
+  s_0f1608240e131b::t_2165a63f3ee23b 20
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_0f1608240e131b::t_c23391af045189 42,6114-6118
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_0f1608240e131b::t_27acc93507fc05 2378-2383,2421-2443,2449,2457,2461
+  s_0f1608240e131b::t_58e516ae56754b 83
+  s_0f1608240e131b::t_08bde64afdd9cc 2444-2448,2450-2456,2458-2460
+test/registered/unit/managers/test_mm_cache_namespace.py
+  s_0f1608240e131b::t_15362581437976 144-154
+test/registered/unit/mem_cache/test_hicache_sidecar_restore.py
+  s_0f1608240e131b::t_fa8963146a394a 99,104-107,122-127,136-145
+  s_0f1608240e131b::t_b442fcbf58a1d6 128-135,146-148
+test/registered/unit/mem_cache/test_swa_evict_keep_window.py
+  s_0f1608240e131b::t_15362581437976 135-140,146,165,172-173
+test/registered/kernels/ops/attention/qsa/test_qsa.py
+  s_0f1608240e131b::t_08bde64afdd9cc 226-228
+  s_0f1608240e131b::t_88e6009cdbf287 256-275,277
+  s_0f1608240e131b::t_a6ee7f95c92516 628
+  s_0f1608240e131b::t_b442fcbf58a1d6 629-631
+  s_0f1608240e131b::t_96a8562fddfe7c 208-209,213-225,229-234,236-240,242-255,276,278
+python/sglang/srt/managers/scheduler_components/logprob_result_processor.py
+  s_0f1608240e131b::t_b442fcbf58a1d6 146-149
+  s_0f1608240e131b::t_a6ee7f95c92516 138,143-145,150-152
+  s_0f1608240e131b::t_ec6885d1348815 11,24-42,86-98,100-107,109-112,117-119,126-137,139-142,153-160,384-390,397,412-415
+python/sglang/srt/models/qwen4_exp.py
+  s_0f1608240e131b::t_b442fcbf58a1d6 2400-2402
+  s_0f1608240e131b::t_fa8963146a394a 2514-2517
+  s_0f1608240e131b::t_e2daed6cacfbfc 2525-2527,2582-2585,2589-2592
+python/sglang/srt/mem_cache/allocator/page_interleave.py
+  s_0f1608240e131b::t_c23391af045189 57,120-144
+  s_0f1608240e131b::t_584d709192252c 145-146
+test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py
+  s_0f1608240e131b::t_a07a1f1c172f66 4,11,111-122,127-135,146,150-156
+  s_0f1608240e131b::t_b442fcbf58a1d6 123-126,136-145,147-149
+  s_0f1608240e131b::t_3d2eba19386173 157
+python/sglang/srt/mem_cache/unified_cache/unified_cache_linker.py
+  s_0f1608240e131b::t_c23391af045189 41-44,1233-1236
+python/sglang/srt/session/session_controller.py
+  s_0f1608240e131b::t_5744751dcde3d5 393
+  s_0f1608240e131b::t_653d68853c787a 390-392
+  s_0f1608240e131b::t_ef4a1e2765d793 394-396
+test/registered/unit/mem_cache/test_session_token_share_unit.py
+  s_0f1608240e131b::t_5744751dcde3d5 69,534-582
+  s_0f1608240e131b::t_9d038e97b2bc82 583-585
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "36a4fa7f1251e54668000fb2efe93bfda5efe1eb",
+  "prompts": {},
+  "sessions": {
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08bde64afdd9cc": 2,
+    "t_15362581437976": 2,
+    "t_27acc93507fc05": 2,
+    "t_5744751dcde3d5": 2,
+    "t_58e516ae56754b": 2,
+    "t_591a5cc8dc8ddc": 2,
+    "t_88e6009cdbf287": 2,
+    "t_a07a1f1c172f66": 2,
+    "t_a6ee7f95c92516": 2,
+    "t_b442fcbf58a1d6": 2,
+    "t_c23391af045189": 2,
+    "t_fa8963146a394a": 2
+  }
+}

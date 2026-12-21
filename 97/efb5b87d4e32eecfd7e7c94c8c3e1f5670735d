@@ -1,0 +1,28 @@
+test/registered/kernels/ops/attention/test_gdn_prefill_graph.py
+  s_0b0ee2176077bc::t_a31909c2b6755c 177,187,192-195
+  s_0b0ee2176077bc::t_24e02a55346203 223-227,229-231
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_0b0ee2176077bc::t_a31909c2b6755c 483-486,497,501,508-509,624
+  s_0b0ee2176077bc::t_4836dc470fb40a 502-504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97efb5b87d4e32eecfd7e7c94c8c3e1f5670735d",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_24e02a55346203": 3,
+    "t_4836dc470fb40a": 3,
+    "t_a31909c2b6755c": 3
+  }
+}

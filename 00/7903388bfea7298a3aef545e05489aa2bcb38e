@@ -1,0 +1,80 @@
+megatron/core/pipeline_parallel/dt_async_forward.py
+  s_9cfdaea24c567f::t_a275785b8d5775 161,176-178,282-290
+megatron/training/dspark_dt.py
+  s_9cfdaea24c567f::t_5b7828706eace8 833-838,840,843-847,852,857
+tests/unit_tests/pipeline_parallel/test_dt_continuous_boundaries_cpu.py
+  s_9cfdaea24c567f::t_baa82f74027277 4,7-8,10,62-176
+tests/unit_tests/transformer/test_dspark_dt_checkpoint_contract.py
+  s_9cfdaea24c567f::t_5f5f8730400adb 3,25-30,42-61
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 50-51
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1224
+  s_92eace4103ace9::t_7e38fdb7a9012c 1224
+megatron/training/arguments.py
+  s_92eace4103ace9::t_80dfbab703819e 3062
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "007903388bfea7298a3aef545e05489aa2bcb38e",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_730709f91405e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258b3-87fd-73d3-9650-9a2e8b8b5f04",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    },
+    "s_81f993e63f0bc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_81f993e63f0bc0",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_9cfdaea24c567f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278b6-dc3e-75a2-972d-094e3421c02d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xiangwan <longlingkun.llk@antgroup.com>"
+    },
+    "s_ac219b974569cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ac219b974569cd",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_fcd0b3cd8ac011": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fcd0b3cd8ac011",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

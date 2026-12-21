@@ -1,0 +1,58 @@
+python/sglang/kernels/ops/attention/dsv4/dequant_k_cache.py
+  h_0eaad948cda463 282-289,311-313,321,326-327,338-342,349,359-361,516-518,526-527,529-531,535,544,550,582-584,592-593,595-597,602-603,621,629,641,651-652,654-666,674,676-682,684-711,714-717,719-721
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20-3e.json
+  h_0eaad948cda463 35-37
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1259
+python/sglang/srt/disaggregation/encoder/mm_meta.py
+  h_0eaad948cda463 46,232-273,342-344,347,351-354,365,372-375,556-559,570-575,584-588,593-595
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_0eaad948cda463 42-45,1035-1053,1055-1057,1059-1061,1065-1072,1080-1082,1092,1096-1100,1104-1106,1768,1772-1776,1778-1780,2502-2504,2522-2529,2544-2636,2645-2646,2651-2684,2855-2862,2864-2883,2889-2901,3709-3721
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 179-195,1322-1325,1345,1348
+python/sglang/srt/environ.py
+  h_0eaad948cda463 886-888,2022-2025
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 665-667,669-670,672-679,836-838
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 260-267,270-275
+python/sglang/srt/managers/req_types.py
+  h_0eaad948cda463 170-190
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 700-708
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 5166,5197-5236,6334-6350
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  h_0eaad948cda463 6-7,14,17,21,45,48,255-262,430-565
+python/sglang/srt/managers/scheduler_components/shm_tag_exchange.py
+  h_0eaad948cda463 27,32,316-432
+python/sglang/srt/mem_cache/pool_host/base.py
+  h_0eaad948cda463 5,45-66,858,860-875,917-922,932-937
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_0eaad948cda463 264-265,345-349,565-568,576,944,1351,1950,2111-2144,2372-2373,2805,3098-3099,3211,3464,3507,3651,4315,4330,5711
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 157-164,1352-1353,1356-1358,1361,1364-1366,1371,1376-1408,1412,1414-1417,1419,1425-1427
+python/sglang/srt/multimodal/deepseek_v41_mm_inputs.py
+  h_0eaad948cda463 21,130-161,163-185
+test/registered/unit/layers/quantization/test_dsv41_v23_h20_v4_and_hist.py
+  h_0eaad948cda463 38,40
+test/registered/unit/models/test_v24_w1_q8kv8_v41_cp8.py
+  h_0eaad948cda463 369-375
+test/registered/unit/models/test_v24_w2_prefill_kernels.py
+  h_0eaad948cda463 1-918
+test/registered/unit/models/test_v24_w2_rusttree_mm_hicache.py
+  h_0eaad948cda463 1-779
+test/registered/unit/models/test_v24_w2_sched_intake.py
+  h_0eaad948cda463 1-459
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b801adb27936f556f4f0057d771b4cc6039d39e3",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

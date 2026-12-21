@@ -1,0 +1,30 @@
+python/sglang/srt/entrypoints/ling_kda_warmup.py
+  s_6e8ba46e49d7a5::t_d37b192c78efa6 85-86
+  s_6e8ba46e49d7a5::t_ec50b21093165d 275-279,283-284,383-385
+python/sglang/kernels/ops/sampling/ling_air.py
+  s_6e8ba46e49d7a5::t_ec50b21093165d 15
+test/registered/unit/entrypoints/test_ling_kda_warmup.py
+  s_6e8ba46e49d7a5::t_fe5fe18e435fa7 93-94,508-545
+  s_6e8ba46e49d7a5::t_8fa284033e639d 546-547
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a854461c49fc5ab8b96a398492805076ea967620",
+  "prompts": {},
+  "sessions": {
+    "s_6e8ba46e49d7a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a16-e3eb-70c1-93be-82ab67f8b585",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d37b192c78efa6": 73,
+    "t_ec50b21093165d": 73,
+    "t_fe5fe18e435fa7": 73
+  }
+}

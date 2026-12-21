@@ -1,0 +1,28 @@
+test/registered/unit/test_server_args_migration.py
+  s_b011c8af9b7561::t_f16e166eb88b58 181,188-195
+  s_b011c8af9b7561::t_a98fb6636f0df7 170-180,182-187,196-221
+docs/docs/advanced_features/server_arguments.mdx
+  s_b011c8af9b7561::t_3b2bab8d122132 1226,1229-1234,1503-1504,1509-1510,1515-1516,3568-3573
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "28e6da39429a19458bf3b0f6b50dd11675c2a441",
+  "prompts": {},
+  "sessions": {
+    "s_b011c8af9b7561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277b9-7fa0-73f0-820b-8765fd16ac18",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b2bab8d122132": 8,
+    "t_a98fb6636f0df7": 8,
+    "t_f16e166eb88b58": 8,
+    "t_fb2a3e9081760d": 8
+  }
+}

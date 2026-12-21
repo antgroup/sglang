@@ -1,0 +1,25 @@
+tests/unit_tests/extensions/test_fast_topk_v2.py
+  s_24749bad1cff02::t_3e1e55d6f2bb57 455-459,489-534
+  s_24749bad1cff02::t_982d6c31b2a190 535-536
+megatron/core/extensions/sparse_attention/csrc/fast_topk_v2.cu
+  s_24749bad1cff02::t_2bbeea0705634e 83
+  s_24749bad1cff02::t_44b6c4f7f96564 989-1006,1218-1219,1232-1233,1294-1296
+megatron/core/extensions/sparse_attention/fast_topk_v2.py
+  s_24749bad1cff02::t_44b6c4f7f96564 129-130,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "282269c0c96b83f13148d4a81b3f263ae5ea588e",
+  "prompts": {},
+  "sessions": {
+    "s_24749bad1cff02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c99-ec8a-7882-8174-7609b886d67b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

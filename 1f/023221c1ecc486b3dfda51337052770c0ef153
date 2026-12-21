@@ -1,0 +1,62 @@
+docs/decoder_loop_features.md
+  s_bdef9377d36b60::t_282ff2f49954b5 1-117,122-143,150-156
+  s_bdef9377d36b60::t_33b8082c7a4282 118-121,144-149
+megatron/core/transformer/decoder_loop_metrics.py
+  s_bdef9377d36b60::t_282ff2f49954b5 14,63-66,70,76-77,107-116,161-162,196-199,244-252,258-262,267-268,271-273,293-295,297-307
+  s_bdef9377d36b60::t_5d0af83cd3d138 263-266,269-270,274-292
+tests/unit_tests/transformer/test_decoder_loop_features.py
+  s_bdef9377d36b60::t_282ff2f49954b5 1-158,160,163-168,172-179,182-184,196-540
+  s_bdef9377d36b60::t_cc51a2d907bff4 159,161-162,169-171,180-181,185-195
+tests/unit_tests/transformer/test_decoder_loop_sampling_distributed.py
+  s_bdef9377d36b60::t_282ff2f49954b5 36-53
+  s_bdef9377d36b60::t_e9d22489f19a16 94-95,100-212
+megatron/core/transformer/transformer_config.py
+  s_bdef9377d36b60::t_282ff2f49954b5 66-78
+examples/decoder_loop/features.yaml
+  s_bdef9377d36b60::t_282ff2f49954b5 1-43
+megatron/core/pipeline_parallel/decoder_loop_schedule.py
+  s_bdef9377d36b60::t_282ff2f49954b5 7-8,40,47-48,60,70-72,80
+megatron/training/arguments.py
+  s_bdef9377d36b60::t_282ff2f49954b5 1848-1864
+megatron/core/transformer/decoder_loop_context.py
+  s_bdef9377d36b60::t_282ff2f49954b5 1-46
+megatron/core/transformer/decoder_loop_scheduler.py
+  s_bdef9377d36b60::t_282ff2f49954b5 1-123
+megatron/core/transformer/decoder_loop_fusion.py
+  s_bdef9377d36b60::t_282ff2f49954b5 1-78
+megatron/core/transformer/decoder_loop_sampling.py
+  s_bdef9377d36b60::t_282ff2f49954b5 45-49,149-150,153,157,161-171,207-208,232,236,239-243,262,276-288,305-341,343,348-349
+megatron/core/transformer/transformer_block.py
+  s_bdef9377d36b60::t_282ff2f49954b5 21,1078
+megatron/core/transformer/decoder_loop.py
+  s_bdef9377d36b60::t_282ff2f49954b5 14-15,56,68-71,76-82,96,99-100,102,146,183-191,254-266,291-296,298-300,304-335,348-351,353-357,359-364,366-368,370
+  s_bdef9377d36b60::t_02ef7db0b79376 16,358
+megatron/core/transformer/moe/router.py
+  s_bdef9377d36b60::t_282ff2f49954b5 11,1442,1496-1497,1695-1696
+megatron/core/dist_checkpointing/decoder_loop.py
+  s_bdef9377d36b60::t_282ff2f49954b5 14-34,36-45,76,78
+  s_bdef9377d36b60::t_58d15c2e412aa7 35,68-75
+megatron/training/training.py
+  s_bdef9377d36b60::t_595d9807796366 2948-2951
+tests/unit_tests/transformer/test_decoder_loop.py
+  s_bdef9377d36b60::t_1fad17d3a02e83 72,76-79,133,143-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1f023221c1ecc486b3dfda51337052770c0ef153",
+  "prompts": {},
+  "sessions": {
+    "s_bdef9377d36b60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec6e-0c21-7a71-98ff-de0a5e5228e3",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_282ff2f49954b5": 9
+  }
+}

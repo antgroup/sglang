@@ -1,0 +1,38 @@
+tests/standalone/test_mok_backend_cpu.py
+  s_8862fe82d2db54::t_8e62fd596d7aed 52-66
+  s_8862fe82d2db54::t_24a15c20cf4133 97-98,114-117
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_8862fe82d2db54::t_1f8c50c328e095 135
+megatron/core/transformer/moe/moe_layer.py
+  s_8862fe82d2db54::t_24a15c20cf4133 558-561,1719-1722
+  s_8862fe82d2db54::t_1f8c50c328e095 569-573,798,817,819-820
+megatron/core/transformer/moe/mok_backend.py
+  s_8862fe82d2db54::t_1f8c50c328e095 4,69-83,119,135-142
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_8862fe82d2db54::t_1f8c50c328e095 107,110-111
+  s_8862fe82d2db54::t_24a15c20cf4133 514-541
+megatron/core/transformer/moe/router.py
+  s_8862fe82d2db54::t_1f8c50c328e095 249-254,1149,1151,1220,1222,1630,1731-1732,1780,1868,1880,2144,2161
+  s_8862fe82d2db54::t_24a15c20cf4133 1739-1744,2142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c31905365d27455a4d914969dd4dc54b4a036f20",
+  "prompts": {},
+  "sessions": {
+    "s_8862fe82d2db54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b6c-c849-7160-b8d1-f545d074d8b8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1f8c50c328e095": 15,
+    "t_24a15c20cf4133": 15,
+    "t_8e62fd596d7aed": 15
+  }
+}

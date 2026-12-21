@@ -1,0 +1,96 @@
+test/registered/unit/models/test_v24_w7_decode_lane_d2.py
+  h_0eaad948cda463 1-2399
+  h_0eaad948cda463 2400-2456
+test/registered/unit/disaggregation/test_dsv41_wave6_prefill_overlap.py
+  h_0eaad948cda463 1-1112
+test/registered/unit/models/test_v24_w1_row_invariant_router.py
+  h_0eaad948cda463 1-814
+test/registered/unit/models/test_wave8_cp_prefill_moe_pull_and_shared.py
+  h_0eaad948cda463 1-1353
+test/registered/unit/models/test_v24_w2_sched_intake.py
+  h_0eaad948cda463 1-459
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  h_0eaad948cda463 294,299-302
+test/registered/unit/models/test_v24_w6_decode_3plane_nvlink.py
+  h_0eaad948cda463 1-1120
+test/registered/unit/models/test_v24_w2_prefill_kernels.py
+  h_0eaad948cda463 1-918
+test/registered/unit/models/test_v24_w9_decode_lane_d2.py
+  h_0eaad948cda463 1-1168
+  h_0eaad948cda463 1169-1183
+test/registered/unit/disaggregation/test_dsv41_wave9_prefill_host_prep.py
+  h_0eaad948cda463 1-1413
+test/registered/unit/models/test_v24_w1_bubbles.py
+  h_0eaad948cda463 1-1657
+  h_0eaad948cda463 1658-1664
+test/registered/kernels/ops/communication/test_wave8_decode_scatter_and_indexer.py
+  h_0eaad948cda463 1-423
+  h_0eaad948cda463 424-434
+test/registered/kernels/ops/attention/test_dsv41_shared_prefill_kv.py
+  h_0eaad948cda463 217,239
+test/registered/unit/layers/quantization/test_dsv41_wave9_h20_d1_configs.py
+  h_0eaad948cda463 1-893
+  h_0eaad948cda463 894-920
+test/registered/unit/models/test_v24_w10_decode_a4_opts.py
+  h_0eaad948cda463 1-1280
+test/registered/unit/speculative/test_dsv41_v221_verify_graph.py
+  h_0eaad948cda463 321-421
+test/registered/unit/models/test_v24_w4_prefill_indexer_opts.py
+  h_0eaad948cda463 1-968
+test/registered/unit/models/test_v24_w4_prefill_sched_opts.py
+  h_0eaad948cda463 1-1053
+test/registered/unit/layers/quantization/test_dsv41_v23_h20_v4_and_hist.py
+  h_0eaad948cda463 38,40
+test/registered/unit/models/test_v24_w3_prefill_rusttree_q8q.py
+  h_0eaad948cda463 1-932
+test/registered/kernels/ops/gemm/test_wave8_h20_lm_head_and_engram.py
+  h_0eaad948cda463 1-890
+test/registered/unit/models/test_v24_w2_rusttree_mm_hicache.py
+  h_0eaad948cda463 1-779
+test/manual/dsv4/check_v24_router_h20.py
+  h_0eaad948cda463 1-439
+test/registered/unit/layers/moe/test_humming_sm90.py
+  h_0eaad948cda463 401,436-444
+test/registered/unit/models/test_v24_w3_decode_bitwise.py
+  h_0eaad948cda463 1-1388
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  h_0eaad948cda463 63,65
+test/registered/unit/disaggregation/test_dsv41_wave7_prefill_host_prep.py
+  h_0eaad948cda463 1-1393
+test/srt/test_v24_w5_verified_kernels.py
+  h_0eaad948cda463 1-160
+test/manual/dsv4/check_v24_q8kv8_v41_h20.py
+  h_0eaad948cda463 1-639
+test/registered/kernels/ops/gemm/test_wave7_h20_swapab_split_v5.py
+  h_0eaad948cda463 1-874
+  h_0eaad948cda463 875-916
+test/registered/unit/models/test_v24_w1_q8kv8_v41_cp8.py
+  h_0eaad948cda463 1-798
+test/registered/kernels/ops/attention/test_q8kv8_sparse_prefill_backend.py
+  h_0eaad948cda463 396,426,536,538,546
+test/registered/unit/disaggregation/test_encoder_mm_meta.py
+  s_3586d9358a7882::t_6297508bd21ed4 6,42,784,788,796,839-872
+test/registered/unit/models/test_dsv41_w2_decode_opts.py
+  h_0eaad948cda463 6,12-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "466c0267e82ac4e0031a1d7e4c3077fa5a606b2c",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_3586d9358a7882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a251f2-71b7-78a0-8150-cef2bcc0e3ea",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
