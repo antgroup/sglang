@@ -1,0 +1,40 @@
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_25094e99a4c511::t_2c7ac2885eca03 215
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_25094e99a4c511::t_ec9fca0a4f52a3 1535,1586,1590-1600
+  s_25094e99a4c511::t_aa12b96fa51bcf 1601
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_25094e99a4c511::t_ec9fca0a4f52a3 1357-1375,1516-1517,1519-1554
+  s_25094e99a4c511::t_805d56c0ae545e 1518
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_25094e99a4c511::t_2c7ac2885eca03 1279-1394
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  s_25094e99a4c511::t_ec9fca0a4f52a3 74,127-130,275,336,342-348,359,388,390-392
+test/registered/kernels/test_b300_tree_state.py
+  s_25094e99a4c511::t_7c4ce3448d8a85 1-21,23-32,34,36-39,50-55,59,61-62,68,75,77-78,82,94,96-97,100-101,111-114
+  s_25094e99a4c511::t_805d56c0ae545e 22,33,35,40-49,60,63-66,69-74,76,79-81,83-93,95,98-99,102-110,115-116
+  s_25094e99a4c511::t_57c32827542ded 56-58,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "9f2cca29e54b59072957791e20c79a16ef79ccfa",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c7ac2885eca03": 23,
+    "t_57c32827542ded": 23,
+    "t_7c4ce3448d8a85": 23,
+    "t_805d56c0ae545e": 23,
+    "t_ec9fca0a4f52a3": 23
+  }
+}
