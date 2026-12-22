@@ -1,0 +1,34 @@
+python/sglang/srt/layers/attention/dsa/mxfp8_q_replica.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 1-51
+python/sglang/srt/models/deepseek_v2.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 1921-1922
+python/sglang/srt/models/bailing_moe_v3.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 5374,5380,5387,5391-5396
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 138,469-474
+python/sglang/srt/model_executor/model_runner.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 970-972,982-987,998-1012,1015-1016,1021-1031,1034
+test/registered/dcp/test_bailing_qsa_collective.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 27,346-422,798-799
+test/registered/unit/models/test_bailing_mla_qrep_reload.py
+  s_833dc809c71b56::t_f6acb27cd1ef0e 27,30-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "7c03f26e717d78e0b7b20bf86ce9c7430a385c6a",
+  "prompts": {},
+  "sessions": {
+    "s_833dc809c71b56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29b93-6e1e-7702-b500-fa172acc30c9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f6acb27cd1ef0e": 14
+  }
+}
