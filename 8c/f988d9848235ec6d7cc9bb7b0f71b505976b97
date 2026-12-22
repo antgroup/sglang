@@ -1,0 +1,26 @@
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_merge_localize.cuh
+  h_d859b76f6c6cda 1-543
+python/sglang/srt/environ.py
+  h_d859b76f6c6cda 28-42,1656-1659,1697,1699,1701
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_d859b76f6c6cda 471-486,2552,2556-2559,2585-2596,2608-2609,2803,2995,3007-3008,3016,3022,3028-3057,3061-3063,3072-3076,3078-3123,3125-3132,3134-3140,3142-3148,3150-3152,3154,3156-3223
+python/sglang/srt/layers/attention/ling/qsa_dcp.py
+  h_d859b76f6c6cda 405,407-416,428-429,542,550-573,601-611,732-746,758-761,763-772,836-856
+python/sglang/srt/layers/attention/ling/qsa_dcp_kernels.py
+  h_d859b76f6c6cda 99-115,117-126,130-151,153,160,163-167,852,1205-1206,1208-1235,1488
+python/sglang/srt/layers/attention/ling/qsa_dcp_symm_comm.py
+  h_d859b76f6c6cda 1-812
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_d859b76f6c6cda 676-677,679,929-930,1313,1320-1324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8cf988d9848235ec6d7cc9bb7b0f71b505976b97",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

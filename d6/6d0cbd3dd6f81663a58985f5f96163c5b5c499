@@ -1,0 +1,47 @@
+python/sglang/srt/managers/deferred_image.py
+  s_907bf771064a6b::t_fd61f9beb782b3 25,31-36,38-48,118-127,132,206-208,210
+  s_907bf771064a6b::t_957fac4d6f1cce 37,82-84,128-131
+python/sglang/srt/multimodal/media_io.py
+  s_907bf771064a6b::t_94b750a9c0a002 40,183-185,187,189-193,196
+  s_907bf771064a6b::t_957fac4d6f1cce 186,188,194-195
+  s_907bf771064a6b::t_290d77fc33c7b0 197-198
+python/sglang/srt/multimodal/multimodal_processor_mixin.py
+  s_907bf771064a6b::t_957fac4d6f1cce 267,445-447
+  s_907bf771064a6b::t_94b750a9c0a002 11,13,264-266,444,448
+python/sglang/srt/managers/tokenizer_manager.py
+  s_907bf771064a6b::t_58df69983dbef8 1755-1758
+  s_907bf771064a6b::t_7b3e1475230eb2 183,1759,1762
+  s_907bf771064a6b::t_957fac4d6f1cce 1760-1761
+test/registered/unit/multimodal/test_dsv41_image_prefix.py
+  s_907bf771064a6b::t_28ca957b430de4 426-442,551-565
+  s_907bf771064a6b::t_58df69983dbef8 5,7-8,12,14,38,40,392-410,416-425
+  s_907bf771064a6b::t_efa191b9cc306a 411-415
+  s_907bf771064a6b::t_0817438d478eda 566
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "d66d0cbd3dd6f81663a58985f5f96163c5b5c499",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_28ca957b430de4": 555,
+    "t_52f648685acbe0": 555,
+    "t_58df69983dbef8": 555,
+    "t_7b31efd0e13aaa": 555,
+    "t_7b3e1475230eb2": 555,
+    "t_94b750a9c0a002": 555,
+    "t_957fac4d6f1cce": 555,
+    "t_efa191b9cc306a": 555,
+    "t_fd61f9beb782b3": 555
+  }
+}

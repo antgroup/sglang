@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/dsa/qsa_paged_mqa.py
+  h_1c061c07072f6a 217-475,499-512,550,598-603
+python/sglang/srt/environ.py
+  h_1c061c07072f6a 551-554
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1c061c07072f6a 363-378,401,452
+python/sglang/srt/layers/logits_processor.py
+  h_1c061c07072f6a 56,148-150,467-472,482,732-741,743-753,783-788,809,962-1067,1226-1259
+python/sglang/srt/layers/logprob_processor.py
+  h_1c061c07072f6a 11,354-389,405-432,434-491,509-510,512,517,544-553
+python/sglang/srt/managers/scheduler.py
+  h_1c061c07072f6a 1527-1530
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_1c061c07072f6a 774,2835,2943-2986
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1c061c07072f6a 1633
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_1c061c07072f6a 31-34,220-221,253,265-270,272-274,277,283-287,291-315,480-485,1009-1063,1073,1083,1183
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1c061c07072f6a 4,412-415,705-732,734,768,1011,1037-1046,1072-1074,1120-1167,1234-1235
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  h_1c061c07072f6a 837-838,894,988
+test/registered/unit/models/test_bailing_dspark_0ulp_a2a.py
+  h_1c061c07072f6a 176-435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "4e3789df39fb80ebf1eaeb9d4cabc8abbac7284a",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

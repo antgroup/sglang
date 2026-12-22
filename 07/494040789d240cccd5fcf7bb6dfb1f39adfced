@@ -1,0 +1,57 @@
+python/sglang/srt/layers/attention/dsv4/dfly2_block.py
+  s_bc963cbbb6e2b4::t_3a07e589021734 1-103,166-183
+  s_bc963cbbb6e2b4::t_bc1ac66304600c 104-165
+python/sglang/srt/models/deepseek_v4_dfly2.py
+  s_bc963cbbb6e2b4::t_cb357687720075 65
+  s_bc963cbbb6e2b4::t_8336e870165518 101-102
+  s_bc963cbbb6e2b4::t_c78ed9d64b2bee 297-300,311-314
+  s_bc963cbbb6e2b4::t_0d71ca7a4f313f 418-422,426,429-433,437,444,448
+  s_bc963cbbb6e2b4::t_6b845c0a78a31e 109-118
+  s_bc963cbbb6e2b4::t_de7edf5b98a324 337,342-347,351,358,363
+  s_bc963cbbb6e2b4::t_8b3a5bd2a6ff6d 500-503
+  s_bc963cbbb6e2b4::t_6b4b3d54cc5641 596-599
+  s_bc963cbbb6e2b4::t_943402fd51e4b2 725
+  s_bc963cbbb6e2b4::t_70675b91d92815 215-217
+  s_bc963cbbb6e2b4::t_b6b66d342263d8 1-64,66-100,103-108,119-147,150-214,218-296,301-310,315-336,338-341,348-350,352-357,359-362,364-417,423-425,427-428,434-436,438-443,445-447,449-499,504-595,600-724,726-815,822-825,827,844-955
+  s_bc963cbbb6e2b4::t_2ef2749b1ec396 148-149
+  s_bc963cbbb6e2b4::t_fc61dbdaf6cb14 816-821,826,828-843
+  s_bc963cbbb6e2b4::t_8415487c165cb3 956-958
+python/sglang/srt/configs/model_config.py
+  s_64b591362e1c3c::t_c700e1885111c3 908-912
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_2ed4923e5cf567::t_6fdcf33d166a02 73-76,1712-1714,5503-5517,5523,5578-5595,5760
+python/sglang/srt/layers/attention/dsv4/dfly2_correction.py
+  s_64b591362e1c3c::t_4f991481ee5418 196-310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "07494040789d240cccd5fcf7bb6dfb1f39adfced",
+  "prompts": {},
+  "sessions": {
+    "s_2ed4923e5cf567": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "be45c82d-5429-459d-bcd4-0ee7efde610e",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_64b591362e1c3c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274cb-6803-7783-9311-0e8afb76615d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    },
+    "s_bc963cbbb6e2b4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "345290fc-30ea-40f4-9018-daa6f5579d7a",
+        "model": "unknown"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

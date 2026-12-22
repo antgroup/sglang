@@ -1,0 +1,36 @@
+tests/unit_tests/diagnostics/test_external_cuda_memory_context.py
+  s_bdfe54d0ba3f45::t_de671bad5ce948 270-271,279-280
+  s_d5a14357811114::t_2a5fac66a8ef6f 295
+megatron/core/tensor_parallel/mappings.py
+  s_bdfe54d0ba3f45::t_ebdc34ba64c950 5-9,1004,1024-1030,1033-1039,1042-1054,1057-1062,1065,1080,1100-1127,1129-1134,1137,1193-1194,1218-1219,1362,1371-1372,1377-1388,1391
+megatron/core/diagnostics/external_cuda_memory.py
+  s_bdfe54d0ba3f45::t_b95ae338dd833d 1,32-33,184,413,415-416,421,425-563,568
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_bdfe54d0ba3f45::t_e05d10f19e9f2a 335,345,361
+tests/standalone/test_padded_cpu_metadata.py
+  s_d5a14357811114::t_2a5fac66a8ef6f 46-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5d4b97905ed19cd5f0f1503faf4f70a7fd5b0dd1",
+  "prompts": {},
+  "sessions": {
+    "s_bdfe54d0ba3f45": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18acf-8cac-74a2-ad2a-e7a386b5fe18",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_d5a14357811114": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a65c-01b0-7782-b41b-f5f04d02e944",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

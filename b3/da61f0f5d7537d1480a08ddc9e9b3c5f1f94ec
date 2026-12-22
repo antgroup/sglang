@@ -1,0 +1,77 @@
+LINGYOCS_V2.md
+  s_6f8be7c6eb88ae::t_1a060beeba358e 1-89
+python/sglang/kernels/ops/attention/fla/fused_recurrent.py
+  s_6f8be7c6eb88ae::t_3ee134d4249ee0 437,488-493,499,543,714
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_6f8be7c6eb88ae::t_3a0f28d9a66838 106,234-239,251,412,579
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_6f8be7c6eb88ae::t_502dd4f5b1d960 964,1018-1025,1056,1114,1140,1170,1269,1298
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_6f8be7c6eb88ae::t_1cf3c2ae98e153 246-267
+python/sglang/srt/configs/ling_yoco.py
+  s_6f8be7c6eb88ae::t_b234aef014b74a 150-194,196-266
+python/sglang/srt/configs/model_config.py
+  s_6f8be7c6eb88ae::t_171907e6d71dbb 402-405,415
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_6f8be7c6eb88ae::t_dfca405c4509ae 49,128,150,172,252,272
+python/sglang/srt/layers/attention/ling/yoco_kda.py
+  s_6f8be7c6eb88ae::t_f7e2829b97a22f 83-87
+python/sglang/srt/layers/attention/ling/yoco_replay.py
+  s_6f8be7c6eb88ae::t_9a3597f19cf3c1 1,70-209
+python/sglang/srt/layers/attention_residual.py
+  s_6f8be7c6eb88ae::t_747fa6fdf6c586 641-644,686,701-707
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_6f8be7c6eb88ae::t_285957e5fa9093 1588-1592
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_6f8be7c6eb88ae::t_c3df9567db3224 534-535,786-802,846
+python/sglang/srt/model_executor/pool_configurator.py
+  s_6f8be7c6eb88ae::t_3a7ee1aa30491a 158-160
+python/sglang/srt/model_loader/megatron_dcp_loader.py
+  s_6f8be7c6eb88ae::t_ccd042af31bab7 468,891-912,919,926-931,974-989,1090-1098,1373-1387
+python/sglang/srt/models/bailing_moe_v3.py
+  s_6f8be7c6eb88ae::t_866f77bc5941dd 26,73,144,216-240,298-305,389,391-392,403,2050-2060,2196-2199,2240-2242,2473,2623-2631,2731,2743,3022-3041,3101-3106,3484,3487-3488,3497-3537,3591,3676-3680,4301-4312,4340-4353
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  s_6f8be7c6eb88ae::t_721d9ef36aafae 148,184-190,299,309,362,366
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_6f8be7c6eb88ae::t_7f66d039343483 285,472-478
+python/sglang/srt/models/deepseek_v2.py
+  s_6f8be7c6eb88ae::t_5226836aa618cc 2146,2172-2179,2182,2186,2190,2200
+python/sglang/srt/server_args.py
+  s_6f8be7c6eb88ae::t_d9a8b4b5c33d94 5036-5055,5075-5081
+scripts/check_ling_yoco_v14.py
+  s_6f8be7c6eb88ae::t_d672e5470336af 136-137,194,196-197,219-220,222
+scripts/check_lingyocs_v2_dcp.py
+  s_6f8be7c6eb88ae::t_faa68e92be1ac0 1-235
+scripts/check_lingyocs_v2_gpu.py
+  s_6f8be7c6eb88ae::t_1fd767e0bc760a 1-125
+scripts/compare_ling_yoco_replay.py
+  s_6f8be7c6eb88ae::t_c38466bfc8018d 136-140,152,156-194,199-201,214-215,223-224,228-229,235-236,238-244,247-249
+scripts/compare_ling_yoco_v14.py
+  s_6f8be7c6eb88ae::t_d3ae7c5931b171 72,79,83
+scripts/generate_ling_yoco_v14_dcp.py
+  s_6f8be7c6eb88ae::t_d67cc8ea7b0df7 324,378,398-404,412
+test/registered/unit/model_executor/test_ling_csa_forward_inputs.py
+  s_6f8be7c6eb88ae::t_ac36c36d0412a1 398-466
+test/registered/unit/model_loader/test_compare_ling_yoco_v14.py
+  s_6f8be7c6eb88ae::t_40e3036631b1b6 4,10,25,56-139,169-176
+test/registered/unit/model_loader/test_lingyocs_v2.py
+  s_6f8be7c6eb88ae::t_4ea30b4e526dcd 1-447
+test/registered/unit/model_loader/test_lingyocs_v2_replay.py
+  s_6f8be7c6eb88ae::t_13d411a7b1b7d0 1-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b3da61f0f5d7537d1480a08ddc9e9b3c5f1f94ec",
+  "prompts": {},
+  "sessions": {
+    "s_6f8be7c6eb88ae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29259-f11c-75e2-b908-cb941d539605",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

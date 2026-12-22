@@ -1,0 +1,40 @@
+python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py
+  h_1c061c07072f6a 3-4,25-164
+python/sglang/srt/environ.py
+  h_1c061c07072f6a 528-530
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_1c061c07072f6a 256-266,388
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_1c061c07072f6a 7,270,293-297,329-334,349-366,371-372
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1c061c07072f6a 280,574,698-705
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  h_1c061c07072f6a 455-461
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_1c061c07072f6a 1154-1157
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_1c061c07072f6a 395-396,707,720,1437-1444,1493-1498,1571-1574
+python/sglang/srt/speculative/dflash_info.py
+  h_1c061c07072f6a 61
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_1c061c07072f6a 28,591-659,672,718-719,721-743
+test/registered/kernels/ops/attention/test_qsa_verify_commit.py
+  h_1c061c07072f6a 449-527
+test/registered/spec/dspark/test_dspark_kernel_parity.py
+  h_1c061c07072f6a 847-884
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  h_1c061c07072f6a 135,473,531
+test/registered/unit/spec/test_pipeline_dspark_worker.py
+  h_1c061c07072f6a 317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e63b13522cae6a9961df4f36537b023b6b2d7e54",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

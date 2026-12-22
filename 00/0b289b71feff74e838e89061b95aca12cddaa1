@@ -1,0 +1,24 @@
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  h_10bed068909023 102,106-116
+megatron/core/transformer/moe/dy_offload_buffer.py
+  h_10bed068909023 34-35,38-39
+megatron/core/transformer/transformer_config.py
+  h_10bed068909023 757-759,2424-2425,2428-2431
+megatron/training/arguments.py
+  h_10bed068909023 4179-4181
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  h_10bed068909023 87-100,302-305,314,324-333
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  h_10bed068909023 48-50,105-106,164-168,173,175-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "000b289b71feff74e838e89061b95aca12cddaa1",
+  "prompts": {},
+  "humans": {
+    "h_10bed068909023": {
+      "author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

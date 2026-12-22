@@ -1,0 +1,44 @@
+megatron/core/dist_checkpointing/rl_optimizer_checkpoint.py
+  s_6b1d161f0b183a::t_46f41a2ddeb2cb 8-10,14-46,73-75,92-94
+  s_6b1d161f0b183a::t_f1f9fa33fb1f49 1-7,11-13,47-72,76-91
+megatron/training/rl_checkpointing.py
+  s_6b1d161f0b183a::t_a7936121b54a70 12,16
+megatron/core/dist_checkpointing/rl_cpu_snapshot.py
+  s_6b1d161f0b183a::t_f1f9fa33fb1f49 1-316
+tests/unit_tests/dist_checkpointing/test_rl_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_a7936121b54a70 1-14,16-170,175-315
+  s_6b1d161f0b183a::t_28909051d34a72 15,171-174
+megatron/core/dist_checkpointing/rl_cpu_checkpoint_writer.py
+  s_6b1d161f0b183a::t_f75dfc5492ed43 1-103
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  s_6b1d161f0b183a::t_f75dfc5492ed43 124,142,147
+megatron/core/dist_checkpointing/strategies/state_dict_saver.py
+  s_6b1d161f0b183a::t_a7936121b54a70 173,185
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_6b1d161f0b183a::t_f1c62fd42f193a 828-838
+  s_6b1d161f0b183a::t_a7936121b54a70 806,819
+megatron/core/dist_checkpointing/rl_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_a7936121b54a70 1-299
+tests/unit_tests/dist_checkpointing/test_rl_cpu_snapshot.py
+  s_6b1d161f0b183a::t_f44f9270316ef2 5,17-21,25-27,105-113,123-125,127-129,132-135,137-155
+  s_6b1d161f0b183a::t_f1c62fd42f193a 10,83
+  s_6b1d161f0b183a::t_a7936121b54a70 1-4,6-9,11-16,22-24,28-82,84-104,114-122,126,130-131,136,156-207
+megatron/core/dist_checkpointing/rl_cpu_validation.py
+  s_6b1d161f0b183a::t_a7936121b54a70 1-318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a82a56f258788b6e65019d2464884f33df46fdd8",
+  "prompts": {},
+  "sessions": {
+    "s_6b1d161f0b183a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee46-e3fc-73c0-b295-889a711bb1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}

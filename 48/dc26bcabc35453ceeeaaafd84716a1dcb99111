@@ -1,0 +1,54 @@
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  s_3d09a3e3306d12::t_830c04847159d3 58-59,69-95,114
+python/sglang/kernels/ops/attention/rotary_triton.py
+  s_3d09a3e3306d12::t_830c04847159d3 157,164,166,168,183-185,204-205,226-229,232-235,247,250-261,278,280,282
+python/sglang/srt/layers/dcp/comm.py
+  s_3d09a3e3306d12::t_830c04847159d3 506-520,530,542-546,576,600,607-626,654
+python/sglang/srt/layers/attention_residual.py
+  s_3d09a3e3306d12::t_830c04847159d3 794,796-798,804,821,829-830,833-837,839-840,849,858-860,863,865-900,910,919
+python/sglang/srt/layers/k3_ar_fusion.py
+  s_3d09a3e3306d12::t_830c04847159d3 387-432
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  s_3d09a3e3306d12::t_830c04847159d3 544,558,572-585,587,593,601,606-608,627,634,648
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  s_3d09a3e3306d12::t_830c04847159d3 228,246-248,254-256,269,271-274,330,333-335,337,384-393,653-659,665,670-677,709-710,768-806
+python/sglang/srt/environ.py
+  s_3d09a3e3306d12::t_a72b80a5a2a023 1855
+  s_3d09a3e3306d12::t_830c04847159d3 267,1599-1601,1842,1856-1859
+  s_3d09a3e3306d12::t_abee963d77659d 1860-1862
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  s_3d09a3e3306d12::t_830c04847159d3 22-25,44-45,48-49
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_3d09a3e3306d12::t_830c04847159d3 1,9,11-13,22-23,32-34,233-534
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_3d09a3e3306d12::t_830c04847159d3 521-530
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_830c04847159d3 844-883,1914-1915
+python/sglang/srt/models/bailing_moe_v3.py
+  s_3d09a3e3306d12::t_830c04847159d3 239-262,270,276-281,810-812,819-826,828-831,833,836,858,888-926,928-929,932-933,1935-1984,1992-2024,2124-2129,2200-2204,2207-2208,2238-2239,2241-2242,2251-2252,2415-2416,2585-2586,2606-2610,2615-2618,2620-2621,3174-3195,3570-3607,3612-3615,3617-3619,3639
+  s_3d09a3e3306d12::t_a72b80a5a2a023 879,882
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  s_3d09a3e3306d12::t_830c04847159d3 2220-2782
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_3d09a3e3306d12::t_830c04847159d3 856-865,867-887,923-924,926-937,976-987,989-990,994,1120-1143
+python/sglang/kernels/ops/attention/dcp_a2a_lse_fast.py
+  s_3d09a3e3306d12::t_830c04847159d3 1-157
+python/sglang/kernels/jit/csrc/attention/dcp_a2a_lse_fast.cuh
+  s_3d09a3e3306d12::t_830c04847159d3 1-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "48dc26bcabc35453ceeeaaafd84716a1dcb99111",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

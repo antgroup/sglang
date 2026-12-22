@@ -1,0 +1,46 @@
+test/registered/unit/models/test_dsv41_prefill_graph.py
+  s_907bf771064a6b::t_be335580225190 608-610,628,646-649
+  s_907bf771064a6b::t_7474b1d50752b0 279,338,401-407,514-518,522-526,533-545
+  s_907bf771064a6b::t_7af8a6e887de9d 519-521,527-532
+  s_907bf771064a6b::t_13d1539ad12d94 641-643
+  s_907bf771064a6b::t_4e4ad1c5b1423f 546
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  s_907bf771064a6b::t_ccebee948772cb 43-44,110,562,573-575,611-614,623,651-652,658,661,666,788,828-829,840,1008,1050-1054
+  s_907bf771064a6b::t_7af8a6e887de9d 695-698,859-874
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c1af826e8e88f88954ad776a6ad636aa8df6b22c",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_13d1539ad12d94": 498,
+    "t_14888c35b51adf": 492,
+    "t_1578ce5cbbd613": 492,
+    "t_1ec2da5f4e77e3": 498,
+    "t_49265c5e72fd92": 498,
+    "t_7474b1d50752b0": 498,
+    "t_7af8a6e887de9d": 498,
+    "t_a25f94d1e54e74": 492,
+    "t_a88668ca392741": 498,
+    "t_ad0cb17724b812": 498,
+    "t_ad9220b30f5770": 498,
+    "t_bc81fdf4cb6530": 498,
+    "t_be335580225190": 498,
+    "t_c4bc9c6e8cf3e9": 498,
+    "t_ccebee948772cb": 498,
+    "t_ee8d7708eb0e99": 492,
+    "t_fdded7ba248c99": 498,
+    "t_ffb9f35a9ed244": 498
+  }
+}

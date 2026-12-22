@@ -1,0 +1,36 @@
+python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py
+  h_f252eadf5e9832 171,175-178,187-191
+python/sglang/srt/arg_groups/mega_moe_hook.py
+  h_f252eadf5e9832 342-343,348,350,354,374-378,422,425,431,435-437
+python/sglang/srt/arg_groups/overrides.py
+  h_f252eadf5e9832 1876-1884
+python/sglang/srt/disaggregation/prefill.py
+  h_f252eadf5e9832 853-856
+python/sglang/srt/distributed/bootstrap.py
+  h_f252eadf5e9832 332-333
+python/sglang/srt/distributed/parallel_state.py
+  h_f252eadf5e9832 2666-2672,2907-2909,2938-2940
+python/sglang/srt/layers/moe/mega_moe_gluon.py
+  h_f252eadf5e9832 2,124,129,132,175,182-183,185,189,192,194-196,199,201-203,235,242,255,258,260
+python/sglang/srt/managers/data_parallel_controller.py
+  h_f252eadf5e9832 427-433,441-442,763-772
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_f252eadf5e9832 659-663
+python/sglang/srt/model_executor/model_runner_components/mega_moe_gluon_setup.py
+  h_f252eadf5e9832 30,34,140-165,211-214,257-258,260,263-264
+python/sglang/srt/runtime_context.py
+  h_f252eadf5e9832 115,124,131-140,162-166,190-191,320-330,1658,1665-1669
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  h_f252eadf5e9832 1604-1670
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ae5aaea077ec407e981d7c31c1e5aea39a07f070",
+  "prompts": {},
+  "humans": {
+    "h_f252eadf5e9832": {
+      "author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_7345ff9665e3ec 30,517-825,968-1427
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_7345ff9665e3ec 148-152,167-200
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_7345ff9665e3ec 33-34,126-135,336-615,821-839
+python/sglang/srt/distributed/parallel_state.py
+  h_7345ff9665e3ec 786-869
+python/sglang/srt/environ.py
+  h_7345ff9665e3ec 1187-1191
+python/sglang/srt/layers/dcp/comm.py
+  h_7345ff9665e3ec 23,42,45-46,167-196,330-361,363-413,415-423,425-438
+  s_4fd08ac2584d10::t_df7526faea2533 23,42,45-46,167-196,330-361,363-413,415-423,425-438
+python/sglang/srt/model_executor/model_runner.py
+  h_7345ff9665e3ec 1008-1009
+python/sglang/srt/models/bailing_moe_v3.py
+  h_7345ff9665e3ec 1115,1170,1196-1205,1209-1212,1224-1228,1832,1869,1881,1948-1964,3594,3617-3629,3894-3903,3928-3937,4000-4009
+test/registered/kernels/ops/test_custom_all_reduce_nvls_fused_and_dcp_nvls.py
+  h_7345ff9665e3ec 1-424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8b748a5048973890098e072fb8af3184d574fb40",
+  "prompts": {},
+  "humans": {
+    "h_7345ff9665e3ec": {
+      "author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_4fd08ac2584d10": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27325-0a6b-70c2-a965-b12439eb835b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

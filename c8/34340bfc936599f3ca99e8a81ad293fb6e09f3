@@ -1,0 +1,31 @@
+python/sglang/srt/models/glm53_verify_probe.py
+  s_0cf167466956e0::t_539d5370ff4f25 1-11,13-49,53-91
+  s_0cf167466956e0::t_51858ee8245c36 12,50-52
+python/sglang/srt/model_executor/model_runner.py
+  s_0cf167466956e0::t_539d5370ff4f25 27-28,2046-2049
+python/sglang/srt/models/glm5_next.py
+  s_0cf167466956e0::t_539d5370ff4f25 1579-1582
+python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
+  s_0cf167466956e0::t_539d5370ff4f25 876,878
+  s_0cf167466956e0::t_51858ee8245c36 877,879-880
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c834340bfc936599f3ca99e8a81ad293fb6e09f3",
+  "prompts": {},
+  "sessions": {
+    "s_0cf167466956e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28888-0a84-72b3-ac35-1beb0d97999e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_51858ee8245c36": 20,
+    "t_539d5370ff4f25": 20
+  }
+}

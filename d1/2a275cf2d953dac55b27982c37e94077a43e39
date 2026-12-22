@@ -1,0 +1,33 @@
+python/sglang/srt/disaggregation/encoder/server.py
+  s_dd9e7b3db160b4::t_efdf039505ecc4 79,373-374,604,606-607,610-616,767-770,779-782,807-810,1371-1432,1441,1446-1547,1650-1674,1895,1908-1915,1919,1923-1925,1930-1932,1935-1943,2096,2100,2147,2213-2228,2233,2238-2269,2271-2276,2278-2279,2281-2292,2298-2299,2311-2320,2322-2457,2459-2468,2758-2761
+python/sglang/srt/mem_cache/embedding_cache_controller.py
+  s_dd9e7b3db160b4::t_ddd2dd1feffcb3 7,11,340,346,431,720-721,829-830,877-878,921-932,1063,1069-1089,1214-1218,1220-1225,1228-1235,1237-1256,1378-1479
+python/sglang/srt/mem_cache/storage/shm/shm_embedding_store.py
+  s_dd9e7b3db160b4::t_4c1a912cec570f 318-322,369-373
+python/sglang/srt/multimodal/cache/digest.py
+  s_dd9e7b3db160b4::t_8af95bd9ef56c4 24-31,83,97,120,135
+test/registered/unit/disaggregation/test_embedding_cache_tp_coordination.py
+  s_dd9e7b3db160b4::t_4b6e3d7a7b1982 7,55-56,120-121
+test/registered/unit/disaggregation/test_encoder_global_cache_rank0.py
+  s_dd9e7b3db160b4::t_e280aa569ceea5 96,363-380,393-395,484-488
+test/registered/unit/disaggregation/test_encoder_preload_isolation.py
+  s_dd9e7b3db160b4::t_f3aa510f3274ab 14,527,553-639
+test/registered/unit/mem_cache/test_embedding_cache_controller.py
+  s_dd9e7b3db160b4::t_dc2835c2dde5aa 3,390-403,871-916
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "d12a275cf2d953dac55b27982c37e94077a43e39",
+  "prompts": {},
+  "sessions": {
+    "s_dd9e7b3db160b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29ce4-f722-72a3-b93b-c3c6a99ae3a5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
