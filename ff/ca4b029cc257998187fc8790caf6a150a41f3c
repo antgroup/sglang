@@ -1,0 +1,161 @@
+.agents/skills/ci-workflow-guide/SKILL.md
+  s_fd9648b8f9b37f::t_235682f5e71307 29,167-168
+.github/workflows/_pr-test-check-changes.yml
+  s_fd9648b8f9b37f::t_3d7bff6b98b101 44-45,83,175,238
+.github/workflows/_pr-test-detect-changes.yml
+  s_fd9648b8f9b37f::t_abd3551fb51d86 37-38,58-59,106-125,133-135,146,149-154,160-167,199,226
+.github/workflows/_pr-test-stage-cpu.yml
+  s_fd9648b8f9b37f::t_e186d47456d238 16,54
+.github/workflows/ci-scripts-test.yml
+  s_fd9648b8f9b37f::t_59a117936149d3 8,11-13,40
+.github/workflows/release-docker-npu-nightly.yml
+  s_fd9648b8f9b37f::t_4c52dc4c2e2846 86
+.github/workflows/release-docker-npu.yml
+  s_fd9648b8f9b37f::t_6187d9f88126d2 97
+docker/npu.Dockerfile
+  s_fd9648b8f9b37f::t_d9f3026596c498 64
+docs/docs/sglang-diffusion/api/cli.mdx
+  s_fd9648b8f9b37f::t_7664a51097b90a 88-90
+docs/docs/sglang-diffusion/api/openai_api.mdx
+  s_fd9648b8f9b37f::t_c6cb8cc9130587 515,522-582,588,739
+docs/docs/sglang-diffusion/performance-optimization.mdx
+  s_982563a78b5037::t_9c1d2d66bcc1f8 310-314
+docs/src/snippets/configs/MiniMaxAI/minimax-m3.jsx
+  s_fd9648b8f9b37f::t_2af07570a722ee 175
+docs/src/snippets/configs/poolside/laguna-m1.jsx
+  s_fd9648b8f9b37f::t_23683062c16a48 202
+docs/src/snippets/configs/tencent/hy3.jsx
+  s_fd9648b8f9b37f::t_c6bdd654539dee 219
+docs/src/snippets/configs/zai-org/glm-5.2.jsx
+  s_fd9648b8f9b37f::t_2d8dcfe4ae83df 305
+docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx
+  s_fd9648b8f9b37f::t_0e8615ff9f233c 527
+docs/src/snippets/configs/zai-org/glm-5.3.jsx
+  s_fd9648b8f9b37f::t_a283486107dda5 353
+python/sglang/multimodal_gen/configs/pipeline_configs/minimax_h3.py
+  s_fd9648b8f9b37f::t_3daedfbf2a8965 2-3,91-117
+python/sglang/multimodal_gen/runtime/entrypoints/openai/protocol.py
+  s_fd9648b8f9b37f::t_7fd15016d6b2ea 72-74,160-162
+python/sglang/multimodal_gen/runtime/entrypoints/openai/video_api.py
+  s_fd9648b8f9b37f::t_775f219928fd17 120,286-287,647
+python/sglang/multimodal_gen/runtime/pipelines_core/stages/denoising.py
+  s_fd9648b8f9b37f::t_dda4a879993fe7 52,118-121,342,366-369,642,728-829,2260,2266
+python/sglang/srt/disaggregation/common/conn.py
+  s_982563a78b5037::t_33ee9f17ab0aee 40,45-53,288-291,397,554-582,1359,1364,1368,1373-1376,1450,1473-1481,1521-1529,1534-1536,1539-1549,1959-1960,1962,1968,1992-1996,1999,2613,3906-3913,4396-4403
+python/sglang/srt/disaggregation/mori/conn.py
+  s_0f1608240e131b::t_2629589ce6303d 20,27-28,867,952-956,959-960,965,2049-2053
+python/sglang/srt/entrypoints/engine.py
+  s_982563a78b5037::t_96ac91d6dd2d6c 102,1532
+python/sglang/srt/managers/load_snapshot.py
+  s_982563a78b5037::t_1e84be5cf8f7cf 63,221-231,243-244,249-252,320-454
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_982563a78b5037::t_f2e847d86eed48 71,73,80-85,453-459,640-641
+python/sglang/srt/managers/scheduler_components/internal_state.py
+  s_fd9648b8f9b37f::t_eaf7fe277dd3b1 109-115
+python/sglang/srt/mem_cache/allocator/swa.py
+  s_fd9648b8f9b37f::t_eae80d3718504e 187-208
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_0dd46b0183cd70::t_4ded9cc28e68c9 268-271,427-428,460-466,608,615-617,625,776,962-989,2230,2243-2254,2312,3481-3482,3486-3489,3491,3501-3504,3636-3637,3639,3647,3653,3657-3662,3665-3669,3673
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_982563a78b5037::t_8bb2a131c94bfd 168,293-294,451-452,610-613,881-885,2545,2548,2559,2648-2649,2654-2749,2779-2781,2838-2840,7906-7907,7910-7914
+python/sglang/srt/model_executor/pool_configurator.py
+  s_0f1608240e131b::t_a547654e24c50c 112-115,327,340,361-369,396-401,414-434,864-875,883-916,924-948
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_fd9648b8f9b37f::t_fd9793112958dd 53,764-769,772-782
+python/sglang/srt/weight_cache/ipc_loader.py
+  s_ceb0b6914ee56e::t_b5a3e3e415afb2 44,46,49,346,368-369,457-463,591,634-639,675-690
+scripts/ci/npu/npu_ci_install_dependency.sh
+  s_fd9648b8f9b37f::t_8a711b3e95cf18 12
+scripts/ci/test_diffusion_rust_gate.py
+  s_982563a78b5037::t_bc01edc9979e2e 20-26,29,47,64
+scripts/ci/test_vlm_routing.py
+  s_fd9648b8f9b37f::t_dbeb884d16a260 1-146
+sgl-router/REFERENCE.md
+  s_fd9648b8f9b37f::t_c245d3c0bbabe3 269,288-289,873-891
+sgl-router/src/server/routes/chat.rs
+  s_fd9648b8f9b37f::t_49f4ff587d09e6 348-360,377-378,380-383,402-404
+sgl-router/src/server/routes/chat/forward.rs
+  s_fd9648b8f9b37f::t_d4393305159403 111-113
+sgl-router/tests/proxy/retry.rs
+  s_fd9648b8f9b37f::t_b37df6ea56ca0e 242,244,468-510
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_982563a78b5037::t_2e3410d3ff0f9a 16-21,41,43,274,1091-1092,1280-1288,1292-1293,1333,1363-1364,1405-1565,2520,2598,2915
+test/registered/unit/disaggregation/test_nixl_backend_basic.py
+  s_0dd46b0183cd70::t_d33c337a88ceb3 328,566-567,572-580,617-619,622
+test/registered/unit/disaggregation/test_pd_admission_and_quarantine.py
+  s_ceb0b6914ee56e::t_e505e15cf1e3d8 341,365-366,434-437,443-450
+test/registered/unit/disaggregation/test_receiver_connection_pool.py
+  s_0dd46b0183cd70::t_4f0dcf0959cdc7 21,30,327,329-330,338-341,472
+test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py
+  s_0f1608240e131b::t_6d966eb2c47047 27,704,753-754,836,864-865
+test/registered/unit/managers/test_priority_scheduling_disaggregation.py
+  s_0dd46b0183cd70::t_3d6ff473762838 981,997-1034,1038
+test/registered/unit/mem_cache/test_unified_post_capture_sizing.py
+  s_0dd46b0183cd70::t_ed58a099dd18ef 647-648
+test/registered/unit/model_executor/test_pool_configurator.py
+  s_0f1608240e131b::t_141dee0b4d827a 8-9,12,98,112,207-208,275-464,980-1376
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_982563a78b5037::t_b8d0cfed2eff69 47,49,247-249,269-342,388,404-411,413-417,421-481
+test/registered/unit/multimodal/test_pixtral_processor.py
+  s_ceb0b6914ee56e::t_db475b6c09a0bf 11-16,27-29,52-106
+test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py
+  s_c0281a5224b9a7::t_ba6a3a2c2ddee2 9,42,54-55,59-60,111-166
+test/registered/unit/parser/test_template_manager.py
+  s_fd9648b8f9b37f::t_2af394b158e797 4,18,999-1012
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ffca4b029cc257998187fc8790caf6a150a41f3c",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_c0281a5224b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f6f-add8-78c3-9a97-26cc4b90f096",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

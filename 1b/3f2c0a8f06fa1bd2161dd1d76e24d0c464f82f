@@ -1,0 +1,28 @@
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 868,997-1159
+python/sglang/srt/disaggregation/decode.py
+  h_0eaad948cda463 3655,3706-3720,3727-3728
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 401-426,2308-2311,2315-2328
+python/sglang/srt/environ.py
+  h_0eaad948cda463 859-862,2380-2382
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 20-21,32-33,52,148-149,155-159,161-169,175-180,193-194,205-211,216,346-509,519-520,533-542,546,555-571,678-679,765-766
+python/sglang/srt/speculative/dspark_components/dspark_planner.py
+  h_0eaad948cda463 726-734,738,774-775
+test/registered/unit/disaggregation/test_dsv41_wave5a_prefill_async_prep.py
+  h_0eaad948cda463 1-429
+test/registered/unit/layers/quantization/test_dsv41_wave5b_decode_swapab_and_prep.py
+  h_0eaad948cda463 1-915
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1b3f2c0a8f06fa1bd2161dd1d76e24d0c464f82f",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}
