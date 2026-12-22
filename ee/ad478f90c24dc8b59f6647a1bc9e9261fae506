@@ -1,0 +1,67 @@
+python/sglang/srt/entrypoints/openai/chat_encoding.py
+  s_8309436b3fdf48::t_7ade933ab98dc8 10-16,81-239,242-248,286-287,294-295,307-322
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  s_8309436b3fdf48::t_6d626054489c36 557-558,580-620
+python/sglang/srt/entrypoints/openai/encoding_dsv41.py
+  s_8309436b3fdf48::t_dc7a37f9fced9c 1-1049
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_c614833b183f3d::t_3df549edd5aedb 815,818-824,830-831,847,850-870,876-877,982,1001-1002,1019,1026-1027,1034-1035,1135,1141-1143,2328,2332-2334,2389-2391
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_c614833b183f3d::t_3b06129bbc0db1 21,56,735-739,742-750,946-954,966-972,988-1011,1020-1029,1034,1036-1045,1056-1174,1186-1197,1354,1726-1730,1759-1764,1981-1991,2482,2484-2486,2492-2496,2499,2580-2597,2690-2695,2700-2711,2761-2767,2799-2808,2813,2828,2913-3065,3793-3794,3805-3809,4192,4267,4976-4988,5105
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_c614833b183f3d::t_076a9ce27438b8 81,769-770,793-804,1007-1031,1388,1493-1503,1505,1828,3025,3047-3057,3059
+python/sglang/srt/environ.py
+  s_8309436b3fdf48::t_d7e05aaf67064a 2382-2385
+python/sglang/srt/function_call/deepseekv32_detector_v8.py
+  s_40e30c0ee01459::t_4e6eab76d5d6e8 1-705
+python/sglang/srt/function_call/deepseekv41_detector.py
+  s_8309436b3fdf48::t_9b599da795b63e 1,3-7,13,20-152
+python/sglang/srt/function_call/deepseekv41_grammar.py
+  s_8309436b3fdf48::t_f883c26f50dad6 1-230
+python/sglang/srt/function_call/xml_tool_schema.py
+  s_8309436b3fdf48::t_751405b1437cc4 1-286
+python/sglang/srt/parser/deepseekv41_reasoning_v8.py
+  s_8309436b3fdf48::t_565d5177adb149 1-424
+python/sglang/srt/parser/reasoning_parser.py
+  s_c614833b183f3d::t_0061f694264f7f 44-46,2067-2073,2846,2932,2940-2982,3024-3030,3063-3069
+test/registered/unit/entrypoints/openai/test_encoding_dsv41.py
+  s_c614833b183f3d::t_811477b01a2355 1-3477
+test/registered/unit/function_call/test_deepseek_dsml_streaming.py
+  s_c614833b183f3d::t_846b9d8316c42f 1-597
+test/registered/unit/function_call/test_deepseekv32_detector_v8_unclosed.py
+  s_40e30c0ee01459::t_0ca6af6802c99a 1-465
+test/registered/unit/function_call/test_deepseekv41_detector.py
+  s_8309436b3fdf48::t_8abf8442389fd0 5-6,11,18-19,22,28,64-74,76-85,87-200,212-222,224-228,230-235,237-313,320-322,331-353,365,372-375,440-750,935,940-961
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eead478f90c24dc8b59f6647a1bc9e9261fae506",
+  "prompts": {},
+  "sessions": {
+    "s_40e30c0ee01459": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ab5-78a7-7c53-9074-9ff2bd0d5c03",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    },
+    "s_8309436b3fdf48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277a9-eb4a-70b0-ad8b-ee4fc18e5411",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    },
+    "s_c614833b183f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a59-7f32-7433-9f46-87a64de693f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

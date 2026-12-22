@@ -1,0 +1,99 @@
+benchmark/glm53_flash_humming/test_b300_tree_scorer.py
+  s_25094e99a4c511::t_cdb2ed5b9db43d 1-65
+benchmark/glm53_flash_humming/test_prompt_lookup.py
+  s_25094e99a4c511::t_fdc2b71596d366 1-107
+python/sglang/dflash_config.py
+  s_25094e99a4c511::t_23b944eff2c687 1-32
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  s_25094e99a4c511::t_044392e6b97770 247
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  s_25094e99a4c511::t_d07034d8c7b9d9 163,210-211,275-280,304-318,326-328,330-339,345-356,358-359,361-364,370,373,414,419,424,434,450,460,468,514,529-552,573-579,633-634,689-711,731,803,831-832
+python/sglang/kernels/ops/attention/linear/kda_compact_verify.py
+  s_25094e99a4c511::t_fca10b0c1a48cc 32,37-46,60-61,134-135,142-143,155-160,179,196-199,214-216,225-226,229,242
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  s_25094e99a4c511::t_b8dac2b8d936c9 74,127-130,275,336,342-348,359,388,390-392
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_25094e99a4c511::t_620ff1f68c3b93 1279-1398
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_25094e99a4c511::t_dc10e4b51cbd96 794,806-808,814,816,818
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_25094e99a4c511::t_07abaf6875d12a 430-444
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_25094e99a4c511::t_7d6459ab306e5c 1-153
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_25094e99a4c511::t_b4e80c0ae5184b 1725-1738
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  s_25094e99a4c511::t_e9825dcb90229c 1-427
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  s_25094e99a4c511::t_d36a432ee27f62 1-276
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_25094e99a4c511::t_779ab7ecf3ccfd 1-132
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_25094e99a4c511::t_c75bac86bef3e1 4050-4055
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_25094e99a4c511::t_00d3dd3a7de762 4,287-289,1713-1732
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_25094e99a4c511::t_551cfc5bd2a5fc 1535,1586,1590-1605,1640
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_25094e99a4c511::t_2978f81a80ba6b 1357-1379,1397-1399,1522-1561
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_25094e99a4c511::t_b2af7f8f815e88 215-216
+python/sglang/srt/mem_cache/index_key_cache.py
+  s_25094e99a4c511::t_f35885c0bef188 25-35,51-57
+python/sglang/srt/mem_cache/memory_pool.py
+  s_25094e99a4c511::t_a2aefff181f775 5434
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_25094e99a4c511::t_dcd9b954876319 425-435,1412-1413,1536-1540,2161-2164
+python/sglang/srt/speculative/dflash_info.py
+  s_25094e99a4c511::t_d6f7ad6dc9f542 21,64-66
+python/sglang/srt/speculative/dflash_tp_sync.py
+  s_25094e99a4c511::t_a70e8de5970869 57-92
+python/sglang/srt/speculative/dflash_tree/__init__.py
+  s_25094e99a4c511::t_a8bd09f3b4fd92 1
+python/sglang/srt/speculative/dflash_tree/clock8.py
+  s_25094e99a4c511::t_d387f6d98859cb 1-311
+python/sglang/srt/speculative/dflash_tree/commit.py
+  s_25094e99a4c511::t_da5cbb75be6e3f 1-113
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_25094e99a4c511::t_eb3d91d389ea66 1-52
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_25094e99a4c511::t_5e023df8e1cf16 1-491
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  s_25094e99a4c511::t_00534bd8724961 1-401
+python/sglang/srt/speculative/dflash_utils.py
+  s_25094e99a4c511::t_39e37294188fd2 4,430-434
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_25094e99a4c511::t_ac670cd3ecf5e7 1,9-10,75,294,318,339-344,370,373-377,491-496,804-806,928-929,1170-1173,1254-1325,1820,2476,2534,2933-2934,3234-3264,3275,3278-3279,3343,3375-3420,3429-3436,3438-3453,3459-3464,3481,3497-3498
+test/registered/kernels/test_b300_tree_kpool.py
+  s_25094e99a4c511::t_879956b0ae4d8f 1-301
+test/registered/kernels/test_b300_tree_state.py
+  s_25094e99a4c511::t_7065e406ee6064 1-117
+test/registered/kernels/test_b300_tree_worker.py
+  s_25094e99a4c511::t_83d2b70cfb3d22 1-312
+test/registered/kernels/test_dflash_branch_scratch.py
+  s_25094e99a4c511::t_5862f85d13f2cb 1-190
+test/registered/kernels/test_dflash_clock8_position.py
+  s_25094e99a4c511::t_1a72271c244460 1-55
+test/registered/kernels/test_dflash_clock8_shared8.py
+  s_25094e99a4c511::t_2ab8df9e83325e 1-140
+test/registered/kernels/test_dflash_clock_batch.py
+  s_25094e99a4c511::t_1e363b0c05c521 1-158
+test/registered/unit/spec/test_dflash_b300_verify.py
+  s_25094e99a4c511::t_3a38828111e03d 25-26,50,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "46469fe8652a7e188c493b0043cb0275bd7ea1b0",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

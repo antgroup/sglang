@@ -1,0 +1,37 @@
+experiments/20261208_v1.4_357047238_16g_stage2_r2/submit.yaml
+  s_437baed60e27a6::t_c2952962e20160 1-5
+  s_437baed60e27a6::t_28394e4955d348 6-72,77-125,127-196
+  s_437baed60e27a6::t_199da0e9d915d2 73-76
+  s_437baed60e27a6::t_3ac909dc78909e 126
+experiments/20261208_v1.4_357047238_16g_stage2_r2/model.yaml
+  s_437baed60e27a6::t_f686d58baf7297 104,298-299,540,544,553-554
+  s_437baed60e27a6::t_f83ee968341ee6 1
+  s_437baed60e27a6::t_28394e4955d348 2-103,105-297,300-539,541-543,545-552
+scripts/submit/submit_v14_16g_r2.sh
+  s_437baed60e27a6::t_054493b480967f 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8da3ab79b4b52e3407107952a314963eb192c654",
+  "prompts": {},
+  "sessions": {
+    "s_437baed60e27a6": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "c6a4413f-8b25-477e-93dc-cbfb764e7a40",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_054493b480967f": 7,
+    "t_199da0e9d915d2": 7,
+    "t_28394e4955d348": 7,
+    "t_3ac909dc78909e": 7,
+    "t_c2952962e20160": 7,
+    "t_f686d58baf7297": 7,
+    "t_f83ee968341ee6": 7
+  }
+}

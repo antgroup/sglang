@@ -1,0 +1,26 @@
+tools/diagnose_audio_conv1.py
+  s_9bb6bf67fd08e8::t_433f4667c2d772 23,52,134
+  s_9bb6bf67fd08e8::t_a5c7e2feff1107 80-83,92-103,120-121
+  s_9bb6bf67fd08e8::t_c238664e90b55d 1-22,24-51,53-79,84-91,104-119,122-133,135-138
+tools/compare_audio_step_traces.py
+  s_9bb6bf67fd08e8::t_3ffedc2721f961 102-115,119-154
+  s_9bb6bf67fd08e8::t_0c47a28dcfdebe 116-118
+megatron/training/audio_step_trace.py
+  s_9bb6bf67fd08e8::t_d6b23a27598fad 167-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "04d16453adb735e715b5234883901ac773a3d62f",
+  "prompts": {},
+  "sessions": {
+    "s_9bb6bf67fd08e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e870-2c50-72d2-a497-5492bb11c012",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  }
+}

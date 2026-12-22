@@ -1,0 +1,53 @@
+python/sglang/dflash_config.py
+  s_dc5f47692d0dfc::t_891e564cd2e284 1-2,4,8-21,25,29,31-32,38
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_dc5f47692d0dfc::t_c01c97a81b9434 8,356,449-450
+python/sglang/launch_server.py
+  s_dc5f47692d0dfc::t_e7035c69ecaec4 78,80
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  s_dc5f47692d0dfc::t_9244a6c60a26da 1
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  s_dc5f47692d0dfc::t_92708fb1955293 1,4-5,9-315
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_dc5f47692d0dfc::t_4bdc1eaf57ba5a 1,6-7,18-157
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_991a1e146baf26 9,1445
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_dc5f47692d0dfc::t_074ad85d1ff3f4 18,828
+python/sglang/srt/mem_cache/memory_pool.py
+  s_dc5f47692d0dfc::t_ebaec501473d2c 41,4944
+python/sglang/srt/model_executor/model_runner.py
+  s_dc5f47692d0dfc::t_b51846b60ffb52 32,1805
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_dc5f47692d0dfc::t_177702fa3313e8 39,377,383
+python/sglang/srt/speculative/dflash_tree/commit.py
+  s_dc5f47692d0dfc::t_b5155ba9b0eaab 1,4-5,8-53,55-89,91-92,95-109,111-113,115-119
+python/sglang/srt/speculative/dflash_tree/conditional_fallback.py
+  s_dc5f47692d0dfc::t_2edf6ef9a52cd6 10,98
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_dc5f47692d0dfc::t_f51129f161dc97 1,33-52
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_dc5f47692d0dfc::t_1379bb0268e0c6 1,6-7,10-160,184,186-187
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  s_dc5f47692d0dfc::t_74554c2de04c7d 1,4-6,8,11-82,139-201
+python/sglang/srt/speculative/dflash_tree/target_forward_audit.py
+  s_dc5f47692d0dfc::t_89530b8998deb8 7
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_dc5f47692d0dfc::t_ecbaba06a0b42b 10,247,351,595,598,630,675,678-679,684,691-693,695,2288-2289,2303,2346,2411,2513,2515,2518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5741c2267a88d0ed190761d51ce00b74cba4dc37",
+  "prompts": {},
+  "sessions": {
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+megatron/core/dist_checkpointing/cpu_validation.py
+  s_3c618345ae766a::t_ea1aadd0257d99 1-321
+megatron/core/optimizer/distrib_optimizer.py
+  s_3c618345ae766a::t_ea1aadd0257d99 35,1058,1939,3052
+megatron/core/optimizer/muon_master_weight_offload.py
+  s_3c618345ae766a::t_ea1aadd0257d99 6-7,303,320,379,404,433,541,584,597,617-622
+  s_3c618345ae766a::t_91bc76d017305a 623
+megatron/training/rl_checkpointing.py
+  s_3c618345ae766a::t_ea1aadd0257d99 1-192
+megatron/core/dist_checkpointing/cpu_checkpoint.py
+  s_3c618345ae766a::t_ea1aadd0257d99 1-278
+megatron/core/dist_checkpointing/strategies/state_dict_saver.py
+  s_3c618345ae766a::t_ea1aadd0257d99 51-52,170-176,182-189
+tests/unit_tests/dist_checkpointing/test_cpu_checkpoint.py
+  s_3c618345ae766a::t_ea1aadd0257d99 1-138
+tests/unit_tests/dist_checkpointing/test_cpu_snapshot.py
+  s_3c618345ae766a::t_ea1aadd0257d99 1-141
+megatron/core/optimizer/muon_state_offload.py
+  s_3c618345ae766a::t_ea1aadd0257d99 7-8,196,249,338,373,425,471,756,854-863
+  s_3c618345ae766a::t_a0ab8a12486c42 864
+megatron/core/dist_checkpointing/strategies/filesystem_async.py
+  s_3c618345ae766a::t_ea1aadd0257d99 123-124,139-140,144-145,149-232,434-468,491,620-636,650-655,811,861-867,875-876,880,923
+megatron/core/dist_checkpointing/strategies/torch.py
+  s_3c618345ae766a::t_ea1aadd0257d99 797-798,806-807,810-827,836-837,881-882,916,921-928,969-970,973-974
+megatron/core/dist_checkpointing/cpu_snapshot.py
+  s_3c618345ae766a::t_ea1aadd0257d99 1-293
+megatron/core/dist_checkpointing/strategies/fully_parallel.py
+  s_3c618345ae766a::t_ea1aadd0257d99 98-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5a8dda02ec370b5457feb278d6a72486bb29ab8a",
+  "prompts": {},
+  "sessions": {
+    "s_3c618345ae766a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2fc-86ab-7041-a7c9-f6c0af9ede9f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}

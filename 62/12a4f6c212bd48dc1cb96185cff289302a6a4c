@@ -1,0 +1,48 @@
+megatron/core/transformer/moe/README.md
+  s_afeff667cba0fd::t_6d646bf8268cc6 193-200,205-206
+  s_afeff667cba0fd::t_618acc90a75962 201-204
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_afeff667cba0fd::t_f7aa05efd8628b 1650,1730,1735,2187-2258
+  s_afeff667cba0fd::t_6d646bf8268cc6 175-184
+  s_afeff667cba0fd::t_dfdea20a09f0dd 1581-1582,1584-1585,1596,1621-1623,1632
+  s_afeff667cba0fd::t_046700710f550d 149-150,1566,1569,1583,1642-1649,1651-1652,1654-1657,1705-1729,1731-1734,1736-1745
+megatron/training/arguments.py
+  s_afeff667cba0fd::t_3e9d11ef07f336 4366-4369
+megatron/core/transformer/moe/lingep/training.py
+  s_afeff667cba0fd::t_81d5438822ff2a 192-193
+  s_afeff667cba0fd::t_4e5658e02ca609 3,165-166,171-183,186,212-213,243-244,637-638,642,649,651-652,661,708-709
+  s_afeff667cba0fd::t_44fb24d12f5a8e 284,286,294-295,299
+  s_afeff667cba0fd::t_8f03d8357f0594 167-170,274-282,285,287-293,296-298,300-304,516-517,537-539,552,640
+  s_afeff667cba0fd::t_cbea9fb0683c42 283,553,639
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_afeff667cba0fd::t_dfdea20a09f0dd 322,654
+  s_afeff667cba0fd::t_39258541f137ec 316,323,891,904,1023
+  s_afeff667cba0fd::t_81d5438822ff2a 305-306,309,334,765-766,822,997-998
+  s_afeff667cba0fd::t_e90b60aaf0346a 304,307-308,317-321
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  s_afeff667cba0fd::t_ab1d7b8ace0125 441-484
+  s_afeff667cba0fd::t_8f03d8357f0594 53-57,104-110,130,144,149-151,198,201
+  s_afeff667cba0fd::t_ec3dbb9b05b58d 202-203,265-266,289-295
+megatron/core/transformer/transformer_config.py
+  s_afeff667cba0fd::t_3e9d11ef07f336 1770-1775,3602-3603,3606-3608
+  s_afeff667cba0fd::t_6d646bf8268cc6 3604-3605
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_afeff667cba0fd::t_39258541f137ec 135,141,257,263-265,277,309-310,330-335,337-338,341-346,348-352,356-361,363-378,387-388,410-411
+  s_afeff667cba0fd::t_44fb24d12f5a8e 292,353-355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6212a4f6c212bd48dc1cb96185cff289302a6a4c",
+  "prompts": {},
+  "sessions": {
+    "s_afeff667cba0fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2356f-6900-7ad0-af66-2ecc829aadf1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

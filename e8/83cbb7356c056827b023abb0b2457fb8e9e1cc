@@ -1,0 +1,36 @@
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  s_544dab5ac79060::t_a2de9ded670b0e 537,539-540,553,579-582,606
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.py
+  s_544dab5ac79060::t_a2de9ded670b0e 16,58-62,70,76,92-94,105,118,133
+python/sglang/srt/layers/moe/mega_moe_gluon_migration.py
+  s_544dab5ac79060::t_a2de9ded670b0e 2,4,14,17-54,56-111,119-125,130,134-135,138-139,141,145,149-192,197,199-202,204-218,221,223-226,245,253-254,263-268,275,282,298
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  s_544dab5ac79060::t_a2de9ded670b0e 990,1038-1040,1073,1116-1121,1295-1323,1334,1341-1347,1351-1362,1365-1366,1371,1400-1406,1408-1410,1417,1420-1461,1463,1465-1470,1472-1483,1485-1540
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.cu
+  s_544dab5ac79060::t_a2de9ded670b0e 1-2,5-35,38-42,45-70,73-91,93,96-116,120-137,140-142,144-148,152-154,156,158-170
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  s_544dab5ac79060::t_a2de9ded670b0e 59-65,74-75,101,105,312-315,466,481,483-484,556-557,673,675-677,679,855-856,858,1431-1438,1641,1663,1672-1673,1701-1702,2118,2191,2301,2384,2456,2469-2470,2472,2476,2483,2487-2492,2506,2554,2624,2802-2850,2876-2877,2887,2952,2959-2961,3009-3010,3160-3161,3163-3166,4009,4129,4329,4364,4388,4501-4502,4505,4660,4675,4688,4704,4716,4736,4751,4764,4780,4797,4979,5088-5089,5171,5178,5188-5189,5282,5285,5293-5301,5306,5308,5338
+  s_544dab5ac79060::t_73e5bf8d6e3674 3158-3159,3162
+test/manual/gluon_owner_push.py
+  s_544dab5ac79060::t_a2de9ded670b0e 1-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e883cbb7356c056827b023abb0b2457fb8e9e1cc",
+  "prompts": {},
+  "sessions": {
+    "s_544dab5ac79060": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a52-7223-7db1-84b2-12688a59ad3a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_73e5bf8d6e3674": 1,
+    "t_a2de9ded670b0e": 1
+  }
+}

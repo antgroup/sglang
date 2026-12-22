@@ -1,0 +1,28 @@
+megatron/core/deferred_wgrad.py
+  h_3a4b0b9da4f93f 152-157
+megatron/core/ssm/kda.py
+  h_3a4b0b9da4f93f 508-511
+megatron/core/transformer/custom_fp4.py
+  h_3a4b0b9da4f93f 659-668,672-673,1608,1676,1718-1730,1938-1942
+megatron/core/transformer/moe/fused_a2a.py
+  h_3a4b0b9da4f93f 1306,1318,1333,1339,1416,1428
+megatron/core/transformer/moe/token_dispatcher.py
+  h_3a4b0b9da4f93f 2141-2142
+megatron/core/transformer/multi_latent_attention.py
+  h_3a4b0b9da4f93f 779-785
+tests/unit_tests/determinism/kernels/test_fp4_linear_wgrad.py
+  h_3a4b0b9da4f93f 255-301
+tests/unit_tests/transformer/moe/test_custom_fp4_communication.py
+  h_3a4b0b9da4f93f 88-89,110,122-123,462-463,465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b8feeb732f2879764413f951e73db6447650daa4",
+  "prompts": {},
+  "humans": {
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

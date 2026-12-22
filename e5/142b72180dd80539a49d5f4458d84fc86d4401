@@ -1,0 +1,23 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/topk_v2.cuh
+  s_26135503b97a7c::t_06e15b5f0fa499 20-23,363-441,460-468,499-510
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  s_26135503b97a7c::t_8d1e9c060b2c94 40-41,43-45,69
+test/registered/kernels/test_dflash_ordered_kpool.py
+  s_26135503b97a7c::t_51e79ee9b4bcf3 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e5142b72180dd80539a49d5f4458d84fc86d4401",
+  "prompts": {},
+  "sessions": {
+    "s_26135503b97a7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287fd-68e3-77c1-b53d-65f6aab4708d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

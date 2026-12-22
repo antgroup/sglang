@@ -1,0 +1,47 @@
+megatron/training/arguments.py
+  s_8cc276929bb776::t_b30a3844e092ce 2749-2753,2757-2759
+  s_8cc276929bb776::t_90d1f5c26776f3 2754-2756
+megatron/core/transformer/yoco_shared_window.py
+  s_8cc276929bb776::t_735631e6428c12 243-244,364-366,435-442
+  s_8cc276929bb776::t_13ded4698c322b 293,317-318,347-349
+  s_8cc276929bb776::t_90d1f5c26776f3 18-19,25,45,49-50,56,60-66,68-73,100-121,193,212-213,247-257,270-271,303-305,350-355,367,372,377-378,382-391,459,465
+  s_8cc276929bb776::t_1ff5ecd87a0372 67
+  s_8cc276929bb776::t_a33e35114b4561 5,7,9,47-48,163-192,194-211,214-242,245-246,258-269,272-292,294-302,306-316,319-346,356-363,368-371,373-376,379-381,392-434,443-458,460-464,466-484
+megatron/core/transformer/transformer_block.py
+  s_8cc276929bb776::t_1ff5ecd87a0372 1090,1154-1155,1158-1159
+  s_8cc276929bb776::t_735631e6428c12 1182,1187-1189
+  s_8cc276929bb776::t_14fe168678a36c 1163-1168,1170
+  s_8cc276929bb776::t_13ded4698c322b 1156-1157,1161
+  s_8cc276929bb776::t_90d1f5c26776f3 1162,1169
+  s_8cc276929bb776::t_b30a3844e092ce 351-355,1085-1086,1089,1152-1153,1160,1171-1181,1183-1186,1190
+megatron/core/transformer/transformer_config.py
+  s_8cc276929bb776::t_90d1f5c26776f3 306-308
+  s_8cc276929bb776::t_b30a3844e092ce 300-305,309-312
+megatron/training/training.py
+  s_8cc276929bb776::t_90d1f5c26776f3 2158,2161-2163,3623-3625
+  s_8cc276929bb776::t_13ded4698c322b 2159-2160
+tests/standalone/test_yoco_shared_window.py
+  s_8cc276929bb776::t_1ff5ecd87a0372 129,187,206,299-385
+  s_8cc276929bb776::t_548cc2ca3627f9 195-197
+  s_8cc276929bb776::t_7708639fbe894e 3,12-14,169-186,188-194,198-205,207-298
+  s_8cc276929bb776::t_14fe168678a36c 149-168,386-459
+  s_8cc276929bb776::t_927f26c51d5d22 460-461
+megatron/core/dist_checkpointing/serialization.py
+  s_8cc276929bb776::t_b30a3844e092ce 126-129,174-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "73fcb19e302e5983334f6c46ca9dc6a95f335276",
+  "prompts": {},
+  "sessions": {
+    "s_8cc276929bb776": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23563-6082-7911-9fe0-3ef50a123e6f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

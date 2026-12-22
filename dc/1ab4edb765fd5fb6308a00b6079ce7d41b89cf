@@ -1,0 +1,83 @@
+docs/moe_scheduler_lingep.md
+  h_11c2160c4efe2b 39-41,59-62,103-114
+megatron/core/transformer/moe/lingep/scheduler.py
+  h_11c2160c4efe2b 3,17,94-117,132,238-262,268-269,294-295,354,498,510-511,515-516,536-546,552,703
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 24,28,45,49-61,72-78,95-99,101,192,195-224,256-291,349,462,503,518-524,558,560,567-570,697-713,720-724,744
+megatron/core/transformer/moe/moe_layer.py
+  h_11c2160c4efe2b 9,56-58,1151
+  s_e85afcf71fb231::t_9f14c8804c8abb 1773
+megatron/core/transformer/moe/moe_scheduler.py
+  h_11c2160c4efe2b 423-440
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  h_11c2160c4efe2b 494-527
+tests/unit_tests/transformer/moe/test_lingep_cold_binding.py
+  h_11c2160c4efe2b 196-211,213-223,235,239-243,274,388-419
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  h_11c2160c4efe2b 890-891,934-939,946,992-994,1175-1234,1803-1864
+megatron/core/transformer/moe/token_dispatcher.py
+  s_e85afcf71fb231::t_fe653e8fa4a91c 2320,2328
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1226
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 49-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dc1ab4edb765fd5fb6308a00b6079ce7d41b89cf",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_81f993e63f0bc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_81f993e63f0bc0",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ac219b974569cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ac219b974569cd",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_e85afcf71fb231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2287a-c5c1-7d31-bb1a-0ce538431e09",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_fcd0b3cd8ac011": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fcd0b3cd8ac011",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}
