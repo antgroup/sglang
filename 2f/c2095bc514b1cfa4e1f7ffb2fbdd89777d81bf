@@ -1,0 +1,21 @@
+dockerfile/production/Dockerfile.aarch64
+  s_5914e55bf33101::t_03c900d482b3e8 1-165
+dockerfile/production/Dockerfile.x86_64
+  s_5914e55bf33101::t_143506eaf7de73 1-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2fc2095bc514b1cfa4e1f7ffb2fbdd89777d81bf",
+  "prompts": {},
+  "sessions": {
+    "s_5914e55bf33101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af1-c00f-7dd2-8036-ffcef4609d3c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  }
+}

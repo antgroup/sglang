@@ -1,0 +1,27 @@
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_2e5a08ac58a11d::t_19edcf49717eae 48-50,53-73,610,922,950,1067-1070,1072
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_2e5a08ac58a11d::t_f9517c32f61f9b 44,47,52,132-134,146-151,177-179
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_2e5a08ac58a11d::t_4d4d6f13353c14 497
+python/sglang/srt/models/bailing_moe_v3.py
+  s_2e5a08ac58a11d::t_07323a37299373 3238-3242,3251-3253
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_2e5a08ac58a11d::t_192fed9056ddbe 262,281,365-401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "76e3ad5aebfd6ad7e86bb62bec0865b5dc8f06e0",
+  "prompts": {},
+  "sessions": {
+    "s_2e5a08ac58a11d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287f2-0b51-7651-b513-7f931274b3d6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8323ef13e3123f::t_71a92cf934a29d 129-131,163-164
+  s_8323ef13e3123f::t_07f733d6d56408 76,2809-2816
+  s_8323ef13e3123f::t_50da4d120a7143 2841-2847
+python/sglang/kernels/ops/attention/ling_csa_mqa.py
+  s_8323ef13e3123f::t_006f28d6661ef6 127-129,133-134
+python/sglang/srt/managers/mm_data_processor.py
+  s_8323ef13e3123f::t_006f28d6661ef6 70-88,140-142
+test/registered/unit/multimodal/test_ling_embedding_reuse.py
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1-13,17-41,45-110,116-142
+  s_8323ef13e3123f::t_4b58cc873eaf3d 14-16,42-44,111-115
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  s_8323ef13e3123f::t_006f28d6661ef6 8,63-64,173-174,219
+test/registered/unit/layers/test_ling_turn_checkpoint.py
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1-23,26-102,105-118
+  s_8323ef13e3123f::t_4b58cc873eaf3d 24-25
+  s_8323ef13e3123f::t_939d1f4ff9c987 103-104
+test/manual/moe/test_ling_moe_sum9_sm90.py
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1-79
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_8323ef13e3123f::t_07f733d6d56408 2,57-73,75-83,88-112,116,119-121,123-155
+python/sglang/srt/layers/ling_gemm_out.py
+  s_8323ef13e3123f::t_07f733d6d56408 1-40
+python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py
+  s_8323ef13e3123f::t_d5108ae93311cb 392,421-428,1056-1060,1075,1077
+  s_8323ef13e3123f::t_006f28d6661ef6 24,1021-1055,1061-1074,1076,1261-1292
+  s_8323ef13e3123f::t_a2ba25b5d8c3c4 1293
+python/sglang/srt/environ.py
+  s_8323ef13e3123f::t_006f28d6661ef6 1337-1342,1345-1346,1607-1608
+  s_8323ef13e3123f::t_77e1d070736b27 1343-1344
+test/registered/unit/bench/test_ling_flash_h20_mm.py
+  s_8323ef13e3123f::t_406a6ad94bd354 1-71,73-111
+  s_8323ef13e3123f::t_77e1d070736b27 72
+python/sglang/srt/managers/mm_schedule.py
+  s_8323ef13e3123f::t_8aca5bc52dd5d3 296-327,340-351,369-373,375,377-379,413-415
+  s_8323ef13e3123f::t_94d78d37409cd1 416
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_8323ef13e3123f::t_07f733d6d56408 26,1102-1179,1352,1434
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_8323ef13e3123f::t_07f733d6d56408 34,315-324,698-706,1157-1162,1164,1166-1170
+  s_8323ef13e3123f::t_50da4d120a7143 1163,1165
+  s_8323ef13e3123f::t_d5108ae93311cb 757-758
+  s_8323ef13e3123f::t_8aca5bc52dd5d3 20,33,443-518,564-568,725-756,759-761,793,812,1039-1047,1051,1063-1129,1148-1156,1171-1174
+python/sglang/srt/managers/schedule_batch.py
+  s_8323ef13e3123f::t_8aca5bc52dd5d3 2064-2115,3176-3190
+python/sglang/kernels/jit/csrc/moe/ling_w2_verify.cuh
+  s_8323ef13e3123f::t_006f28d6661ef6 1-184
+python/sglang/srt/managers/scheduler.py
+  s_8323ef13e3123f::t_77e1d070736b27 1320-1336,3397-3439
+  s_8323ef13e3123f::t_2f643f39d0b647 1316,1319,1337,3461,3491-3492
+  s_8323ef13e3123f::t_8aca5bc52dd5d3 4642-4654
+  s_8323ef13e3123f::t_7fe60255e0a934 1338,3493-3494
+test/manual/moe/test_ling_gate32_sm90.py
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1-99,101,118,120-137
+  s_8323ef13e3123f::t_d5108ae93311cb 100,102-117,119
+test/manual/moe/test_ling_w2_verify_sm90.py
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1-174
+test/registered/unit/layers/test_ling_gate32.py
+  s_8323ef13e3123f::t_297d14f31cb62a 141-146
+  s_8323ef13e3123f::t_4b58cc873eaf3d 77,86-88,104-106,212-242,244-257,269-274,277-292
+  s_8323ef13e3123f::t_d5108ae93311cb 26,308
+  s_8323ef13e3123f::t_db81357bf39ace 5,126-140,147-211
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1-4,6-25,27-76,78-85,89-103,107-125,243,258-268,275-276,293-307,309-321
+benchmark/bailing_vl/ling_flash_h20_3e_mm.sh
+  s_8323ef13e3123f::t_406a6ad94bd354 1,7-51,53-91
+  s_8323ef13e3123f::t_77e1d070736b27 52
+  s_8323ef13e3123f::t_db81357bf39ace 2-6
+test/registered/unit/multimodal/test_mm_worker_threads.py
+  s_8323ef13e3123f::t_6341f01d14d03b 199
+  s_8323ef13e3123f::t_5bb9096a7fc689 116-117,169,175-177
+  s_8323ef13e3123f::t_2f643f39d0b647 132,165-168,170-174,178-198,200-202
+  s_8323ef13e3123f::t_77e1d070736b27 2,8,90-115,118-131,133-164
+  s_8323ef13e3123f::t_d0a6ab71ae2f0d 1,3-7,9-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "0e93f1aac1b65823a16509dcf35e9ac2fc75908c",
+  "prompts": {},
+  "sessions": {
+    "s_8323ef13e3123f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28308-b8d4-7b13-8744-44198e95cdbf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_006f28d6661ef6": 1,
+    "t_07f733d6d56408": 1,
+    "t_297d14f31cb62a": 1,
+    "t_2f643f39d0b647": 1,
+    "t_406a6ad94bd354": 1,
+    "t_4b58cc873eaf3d": 1,
+    "t_50da4d120a7143": 1,
+    "t_5bb9096a7fc689": 1,
+    "t_6341f01d14d03b": 1,
+    "t_71a92cf934a29d": 1,
+    "t_77e1d070736b27": 1,
+    "t_8aca5bc52dd5d3": 1,
+    "t_939d1f4ff9c987": 1,
+    "t_d0a6ab71ae2f0d": 1,
+    "t_d5108ae93311cb": 1,
+    "t_db81357bf39ace": 1
+  }
+}

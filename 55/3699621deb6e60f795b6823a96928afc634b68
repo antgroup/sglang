@@ -1,0 +1,62 @@
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  s_ec516b9de24445::t_e591f8c8f2592e 130-132
+megatron/core/transformer/transformer_config.py
+  s_ec516b9de24445::t_5e7a3ee4f52757 1277-1279,1668,1675
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_ec516b9de24445::t_5a9d6be81ed1fa 1156
+  s_ec516b9de24445::t_52a6b8e1e8a5f3 1130
+tests/unit_tests/transformer/moe/test_deepep_compact_metadata.py
+  s_ec516b9de24445::t_527a13aae7df08 153-155,165
+  s_ec516b9de24445::t_5a9d6be81ed1fa 169-170
+  s_ec516b9de24445::t_b319a058d8332c 20,27,38-42,87,93-112,127-139,141-149,152,168,171-177
+  s_ec516b9de24445::t_3ee02446738697 113-126
+  s_ec516b9de24445::t_ebdb8d6c8dc3c5 140,150-151,156-164,166-167,178-193
+  s_ec516b9de24445::t_646cd260dac36d 194-195
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_ec516b9de24445::t_13976ac135a30c 400-416
+  s_ec516b9de24445::t_b319a058d8332c 79-80,339-365,372-384,398-399,417-427
+  s_ec516b9de24445::t_5a9d6be81ed1fa 81-83,366-371,385-397
+  s_ec516b9de24445::t_bf698e633c7f0c 428-429
+megatron/core/transformer/moe/README.md
+  s_ec516b9de24445::t_b319a058d8332c 531,548-552
+  s_ec516b9de24445::t_ebdb8d6c8dc3c5 553
+  s_ec516b9de24445::t_2aad607770e8b0 554-556
+  s_ec516b9de24445::t_0f7361b6e737f0 557
+megatron/training/arguments.py
+  s_ec516b9de24445::t_5e7a3ee4f52757 3933-3937
+megatron/core/transformer/moe/moe_layer.py
+  s_ec516b9de24445::t_52a6b8e1e8a5f3 36,1288-1298,1303-1304
+megatron/core/transformer/moe/token_dispatcher.py
+  s_ec516b9de24445::t_d92fd63c036e18 1725-1730
+  s_ec516b9de24445::t_ccdf430fbe039e 1267,1415
+  s_ec516b9de24445::t_63f52b9f6ba384 2350-2352,2364,2371
+  s_ec516b9de24445::t_5a9d6be81ed1fa 232,238
+  s_ec516b9de24445::t_ebdb8d6c8dc3c5 153,160,164-166,171-180,185-215,241,2341,2344
+  s_ec516b9de24445::t_7e57c4f2dd7456 181-184
+  s_ec516b9de24445::t_1eb605d6d2711a 1265-1266,1268-1270,1413-1414,1416-1418
+  s_ec516b9de24445::t_36883246d2470c 2339-2340,2342-2343,2354-2361,2384-2386
+  s_ec516b9de24445::t_4508a5ff03ad4d 112-115
+  s_ec516b9de24445::t_c0cb0b904896bb 83,116,127,132-134,147,152,154-159,161-163,167-170,216-231,233-237,239-240
+  s_ec516b9de24445::t_45af8aea70b2c8 242-243
+megatron/core/transformer/moe/deepep_overlap.py
+  s_ec516b9de24445::t_5e7a3ee4f52757 43-57,75,77,79-82
+  s_ec516b9de24445::t_4dd5f34797f796 60,73
+  s_ec516b9de24445::t_fe2a57abdc5324 61-66
+  s_ec516b9de24445::t_5a9d6be81ed1fa 58-59,67-72,74,76,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "553699621deb6e60f795b6823a96928afc634b68",
+  "prompts": {},
+  "sessions": {
+    "s_ec516b9de24445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b39c-761c-7b93-bc1c-905ed491b89c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

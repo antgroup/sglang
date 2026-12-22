@@ -1,0 +1,34 @@
+python/sglang/kernels/jit/include/sgl_kernel/deepseek_v4/topk_impl.cuh
+  h_68893c29d2db26 75-77,85,89-120,122,124-135,138-160,162-172,242-243,263-270,281-292,310-311,319-322,330,338-343,347-349,353,355,481,484-487,495,499-500,555,561-639,641-688,690-709,711-729,798,800,802-803,807,827-828,867-869,872-873,878,886-887,908-1058,1114-1116,1118,1120-1121,1123-1124,1131,1136-1137,1142,1151-1154,1167,1185-1186,1191,1200,1202-1224,1226-1228
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  h_68893c29d2db26 196-228,239,243,252-253,259-262,832-836,882,886-896,929-931,933,964-967,985-1000,1012,1016
+python/sglang/srt/environ.py
+  h_68893c29d2db26 1686-1691
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  h_68893c29d2db26 820-840,847-848,863-864,881-888
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  h_68893c29d2db26 159-160,204-209
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  h_68893c29d2db26 146
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  h_68893c29d2db26 5,9,288-290,322-484
+test/registered/kernels/ops/attention/test_topk_v2.py
+  h_68893c29d2db26 379-529
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_68893c29d2db26 776-777,780-787,789-792,796
+test/registered/unit/layers/test_ling_csa_backends.py
+  h_68893c29d2db26 585-587,652-685
+test/registered/unit/layers/test_ling_csa_math.py
+  h_68893c29d2db26 61-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a34f1b459abc7dba7cfdc71e803f961f81b2fa21",
+  "prompts": {},
+  "humans": {
+    "h_68893c29d2db26": {
+      "author": "huanxian <yz262713@antgroup.com>"
+    }
+  }
+}

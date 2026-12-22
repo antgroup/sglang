@@ -1,0 +1,44 @@
+megatron/core/distributed/param_and_grad_buffer.py
+  h_283ce2169356b7 5,26,185-187,242-251,256,265,269-308,377-388,460,462-466,468,470-476,479-480,486,490-508,515-516,710-715,717-718,727-729,732-733,750-761,766-767,776-860,875-889,918,940-947,1055-1062
+megatron/core/memory/__init__.py
+  h_283ce2169356b7 28-38,44,46,54,57-58,61,63,69,72
+megatron/core/memory/ledger.py
+  h_283ce2169356b7 170-171,186-187,243-244,308-309,383,398-399,402-411,568-685
+megatron/core/memory/pools.py
+  h_283ce2169356b7 1-577
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 4,25-26,288-309,328-413
+megatron/core/optimizer/optimizer.py
+  h_283ce2169356b7 60,199-201
+megatron/core/parallel_state.py
+  h_283ce2169356b7 19,278-281,2522
+megatron/core/transformer/attention_residual.py
+  h_283ce2169356b7 2,1059-1068
+megatron/core/transformer/moe/experts.py
+  h_283ce2169356b7 19,2513,3077,3079-3090,3092,3094-3106,3108-3109,3112-3114,3157-3205,3207-3208,3211-3212,3214-3215,3228,3426-3484
+megatron/core/transformer/moe/fused_moe_expert.py
+  h_283ce2169356b7 20,735-750,752-754,758-763,814-816,824-835,1451,1455-1476
+megatron/core/transformer/moe/moe_layer.py
+  h_283ce2169356b7 1130-1136,1823-1829
+megatron/core/transformer/moe/router.py
+  h_283ce2169356b7 19,357,365-395
+megatron/core/weight_grad_store.py
+  h_283ce2169356b7 6-7,10-16,29-30,42-50,74,76,86-87,93,97,100-101,110,134-168
+tests/unit_tests/memory/test_slot_pool.py
+  h_283ce2169356b7 1-763
+tests/unit_tests/memory/test_tombstone_wgrad.py
+  h_283ce2169356b7 1-366
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  h_283ce2169356b7 890
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8670081fcf55161e019b474ca4422fe5f1fd7388",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

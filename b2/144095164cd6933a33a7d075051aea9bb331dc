@@ -1,0 +1,35 @@
+python/sglang/srt/disaggregation/encoder/runtime.py
+  s_6c00077c54b818::t_7bc1f9c0c9bed2 282-284,290-291,2149-2150,2351-2352
+python/sglang/srt/disaggregation/encoder/server.py
+  s_6c00077c54b818::t_39b747c76e77db 78,603,605-606,609-615,1364-1397,1410-1417,1419,1421,1443-1444,1448,1454-1471,1474,1477,1489-1496,1655,1660,1665-1667,1894,2107-2108,2110,2114,2127-2163,2176-2177,2179,2183,2266-2283
+python/sglang/srt/managers/scheduler.py
+  s_6c00077c54b818::t_128eec43eb0698 3009-3013
+python/sglang/srt/mem_cache/embedding_cache_controller.py
+  s_6c00077c54b818::t_e7410abda52c02 627-628,670-671,705-706,749-753,942,944,1030-1123
+python/sglang/srt/models/deepseek_v4.py
+  s_6c00077c54b818::t_af57b1c8516c8d 6525,6527,6581-6583
+python/sglang/srt/models/deepseek_v41_vit.py
+  s_6c00077c54b818::t_e522cd1a66a96d 174-181
+test/registered/unit/disaggregation/test_encoder_preload_isolation.py
+  s_6c00077c54b818::t_bbdaf14e46cecf 552-638
+test/registered/unit/mem_cache/test_embedding_cache_controller.py
+  s_6c00077c54b818::t_cb4b781382706c 347-360
+test/registered/unit/speculative/test_lane2_decode_sync_and_dp_epilogue.py
+  s_6c00077c54b818::t_0ba8cc4d134edf 65-74,151,165,177,188,235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b2144095164cd6933a33a7d075051aea9bb331dc",
+  "prompts": {},
+  "sessions": {
+    "s_6c00077c54b818": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2994d-8ff1-7282-b42f-e37f4cef6574",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
