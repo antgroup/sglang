@@ -1,0 +1,27 @@
+tests/unit_tests/transformer/moe/test_empty_experts.py
+  s_cba8bef558d756::t_90fd06ca5bb992 87
+  s_cba8bef558d756::t_3d95704442f392 190
+megatron/core/transformer/moe/experts.py
+  s_cba8bef558d756::t_30a7dc945305e0 922-925,927,929,935,937,944,946,1002,1024,1039,1043,1049,1169-1170,1174,1220-1221,1223,1226,1841
+megatron/core/transformer/transformer_config.py
+  s_cba8bef558d756::t_30a7dc945305e0 898-901,1773
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_cba8bef558d756::t_90fd06ca5bb992 5,7,516-662
+  s_cba8bef558d756::t_b5d133051351a0 663-664
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6297d76da2de745113b670588df75a1aa82bb521",
+  "prompts": {},
+  "sessions": {
+    "s_cba8bef558d756": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1586b-f112-7d40-a3e2-ce0fd788a2ed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

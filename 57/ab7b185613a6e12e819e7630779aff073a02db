@@ -1,0 +1,27 @@
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_fb86d92ff89de9::t_8f16fa82297392 13,45-87
+  s_fb86d92ff89de9::t_b969f7fc1ba52d 88-90
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_fb86d92ff89de9::t_a07a8d2c7fa9dd 73,2146,2148-2157,2199-2200,2638-2646,2653-2658,2690,2697-2702
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "57ab7b185613a6e12e819e7630779aff073a02db",
+  "prompts": {},
+  "sessions": {
+    "s_fb86d92ff89de9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28966-dd26-7aa1-97cc-2b20f0a7b6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8f16fa82297392": 9,
+    "t_95b47821e77328": 9,
+    "t_a07a8d2c7fa9dd": 9
+  }
+}

@@ -1,0 +1,31 @@
+test/registered/unit/layers/test_deep_gemm_mhc_compat.py
+  s_4b8d795968f58e::t_f3a43b1a219e7b 75,89
+  s_4b8d795968f58e::t_73cae752eec125 73,76-79,87-88,90-93
+  s_4b8d795968f58e::t_8cd9e26e19ec6d 74
+python/sglang/srt/layers/deep_gemm_wrapper/mhc_compat.py
+  s_4b8d795968f58e::t_73cae752eec125 3,23
+python/sglang/srt/layers/deep_gemm_wrapper/mhc_sm90/README.md
+  s_4b8d795968f58e::t_73cae752eec125 15
+  s_4b8d795968f58e::t_72767aa0b1bed4 9-10,16-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "552dd45627773d370087d495e5e469dde08e8c55",
+  "prompts": {},
+  "sessions": {
+    "s_4b8d795968f58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27373-e7c0-7080-8cd5-6d102ebc5d6b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_72767aa0b1bed4": 7,
+    "t_73cae752eec125": 7,
+    "t_f3a43b1a219e7b": 7
+  }
+}

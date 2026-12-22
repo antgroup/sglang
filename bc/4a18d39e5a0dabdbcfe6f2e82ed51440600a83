@@ -1,0 +1,32 @@
+test/registered/unit/configs/test_ling_vl_overrides.py
+  s_d6e7bb870fdc2a::t_f23e5165da5dd5 1-42,46-58,62-106,111-114,121-129
+  s_d6e7bb870fdc2a::t_34f221e6787ff1 43-45,59-61,107-110,130-134
+  s_d6e7bb870fdc2a::t_ef33c097294f63 115-120
+python/sglang/srt/hf_transformers/config.py
+  s_d6e7bb870fdc2a::t_ef33c097294f63 23,514-515
+  s_d6e7bb870fdc2a::t_4d7674c49dac62 516
+python/sglang/srt/configs/bailing_hybrid.py
+  s_d6e7bb870fdc2a::t_ef33c097294f63 247,273,275,322-351
+  s_d6e7bb870fdc2a::t_cf03268644245e 352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc4a18d39e5a0dabdbcfe6f2e82ed51440600a83",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_34f221e6787ff1": 76,
+    "t_ef33c097294f63": 76,
+    "t_f23e5165da5dd5": 76
+  }
+}

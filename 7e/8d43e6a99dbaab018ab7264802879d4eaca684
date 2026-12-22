@@ -1,0 +1,20 @@
+python/sglang/kernels/jit/csrc/moe/topk_sum.cuh
+  h_d859b76f6c6cda 25,28,40-41,50-71,74,90,107,115,120-126
+python/sglang/kernels/ops/moe/moe_topk_sum.py
+  h_d859b76f6c6cda 34-38
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  h_d859b76f6c6cda 1013,1022-1024
+test/registered/kernels/test_moe_topk_sum_sm90.py
+  h_d859b76f6c6cda 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7e8d43e6a99dbaab018ab7264802879d4eaca684",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

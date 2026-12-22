@@ -1,0 +1,92 @@
+test/registered/unit/managers/test_prefill_adder.py
+  s_dd9e7b3db160b4::t_7aced9c98d4deb 53,85,90-94
+  s_dd9e7b3db160b4::t_1f17a55ed88732 21,41,45,231,515-519,736,919-922,924,1400-1402,1404,1419,1705-1709,1817,2031,2040-2041,2043,2051,2056,2068-2073
+test/registered/unit/managers/test_scheduler_init_req_max_new_tokens.py
+  s_dd9e7b3db160b4::t_2c8ad4ca058f76 20-21,23-25,27-30,33,35
+  s_dd9e7b3db160b4::t_7aced9c98d4deb 74-81,217,225,255,274,276-277,280,294
+  s_dd9e7b3db160b4::t_3b0bfa67673f0d 3,102,208-216,218-224,226-254,256-273,275,278-279,281-293,295-340
+python/sglang/srt/managers/scheduler.py
+  s_dd9e7b3db160b4::t_2c8ad4ca058f76 5751,5761-5763
+  s_dd9e7b3db160b4::t_bbad003e342e0e 142,293,406,412,415-416,424,2258-2261,2697-2699,3602-3603,3688-3690,3693-3695,3699-3705,3708-3709,3723-3724,3727-3729,4430-4432,4448-4451,4453-4458,4589,4602,4679,4699,4788-4798,5716-5750,5752-5760,5764-5808,5820,5836,5862-5863,5865-5870,5879,5889,5908-5914,5916-5917,5919-5930,5932-5940,5965-5969,5974-5975,5978,5994,5998-6004,6009-6026,6029,6031-6032,6047-6071,6073-6117,6163-6181,6207-6209,6223-6227,6269,6530-6532,6671,6675-6677,6679
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  s_dd9e7b3db160b4::t_ce434c8451776e 28
+  s_dd9e7b3db160b4::t_95c8bd0516ee26 42,50,101,536-557,598-608,610-649,665,675,682-685,687-695
+test/registered/unit/managers/test_mamba_checkpoint_depth.py
+  s_dd9e7b3db160b4::t_e35122dc51be09 145-159,221,223,227,233,282,286,295,297,302-304
+  s_dd9e7b3db160b4::t_ce434c8451776e 86-87,90,95-101,108,133-137,139
+  s_dd9e7b3db160b4::t_852713b68ec035 23-27,29,31-42,64-68,75,82-83,211-220,222,224-226,228-232,234-281,283-285,287-294,296,298-301,305,349-351,372,382,406,426,439-465,494,504,524-531,542-554,583-586,617-618
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  s_dd9e7b3db160b4::t_4cea6fd8da2d32 671
+  s_dd9e7b3db160b4::t_8d2ec27f9ef545 779,790-793,807
+  s_dd9e7b3db160b4::t_a83474146c1d60 59
+python/sglang/srt/layers/attention/mamba/prefill_track_metadata.py
+  s_dd9e7b3db160b4::t_2c8ad4ca058f76 34-35
+  s_dd9e7b3db160b4::t_5b3138e0d85ff7 9-33,36-67
+python/sglang/srt/managers/scheduler_components/request_retirer.py
+  s_dd9e7b3db160b4::t_ce434c8451776e 132,216
+  s_dd9e7b3db160b4::t_e10eddf7d168ba 18
+python/sglang/srt/models/deepseek_v4.py
+  s_dd9e7b3db160b4::t_ce434c8451776e 5264
+  s_dd9e7b3db160b4::t_2c8ad4ca058f76 4378-4383
+  s_dd9e7b3db160b4::t_604e4771b8d8cb 87,1042,1065-1068,1452-1457,2787-2810,2823-2831,2900-2903,2953,2977,2984-2989,3002-3007,3153-3158,3168,3178-3183
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_dd9e7b3db160b4::t_e35122dc51be09 314-318,375,473,505
+  s_dd9e7b3db160b4::t_8d2ec27f9ef545 173-195,200,251,271,279-283,287-289
+  s_dd9e7b3db160b4::t_f54caecf5be6b7 11,27-40,42,47,53,121,125,290-313,319-351,353-355,357-374,376-389,404-412,428,430-432,437,444-472,474-504,506-557,565,576-591,611-612,626-629,677-681,692,713-714,716-731,740-774,795-798,801,843
+test/registered/unit/managers/test_scheduler_running_reqs.py
+  s_dd9e7b3db160b4::t_ce434c8451776e 41
+  s_dd9e7b3db160b4::t_374a48565d6d25 32,430-432,454,458
+test/registered/unit/layers/test_dsv41_late_layer_tail_readers.py
+  s_dd9e7b3db160b4::t_e35122dc51be09 417,420,466,469,473,538-551
+  s_dd9e7b3db160b4::t_893d62e178672e 14,24-28,40-45,390-416,418-419,421-465,467-468,470-472,474-475
+python/sglang/srt/managers/req.py
+  s_dd9e7b3db160b4::t_3f30b4b7492be7 159
+python/sglang/srt/mem_cache/common.py
+  s_dd9e7b3db160b4::t_ce434c8451776e 542-546
+  s_dd9e7b3db160b4::t_5f59ecd0fc94bb 29,210,214,221-223,380-452
+python/sglang/srt/mem_cache/prefill_checkpoint.py
+  s_dd9e7b3db160b4::t_2c8ad4ca058f76 53-81,88,97,102,115
+  s_dd9e7b3db160b4::t_172d7c72a7332f 1-52,82-87,89-96,98-101,103-114,116-175
+test/registered/unit/models/test_deepseek_v41_vision_parallel.py
+  s_dd9e7b3db160b4::t_e35122dc51be09 159-186
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_dd9e7b3db160b4::t_3049c034c2caae 337-355
+  s_dd9e7b3db160b4::t_9fe538c4925fbb 20,28,104,154,158
+python/sglang/srt/multimodal/deepseek_v41_vision_parallel.py
+  s_dd9e7b3db160b4::t_2c8ad4ca058f76 11-13,16-24
+test/registered/unit/managers/test_uniboost_policy.py
+  s_dd9e7b3db160b4::t_ce434c8451776e 334
+  s_dd9e7b3db160b4::t_327707759adf9d 247
+python/sglang/srt/managers/schedule_batch.py
+  s_dd9e7b3db160b4::t_f39430903b467d 8,46,63-65,80-89,92-95,98-100,536-539,643-663,934-935,1139-1142,1152-1159,1161-1162,1164-1167,1169-1170,1227-1231,1363,1370,1376,1415,1440,1477-1478,1500-1503,1505-1509,1607-1608,1621-1622
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_dd9e7b3db160b4::t_03f3b5931b837a 47-51,69,803,1640-1644,1662,1675,1719,2028-2030,2032-2033,2047-2049,2061,2072-2087,2089,2105
+test/registered/unit/dllm/test_fdfo_overlap.py
+  s_dd9e7b3db160b4::t_fb0fb41001dae0 11,14,20,34-36,43,45-46,48-49,66-73,100,111-112,280-300,398-405,598-609,611-614,616,618-619,624,632,640-925,927-964,973,981-983,1001-1037,1046-1047,1139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "d77930b0c4079051d08b3da6cc492791907762bf",
+  "prompts": {},
+  "sessions": {
+    "s_dd9e7b3db160b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29ce4-f722-72a3-b93b-c3c6a99ae3a5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c8ad4ca058f76": 1,
+    "t_3049c034c2caae": 1,
+    "t_3f30b4b7492be7": 1,
+    "t_4cea6fd8da2d32": 1,
+    "t_7aced9c98d4deb": 1,
+    "t_8d2ec27f9ef545": 1,
+    "t_ce434c8451776e": 1,
+    "t_e35122dc51be09": 1
+  }
+}

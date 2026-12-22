@@ -1,0 +1,33 @@
+megatron/core/dist_checkpointing/rl_cpu_validation.py
+  s_6b1d161f0b183a::t_923729f494a166 5,31-50,54-67,71-78,276,323
+  s_6b1d161f0b183a::t_5032153d80caf1 51-53,68-70
+  s_6b1d161f0b183a::t_218f912c8a5ba8 16-18
+megatron/training/rl_checkpointing.py
+  s_6b1d161f0b183a::t_923729f494a166 9,120,126-127
+  s_6b1d161f0b183a::t_218f912c8a5ba8 117-119
+megatron/core/dist_checkpointing/external_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_8ec06216d3ef1f 21,29-33,234-242
+  s_6b1d161f0b183a::t_22262a3653287f 243
+tests/unit_tests/dist_checkpointing/test_rl_cpu_checkpoint.py
+  s_6b1d161f0b183a::t_dc954bdd38a842 195
+  s_6b1d161f0b183a::t_5983850d188fac 109-130
+  s_6b1d161f0b183a::t_218f912c8a5ba8 20
+megatron/core/dist_checkpointing/external_cpu_checkpoint_writer.py
+  s_6b1d161f0b183a::t_8ec06216d3ef1f 9,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c60366837d9c32a8dbd72138f8783a9b84a7f3ef",
+  "prompts": {},
+  "sessions": {
+    "s_6b1d161f0b183a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee46-e3fc-73c0-b295-889a711bb1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shuwei.gsw <shuwei.gsw@antgroup.com>"
+    }
+  }
+}

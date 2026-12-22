@@ -1,0 +1,103 @@
+megatron/core/transformer/moe/moe_scheduler.py
+  s_121fecfa2c84ed::t_2ed1d2066fd961 81,83
+tests/unit_tests/transformer/moe/test_lingep_native_bf16.py
+  s_121fecfa2c84ed::t_09349df080b549 65-72,74-75,77-79,90,108-110,120-121,171-173,188
+  s_121fecfa2c84ed::t_f8c095b79474ad 186-187
+  s_121fecfa2c84ed::t_35fd89b7975256 28
+  s_121fecfa2c84ed::t_95b30795503dc4 1-2,8-16,63-64,73,76,80-89,91-107,111-119,122-170,174-185,189-191
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  s_121fecfa2c84ed::t_35fd89b7975256 54-55,72-73,75,83-84
+  s_121fecfa2c84ed::t_ae2b8ff66e4e1f 134-173
+  s_121fecfa2c84ed::t_2850f04442fee4 13,86-87,100-133
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_121fecfa2c84ed::t_a0e4055ff8259a 463-472,476-479,482-483,489-491,500-501,513-514,517-555,559-560,576,578-586,590-603,616,620-621,706,757,761,783,1434,1452,1455
+  s_121fecfa2c84ed::t_715083a6b2741e 556-558,562
+  s_121fecfa2c84ed::t_36af5f162cd569 502,565
+  s_121fecfa2c84ed::t_ae2b8ff66e4e1f 487-488,492,495-496,499,515,561,563-564,566-575,577,587-589,604-615,617-619,622
+  s_121fecfa2c84ed::t_cd773ac89f46a1 694
+tests/unit_tests/transformer/moe/test_lingep_training_safety.py
+  s_121fecfa2c84ed::t_35fd89b7975256 49,51
+megatron/core/transformer/moe/lingep/bf16.py
+  s_121fecfa2c84ed::t_52d1b08b6c2188 137-139,142-147,171-172
+  s_121fecfa2c84ed::t_e8842cb3358686 7,11-12,18-33,88,140-141,148-154,170
+  s_121fecfa2c84ed::t_9b1462a6165136 8,183
+megatron/core/transformer/moe/experts.py
+  s_121fecfa2c84ed::t_c5eca1cb2a286e 1133,1152,1507
+  s_121fecfa2c84ed::t_9b1462a6165136 1277-1279,1292,1353,1513
+  s_121fecfa2c84ed::t_e8842cb3358686 1004-1013
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_121fecfa2c84ed::t_52d1b08b6c2188 665,671-673
+  s_121fecfa2c84ed::t_e8842cb3358686 11,21,25,146-152,257,263,488-492,535,581,600-601,647,649,651-654,656-659,663-664,666-670,674-683
+  s_121fecfa2c84ed::t_c5eca1cb2a286e 296,307-310,314-337
+  s_121fecfa2c84ed::t_2ed1d2066fd961 29,37-38,42,90-92,94,98-102,104,107,112-113,117-118,123,188,253,264-265,271,294,311-313,349,359-360,368-370,397,429,438,442-450,454-464,467,483,500-501,579,607,746
+  s_121fecfa2c84ed::t_b36684c4752fdb 338
+  s_121fecfa2c84ed::t_2cea852315d2e3 684
+megatron/core/transformer/moe/lingep/training.py
+  s_121fecfa2c84ed::t_2ed1d2066fd961 132,570,598
+  s_121fecfa2c84ed::t_715083a6b2741e 165
+  s_121fecfa2c84ed::t_52d1b08b6c2188 146
+  s_121fecfa2c84ed::t_9b1462a6165136 144-145,147
+megatron/core/transformer/moe/lingep/blockwise.py
+  s_121fecfa2c84ed::t_9b1462a6165136 37-57,104-108,116-118,141-142,208,220,222-223,241-252,256-259,261,265-266,268,274-275
+  s_121fecfa2c84ed::t_52d1b08b6c2188 134-136,191
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_3a2933f9e5d4e1 1226
+megatron/core/transformer/transformer_layer.py
+  h_3a4b0b9da4f93f 49-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "42c7126ddc2cdb4612f0e6092ed32da61a0dacf4",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "h_3a4b0b9da4f93f": {
+      "author": "流愚 <zq317110@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_121fecfa2c84ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232fa-8e2c-7150-a452-b9adc1e210ec",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_81f993e63f0bc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_81f993e63f0bc0",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ac219b974569cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ac219b974569cd",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    },
+    "s_fcd0b3cd8ac011": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fcd0b3cd8ac011",
+        "model": "unknown"
+      },
+      "human_author": "流愚 <zq317110@antgroup.com>"
+    }
+  }
+}

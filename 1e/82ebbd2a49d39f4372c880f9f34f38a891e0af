@@ -1,0 +1,54 @@
+python/sglang/srt/managers/io_struct.py
+  s_d7ec1730646952::t_513527a9625a01 2052-2053,2059-2060
+  s_d7ec1730646952::t_6108288d3921b1 2050-2051,2054-2058,2061-2062
+python/sglang/srt/managers/tokenizer_control_mixin.py
+  s_d7ec1730646952::t_513527a9625a01 808-811
+  s_d7ec1730646952::t_6108288d3921b1 67-68,125,807,812-817
+  s_d7ec1730646952::t_0a35d1f9bb360a 818
+test/registered/unit/managers/test_routing_snapshot.py
+  s_d7ec1730646952::t_fa302631c32215 145-160,185,190-192
+  s_d7ec1730646952::t_a69d31544e66f1 1-61,69-78,86-93,103-139,143-144,161-184,186-189,193-209
+  s_d7ec1730646952::t_45d9e65c5c66fc 62-68,79-85,94-102,140-142
+python/sglang/srt/server_args.py
+  s_d7ec1730646952::t_6108288d3921b1 451,5068-5071
+  s_d7ec1730646952::t_c661e8cceceb46 5072
+python/sglang/srt/managers/routing_snapshot.py
+  s_d7ec1730646952::t_fa302631c32215 23-24,28-32,35-36,106-111,117-118
+  s_d7ec1730646952::t_45d9e65c5c66fc 59-62,87-88,112-116
+  s_d7ec1730646952::t_6b091d9592b6e8 1-22,25-27,33-34,37-58,63-86,89-105,119-138
+python/sglang/srt/managers/scheduler.py
+  s_d7ec1730646952::t_513527a9625a01 3348-3350
+  s_d7ec1730646952::t_6108288d3921b1 131-132,161,1369,3351-3359
+  s_d7ec1730646952::t_00875f04ed68b9 3360
+python/sglang/srt/entrypoints/http_server.py
+  s_d7ec1730646952::t_1aa2075b702a02 50,1548-1551,1554-1579,1586-1593
+  s_d7ec1730646952::t_513527a9625a01 1552-1553
+  s_d7ec1730646952::t_b797231c91872c 1580-1585
+  s_d7ec1730646952::t_fe14349aee39cc 1594-1595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1e82ebbd2a49d39f4372c880f9f34f38a891e0af",
+  "prompts": {},
+  "sessions": {
+    "s_d7ec1730646952": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298e1-a49d-7a83-8eca-5b0225df4fda",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "吕卓恒 <lyuzh@U-V17LT9J3-2306.local>"
+    }
+  },
+  "trace_turns": {
+    "t_1aa2075b702a02": 3,
+    "t_45d9e65c5c66fc": 3,
+    "t_513527a9625a01": 3,
+    "t_6108288d3921b1": 3,
+    "t_6b091d9592b6e8": 3,
+    "t_a69d31544e66f1": 3,
+    "t_b797231c91872c": 3,
+    "t_fa302631c32215": 3
+  }
+}

@@ -1,0 +1,62 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_7345ff9665e3ec 4-6,372-1144
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_7345ff9665e3ec 581,597,613-624,631,640,645-648,654-655,680,696
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  h_7345ff9665e3ec 232-245
+python/sglang/kernels/ops/attention/dsa/qsa_rotary.py
+  h_7345ff9665e3ec 18,57-60,81-85,95
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_7345ff9665e3ec 358-360,405-463
+python/sglang/kernels/ops/attention/rotary_triton.py
+  h_7345ff9665e3ec 164,166,203-204,225-228,231-234,248-259,276,278
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_7345ff9665e3ec 1350-1360,1411-1416
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_7345ff9665e3ec 7,20-54,67,275,285-291,347,441,457-463,513
+python/sglang/srt/environ.py
+  h_7345ff9665e3ec 1607-1614
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  h_7345ff9665e3ec 476-484,490-504,521-526
+python/sglang/srt/layers/attention/dsa/qsa_dcp.py
+  h_7345ff9665e3ec 208-209,231-266,270-289,308,311-313
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_7345ff9665e3ec 386-468,1727-1728,1750-1762,1773-1802,1846-1848,1856-1860,1873-1890
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_7345ff9665e3ec 4,2233,2241-2242,2294-2301,2303-2319
+python/sglang/srt/layers/dcp/comm.py
+  h_7345ff9665e3ec 515,527-531,561,585,619
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_7345ff9665e3ec 18,100-145,160-178
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_7345ff9665e3ec 922,1522-1526,2129,2172-2175
+python/sglang/srt/layers/rotary_embedding/bailing_mrope.py
+  h_7345ff9665e3ec 58-59,69-93
+python/sglang/srt/models/bailing_moe_v3.py
+  h_7345ff9665e3ec 613-706,921-922,927-930,2289,2425-2440,2458,2515,4920-4921
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_7345ff9665e3ec 380,398-400,416-417,443,451-459,466,538-546,553,632-636,638-639,820-824,959-968,974,992,1002-1007,1013,1020,1023-1028,1030
+test/registered/dcp/test_bailing_qsa_cache.py
+  h_7345ff9665e3ec 553-607
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_7345ff9665e3ec 242-243,252-526,592
+test/registered/dcp/test_qsa_dcp_graph_metadata.py
+  h_7345ff9665e3ec 300-497
+test/registered/kernels/ops/gemm/test_cutedsl_bf16_gemm.py
+  h_7345ff9665e3ec 54-62,104-107,113
+test/registered/kernels/ops/kimi_k3/test_bailing_fp32_gate_router_quant.py
+  h_7345ff9665e3ec 12,127,129,148,171,173-174,182-183,195-236
+test/registered/kernels/test_dcp_lse_combine.py
+  h_7345ff9665e3ec 621-644
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6b0ba90c6d5497673d1b6103d94de211b8820268",
+  "prompts": {},
+  "humans": {
+    "h_7345ff9665e3ec": {
+      "author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  }
+}
