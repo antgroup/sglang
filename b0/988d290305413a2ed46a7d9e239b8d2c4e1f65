@@ -1,0 +1,32 @@
+docs/vision_first_dp_owner.md
+  h_b538d7179643b0 1-55
+megatron/core/distributed/distributed_data_parallel.py
+  h_b538d7179643b0 549-550,858-863
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_b538d7179643b0 84-87,97-101,192-193,195,336-348
+megatron/core/optimizer/optimizer_config.py
+  h_b538d7179643b0 154-156
+megatron/core/optimizer/replica_sync.py
+  h_b538d7179643b0 2,22-24,35-40,56-61,67-69,72,82
+megatron/core/optimizer/vision_dp_owner.py
+  h_b538d7179643b0 1-217
+megatron/training/arguments.py
+  h_b538d7179643b0 493-502,827-828,3227-3228
+megatron/training/checkpointing.py
+  h_b538d7179643b0 1737-1747
+tests/unit_tests/distributed/test_vision_first_dp_owner.py
+  h_b538d7179643b0 1-198
+tests/unit_tests/test_replica_optimizer_sync_cpu.py
+  h_b538d7179643b0 115-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b0988d290305413a2ed46a7d9e239b8d2c4e1f65",
+  "prompts": {},
+  "humans": {
+    "h_b538d7179643b0": {
+      "author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  }
+}

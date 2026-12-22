@@ -1,0 +1,51 @@
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  h_693faa404bd2d9 1-407,1-14,15,16-29,30,31-118,119-124,125-188,189-190,191-407
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  h_693faa404bd2d9 1-195
+megatron/training/yaml_arguments.py
+  h_693faa404bd2d9 427
+megatron/training/arguments.py
+  h_693faa404bd2d9 4262,4263
+megatron/core/transformer/csrc/mxfp8_sm100.cu
+  h_693faa404bd2d9 1-166,246-259,264-318,264-281,282-292,293-318,319-325,319-321,322,323,324,325,329-583,329-400,401-415,416-468,469-471,472,473-479,480-489,490,491,492,493-583
+megatron/core/transformer/mxfp8_sm100_ext.py
+  h_693faa404bd2d9 1-148
+megatron/core/ssm/kda_opt.py
+  h_693faa404bd2d9 1,2-3,4,5-6,7-8,9-74,75-170,171-239,240-242,243-244
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 40-41,42,43,44,45-46,539-556,557-570,593-622,804-816,916,1074,1085-1087,1089-1118,1142-1199,1385,1409-1413,1583-1586,1588,1632-1635,1660-1662
+megatron/core/transformer/transformer_config.py
+  h_693faa404bd2d9 541,542-544,545,1844,1846-1847
+megatron/core/transformer/mxfp8_linear.py
+  h_693faa404bd2d9 6-9,119-121,230-235,420-421,467-469,531-532,536-537,539-547,587-590,592-602,604-618,708
+MANIFEST.in
+  h_693faa404bd2d9 4
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_693faa404bd2d9 1-93,1-32,34-37,39-93,107-268,107-246,249-269,283-398,284-339,341,343,345,347-397,399-400,399,401-594,401-404,406-451,453-459,461-463,465-466,468-473,476-538,541-594,611,613-616,618-619,621-628,630-654,651-654
+  h_693faa404bd2d9 94-106,269-282,595-610,612,617,620,629
+megatron/core/parallel_state.py
+  h_693faa404bd2d9 531,1058-1071,1079-1090,2507-2509
+megatron/core/ssm/kda_cp_conv_fast.py
+  h_693faa404bd2d9 1-272
+megatron/core/ssm/kda_cp_conv_fused.py
+  h_693faa404bd2d9 1-332
+megatron/core/ssm/kda_cp_halo.py
+  h_693faa404bd2d9 1-255
+megatron/core/transformer/transformer_layer.py
+  h_693faa404bd2d9 815-822
+tests/unit_tests/ssm/test_kda_halo_conv.py
+  h_693faa404bd2d9 1-463
+tests/unit_tests/ssm/verify_pr2_halo_conv_8gpu.py
+  h_693faa404bd2d9 1-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4dedaeaca96565f18d262ccb091bb89fb7cccea0",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

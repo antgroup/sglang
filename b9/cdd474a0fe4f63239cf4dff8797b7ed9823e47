@@ -1,0 +1,27 @@
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_e5916a8aabdb5a::t_0f9255787a933b 97-101,105-111,113,115,122-135
+  s_e5916a8aabdb5a::t_a9ac407135193c 102-104,112,114,116-121
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_e5916a8aabdb5a::t_cb8c98b68cb374 793-797
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b9cdd474a0fe4f63239cf4dff8797b7ed9823e47",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0f9255787a933b": 145,
+    "t_a9ac407135193c": 145,
+    "t_cb8c98b68cb374": 145
+  }
+}

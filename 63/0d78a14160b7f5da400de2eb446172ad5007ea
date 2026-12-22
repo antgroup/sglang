@@ -1,0 +1,31 @@
+megatron/core/train_infer_consistency/deepep.py
+  s_1a2403ab7d65d8::t_6b88d331561c8c 74-77,80-99,107-118,121,364-365
+megatron/core/train_infer_consistency/source_check.py
+  s_1a2403ab7d65d8::t_f9a4bc7e00774f 95-96
+megatron/core/train_infer_consistency/mla.py
+  s_1a2403ab7d65d8::t_f9a4bc7e00774f 17,33,70-71,91-99,224,461,551
+megatron/core/train_infer_consistency/primitives.py
+  s_1a2403ab7d65d8::t_f9a4bc7e00774f 407-412,426,449,542,562,579-583,585-586,588
+megatron/core/train_infer_consistency/moe.py
+  s_1a2403ab7d65d8::t_6b88d331561c8c 12,259
+tests/unit_tests/transformer/test_train_infer_consistency_contracts.py
+  s_1a2403ab7d65d8::t_05d8f368765947 1-41
+megatron/core/train_infer_consistency/profile.py
+  s_1a2403ab7d65d8::t_f9a4bc7e00774f 36-37,55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "630d78a14160b7f5da400de2eb446172ad5007ea",
+  "prompts": {},
+  "sessions": {
+    "s_1a2403ab7d65d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a491-a5c3-7411-9049-e2594de4628d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "灵应 <weiyipeng.wyp@antgroup.com>"
+    }
+  }
+}

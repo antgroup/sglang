@@ -1,0 +1,31 @@
+python/sglang/kernels/ops/attention/dsa/glm53_sparse_mla_q8kv8_sm90.py
+  s_aad65b39c9303e::t_95411883ef008e 363-364
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_aad65b39c9303e::t_7bc6aa02f8ed2c 988-989
+python/sglang/srt/model_executor/model_runner.py
+  s_aad65b39c9303e::t_ee630c6f23126c 1858-1860,1882-1883,1886-1887
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_aad65b39c9303e::t_8a2a06d76abd03 94,1011-1014,1057-1059,1422-1429,1466-1468,1863-1868
+python/sglang/srt/models/deepseek_v2.py
+  s_aad65b39c9303e::t_a9640d3d7d107d 1099,1141-1142
+python/sglang/srt/refill_paths.py
+  s_aad65b39c9303e::t_08ad4b6a757b31 8-43,71-73
+test/manual/core/test_refill_paths.py
+  s_aad65b39c9303e::t_12d24dfd564be7 19-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bf087d58529b57fc638287c20b47e31346dfa37c",
+  "prompts": {},
+  "sessions": {
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

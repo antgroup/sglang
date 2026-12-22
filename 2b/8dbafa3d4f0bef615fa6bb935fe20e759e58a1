@@ -1,0 +1,30 @@
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_runner.py
+  s_0041941315045c::t_b995ea74f11b14 80-82,91-93,105-107
+  s_0041941315045c::t_9139bd57fedb45 1,31-33,58-79,83-90,94-104,108-118
+  s_0041941315045c::t_1f6b61b3bd6ada 119-120
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_0041941315045c::t_a0f37aebe762e2 911-915
+  s_0041941315045c::t_ee2c0bacbe6902 41,55,886-910,916-919,986
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2b8dbafa3d4f0bef615fa6bb935fe20e759e58a1",
+  "prompts": {},
+  "sessions": {
+    "s_0041941315045c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3a-6428-7d41-86cf-1f89e0956ab5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9139bd57fedb45": 69,
+    "t_a0f37aebe762e2": 69,
+    "t_b995ea74f11b14": 69,
+    "t_ee2c0bacbe6902": 69
+  }
+}

@@ -1,0 +1,86 @@
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 40-41,42,43,44,45-46,539-556,557-566,567-580,603-632,814-826,926,1084,1095-1096,1097,1098,1099,1101,1102-1130,1154,1155-1157,1158-1166,1167-1168,1169-1206,1392,1416-1420,1496,1591-1594,1596,1640-1643,1668-1670
+megatron/core/transformer/mxfp8_sm100_ext.py
+  h_693faa404bd2d9 1-148
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_693faa404bd2d9 1-32,34-37,39-93,107-246,249-269,284-339,341,343,345,347-397,399-402,404-410,412-457,459-465,467-469,471-472,474-479,482-544,547-600,617,657-660
+megatron/training/arguments.py
+  h_693faa404bd2d9 4262,4263
+megatron/training/yaml_arguments.py
+  h_693faa404bd2d9 427
+megatron/core/transformer/mxfp8_linear.py
+  h_693faa404bd2d9 6-9,119-121,230-235,420-421,467-469,586-589,591-601,603-617,707
+  h_693faa404bd2d9 531-546
+megatron/core/transformer/transformer_config.py
+  h_693faa404bd2d9 541,542-544,545,1844,1846-1847
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  h_693faa404bd2d9 1-14,16-29,31-118,125-188,191-407
+  h_693faa404bd2d9 15,30,119-124,189-190
+MANIFEST.in
+  h_693faa404bd2d9 4
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  h_693faa404bd2d9 1-195
+megatron/core/transformer/csrc/mxfp8_sm100.cu
+  h_693faa404bd2d9 1-268,280-309,311,313-324,326-359,361-362,364-452,468-520,524,532-541,543,545-635
+  h_693faa404bd2d9 269-279,310,312,325,360,363,453-467,521-523,525-531,542,544
+megatron/core/ssm/kda_opt.py
+  h_693faa404bd2d9 1,2-3,4,5-6,7-8,9-74,75-170,171-239,240-242,243-244
+megatron/core/parallel_state.py
+  h_693faa404bd2d9 531,1058-1071,1079-1090,2507-2509,2510-2512
+megatron/core/ssm/kda_cp_conv_fast.py
+  h_693faa404bd2d9 1-272
+megatron/core/ssm/kda_cp_conv_fused.py
+  h_693faa404bd2d9 1-332
+megatron/core/ssm/kda_cp_halo.py
+  h_693faa404bd2d9 1,2,3-4,5,6,7-8,9,10-24,25-51,52-54,55-63,64-151,152-153,154-158,159,160-173,174-180,181-182,183-189,190-195,196-200,201,202-212,213,214,215,216-258,259-343
+megatron/core/transformer/transformer_layer.py
+  h_693faa404bd2d9 815-822
+tests/unit_tests/ssm/test_kda_halo_conv.py
+  h_693faa404bd2d9 1-463
+tests/unit_tests/ssm/verify_pr2_halo_conv_8gpu.py
+  h_693faa404bd2d9 1-146
+megatron/core/ssm/kda_cp_state.py
+  s_173c3431c3b4e2::t_9fa359bd1803f2 154,208,274,323-324
+  h_693faa404bd2d9 1-49,51-153,155-207,209-273,275-322,325-384
+  s_173c3431c3b4e2::t_090ab37c6f0ad5 50
+megatron/core/ssm/cudnn_kda_cp.py
+  h_693faa404bd2d9 62,205-214,389,423-425,456,495-497,525,547,563,632,722,744,799
+tests/unit_tests/ssm/verify_pr3_8rail_8gpu.py
+  s_173c3431c3b4e2::t_523deb6ddc3a14 3,171-172,175,177,243,247,295,304-308,317-324
+  s_173c3431c3b4e2::t_aeddf7a4ae8a92 23,67
+  h_693faa404bd2d9 1-2,4-22,24-66,68-170,173-174,176,178-242,244-246,248-294,296-303,309-316
+megatron/core/ssm/kda_cp_state_8rail.py
+  h_693faa404bd2d9 1-31,34-103
+  s_173c3431c3b4e2::t_81600f3007d4b1 32-33
+megatron/core/ssm/kda_cp_state_8rail_kernels.py
+  s_173c3431c3b4e2::t_2939848cd2558f 148,153-155,157-158,170-171
+  s_173c3431c3b4e2::t_9fa359bd1803f2 41,71
+  s_173c3431c3b4e2::t_090ab37c6f0ad5 91-93,156,159,169,172-174
+  h_693faa404bd2d9 1-40,42-70,72-90,94-147,149-152,160-168,175-176
+tests/unit_tests/ssm/test_kda_cp_state_8rail.py
+  h_693faa404bd2d9 1-78,83,86-147,155-156,158-178
+  s_173c3431c3b4e2::t_eb2a4d5f0e26cf 84-85,148,157
+  s_173c3431c3b4e2::t_090ab37c6f0ad5 79-82,152-154
+  s_173c3431c3b4e2::t_81600f3007d4b1 149-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e397c967e102ddf215b8d212b47d398abd1c4a2c",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  },
+  "sessions": {
+    "s_173c3431c3b4e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a218ae-08c3-7642-9dc3-bc717fb6007b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

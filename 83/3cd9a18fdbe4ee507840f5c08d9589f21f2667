@@ -1,0 +1,71 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_ba00be62d2f934::t_41d031645ea554 144,151-155,163-167,171,176,203-206,211,214
+  s_ba00be62d2f934::t_008f9cfdb23459 168
+  s_ba00be62d2f934::t_045ec7b3c9f3a1 169-170
+megatron/core/extensions/sparse_attention/dsa_kv_exchange_probe.py
+  s_ba00be62d2f934::t_41d031645ea554 52-53,57
+  s_ba00be62d2f934::t_94dbe191316659 68-69
+tests/standalone/test_dsa_kv_auto.py
+  s_ba00be62d2f934::t_639dbd10e6e750 1-148
+  s_ba00be62d2f934::t_8788bbecbb60b0 149-172,174-183
+  s_ba00be62d2f934::t_94dbe191316659 173
+megatron/core/extensions/sparse_attention/dsa_kv_exchange.py
+  s_ba00be62d2f934::t_045ec7b3c9f3a1 77-78,91
+  s_ba00be62d2f934::t_94dbe191316659 159-168,241
+  s_ba00be62d2f934::t_58b995d475762a 73,76,86-90,92-93,106-156,173,176,197,202,207,213,217,226,230,234-240,243,245-248
+  s_ba00be62d2f934::t_c9832355c3196f 157-158
+tests/test_dsa_global_kl_cp_overlap.py
+  s_ba00be62d2f934::t_639dbd10e6e750 216,219,236,247-248
+megatron/core/extensions/transformer_engine.py
+  s_ba00be62d2f934::t_045ec7b3c9f3a1 1022-1023
+  s_ba00be62d2f934::t_41d031645ea554 1016-1021,1024,1129-1130,1136-1137
+megatron/training/arguments.py
+  s_ba00be62d2f934::t_045ec7b3c9f3a1 2818-2819
+  s_ba00be62d2f934::t_41d031645ea554 2808-2810,2812-2817
+tools/benchmark_dsa_kv_auto.py
+  s_ba00be62d2f934::t_2399a52f5c14a2 1-108,112-138
+  s_ba00be62d2f934::t_94dbe191316659 109-111
+docs/DSA_P1自动后端选择.md
+  s_ba00be62d2f934::t_2984a4418df96c 1-11,15-24,26-67,69-88
+  s_ba00be62d2f934::t_8788bbecbb60b0 12-14,25,68
+  s_ba00be62d2f934::t_ab98b2a954db3d 89-96
+tests/test_dsa_global_kl_config.py
+  s_ba00be62d2f934::t_639dbd10e6e750 241
+  s_ba00be62d2f934::t_8788bbecbb60b0 293-329
+megatron/core/transformer/transformer_config.py
+  s_ba00be62d2f934::t_045ec7b3c9f3a1 356-357,3032-3035
+  s_ba00be62d2f934::t_41d031645ea554 345-355,3018-3020,3022-3031,3048-3049
+megatron/core/extensions/sparse_attention/dsa_kv_auto.py
+  s_ba00be62d2f934::t_045ec7b3c9f3a1 78,84-86,89,94,96-102,113,116-119,146-147
+  s_ba00be62d2f934::t_8995243d171bc9 1-8,10-77,79-83,87-88,90-93,95,103-112,114-115,120-142
+  s_ba00be62d2f934::t_41d031645ea554 9,143-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "833cd9a18fdbe4ee507840f5c08d9589f21f2667",
+  "prompts": {},
+  "sessions": {
+    "s_ba00be62d2f934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305c-6fc6-7770-b450-d43695622129",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_008f9cfdb23459": 84,
+    "t_045ec7b3c9f3a1": 84,
+    "t_2399a52f5c14a2": 84,
+    "t_2984a4418df96c": 84,
+    "t_41d031645ea554": 84,
+    "t_58b995d475762a": 84,
+    "t_639dbd10e6e750": 84,
+    "t_8788bbecbb60b0": 84,
+    "t_8995243d171bc9": 84,
+    "t_94dbe191316659": 84,
+    "t_ab98b2a954db3d": 84
+  }
+}

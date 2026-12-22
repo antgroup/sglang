@@ -1,0 +1,39 @@
+python/sglang/srt/managers/scheduler.py
+  s_d46c0cda45f38d::t_b4ef06d59df8ba 212,2278-2282,2289,2704,2710,3357-3358
+  s_d46c0cda45f38d::t_26d9b0770bb480 3359-3363
+test/registered/unit/managers/test_prefill_adder.py
+  s_d46c0cda45f38d::t_bab67dab4ace3b 11,124-148
+  s_d46c0cda45f38d::t_826fd54ec2701b 149
+test/registered/unit/managers/test_scheduler_init_req_max_new_tokens.py
+  s_d46c0cda45f38d::t_475d608016ae5c 4,7,9-10,65,107-132,152-161,165-187
+  s_d46c0cda45f38d::t_a5e2da5b52be84 11-13
+  s_d46c0cda45f38d::t_26d9b0770bb480 32-33,133-151,162-164
+  s_d46c0cda45f38d::t_b13f5bf9d43c7f 188
+python/sglang/srt/managers/schedule_policy.py
+  s_d46c0cda45f38d::t_b4ef06d59df8ba 645-659,747
+python/sglang/srt/managers/tp_worker.py
+  s_d46c0cda45f38d::t_b4ef06d59df8ba 43,535,538-548,557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ede9427f8b98f482b2e9ed3b9196d833ec2dcfe7",
+  "prompts": {},
+  "sessions": {
+    "s_d46c0cda45f38d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dd2-3c45-70d1-87b1-93e0d057256c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_26d9b0770bb480": 4,
+    "t_475d608016ae5c": 4,
+    "t_a5e2da5b52be84": 4,
+    "t_b4ef06d59df8ba": 4,
+    "t_bab67dab4ace3b": 4
+  }
+}

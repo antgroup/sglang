@@ -1,0 +1,44 @@
+python/sglang/srt/layers/ling_ordered_router.py
+  s_66423c0a8d3767::t_fcfb2cb67d8fed 2,5-6,8-10,22-27,33-38
+  s_66423c0a8d3767::t_da56d60365d5ea 1,3-4,7,11-21,28-32,39-40
+python/sglang/srt/layers/ling_flashcomm.py
+  s_66423c0a8d3767::t_c5f822f43717bc 3,92-94,98,101,104-106,117-118,122-123,126-129,139,216
+  s_66423c0a8d3767::t_da56d60365d5ea 1-2,4-5,7-22,29-36,45-46,80-82,85-91,107,121,124-125,140-146,148-154,161-169,171-172,174-189,194-199,203-204,206-207,211-215,217-222
+  s_66423c0a8d3767::t_fcfb2cb67d8fed 6,23-28,37-44,47-79,83-84,95-97,99-100,102-103,108-116,119-120,130-138,147,155-160,170,173,190-193,200-202,205,208-210
+python/sglang/srt/layers/attention/ling/csa_row_split.py
+  s_66423c0a8d3767::t_da56d60365d5ea 136,138-140
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_66423c0a8d3767::t_da56d60365d5ea 668-670
+  s_66423c0a8d3767::t_34e18ae2b08c8a 63
+python/sglang/srt/layers/moe/router_input_cast.py
+  s_66423c0a8d3767::t_da56d60365d5ea 321-323
+python/sglang/srt/models/bailing_moe_v3.py
+  s_66423c0a8d3767::t_da56d60365d5ea 1805-1807
+test/registered/unit/layers/moe/test_ling_flashcomm.py
+  s_66423c0a8d3767::t_fcfb2cb67d8fed 80-83,97-99,108-110,114-116,118-120,130-140,142-146,150-158,232-233,236-237,247-256,269-272,280-282,284-286
+  s_66423c0a8d3767::t_375eec0c72bce2 299-305
+  s_66423c0a8d3767::t_6bf1e895010a32 1-26,28,31-79,84-96,100-107,111-113,117,121-129,141,147-149,159-180,188-211,213-231,234-235,238-246,257-268,273-279,283,287-289,306-309
+  s_66423c0a8d3767::t_4904b8216c71b4 27,29-30,181-187,212,290-298
+test/manual/ling_mxfp4/README.md
+  s_66423c0a8d3767::t_0984c19ba925d4 5-7
+test/manual/ling_mxfp4/router_csa.md
+  s_66423c0a8d3767::t_0984c19ba925d4 1-127
+test/registered/unit/layers/moe/test_router_input_cast.py
+  s_66423c0a8d3767::t_6bf1e895010a32 154,166-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "38bbb13655ae46165a257c6b7eb694eb59a2713a",
+  "prompts": {},
+  "sessions": {
+    "s_66423c0a8d3767": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23624-55b4-79e3-bf86-113b8aebd26f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}

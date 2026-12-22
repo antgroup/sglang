@@ -1,0 +1,29 @@
+test/registered/unit/layers/moe/test_ling_padded_router.py
+  s_81d3cac4eb0df0::t_1ee926ea6d7c3b 44-46,48-50,72-75
+  s_81d3cac4eb0df0::t_10c6c9f7b32db7 1-43,47,51-71,76-81
+python/sglang/srt/layers/moe/ling_router_row_split.py
+  s_81d3cac4eb0df0::t_8cc87913e64513 3-5,7,10,20-61,108-122
+python/sglang/srt/environ.py
+  s_81d3cac4eb0df0::t_8cc87913e64513 1626-1628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eb44cce18a7f6ab5a88e5536ceb5dab167ec986f",
+  "prompts": {},
+  "sessions": {
+    "s_81d3cac4eb0df0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f71-d34a-7010-8185-01f4c0efc35f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10c6c9f7b32db7": 7,
+    "t_1ee926ea6d7c3b": 7,
+    "t_8cc87913e64513": 7
+  }
+}

@@ -1,0 +1,86 @@
+tests/unit_tests/transformer/moe/test_fused_moe_latent.py
+  s_33bf0fe09eec87::t_c95cb3bac289c8 344
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_33bf0fe09eec87::t_fe15f28fe78deb 47-49
+  s_33bf0fe09eec87::t_4fea3173b6c94a 529-584
+  s_33bf0fe09eec87::t_2ee769d10decf7 684-748
+  s_33bf0fe09eec87::t_82f44120d9ed57 16,89
+megatron/core/transformer/moe/fused_mxfp8.py
+  s_33bf0fe09eec87::t_a7310bcf4921b0 2,102-115,138,241-243,250,261-262
+  s_33bf0fe09eec87::t_5eb2329e4cb481 116-137,139-162,239-240,244-249,251-260,263
+  s_33bf0fe09eec87::t_9e7bb8c95b2369 264
+tests/unit_tests/transformer/moe/test_mxfp8_backward_wire_operands.py
+  s_33bf0fe09eec87::t_1339055dc314e3 9,128,133-159
+  s_33bf0fe09eec87::t_0c982e82cc9d08 1-8,10-12,17-70,76-77,87-127,129-132
+  s_33bf0fe09eec87::t_156c2d1bd4fe62 13-16,71-75,78-86
+tests/unit_tests/transformer/moe/test_fused_moe_latent_distributed.py
+  s_33bf0fe09eec87::t_0a8a514203255a 7,481-532,559,604-608
+  s_33bf0fe09eec87::t_75b6d549d1ff83 261-262,265,276,284,535,558,560,562,565,612,781,915-917,925
+  s_33bf0fe09eec87::t_4a140968312329 766,773,900,910-914,918-924
+  s_33bf0fe09eec87::t_d91f3fa5ce130b 256,272,534,546,563,759-760,786-808,898-899,901-909,926
+  s_33bf0fe09eec87::t_806ff6ca02f26b 927-928
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_33bf0fe09eec87::t_a0144d0b7cb746 325-326,551
+  s_33bf0fe09eec87::t_c95cb3bac289c8 552
+megatron/training/yaml_arguments.py
+  s_33bf0fe09eec87::t_a32bb498b69a51 428-429
+megatron/core/transformer/moe/experts.py
+  s_33bf0fe09eec87::t_b6399e5fe8b1f5 77,2059-2061,2066,2102-2113,2121-2124,2127-2129,2137-2138,2166-2168,2304,2452-2457,2493
+  s_33bf0fe09eec87::t_188290d420cbbf 2136,2599-2601,2944-2945
+  s_33bf0fe09eec87::t_54b1b2eee013df 2848,2884,2933-2943,2946-2947,2955-2958,2964,2969,2978-2979,2984-2987,3265
+  s_33bf0fe09eec87::t_fb24c2a0b3fd3a 2948
+  s_33bf0fe09eec87::t_b0e2595047c9a9 2147-2149,2157,2475-2478,2481
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_33bf0fe09eec87::t_b6399e5fe8b1f5 30,32-33,39,45-46
+megatron/core/transformer/moe/fused_a2a.py
+  s_33bf0fe09eec87::t_7f92bf97bd674a 1199-1217
+tests/unit_tests/transformer/moe/test_fused_mxfp8_dispatch_quantize.py
+  s_33bf0fe09eec87::t_2dcdda1ac6d905 116-117
+  s_33bf0fe09eec87::t_87a1eb8edee35a 2-3,13-23,34-37,40-43,51,71-73,77,103-104,110-111,118-126,144-152
+  s_33bf0fe09eec87::t_00f3d8581c6350 132-133,139-143,154-156,159-164
+  s_33bf0fe09eec87::t_d6378a501e02df 1,4-12,24-33,38-39,44-50,52-70,74-76,78-102,105-109,112-115,127-131,134-138,153,157-158,165-174
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_33bf0fe09eec87::t_9ce9f74395de43 1436,1438,1440-1441
+  s_33bf0fe09eec87::t_85e469495b4cac 1603-1605,1608-1614,1621,1633-1636,1662-1664,1667,1669,1671,1677,1679,1683-1685,1695-1696,1701-1704,1709-1715,1721,1723,1730-1736,1750-1751,1784,1787-1791,1796
+  s_33bf0fe09eec87::t_f2d20df7c796ee 1246
+  s_33bf0fe09eec87::t_c95cb3bac289c8 1315-1318,1606-1607
+  s_33bf0fe09eec87::t_a6444e6ecf7687 33-35,228,255-266,268,295-299,316-320,407-408,411-412,738,745-746,756-765,773,775
+  s_33bf0fe09eec87::t_97d761de314392 409-410,766-771
+  s_33bf0fe09eec87::t_f62ad5a3a64391 1247-1252,1320-1322,1383-1385,1387,1435,1437
+megatron/core/transformer/transformer_config.py
+  s_33bf0fe09eec87::t_a32bb498b69a51 963-968
+tests/unit_tests/transformer/moe/test_fused_moe_transport.py
+  s_33bf0fe09eec87::t_7f92bf97bd674a 705-718
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_33bf0fe09eec87::t_7f92bf97bd674a 241
+  s_33bf0fe09eec87::t_6c9d356de96e74 12,37-38,43-46,49-60,89,94,96-97,102-105,107-110,128,242,278,282,285,330-331,355-364
+  s_33bf0fe09eec87::t_31d94b9415dc21 39-42,47-48
+  s_33bf0fe09eec87::t_3cfbd92f89f456 301,317
+megatron/training/arguments.py
+  s_33bf0fe09eec87::t_a32bb498b69a51 4238-4241
+megatron/core/transformer/moe/moe_layer.py
+  s_33bf0fe09eec87::t_f2d20df7c796ee 1543-1545
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_33bf0fe09eec87::t_25213ea0482d5a 44,70,316-323
+  s_33bf0fe09eec87::t_4a140968312329 179
+  s_33bf0fe09eec87::t_a32bb498b69a51 156-157
+  s_33bf0fe09eec87::t_e597c82f9a65bd 324
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_33bf0fe09eec87::t_5e6ae3d616fad1 16-17,34,44-47,61,64,68-70,76-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9ec744520fd45b06a9b725fce4abe1d3d93d07fa",
+  "prompts": {},
+  "sessions": {
+    "s_33bf0fe09eec87": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2545c-2508-7461-9e19-8b8e4dea3ab3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

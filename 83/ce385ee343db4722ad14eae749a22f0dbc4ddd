@@ -1,0 +1,51 @@
+python/sglang/srt/layers/moe/paged_experts/store.py
+  s_6110f7171d5237::t_cf55a0d7729382 71-91,120
+python/sglang/srt/layers/moe/paged_experts/method.py
+  s_6110f7171d5237::t_cf55a0d7729382 31,36,191-194,197-204,221-226,314,324-332
+python/sglang/srt/layers/moe/paged_experts/executor.py
+  s_6110f7171d5237::t_cf55a0d7729382 96-97,114,119,122-127
+test/registered/unit/layers/moe/paged_experts/test_paged_experts.py
+  s_6110f7171d5237::t_e6f7e1d8d5c80e 45,48,195,199-200,398,417,650-657
+  s_6110f7171d5237::t_f279bf1c463618 15,192,319-391,660-662
+  s_6110f7171d5237::t_6854b3275a09ba 14
+  s_6110f7171d5237::t_4de5cafe768ea2 316-318
+  s_6110f7171d5237::t_d21df95d440cf1 392-397
+  s_6110f7171d5237::t_3109fd81e1da6a 399-401,414-416
+  s_6110f7171d5237::t_ea4be41cb23c13 418-420
+python/sglang/srt/layers/moe/paged_experts/runners.py
+  s_6110f7171d5237::t_cf55a0d7729382 3-19,27,67-87,94-96,131-236,428-441,454-484,496-500,502-504
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_6110f7171d5237::t_931c8f5ac4e99d 473-474,482
+test/registered/unit/model_executor/model_runner_components/test_deferred_weight_load.py
+  s_6110f7171d5237::t_583815468475af 61-70,73-78,93,150-152
+docs/docs/advanced_features/paged_experts.mdx
+  s_6110f7171d5237::t_3996c89f682153 26-32,74
+test/registered/unit/models/test_step3_vl_image_feature.py
+  s_6110f7171d5237::t_8ceffbbfdac772 139-141
+  s_6110f7171d5237::t_f279bf1c463618 22,64,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "83ce385ee343db4722ad14eae749a22f0dbc4ddd",
+  "prompts": {},
+  "sessions": {
+    "s_6110f7171d5237": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28722-3590-7d00-8963-06aab7f87ce2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3996c89f682153": 2,
+    "t_583815468475af": 2,
+    "t_8ceffbbfdac772": 2,
+    "t_931c8f5ac4e99d": 2,
+    "t_cf55a0d7729382": 2,
+    "t_e6f7e1d8d5c80e": 2,
+    "t_f279bf1c463618": 2
+  }
+}

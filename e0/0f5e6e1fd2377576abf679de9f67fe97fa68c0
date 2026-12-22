@@ -1,0 +1,35 @@
+megatron/training/training.py
+  s_e31027ecb8d425::t_ce5914165154e0 2556-2557,2563,3765-3766,3772
+megatron/training/checkpointing.py
+  s_e31027ecb8d425::t_ce5914165154e0 525,533
+megatron/core/transformer/moe/fused_mxfp8.py
+  s_e31027ecb8d425::t_ce5914165154e0 30-32,40,53,57-70
+  s_ec516b9de24445::t_ffb12af59f9c25 71-72
+tests/unit_tests/transformer/test_mxfp8_weight_cache_policy.py
+  s_e31027ecb8d425::t_ce5914165154e0 11,14-15,17-19,21-32,54,66,75,79-82,84,92,97
+  s_e31027ecb8d425::t_5d10246a4f4646 67-74,76-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e00f5e6e1fd2377576abf679de9f67fe97fa68c0",
+  "prompts": {},
+  "sessions": {
+    "s_e31027ecb8d425": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b0e2-b514-7f52-aba3-464a0ee039b7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_ec516b9de24445": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b39c-761c-7b93-bc1c-905ed491b89c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

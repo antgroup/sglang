@@ -1,0 +1,44 @@
+python/sglang/srt/entrypoints/engine.py
+  h_039687e733652b 397-398,450-453,523-524,575-578
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_039687e733652b 354-355,429-431,805-806
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_039687e733652b 60,1025-1028,1522-1523,1628-1645,1702-1726,1735-1736,1836-1838,1840-1845,1849-1850
+python/sglang/srt/entrypoints/openai/serving_completions.py
+  h_039687e733652b 27,129-132,244-245,401-419,456-480,490-491,572-574,576-581,585-586
+python/sglang/srt/entrypoints/openai/utils.py
+  h_039687e733652b 2,121-131
+python/sglang/srt/eplb/expert_distribution.py
+  h_039687e733652b 263
+python/sglang/srt/eplb/online_sequence_counts.py
+  h_039687e733652b 22-26,29-30,33-40,134-139,222,230-251,310,312-313,384-401,1083,1132-1135,1190,1192-1220
+python/sglang/srt/eplb/radix_block_routes.py
+  h_039687e733652b 3,9,29-42,44-47,49,535,567-581
+python/sglang/srt/eplb/sequence_counts.py
+  h_039687e733652b 22-62,72,77,79-80,83-84,87-138,140-142,411-412,432-433,615-623,628-629,722-724,734,955-977,1121-1129,1131-1132,1134-1139
+python/sglang/srt/managers/io_struct.py
+  h_039687e733652b 263
+python/sglang/srt/managers/schedule_batch.py
+  h_039687e733652b 2219,3518
+python/sglang/srt/managers/scheduler.py
+  h_039687e733652b 4131-4135,4253-4258,4271,5292-5294,5297
+python/sglang/srt/models/bailing_moe_v3.py
+  h_039687e733652b 50,55-60,3704-3715,3719-3740,4133-4140,4201-4203
+test/manual/eplb/test_online_sequence_counts.py
+  h_039687e733652b 377-441,785-904
+test/manual/eplb/test_radix_block_routes.py
+  h_039687e733652b 937-1624
+test/manual/eplb/test_sequence_counts.py
+  h_039687e733652b 309-361,387-471
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fd10cf2186478eb1aec91b09c37920e458a21a7d",
+  "prompts": {},
+  "humans": {
+    "h_039687e733652b": {
+      "author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

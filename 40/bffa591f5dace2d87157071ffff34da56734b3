@@ -1,0 +1,40 @@
+docs/asystem/eplb_sequence_recorder.md
+  h_039687e733652b 95-135,138-141
+python/sglang/kernels/ops/moe/sequence_counts.py
+  h_039687e733652b 52-217
+python/sglang/srt/eplb/expert_distribution.py
+  h_039687e733652b 127-139,206-207,221-233,240,247,253-255,264-269,272-281,285-330
+python/sglang/srt/eplb/online_sequence_counts.py
+  h_039687e733652b 87-88,90-94,101-192,219,268,270,284-285,288,398
+python/sglang/srt/eplb/sequence_counts.py
+  h_039687e733652b 5,10-21,30,35-37,60-63,67,110-214,225-228,233,237-267,282-283,296-297,314,318-336,342-343,345,363,365,367-369,377-378,551,553-555,559-598,653,714,753,778-862,874,880,882-885,893-947,989-1002,1004
+python/sglang/srt/layers/moe/topk.py
+  h_039687e733652b 548,636,2014,2018,2535
+python/sglang/srt/managers/schedule_batch.py
+  h_039687e733652b 3498
+python/sglang/srt/managers/scheduler.py
+  h_039687e733652b 4241-4242,4258-4259,5276-5280,5285,5296-5303
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_039687e733652b 143,2327-2350,2354-2365,2568-2580,2598
+python/sglang/srt/model_executor/model_runner.py
+  h_039687e733652b 1402-1410,1412-1415,1419,1424-1425,1449-1451,1467,1672-1686,1691-1692
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  h_039687e733652b 399-400,475-490
+python/sglang/srt/speculative/eagle_worker_common.py
+  h_039687e733652b 674-683
+test/manual/eplb/test_mtp_sequence_counts.py
+  h_039687e733652b 1-955
+test/manual/eplb/test_radix_block_routes.py
+  h_039687e733652b 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "40bffa591f5dace2d87157071ffff34da56734b3",
+  "prompts": {},
+  "humans": {
+    "h_039687e733652b": {
+      "author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

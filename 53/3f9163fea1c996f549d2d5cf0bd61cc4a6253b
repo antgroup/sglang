@@ -1,0 +1,29 @@
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_730709f91405e0::t_0295d6c161e987 290-293,355,357-358
+  s_730709f91405e0::t_1ebb688acbe0bc 238,333-354,356,359-367
+megatron/training/training.py
+  s_730709f91405e0::t_1371abb45a7fb4 1406,1414,1416,1462,1465-1467,1506,1508,1526,1529,1542-1544
+  s_730709f91405e0::t_0d990869ec95a5 1410,1415,1417-1418,1479,1503,1527,1541,1546-1559
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "533f9163fea1c996f549d2d5cf0bd61cc4a6253b",
+  "prompts": {},
+  "sessions": {
+    "s_730709f91405e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258b3-87fd-73d3-9650-9a2e8b8b5f04",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "泽艎 <zhenghuihuang.zhh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0295d6c161e987": 3,
+    "t_0d990869ec95a5": 3,
+    "t_1371abb45a7fb4": 3,
+    "t_1ebb688acbe0bc": 3
+  }
+}

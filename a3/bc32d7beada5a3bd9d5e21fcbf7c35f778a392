@@ -1,0 +1,40 @@
+rsi_benchmark/inspect_loss.py
+  s_211ae6572a8379::t_a3f5ef995e0616 1,11,19-20,23-24,26,35-37,53-54,64-67,79-83,90
+rsi_benchmark/configs/baseline.yaml
+  s_211ae6572a8379::t_a3f5ef995e0616 1-2,6-7,9,17,19,21-23,27-28,72,112,117,140-142,146-147,150-151,218-219,252-253,260,269,274-275
+  s_211ae6572a8379::t_a5b7831fe02587 50-51,65
+rsi_benchmark/run.sh
+  s_211ae6572a8379::t_a3f5ef995e0616 10,31-34,38-39,47,82,91-99,107
+  s_211ae6572a8379::t_a5b7831fe02587 21,27-28
+rsi_benchmark/source_identity.json
+  s_211ae6572a8379::t_a3f5ef995e0616 2,30-37,40-78
+  s_211ae6572a8379::t_a5b7831fe02587 20-27
+rsi_benchmark/configs/data_profiles.yaml
+  s_211ae6572a8379::t_a5b7831fe02587 1-2
+rsi_benchmark/prepare_config.py
+  s_211ae6572a8379::t_a3f5ef995e0616 1,12,34-35,80,86-110,112-117,140-143,153-156,170-172,180-187
+  s_211ae6572a8379::t_a5b7831fe02587 41-42,50-54,64-68,188
+rsi_benchmark/how_to_run.md
+  s_211ae6572a8379::t_a5b7831fe02587 53-54
+  s_211ae6572a8379::t_a3f5ef995e0616 1,3,5,7-29,31,33,35,37,39,41,43,45,47,49-52,57-73,76,79,82,85,88-89,92,94,97-101,104,106-108,111,114,118-119,127,129,131,135-139,141,143,147-148,152,154,156,158
+rsi_benchmark/train.py
+  s_211ae6572a8379::t_a3f5ef995e0616 20,36-43,54-56,58,64,80,86,103-108,152-153,159
+rsi_benchmark/tests/test_benchmark.py
+  s_211ae6572a8379::t_a3f5ef995e0616 1-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a3bc32d7beada5a3bd9d5e21fcbf7c35f778a392",
+  "prompts": {},
+  "sessions": {
+    "s_211ae6572a8379": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ba49-793e-7211-b418-6e5da9afde4f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "sk448115 <sk448115@antgroup.com>"
+    }
+  }
+}

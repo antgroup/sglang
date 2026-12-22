@@ -1,0 +1,24 @@
+experiments/20261209_v1.4_357047238_64g_stage2_lingb_r4/submit.yaml
+  h_8fa530db24ef2e 2,8,187,191
+experiments/20261210_v1.4_357047238_16g_stage2_lingbdebug_r8/submit.yaml
+  h_8fa530db24ef2e 2,8,186,190
+scripts/submit/submit_v14_16g_lingbdebug_r8.sh
+  h_8fa530db24ef2e 13,16
+scripts/submit/submit_v14_64g_lingb_r4.sh
+  h_8fa530db24ef2e 13,16
+validation_logs/20261209_v1.4_64g_stage2_lingb_r4/static_checks.json
+  h_8fa530db24ef2e 6,161-166,305-306
+validation_logs/20261210_v1.4_16g_stage2_lingbdebug_r8/static_checks.json
+  h_8fa530db24ef2e 6,149-154,387-388
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3d3650afbb48495ce369e35c5db82876a2507443",
+  "prompts": {},
+  "humans": {
+    "h_8fa530db24ef2e": {
+      "author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

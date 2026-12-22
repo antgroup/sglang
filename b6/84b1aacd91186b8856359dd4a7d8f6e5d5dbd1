@@ -1,0 +1,22 @@
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order.py
+  s_c17a1ef0cb2088::t_62426fa5c075fa 172,194-201,265,274,347,353,375
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_recompute_order_cuda.py
+  s_c17a1ef0cb2088::t_62426fa5c075fa 37-40,166-170,191,197,201,207,209,247-251
+  s_c17a1ef0cb2088::t_d0088eac1b87a3 220,258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b684b1aacd91186b8856359dd4a7d8f6e5d5dbd1",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}
