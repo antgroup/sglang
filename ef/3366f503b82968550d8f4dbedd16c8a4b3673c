@@ -1,0 +1,33 @@
+python/sglang/srt/model_executor/model_runner.py
+  s_833dc809c71b56::t_df7068da1c608b 970-971
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_833dc809c71b56::t_df7068da1c608b 350-351,357-360
+test/registered/dcp/test_bailing_qsa_collective.py
+  s_833dc809c71b56::t_900582ef03bf84 408-409,428-429
+  s_833dc809c71b56::t_a77ff7006e37fc 346-347,353,355,398-400,406-407,410-413,430-431,436-437,441-442,449-455,458,839
+  s_833dc809c71b56::t_7914c1f939bf26 414-416,438-440,443-448,456-457
+python/sglang/srt/layers/attention/dsa/mxfp8_q_replica.py
+  s_833dc809c71b56::t_df7068da1c608b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "ef3366f503b82968550d8f4dbedd16c8a4b3673c",
+  "prompts": {},
+  "sessions": {
+    "s_833dc809c71b56": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29b93-6e1e-7702-b500-fa172acc30c9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7914c1f939bf26": 21,
+    "t_900582ef03bf84": 21,
+    "t_a77ff7006e37fc": 21,
+    "t_df7068da1c608b": 21
+  }
+}
