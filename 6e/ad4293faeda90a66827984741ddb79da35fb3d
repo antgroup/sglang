@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_c8fad000d9717b 13,854-1228
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_c8fad000d9717b 1305-1748
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  h_c8fad000d9717b 74-106
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_c8fad000d9717b 69-70,533-649
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_c8fad000d9717b 12,1230-1641
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_c8fad000d9717b 2-3,12,697-699,736-769,771-802,804-806,826
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_c8fad000d9717b 93
+python/sglang/srt/layers/attention_residual.py
+  h_c8fad000d9717b 5-6,24,27-72,1012-1084
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c8fad000d9717b 4,1478-1509,1626-1631,1633,1669-1678,1973-2009,2377,2380-2384
+python/sglang/srt/model_executor/model_runner.py
+  h_c8fad000d9717b 25,1013-1041
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 9,2398-2410,2702-2849,3055-3064
+python/sglang/srt/models/kimi_linear.py
+  h_c8fad000d9717b 5,496-502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6ead4293faeda90a66827984741ddb79da35fb3d",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

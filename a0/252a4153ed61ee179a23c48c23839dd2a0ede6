@@ -1,0 +1,22 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_c8fad000d9717b 92-97,99,101
+python/sglang/kernels/ops/attention/fla/chunk_intra.py
+  h_c8fad000d9717b 960-964,1005-1007,1022-1024,1045-1047,1071-1073,1093-1097,1265-1266,1285-1286,1288,1292
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_c8fad000d9717b 208-211,213,215-217,242,248-249,251-255
+python/sglang/srt/models/kimi_linear.py
+  h_c8fad000d9717b 612-613
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_c8fad000d9717b 600-723
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a0252a4153ed61ee179a23c48c23839dd2a0ede6",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_0a02b921a6ac65 44,385-391,407-408,491-493,555,568
+python/sglang/srt/environ.py
+  h_0a02b921a6ac65 502-503,1158
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_0a02b921a6ac65 652-679,681-724,863-871,901
+python/sglang/srt/layers/linear.py
+  h_0a02b921a6ac65 9,198-223
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0a02b921a6ac65 785,814,885,889-901,907-910
+python/sglang/srt/layers/quantization/fp8.py
+  h_0a02b921a6ac65 1041-1070
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_0a02b921a6ac65 1103-1104,1121-1125,1514-1549
+python/sglang/srt/layers/quantization/ling_attention_fp8.py
+  h_0a02b921a6ac65 1-13
+python/sglang/srt/layers/quantization/ling_humming_fp8.py
+  h_0a02b921a6ac65 1-87
+python/sglang/srt/managers/cache_controller.py
+  h_0a02b921a6ac65 803-804
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_0a02b921a6ac65 315-343
+python/sglang/srt/models/bailing_moe_v3.py
+  h_0a02b921a6ac65 38,75,243-283,542-553,1778,1852-1861,2026-2047,2055-2056
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mha.py
+  h_0a02b921a6ac65 175-183,306-321
+python/sglang/srt/models/ling_v3_dspark.py
+  h_0a02b921a6ac65 9,115-117,147,167,216,218-224,226-228,231-236,248,294
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_0a02b921a6ac65 1293-1330,1339,1416-1419,1761-1765
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_0a02b921a6ac65 46,96-97
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_0a02b921a6ac65 517
+python/sglang/srt/speculative/dspark_components/kv_only_projection.py
+  h_0a02b921a6ac65 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5c58a6e472bf3ac3d48ab743a9ceac03299189b",
+  "prompts": {},
+  "humans": {
+    "h_0a02b921a6ac65": {
+      "author": "鸣为 <mingwei@U-YH9LD70V-2258.local>"
+    }
+  }
+}

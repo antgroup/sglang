@@ -1,0 +1,36 @@
+megatron/core/parallel_state.py
+  h_693faa404bd2d9 1069-1080,1088,1096,1099-1107,2524-2526
+megatron/core/ssm/cudnn_kda_cp.py
+  h_693faa404bd2d9 62-63,206-216,347-371,375-379,418-419,424-426,429,433-447,465-466,497-498,507-538,558-559,587-588,601-602,627-628,697-698,734-735,790-791,808-809,869-870
+megatron/core/ssm/kda.py
+  h_693faa404bd2d9 545-549,555-560,574,597-608,837,840-841,865,1120-1122,1126,1128-1174,1178,1186,1189-1191,1212,1215,1520-1530,1541-1542,1544-1547,1575-1576
+megatron/core/ssm/kda_cp_halo.py
+  h_693faa404bd2d9 1,3,5,8,15-18,26-122,125-146,148,153,165,209-244,295,319
+megatron/core/ssm/kda_cp_state.py
+  h_693faa404bd2d9 1-367
+megatron/core/ssm/kda_cp_state_8rail.py
+  h_693faa404bd2d9 1-124
+megatron/core/ssm/kda_cp_state_8rail_kernels.py
+  h_693faa404bd2d9 1-207
+megatron/core/ssm/kda_opt.py
+  h_693faa404bd2d9 7-9,76-82
+megatron/core/transformer/transformer_config.py
+  h_693faa404bd2d9 544-545,1854-1858
+tests/unit_tests/ssm/test_cudnn_kda_cp_boundaries.py
+  h_693faa404bd2d9 329-330,574-894
+tests/unit_tests/ssm/test_kda_cp_state_8rail.py
+  h_693faa404bd2d9 1-361
+tests/unit_tests/ssm/verify_pr3_8rail_8gpu.py
+  h_693faa404bd2d9 1-475
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "57c9489643deccb4eeb8ca55934776029051bc9b",
+  "prompts": {},
+  "humans": {
+    "h_693faa404bd2d9": {
+      "author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

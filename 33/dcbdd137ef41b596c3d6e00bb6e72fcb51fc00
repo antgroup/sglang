@@ -1,0 +1,42 @@
+python/sglang/srt/models/deepseek_v4.py
+  s_907bf771064a6b::t_3d1d4048ef054f 2010-2029,2415-2430
+  s_907bf771064a6b::t_45b742f0d1243e 2431
+python/sglang/srt/models/deepseek_v2.py
+  s_907bf771064a6b::t_3d1d4048ef054f 97,1145-1152,1358-1365,1369,1374,2268-2270,2290
+python/sglang/kernels/ops/quantization/h20_qnorm1280.py
+  s_907bf771064a6b::t_3d1d4048ef054f 1-48
+python/sglang/srt/environ.py
+  s_907bf771064a6b::t_3d1d4048ef054f 704-706
+python/sglang/srt/models/deepseek_v4_boundary.py
+  s_907bf771064a6b::t_3d1d4048ef054f 220,223-236
+  s_907bf771064a6b::t_bed2932d7a69dd 237
+python/sglang/kernels/jit/csrc/deepseek_v4/h20_qnorm1280.cuh
+  s_907bf771064a6b::t_3d1d4048ef054f 1-134
+test/registered/kernels/ops/quantization/test_h20_qnorm1280.py
+  s_907bf771064a6b::t_5f8620e7d4a697 52-54,68-70
+  s_907bf771064a6b::t_3d1d4048ef054f 1-51,55-67,71-75
+test/registered/unit/models/test_dsv41_h20_verify_inputs.py
+  s_907bf771064a6b::t_3d1d4048ef054f 1-9,11-124
+  s_907bf771064a6b::t_57b30d937604b1 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "33dcbdd137ef41b596c3d6e00bb6e72fcb51fc00",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3d1d4048ef054f": 498,
+    "t_57b30d937604b1": 498,
+    "t_5f8620e7d4a697": 498
+  }
+}

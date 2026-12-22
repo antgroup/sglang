@@ -1,0 +1,34 @@
+tests/unit_tests/transformer/test_dspark_gate_conv_parallel.py
+  s_154f826947f6a5::t_01a66fc8556aaf 110-113
+  s_154f826947f6a5::t_596b325c8b68da 98-109,114-119
+tests/unit_tests/transformer/test_dspark_gate_conv.py
+  s_154f826947f6a5::t_71039997f29a33 119-169
+  s_154f826947f6a5::t_596b325c8b68da 684,712-713,716,720-721,744-746
+megatron/core/transformer/transformer_config.py
+  s_154f826947f6a5::t_1b748d13049f40 107-109
+megatron/training/arguments.py
+  s_154f826947f6a5::t_1b748d13049f40 1941-1942
+megatron/training/checkpointing.py
+  s_154f826947f6a5::t_11a2ae96668445 1899
+  s_154f826947f6a5::t_dd672614624ad8 1902,1915-1919,1931,1935,1937,1941
+megatron/core/transformer/dspark/gate_conv.py
+  s_154f826947f6a5::t_1b748d13049f40 5-6,25-33,48,64,66-75,77-82,85-91,135-136,139,198,200-201,208-212,214-217,219-220,233-236
+  s_154f826947f6a5::t_11a2ae96668445 23-24,34-47,49-63,65,83-84,218
+  s_154f826947f6a5::t_71039997f29a33 76,137-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d778541b596e119d79a63b297c7b9c679c838c97",
+  "prompts": {},
+  "sessions": {
+    "s_154f826947f6a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216c2-7b24-7fa0-8772-d94ce24db67a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "司翁 <siweng.syj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+megatron/training/w4a8_bf16_probe.py
+  s_ebbb1872932982::t_92f135e6f13cda 217-225
+  s_ebbb1872932982::t_e0c16ea44e2c66 1-49,51-190,192-216,226-333
+  s_ebbb1872932982::t_85ce2969ae4fd0 50
+  s_ebbb1872932982::t_5e124e129e8bab 191
+megatron/core/pipeline_parallel/schedules.py
+  s_ebbb1872932982::t_7cdc75e0b71c52 118-125
+megatron/core/quant_control.py
+  s_ebbb1872932982::t_a8e879e078d8d8 28,36-51
+  s_ebbb1872932982::t_0c89eeda527bfc 52-53
+megatron/core/extensions/transformer_engine.py
+  s_ebbb1872932982::t_48006790f09884 1440-1443
+  s_ebbb1872932982::t_f85f1f60332a8e 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bd9e4e3dc8e97962c949075af8cd9cafa9354129",
+  "prompts": {},
+  "sessions": {
+    "s_ebbb1872932982": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "0cf1512f-1fc8-4e2e-bc6c-c083df223bc1",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "鑫合 <jiangxiaowen.jxw@antgroup.com>"
+    }
+  }
+}

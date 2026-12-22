@@ -1,0 +1,23 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c8fad000d9717b 540,1539-1541,1667,2093,2444,2502-2504
+python/sglang/srt/runtime_context.py
+  h_c8fad000d9717b 512,533
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 1455,2417,3074,4880-4883,4929,4935
+python/sglang/srt/model_executor/model_runner.py
+  h_c8fad000d9717b 1035-1039,1041,1043-1044,1049-1053,1058
+test/registered/kernels/ops/moe/test_bailing_prefill_attnres_moe_fused.py
+  h_c8fad000d9717b 1-82,85-136,138-145,148,150,152,154,158-194,196-204,206,220-221,226-256,261-282,287-330
+  h_c8fad000d9717b 83-84,137,146-147,149,151,153,155-157,195,205,207-219,222-225,257-260,283-286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "30a41d23873a5eeab6cfa6719b0465ffcffd859b",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

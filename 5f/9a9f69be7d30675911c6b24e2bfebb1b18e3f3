@@ -1,0 +1,63 @@
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  s_e5916a8aabdb5a::t_b573d86b708ab8 135-137,157-158,165-166
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_e5916a8aabdb5a::t_b573d86b708ab8 169-170,206-207
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_e5916a8aabdb5a::t_70a34522889704 3751-3752
+  s_e5916a8aabdb5a::t_b573d86b708ab8 860,4242-4244
+  s_e5916a8aabdb5a::t_06af0f7e37ae70 776-798,800-841
+  s_e5916a8aabdb5a::t_28815a083bb2ec 799
+test/registered/unit/layers/test_ling_csa_backends.py
+  s_e5916a8aabdb5a::t_e89ba28c865046 678-695
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  s_e5916a8aabdb5a::t_b573d86b708ab8 310-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "5f9a9f69be7d30675911c6b24e2bfebb1b18e3f3",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02b00e7d19d78f": 163,
+    "t_0301a9585d9a4f": 163,
+    "t_06af0f7e37ae70": 163,
+    "t_080393757bd5e2": 163,
+    "t_156a33657fcd98": 162,
+    "t_28815a083bb2ec": 163,
+    "t_2fda5d931bba11": 163,
+    "t_39b77fe3238fdd": 163,
+    "t_45caea0b8782bc": 163,
+    "t_49d0737a1fbd0d": 163,
+    "t_4cc73d4a1fe599": 163,
+    "t_5c679f8cb53059": 163,
+    "t_70a34522889704": 163,
+    "t_718ff771480e08": 163,
+    "t_816de3a512f998": 163,
+    "t_87442b205eb5fb": 163,
+    "t_8956984fd3ef4d": 163,
+    "t_925a47e6ab8c4a": 163,
+    "t_9486977ae135b9": 163,
+    "t_96a63b1f92c097": 162,
+    "t_9f83c88aa5d6be": 163,
+    "t_a191221a2cc67f": 163,
+    "t_a2b84b95b4e26c": 163,
+    "t_b573d86b708ab8": 163,
+    "t_b82ad750f06b59": 163,
+    "t_bd355fc1ff35f5": 163,
+    "t_c45e5616f1ad8e": 163,
+    "t_daaa2b7e1cf3a8": 163,
+    "t_ddf87ed91bba77": 163,
+    "t_e89ba28c865046": 163,
+    "t_fc84a6f75d9053": 162
+  }
+}

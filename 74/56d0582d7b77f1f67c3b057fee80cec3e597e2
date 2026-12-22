@@ -1,0 +1,29 @@
+test/manual/speculative/test_ling_verify_topk_sm90.py
+  s_e5916a8aabdb5a::t_db9180fb718979 1-108
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  s_e5916a8aabdb5a::t_a4db8e02a7995d 14,94,105-111
+python/sglang/srt/environ.py
+  s_e5916a8aabdb5a::t_a4db8e02a7995d 523-524
+python/sglang/srt/speculative/ling_verify_topk.py
+  s_e5916a8aabdb5a::t_a4db8e02a7995d 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7456d0582d7b77f1f67c3b057fee80cec3e597e2",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a4db8e02a7995d": 38,
+    "t_db9180fb718979": 38
+  }
+}

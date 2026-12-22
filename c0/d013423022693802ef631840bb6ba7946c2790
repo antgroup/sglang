@@ -1,0 +1,33 @@
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_dc5f47692d0dfc::t_5d601e71e11896 39,375-385,1268-1271,1375-1380,1645-1649
+python/sglang/srt/speculative/dflash_info.py
+  s_dc5f47692d0dfc::t_603b1e04bf17e5 3,19,39,50-52,67-68,123-126
+python/sglang/srt/speculative/dflash_tree/verify.py
+  s_dc5f47692d0dfc::t_c528e79371d77f 1-95
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_dc5f47692d0dfc::t_8be9aca19d8133 219,226-227,229,233-235,245-246,286-288,341,584-585,616-624,633,635,1769,2068-2070,2239-2244,2248,2259,2262-2263,2286-2290,2292,2300,2331-2347,2431-2454,2478,2481-2482,2493-2494,2498
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_dc5f47692d0dfc::t_8e871170d63836 328,333-334
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_dc5f47692d0dfc::t_457f5d49384d76 1-159
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_db7ec08135fc0e 9,1449-1456
+python/sglang/srt/speculative/dflash_tree/config.py
+  s_dc5f47692d0dfc::t_5db6b92d6b94f3 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c0d013423022693802ef631840bb6ba7946c2790",
+  "prompts": {},
+  "sessions": {
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}
