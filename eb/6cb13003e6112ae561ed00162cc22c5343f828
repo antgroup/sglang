@@ -1,0 +1,36 @@
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1c061c07072f6a 366
+python/sglang/srt/layers/attention/flashinfer_backend.py
+  h_1c061c07072f6a 527
+python/sglang/srt/layers/logits_processor.py
+  h_1c061c07072f6a 392,965
+python/sglang/srt/layers/logprob_processor.py
+  h_1c061c07072f6a 364
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1c061c07072f6a 990,1509
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1c061c07072f6a 216,2488,2588,5409,5452-5457
+python/sglang/srt/models/dspark.py
+  h_1c061c07072f6a 45
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_1c061c07072f6a 227
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1c061c07072f6a 265,1115-1116
+python/sglang/srt/utils/allocator_cache.py
+  h_1c061c07072f6a 42-47,56-61
+test/registered/unit/models/test_bailing_dspark_0ulp_a2a.py
+  h_1c061c07072f6a 1,267,271-273,276
+test/registered/unit/models/test_bailing_dspark_verify.py
+  h_1c061c07072f6a 81-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "eb6cb13003e6112ae561ed00162cc22c5343f828",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

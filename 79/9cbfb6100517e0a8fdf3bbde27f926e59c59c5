@@ -1,0 +1,57 @@
+test/registered/unit/layers/attention/test_kda_idle_verify.py
+  s_e4f6b4e83692e9::t_9c170d772a6758 8-11,20-23,26-30
+  s_e4f6b4e83692e9::t_06335e5123c046 24-25
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_4aef9d69c6e9a2 3878-3884,3889-3894,3997-4002
+  s_e4f6b4e83692e9::t_36612ee78c7f9b 3885-3888
+  s_be1db62cd409ad::t_d853eed1492ebb 4003
+python/sglang/srt/managers/scheduler_components/dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_9c170d772a6758 249,266,279,424
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_3bab66853237e0 247,255,265,268-279,291,306-308,310-325,327-334,338,347
+  s_e4f6b4e83692e9::t_a51a9d41bce3d5 204-216,224,289
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_9c170d772a6758 432-442,496
+test/registered/unit/layers/moe/test_ling_tp8_moe_rows.py
+  s_e4f6b4e83692e9::t_36612ee78c7f9b 5,8,18,21,28-58,62-69,73
+  s_e4f6b4e83692e9::t_06335e5123c046 19-20,22-27,59-61,70-72
+test/registered/unit/spec/test_dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_9c170d772a6758 575-582,585,587-588,590-592,595-601,608
+  s_e4f6b4e83692e9::t_36612ee78c7f9b 583-584,586
+  s_e4f6b4e83692e9::t_2f330ce85ff09c 589,593-594
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_e4f6b4e83692e9::t_4aef9d69c6e9a2 510-511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "799cbfb6100517e0a8fdf3bbde27f926e59c59c5",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06335e5123c046": 3015,
+    "t_2f330ce85ff09c": 3015,
+    "t_36612ee78c7f9b": 3015,
+    "t_3bab66853237e0": 3015,
+    "t_4aef9d69c6e9a2": 3015,
+    "t_9c170d772a6758": 3015,
+    "t_a51a9d41bce3d5": 3015
+  }
+}

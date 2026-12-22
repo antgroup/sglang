@@ -1,0 +1,35 @@
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_0cf167466956e0::t_9b38e775751d1d 278-303,1335-1339,1438
+python/sglang/srt/managers/tokenizer_manager.py
+  s_0cf167466956e0::t_9b38e775751d1d 1869-1874
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_0cf167466956e0::t_2a4003b63a73dc 1070-1120
+python/sglang/srt/managers/io_struct.py
+  s_0cf167466956e0::t_9b38e775751d1d 357-358,1222
+python/sglang/srt/environ.py
+  s_0cf167466956e0::t_9b38e775751d1d 976-977
+test/registered/unit/disaggregation/test_glm_prefill_probe.py
+  s_0cf167466956e0::t_bcf52a747eeb4c 405-422
+  s_0cf167466956e0::t_2a4003b63a73dc 45,387-404,423-430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "09505137f73db924427e55dc9ecdb93c34af4758",
+  "prompts": {},
+  "sessions": {
+    "s_0cf167466956e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28888-0a84-72b3-ac35-1beb0d97999e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a4003b63a73dc": 22,
+    "t_9b38e775751d1d": 22,
+    "t_bcf52a747eeb4c": 22
+  }
+}
