@@ -1,0 +1,32 @@
+test/registered/unit/layers/test_ling_csa_attention_guards.py
+  s_15f8448037f6d1::t_f8ada010986066 208,239,436,438,467
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_15f8448037f6d1::t_f7e0ce493a6897 38-41,43,1458-1516
+  s_cb6fb482926573::t_26b3aea933fc38 1517-1518
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_15f8448037f6d1::t_f7e0ce493a6897 3061-3063,3065-3067,3073-3077
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9701eebc1bcc0f6f1c11bf1041f091f51a848dd6",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_cb6fb482926573": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2778f-bbfb-7033-8734-0f5b9cfd3a21",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+python/sglang/srt/disaggregation/prefill.py
+  h_f252eadf5e9832 846-849,1039-1042
+python/sglang/srt/environ.py
+  h_f252eadf5e9832 974-982
+python/sglang/srt/managers/cache_controller.py
+  h_f252eadf5e9832 138,145-149,193-194,198-201,208,275-276,1326-1333
+python/sglang/srt/managers/scheduler.py
+  h_f252eadf5e9832 2260-2263,2331-2334,5577-5591,6319-6329
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  h_f252eadf5e9832 509-515
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  h_f252eadf5e9832 856-863
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  h_f252eadf5e9832 18,780-938,1397-1400,1452-1461,1469
+python/sglang/srt/mem_cache/l2_transfer.py
+  h_f252eadf5e9832 162-171,192-196,217-223,225-229
+python/sglang/srt/mem_cache/pool_host/mamba.py
+  h_f252eadf5e9832 811-865,869-875
+python/sglang/srt/mem_cache/rust_tree_core/adapter.py
+  h_f252eadf5e9832 47,215-216,626-633,810,823,833,848,862-867,1030,1039,1141,1143,1150-1202
+python/sglang/srt/mem_cache/unified_cache/cache_action.py
+  h_f252eadf5e9832 90-98
+python/sglang/srt/mem_cache/unified_cache/components/base.py
+  h_f252eadf5e9832 477-480
+python/sglang/srt/mem_cache/unified_cache/components/mamba.py
+  h_f252eadf5e9832 10,33,52,124-130,134-356,358-359,415-416,433-434,437-440,724,733,767,817-826,830-839,844,915-917,923,926,941-950,984,990-993,1715-1718,1812-2049,2053-2080,2094-2098,2160-2167,2171-2177,2182-2186
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  h_f252eadf5e9832 160-166,462-472,614-615,2023-2024,2033-2042,2066-2068,2171-2173,2248-2250,2402-2414,2686-2699,3057-3058,3178-3180,3182-3323,3339,3350-3351
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core_interface.py
+  h_f252eadf5e9832 62,71,75,623,626-627,655,660-726
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_f252eadf5e9832 16,20,207-211,221-247,291,439-441,572-574,576,584-607,780-832,897-907,986-995,1096-1112,1295-1314,1357-1382,1473-1475,1512-1514,1516-1524,1566-1572,2421-2448,3561-3565,3570,3612-3622,5279-5295,5349,5396-5398,5422-5424,5457-5460,5464-5468,5479-5480,5488-5492,5516-5520,5611-6572,6695-6702,6765,7020-7022,7047-7057
+python/sglang/srt/observability/metrics_collector.py
+  h_f252eadf5e9832 2964-2993,2997-3009,3175-3194
+rust/sglang-radix-tree/src/cache_action.rs
+  h_f252eadf5e9832 96-103,163
+rust/sglang-radix-tree/src/components/mamba.rs
+  h_f252eadf5e9832 10-12,33-37,63-65,73-183,364,368-371,473-673,675-677,696-697,711-712,719-721,853,861,896,960-978,986,1069,1074-1080,1083,1087,1103-1108,1356-1369,1466-1593,1596-1768,1787-1789
+rust/sglang-radix-tree/src/components/mod.rs
+  h_f252eadf5e9832 115-121,130-188,583-619
+rust/sglang-radix-tree/src/node.rs
+  h_f252eadf5e9832 192-198,442-443,474-475
+rust/sglang-radix-tree/src/python_bindings.rs
+  h_f252eadf5e9832 412-413,440-441,450-451,471-472,492-493,821,835,857,1475,1517,1541,1738,1741-1745,1753-1876,2155,2193,2197-2198,3330,3335,3337-3445,3671
+rust/sglang-radix-tree/src/python_bindings/cache_action.rs
+  h_f252eadf5e9832 6-7,54-60
+rust/sglang-radix-tree/src/tests/components/mamba.rs
+  h_f252eadf5e9832 2-4,2218-2730
+rust/sglang-radix-tree/src/unified_tree_core.rs
+  h_f252eadf5e9832 570-575,602-603,621-623,638,656-657,1063,1116,1383,1391-1392,2840,2893,2904-2907,2983,3003-3006,3175,3185-3188,3195-3198,3211-3214,3406,3507,3515-3518,3925-3927,4473-4482,4485,4488,4492-4500,4516-4518,4541-4725
+test/registered/unit/managers/test_disagg_idle_step_counters.py
+  h_f252eadf5e9832 10,126-131,489,496-498,531-536,631
+test/registered/unit/managers/test_scheduler_weight_version_tracking.py
+  h_f252eadf5e9832 24,722-741
+test/registered/unit/mem_cache/test_mamba_phase2_zero_sync_prewrite.py
+  h_f252eadf5e9832 1-2093
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "52d15cafd4204775693b43496b742b2d8de040bd",
+  "prompts": {},
+  "humans": {
+    "h_f252eadf5e9832": {
+      "author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

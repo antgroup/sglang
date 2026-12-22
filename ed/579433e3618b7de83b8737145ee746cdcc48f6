@@ -1,0 +1,48 @@
+megatron/core/comm/__init__.py
+  h_283ce2169356b7 1-85
+megatron/core/comm/bootstrap.py
+  h_283ce2169356b7 1-160
+megatron/core/comm/groups.py
+  h_283ce2169356b7 1-271
+megatron/core/comm/sm_budget.py
+  h_283ce2169356b7 1-257
+megatron/core/comm/streams.py
+  h_283ce2169356b7 1-176
+megatron/core/comm/topology.py
+  h_283ce2169356b7 1-221
+megatron/core/distributed/param_and_grad_buffer.py
+  h_283ce2169356b7 70-75
+megatron/core/extensions/transformer_engine.py
+  h_283ce2169356b7 778-780
+megatron/core/parallel_state.py
+  h_283ce2169356b7 14-17,165-166,168-175,262-263,272,274-286,1546,1562,2666-2673
+megatron/core/pipeline_parallel/encoder_comm/p2p.py
+  h_283ce2169356b7 379-387
+megatron/core/pipeline_parallel/p2p_communication.py
+  h_283ce2169356b7 382-391,393-394,402,404,406-432,440,442,469,472-474,476,478-482,484-485,487-530
+megatron/core/pipeline_parallel/packet_shared_pools.py
+  h_283ce2169356b7 260-261,263-266
+megatron/core/pipeline_parallel/symmetric_p2p.py
+  h_283ce2169356b7 22-23,90,133,186,195-200,479-480,494
+megatron/core/transformer/moe/fused_a2a.py
+  h_283ce2169356b7 21-23,33,90,93-95,98-101,324,714
+megatron/core/transformer/moe/fused_moe_transport.py
+  h_283ce2169356b7 169,172,184
+megatron/core/transformer/moe/token_dispatcher.py
+  h_283ce2169356b7 583-585,1312-1314,1358-1360,1368-1369,1583-1587,2025-2028
+tests/unit_tests/comm/__init__.py
+  h_283ce2169356b7 1
+tests/unit_tests/comm/test_comm_infra.py
+  h_283ce2169356b7 1-403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ed579433e3618b7de83b8737145ee746cdcc48f6",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

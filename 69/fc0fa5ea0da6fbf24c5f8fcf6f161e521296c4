@@ -1,0 +1,31 @@
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  s_c050a148f13520::t_72d1863c20fefb 258-278
+  s_c050a148f13520::t_bb6787625bde72 8
+python/sglang/srt/server_args.py
+  s_c050a148f13520::t_0930d9392f64cf 4788,4807-4821,4824
+  s_c050a148f13520::t_6c961ec9067117 4787,4792,4822-4823,4825
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_c050a148f13520::t_33c18082685e5e 448,450-451
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_c050a148f13520::t_33c18082685e5e 2166
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  s_c050a148f13520::t_33c18082685e5e 254-255,289-298
+test/registered/unit/spec/test_pipeline_dspark_worker.py
+  s_c050a148f13520::t_33c18082685e5e 67-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69fc0fa5ea0da6fbf24c5f8fcf6f161e521296c4",
+  "prompts": {},
+  "sessions": {
+    "s_c050a148f13520": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2077d-a48a-73d1-be2a-e32c8cf822e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  }
+}

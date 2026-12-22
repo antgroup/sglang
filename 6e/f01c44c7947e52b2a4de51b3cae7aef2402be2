@@ -1,0 +1,25 @@
+python/sglang/srt/arg_groups/overrides.py
+  s_b8bd3bef13bd41::t_d86500e83223e9 2750,2768,2772-2773
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_b8bd3bef13bd41::t_c4f38ff24e13e1 368-371,409,650,937,1478,1640-1641,1854,1947
+python/sglang/srt/models/bailing_moe_v3.py
+  s_b8bd3bef13bd41::t_293ad67f00c9e4 1005-1011,1502-1508,1511-1513,1561,2281,5423-5427
+test/registered/quant/test_asys_mixed_quant.py
+  s_b8bd3bef13bd41::t_e2c4af874027fc 34-37,174-182,189-192,203,206-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6ef01c44c7947e52b2a4de51b3cae7aef2402be2",
+  "prompts": {},
+  "sessions": {
+    "s_b8bd3bef13bd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f9c-bc98-7751-96bb-9f4dd72d59cf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  }
+}

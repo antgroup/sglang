@@ -1,0 +1,90 @@
+megatron/core/comm/__init__.py
+  h_283ce2169356b7 8,11-13,80,93-95
+megatron/core/comm/bootstrap.py
+  h_283ce2169356b7 18-45,67-69,118-160,163,166-168
+megatron/core/comm/sm_budget.py
+  h_283ce2169356b7 51-59,157-164
+megatron/core/comm/streams.py
+  h_283ce2169356b7 2,50-51,53,60,77,94
+megatron/core/comm/window.py
+  h_283ce2169356b7 111,122,370-372,374
+megatron/core/contracts.py
+  h_283ce2169356b7 15
+megatron/core/dist_checkpointing/strategies/two_stage.py
+  h_283ce2169356b7 155-157,159-167
+megatron/core/distributed/distributed_data_parallel.py
+  h_283ce2169356b7 574-577
+megatron/core/distributed/distributed_data_parallel_config.py
+  h_283ce2169356b7 75-76
+megatron/core/distributed/param_and_grad_buffer.py
+  h_283ce2169356b7 3,6,176,179,181-182,184-328,342,346,357-359,363-402,405-460,544-545,611,615,621-626,666,675-678,688,690,693,695-696,699-703,706,709-715,718,722-725,735-738,745,747,749
+megatron/core/memory/ledger.py
+  h_283ce2169356b7 535-537,540-543,547,549,594-595
+megatron/core/optimizer/layer_wise_optimizer.py
+  h_283ce2169356b7 24,95-96,102,104-111,223,231-232,245-246,251-255,270-271,275,277-279,282-284,289,292,297-298,301,305,312,315-318,322,340-342,345-400,418-422,424-426,428-430,449-468,475-477
+megatron/core/optimizer/optimizer.py
+  h_283ce2169356b7 197,200-205,222,225-227,231
+megatron/core/optimizer/vision_dp_owner.py
+  h_283ce2169356b7 15-16,42-44,200-204
+megatron/core/optimizer/vision_param_buckets.py
+  h_283ce2169356b7 54,94
+megatron/core/parallel_state.py
+  h_283ce2169356b7 203-206,209,213-218,220-223,225-226,590-591,1349-1376,1383-1425,2583-2586
+megatron/core/pipeline_parallel/dt_async_forward.py
+  h_283ce2169356b7 113-114,117,121-130
+megatron/core/pipeline_parallel/encoder_comm/multi_pp.py
+  h_283ce2169356b7 18-19,24-32,102-109,121-130,134-149,153-162,165-177,179-202,205
+megatron/core/pipeline_parallel/encoder_comm/p2p.py
+  h_283ce2169356b7 5,16-17,50,159,167,173-184,188-200,300,417
+megatron/core/pipeline_parallel/encoder_comm/window.py
+  h_283ce2169356b7 12,20-22,658,689-690,694,698-702,725-729,731-735,753-754,805,811,813-818,834,868-875,879,887-889,891-892,894-895
+megatron/core/pipeline_parallel/p2p_communication.py
+  h_283ce2169356b7 336,344,346-356,359,367-386,388-389,391-398,416-430,432,438-473,476
+megatron/core/transformer/attention.py
+  h_283ce2169356b7 1778-1780
+megatron/core/transformer/moe/fused_a2a.py
+  h_283ce2169356b7 8,59-116,148-160,162-163,184,198-199,290,302,304-305
+megatron/core/transformer/moe/fused_moe_expert.py
+  h_283ce2169356b7 74-85,748,752,760-761,772,774-775,839-844,855-856,1481-1486,1492-1493,1495,1499,1501
+megatron/training/arguments.py
+  h_283ce2169356b7 90-93,96,98,107-108,527-601,938,940-943,945,3704-3706,3764
+megatron/training/initialize.py
+  h_283ce2169356b7 584-587,647-657
+megatron/training/training.py
+  h_283ce2169356b7 1893-1896,2283-2289
+tests/standalone/test_encoder_torch_window_backend_cpu.py
+  h_283ce2169356b7 1,3,7-8,10-11,13-146
+tests/unit_tests/comm/test_comm_infra.py
+  h_283ce2169356b7 51-53,69-74,135,145,148-151,155-160,214-335
+tests/unit_tests/comm/test_window_service.py
+  h_283ce2169356b7 60-66,80-98
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  h_283ce2169356b7 282,286
+tests/unit_tests/distributed/test_layerwise_param_gather_memory.py
+  h_283ce2169356b7 1,4,11-13,17,28-41,44-51,53-60,63-64,70,78,82,96-99,103-110,112-114,116,118-151,154-157,160-161,164-167,169,171-189,191-192,195-198,201,203-208,211-213,215-217,219-220,222-296,298-366,370,373-377,380-383,392-399,402-469,471-475
+tests/unit_tests/distributed/test_separated_encoder_param_sync.py
+  h_283ce2169356b7 13-14,17,36-37,49-52,61-62,100-105,107,110,151-154,180
+tests/unit_tests/distributed/test_single_vision_param_buckets.py
+  h_283ce2169356b7 43-44,79
+tests/unit_tests/memory/test_memory_ledger.py
+  h_283ce2169356b7 11,90-91,96,123-124,126-128,137
+tests/unit_tests/memory/test_memory_timeline.py
+  h_283ce2169356b7 11-16,96-123
+tests/unit_tests/memory/test_tombstone_wgrad.py
+  h_283ce2169356b7 1,5-6,16-17,29-42,83-142,145-149,153,155-164,166-170
+tests/unit_tests/pipeline_parallel/test_bootstrap_communicators.py
+  h_283ce2169356b7 154,164-165,310,324-325,533,549-550
+tests/unit_tests/transformer/moe/test_deepep_timeout.py
+  h_283ce2169356b7 43-46,66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ce8d859477431b705206ccefc54dcf643f2203e1",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

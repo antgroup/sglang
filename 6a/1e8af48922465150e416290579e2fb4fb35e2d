@@ -1,0 +1,59 @@
+python/sglang/srt/arg_groups/field_order.py
+  s_b33122948828d3::t_fff21a5ff9e505 575
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_b33122948828d3::t_fff21a5ff9e505 7,113,1251-1264,1348-1349,1371-1376,1856,2487,2557,2618,3599-3600,3729-3730,3733-3734,3739,3741,4147,4166,4212-4214,4222-4229,4241,4449,4506-4507,4509-4511,4517-4526,4552-4556
+  s_b33122948828d3::t_13c949ffcb5479 3673-3674
+  s_b33122948828d3::t_36f372cda4de4e 3650-3656,3731-3732,3735-3738,3740
+python/sglang/srt/models/deepseek_v4.py
+  s_b33122948828d3::t_fff21a5ff9e505 83,85,1023,1043-1046,1361-1366,2692-2715,2728-2733,2795-2798,2848,2872,2879-2882,2894-2899,3047-3050,3060,3070-3071,4373-4381
+  s_b33122948828d3::t_13c949ffcb5479 3016-3022
+test/registered/unit/layers/test_dsv41_cp_decode_dp.py
+  s_b33122948828d3::t_13c949ffcb5479 182,185,187-190,195,198,271,274-275,278-279,282-283,286,297
+  s_b33122948828d3::t_36f372cda4de4e 58-166
+  s_b33122948828d3::t_1a6fe5e850941a 55-57
+  s_b33122948828d3::t_dde4865de7d41a 167-169,179-181
+  s_b33122948828d3::t_d0bb7d47dd32e6 183-184
+  s_b33122948828d3::t_a5f62d3f546862 186
+  s_b33122948828d3::t_f56f2c7018a3cf 191-194
+  s_b33122948828d3::t_e27c1029d1283b 196-197
+  s_b33122948828d3::t_235b3aacbbf555 199-201,268-270
+  s_b33122948828d3::t_fe1b41dce7a0e0 272-273
+  s_b33122948828d3::t_e566bc0d3c4c73 276-277
+  s_b33122948828d3::t_0bff2957e5fc07 280-281
+  s_b33122948828d3::t_6ba89b67336941 284-285
+  s_b33122948828d3::t_ce90f248b5739f 287-289,294-296
+  s_b33122948828d3::t_9fe4a53c548124 298-300
+python/sglang/srt/arg_groups/model_hook.py
+  s_b33122948828d3::t_fff21a5ff9e505 199-225
+test/registered/unit/layers/test_dsv41_torch_cp_indexer.py
+  s_96fd01fde03dbf::t_b6a4de8e3edab5 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6a1e8af48922465150e416290579e2fb4fb35e2d",
+  "prompts": {},
+  "sessions": {
+    "s_96fd01fde03dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cd1-d180-7e43-aa4d-9159e490b90a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    },
+    "s_b33122948828d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15814-6857-7390-bcd0-0974a07af080",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_13c949ffcb5479": 22,
+    "t_36f372cda4de4e": 22,
+    "t_fff21a5ff9e505": 22
+  }
+}

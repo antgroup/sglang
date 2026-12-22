@@ -1,0 +1,110 @@
+docker/ant/precompile_gluon_cache.py
+  s_258f67c34749ff::t_b3a7fdd8e8f013 230-231,340,350,377-384,399-401,466-467,564-565,590-597,602-604,622-624,634-637
+  s_258f67c34749ff::t_0e19b7acac24d7 325-329,408,463-464
+  s_258f67c34749ff::t_7274088c66a4f8 465,468,529-532
+  s_258f67c34749ff::t_8d9a04d483b85e 2,12,14,16,20,25-26,28,31-56,100,107,110,139-166,169,177,182,194-197,201,223-229,232-238,271,277-279,287,305-307,310,314,317,323-324,330,344,356
+  s_258f67c34749ff::t_d2c52d08bb222f 360-376,385-398,402-407,409-412,415,418,425-427,429,442-462,469,472,485,491-493,495-501,503-516,525,533,538-542,548-563,567-568,570-574,576-579,581-582,586-589,619,630-631,639-646
+  s_3a6e41cf133dc8::t_2e18a4e840b753 331
+test/registered/unit/layers/moe/test_gluon_glm53_push.py
+  s_258f67c34749ff::t_537526b64bcb98 1-8,12-41
+  s_258f67c34749ff::t_534bf808f0d69b 9-11
+python/sglang/srt/arg_groups/mega_moe_hook.py
+  s_258f67c34749ff::t_537526b64bcb98 382-390
+python/sglang/kernels/ops/moe/mega_moe_gluon_w4afp8_plan.py
+  s_258f67c34749ff::t_537526b64bcb98 1-12,14-20,25-26,28-121,124-145
+  s_258f67c34749ff::t_c7bdc9cc487703 13,21-24,27
+  s_258f67c34749ff::t_1154bff37e0afb 122-123
+test/registered/unit/layers/moe/test_gluon_glm53_placement.py
+  s_258f67c34749ff::t_534bf808f0d69b 11-13
+  s_258f67c34749ff::t_537526b64bcb98 1-10,14-89
+python/sglang/kernels/ops/moe/mega_moe_gluon_w4afp8.py
+  s_258f67c34749ff::t_c7bdc9cc487703 2575,3307
+  s_258f67c34749ff::t_537526b64bcb98 51,69-71,177,195,395-396,595,626-627,2236-2241,2243,2576-2704,2729-2733,2754,2785-2817,2825-2830,2833-2834,2837,2844,2847,2853-2858,2861-2862,2865,2872,2875,2911-2971,2994-2998,3048-3090,3100-3113,3115-3140,3142-3146,3189-3200,3202-3213,3220-3304,3397-3405,3408-3416,3621-3625,3786-3790,3816-3820
+python/sglang/srt/layers/moe/mega_moe_gluon_migration.py
+  s_258f67c34749ff::t_537526b64bcb98 1-235
+docker/ant/aci/sglang_auto.aci.yml
+  s_258f67c34749ff::t_9191d420dcc499 314,316,319
+python/sglang/srt/model_executor/model_runner_components/mega_moe_gluon_setup.py
+  s_258f67c34749ff::t_537526b64bcb98 88-90,97-108,115-116,158,160-162,178,195,197-204
+python/sglang/srt/eplb/glm53_gluon_placement.py
+  s_258f67c34749ff::t_537526b64bcb98 1-116
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  s_258f67c34749ff::t_537526b64bcb98 18,20,29-30,105-107,213-214,221-230,241,261-262,264,267-277,291,332-339,353-354,363,373-377,438,446-447,454,500-599,602-609
+python/sglang/srt/layers/quantization/gluon_w4afp8_moe.py
+  s_258f67c34749ff::t_537526b64bcb98 56,112-114,125
+docker/ant/generate_fast_auto.py
+  s_258f67c34749ff::t_534bf808f0d69b 176-189
+test/registered/unit/layers/moe/test_gluon_cache.py
+  s_258f67c34749ff::t_1154bff37e0afb 55,63-64,67,172,179,181,184,199,201,714-718
+  s_258f67c34749ff::t_747c91ad6c5ed0 433-444,446-448,452,457-478,481-494,498,502-525,528,531,533,535-537,540-546,548-564,570-583,587-588,590,592-626
+  s_258f67c34749ff::t_7274088c66a4f8 547
+  s_258f67c34749ff::t_b3a7fdd8e8f013 173-178,454,479-480,495-497,499-501,566-568,698-700,703-706
+python/sglang/srt/eplb/expert_location.py
+  s_258f67c34749ff::t_537526b64bcb98 853-859
+python/sglang/kernels/ops/moe/mega_moe_gluon_w4afp8_plan.cu
+  s_258f67c34749ff::t_537526b64bcb98 1-168
+test/registered/unit/layers/moe/test_gluon_glm53_host_q0.py
+  s_258f67c34749ff::t_534bf808f0d69b 14-16
+  s_258f67c34749ff::t_537526b64bcb98 1-13,17-193
+python/sglang/srt/model_loader/fast_moe_loader.py
+  s_258f67c34749ff::t_537526b64bcb98 193-217,219,269,317,337,339-340,349,364
+python/sglang/srt/environ.py
+  s_258f67c34749ff::t_537526b64bcb98 1743-1744
+python/sglang/srt/layers/moe/mega_moe_gluon.py
+  s_258f67c34749ff::t_537526b64bcb98 42-43,158-165,167,176-177,181-199
+test/registered/unit/layers/moe/test_gluon_prefill.py
+  s_258f67c34749ff::t_537526b64bcb98 443-446,460,562-568,576,591-596,618,669-686
+  s_cebe6c6d9561df::t_d8d69dd3268e71 687-688
+docker/ant/aci/sglang_fast.aci.yml
+  s_258f67c34749ff::t_c7bdc9cc487703 61,63,66
+python/sglang/srt/layers/moe/mega_moe_gluon_cache.py
+  s_258f67c34749ff::t_c7bdc9cc487703 7,11,20,28,34,169-173,189-211,216-221,300
+  s_258f67c34749ff::t_534bf808f0d69b 212-215
+  s_258f67c34749ff::t_b3a7fdd8e8f013 29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e4ee4e9c34cb058e0a2b07588c5c11624b5cbef0",
+  "prompts": {},
+  "sessions": {
+    "s_258f67c34749ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29822-465d-73b3-beda-721e3fac17f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    },
+    "s_3a6e41cf133dc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29822-329f-7221-bae8-0acff859f1c8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    },
+    "s_cebe6c6d9561df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29821-ee12-76f1-aaee-53739ce9b18b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e19b7acac24d7": 1,
+    "t_1154bff37e0afb": 1,
+    "t_2b9608278b3217": 1,
+    "t_534bf808f0d69b": 1,
+    "t_537526b64bcb98": 1,
+    "t_7274088c66a4f8": 1,
+    "t_747c91ad6c5ed0": 1,
+    "t_8d9a04d483b85e": 1,
+    "t_9191d420dcc499": 1,
+    "t_b3a7fdd8e8f013": 1,
+    "t_c7bdc9cc487703": 1,
+    "t_d2c52d08bb222f": 1
+  }
+}

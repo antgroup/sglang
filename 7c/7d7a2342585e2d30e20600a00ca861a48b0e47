@@ -1,0 +1,72 @@
+megatron/core/extensions/transformer_engine.py
+  s_07faef4b4e6257::t_6f9951ce728e83 1104-1109,1115-1117,1122,1125,1130,1149-1150,1154-1155
+  s_07faef4b4e6257::t_a197205c12169f 1034,1145
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1319
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_07faef4b4e6257::t_6f9951ce728e83 303-337,341-342,389-392,400-403,406-408,427-429
+  s_07faef4b4e6257::t_a197205c12169f 35,165-178,181-184,186-189,345-383
+  s_07faef4b4e6257::t_70b481c2dbb948 384-385
+megatron/core/transformer/transformer_config.py
+  s_07faef4b4e6257::t_6f9951ce728e83 425-426,434-435
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 388-390,1991-1994
+  s_07faef4b4e6257::t_a3771e72ec1fbc 1995
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_07faef4b4e6257::t_6f9951ce728e83 6489-6504,6506-6510,6640-6644,6653-6665,6681,6705-6706,6711-6713,6719,6736-6743,7081-7119,7172-7175,7216,7225,7227-7236
+  s_07faef4b4e6257::t_cf6c3fcc2060fd 6488
+  s_07faef4b4e6257::t_a197205c12169f 6463-6467,6505
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 7120-7121,7125-7128,7132,7152,7215,7299,7325
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_07faef4b4e6257::t_6f9951ce728e83 333-337,341-350
+  s_07faef4b4e6257::t_a197205c12169f 131-143,155-200,284,291-301,329,358
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_07faef4b4e6257::t_a197205c12169f 8,96-99,114,1459,1736-1746,1749-1757,1850-1853,1882-1883,1886-1888,1895-1896,1903-1904,1953-1971,1973-1974,1976-2000,2001-2016,2018-2019,2085-2086,2101
+tests/unit_tests/extensions/test_dsa_cp_schedule.py
+  s_07faef4b4e6257::t_a197205c12169f 1-83
+tools/profiling/csa_kv_reuse/experiment.json
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-72
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 88,351
+tools/profiling/csa_kv_reuse/benchmark_gpt_training.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-258
+megatron/training/arguments.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 2814-2818
+  s_07faef4b4e6257::t_2bc6803e739cc2 2813
+megatron/core/extensions/sparse_attention/h96_shared_kv/README.md
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-30
+tools/profiling/csa_kv_reuse/analyze_native96.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-43
+megatron/core/extensions/sparse_attention/h96_shared_kv/kernel.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-4814
+megatron/core/extensions/sparse_attention/h96_shared_kv/LICENSE
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-202
+megatron/core/extensions/sparse_attention/h96_shared_kv/interface.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-241
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 204,3982-3992,4010,4014-4033,4447,4509,4585,4626
+tools/profiling/csa_kv_reuse/benchmark_layer.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-263
+tests/unit_tests/extensions/test_dsa_h96_shared_kv.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-194
+tools/profiling/csa_kv_reuse/analyze_gpt_training.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-67
+tools/profiling/csa_kv_reuse/benchmark_core.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1-94
+megatron/core/extensions/sparse_attention/h96_shared_kv/__init__.py
+  s_07faef4b4e6257::t_f6fcdc2c9b909a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7c7d7a2342585e2d30e20600a00ca861a48b0e47",
+  "prompts": {},
+  "sessions": {
+    "s_07faef4b4e6257": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1346f-e7f9-7a00-8cfe-52b8819f7372",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}
