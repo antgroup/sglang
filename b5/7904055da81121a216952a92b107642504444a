@@ -1,0 +1,28 @@
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  h_1d635ecd767a49 1318
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 520,535,541,685,707-710,715-716,719-720,725-726,731-732,737-738,848,861,1115,1177-1180,1185-1186,1189-1190,1195-1196,1201-1202
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1350-1352,1359-1371,1422-1424,1426,1430-1431,1433,1437
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 148,160
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1d635ecd767a49 452
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1d635ecd767a49 36-38,451-452
+python/sglang/srt/layers/logits_processor.py
+  h_1d635ecd767a49 795,836
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 711-713,2080,2448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b57904055da81121a216952a92b107642504444a",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

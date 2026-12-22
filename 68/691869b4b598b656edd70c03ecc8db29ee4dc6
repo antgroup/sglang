@@ -1,0 +1,139 @@
+python/sglang/kernels/jit/csrc/attention/qsa_select_cuda.cuh
+  s_d4f15a5353f3d8::t_a8182b01e8e1a6 1-199
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  s_d4f15a5353f3d8::t_5c83c93ed18961 535-544
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  s_d4f15a5353f3d8::t_3e7c530902442a 5-6,26-36,391-399
+python/sglang/kernels/ops/attention/rotary_triton.py
+  s_d4f15a5353f3d8::t_8198a6cf736a0b 175,194-195,212-221,251,283
+python/sglang/kernels/ops/sampling/murmur_hash.py
+  s_d4f15a5353f3d8::t_982e71a490689f 104-220
+python/sglang/srt/configs/mamba_utils.py
+  s_d4f15a5353f3d8::t_3bbc5a7ba23fde 317-326,330-339
+python/sglang/srt/environ.py
+  s_d4f15a5353f3d8::t_0968f4b38a7857 1450-1454
+python/sglang/srt/layers/activation.py
+  s_d4f15a5353f3d8::t_727749d6a9c441 18,130-146,156-157,162-163
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  s_d4f15a5353f3d8::t_b9e6bb1dfa28b1 252-278,294,354-355,421-422,432-440,479-481,564,576,587,595,662,1595
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_d4f15a5353f3d8::t_f576ac83a7dae5 238,357-358,396-441,467-471,584-585,594-599,1594-1612,1628-1630,1677,1708-1709,1759,1798-1804,1812-1825
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_d4f15a5353f3d8::t_ed37422bd29084 304,425-440,2458-2468,3403-3406
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_d4f15a5353f3d8::t_947372edc61352 46-57,59-72,89-90,154-155,316-317,489,555-573,624-629,635-647,679-680,698-712,730-732,749-750,752-760,784-797,799-841,845-877
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/__init__.py
+  s_d4f15a5353f3d8::t_9c7077fe5f9c7c 1-27
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/activation.py
+  s_d4f15a5353f3d8::t_1fb3f8f53ca5d7 1-35
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/cfbi.py
+  s_d4f15a5353f3d8::t_eea8be4513bfcc 1-340
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/conv1d.py
+  s_d4f15a5353f3d8::t_6d014ff4e45bf9 1-316
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/deepep_ordered.py
+  s_d4f15a5353f3d8::t_daed475a9f2af0 1-274
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/dsa_indexer.py
+  s_d4f15a5353f3d8::t_33eee6fac9847e 1-29
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/kda.py
+  s_d4f15a5353f3d8::t_f9c4509389f821 1-405
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/mla.py
+  s_d4f15a5353f3d8::t_fd355d207d84c4 1-484
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/moe.py
+  s_d4f15a5353f3d8::t_42a4e20059b56b 1-257
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/providers.py
+  s_d4f15a5353f3d8::t_2268161feed94d 1-178
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/qsa_rotary_bi.py
+  s_d4f15a5353f3d8::t_c3f1016055043f 1-121
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/qsa_select_cuda.py
+  s_d4f15a5353f3d8::t_b2769bf59aed8b 1-43
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/rms_norm.py
+  s_d4f15a5353f3d8::t_2aae66d86788ea 1-96
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/source_check.py
+  s_d4f15a5353f3d8::t_d292caabff8978 1-4
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/sparse_mla.py
+  s_d4f15a5353f3d8::t_a829de11d9b045 1-158
+python/sglang/srt/layers/attention/linear/kernels/train_infer_consistency/tp.py
+  s_d4f15a5353f3d8::t_2533db29975d17 1-198
+python/sglang/srt/layers/attention/linear/utils.py
+  s_d4f15a5353f3d8::t_088310c59bfa82 25,47-49
+python/sglang/srt/layers/attention/ling/rotary.py
+  s_d4f15a5353f3d8::t_d8b7efe4d31680 82,92,114-125
+python/sglang/srt/layers/communicator.py
+  s_d4f15a5353f3d8::t_c7a867bbacd60f 121-159,931,1071-1072,1116-1132,1167-1171,1196-1201,1203,1220-1225,1266-1287,1423-1442,1488-1493,1495,1579-1580,1679-1696
+python/sglang/srt/layers/layernorm.py
+  s_d4f15a5353f3d8::t_83d62729ecc100 18,169-185,497-503
+python/sglang/srt/layers/logits_processor.py
+  s_d4f15a5353f3d8::t_c37cf51fe50f8f 94,772-790
+python/sglang/srt/layers/logprob_processor.py
+  s_d4f15a5353f3d8::t_712374459a1268 424,430-431
+python/sglang/srt/layers/moe/fused_moe_triton/layer.py
+  s_d4f15a5353f3d8::t_dcdc06e7aea932 8,140-151,1513-1514,1516-1522
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_d4f15a5353f3d8::t_306ca6f6b4d514 4,32-34,61-178,233-235,534-544,606-612,620-629,638-648,654-685,869-878,887-897,938-946,1082-1085,1096-1106,1115-1135,1304-1306,1317-1327,1375-1378,1380,1382-1386,1388-1407,1409-1413,2140-2170,2179-2182,2251-2277,2291,2380-2394,2551-2560
+python/sglang/srt/layers/moe/token_dispatcher/deepep.py
+  s_d4f15a5353f3d8::t_eddb7298ff77cd 15-17,77-80,85-279,435-436,558-616,781-783,787-792,990,994,997-1227,1236-1248,1270,1379-1380,1386-1445,1615-1619,1785
+python/sglang/srt/layers/moe/topk.py
+  s_d4f15a5353f3d8::t_adf789a21eaec4 120-129,504-513,537-546
+python/sglang/srt/layers/sampler.py
+  s_d4f15a5353f3d8::t_8b4a2365ea4d1d 9-13,25-28,99-104,157-170,180,245,254-258,279,298,325-331,351,383,387-410,427,712-713,746-754,884-885,894-897
+python/sglang/srt/managers/tokenizer_manager.py
+  s_d4f15a5353f3d8::t_6db97869a061a0 139-143,147,1523-1529
+python/sglang/srt/mem_cache/memory_pool.py
+  s_d4f15a5353f3d8::t_89c6f0fd584817 399-405,499-509,837-854,968-970,1010-1014,1062-1066,1085-1092,1613-1614
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_d4f15a5353f3d8::t_afa62f6a29a2d3 279-285
+python/sglang/srt/model_executor/model_runner.py
+  s_d4f15a5353f3d8::t_bfd8824f56db91 214-215,769-814
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_d4f15a5353f3d8::t_bec4f386357f20 340-349,353-354,1580
+python/sglang/srt/model_loader/loader.py
+  s_d4f15a5353f3d8::t_0a8b79bac65081 52,119,320-389,396,1737-1738
+python/sglang/srt/model_loader/weight_utils.py
+  s_d4f15a5353f3d8::t_98e1d93ae26259 1701-1721
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d4f15a5353f3d8::t_56e692a165b5cd 123,415-424,830-838,1231-1254,1298-1299,1558,1586-1590,1594,1927,1937,1942,2037,2227,2619-2620,2673,4318-4321,4580-4581
+python/sglang/srt/models/kimi_linear.py
+  s_d4f15a5353f3d8::t_75dc6329da57d8 220-227,503-504
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_d4f15a5353f3d8::t_2d9eb63cea1b57 18-25,87,106-110,146-147,229-235,542
+python/sglang/srt/sampling/sampling_params.py
+  s_d4f15a5353f3d8::t_149e6221b73801 16,42,47-55
+python/sglang/srt/server_args.py
+  s_d4f15a5353f3d8::t_22ed8402b2efc1 19,2983,4111-4120,4355,4423,5636-5682,7220-7221,7228,7294-7301,8065-8066,8095-8228,9458-9534,11307-11319
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  s_d4f15a5353f3d8::t_9315e0b24ff001 268-269
+test/registered/unit/layers/test_ling_qsa_positions.py
+  s_d4f15a5353f3d8::t_ffb7286fcae600 26-36,53,229
+test/registered/unit/layers/test_logprob_fast_input.py
+  s_d4f15a5353f3d8::t_0625f888560d4a 10,13,128-137
+test/registered/unit/layers/test_tic_sampling.py
+  s_d4f15a5353f3d8::t_85927adc689dbc 1-143
+test/registered/unit/layers/test_w4a8_tic_quantization.py
+  s_d4f15a5353f3d8::t_786a411a62205a 1-47
+test/registered/unit/model_loader/test_tic_quantization_contract.py
+  s_d4f15a5353f3d8::t_5f4a03c0028059 1-95
+test/registered/unit/models/test_dsa_batch_invariant.py
+  s_d4f15a5353f3d8::t_a3d32554fa4b91 1-344
+test/registered/unit/models/test_dsa_sparse_mla.py
+  s_d4f15a5353f3d8::t_4902a9316f9f8d 1-365
+test/registered/unit/server_args/test_bailing_dsa.py
+  s_d4f15a5353f3d8::t_2d797cf314d002 3,28,54-91
+test/registered/unit/test_w4a8_infer_quant_dispatch.py
+  s_d4f15a5353f3d8::t_375f756faab328 1-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "68691869b4b598b656edd70c03ecc8db29ee4dc6",
+  "prompts": {},
+  "sessions": {
+    "s_d4f15a5353f3d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2601e-f0f2-7170-b692-c228081d8cb4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "灵应 <weiyipeng.wyp@antgroup.com>"
+    }
+  }
+}
