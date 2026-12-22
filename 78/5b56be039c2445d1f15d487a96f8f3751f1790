@@ -1,0 +1,57 @@
+scripts/plan_dcp94l_tp8.py
+  s_b862e58f82dba4::t_64782ebb25ab20 29-37,89-100,102-114
+  s_15f8448037f6d1::t_3eac11ae955d3d 1-21,23-28,38-88,101,115-136
+  s_15f8448037f6d1::t_059ece8a453de8 22
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_15f8448037f6d1::t_3eac11ae955d3d 75-79,115,128-132,2318-2319,2327,2329,2334-2336,2344,2357-2375,2426,2428,2452-2453,3125-3127,3130-3137,3147-3148,3159-3160,3162,3164-3168,3177-3181
+  s_b862e58f82dba4::t_1e6e6bfbdd12a1 3128-3129,3138-3144,3149-3156,3169-3175
+  s_b862e58f82dba4::t_eac66758e0ef9f 2320-2326,2346-2347
+  s_15f8448037f6d1::t_9b54960c9dc4ce 3145,3157,3161
+scripts/make_dcp94l_mock.py
+  s_b862e58f82dba4::t_64782ebb25ab20 24-30,73-76,78-80,132-133
+  s_b862e58f82dba4::t_bce29390e3f967 65-66,77
+  s_15f8448037f6d1::t_3eac11ae955d3d 72,81,114-115,131,134-135
+scripts/check_dcp94l_humming.py
+  s_15f8448037f6d1::t_3eac11ae955d3d 89-94,103-113,126-127,129-130,134,136-137,151-154,157-158,198,201,204-205,223-227,233-234
+  s_b862e58f82dba4::t_64782ebb25ab20 95-102,238-240
+  s_15f8448037f6d1::t_059ece8a453de8 63,155-156,159,202-203
+test/manual/test_make_dcp94l_mock.py
+  s_b862e58f82dba4::t_51db1cdce6e340 23-57,59-87,256-265
+  s_b862e58f82dba4::t_6f4231a0e5771c 93-100
+  s_b862e58f82dba4::t_165b39cb895b8b 212-237
+  s_b862e58f82dba4::t_11999bd5904bdd 246-248
+  s_b862e58f82dba4::t_53af9d186add40 17,58,88-92,101-106,201-211,238-245,249-255,266
+scripts/smoke_dcp94l_humming.py
+  s_15f8448037f6d1::t_edc374620b843c 24-27,34,40-41,48-51,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "785b56be039c2445d1f15d487a96f8f3751f1790",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    },
+    "s_b862e58f82dba4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27459-709b-7a01-bfb4-cbddec672083",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_11999bd5904bdd": 3,
+    "t_172c23e2995bba": 4,
+    "t_51db1cdce6e340": 2,
+    "t_bce29390e3f967": 3,
+    "t_ea112b87d7e950": 4
+  }
+}

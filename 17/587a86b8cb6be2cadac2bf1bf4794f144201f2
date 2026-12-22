@@ -1,0 +1,28 @@
+test/registered/unit/layers/quantization/test_h203e_wo_a_emit.py
+  s_1c0bef6c3463a3::t_80b95345285e15 82-117
+test/registered/kernels/ops/gemm/bench_v24_cp4_wo_a.py
+  s_1c0bef6c3463a3::t_ed0f5d39f82160 191-217,237,251-252,282-284,313,322
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_1c0bef6c3463a3::t_e3a743fbc0443f 85,139-143,162-177,210,223,235-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "17587a86b8cb6be2cadac2bf1bf4794f144201f2",
+  "prompts": {},
+  "sessions": {
+    "s_1c0bef6c3463a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2683c-0e79-7612-aaf3-bef758a4dd65",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_80b95345285e15": 15,
+    "t_e3a743fbc0443f": 15,
+    "t_ed0f5d39f82160": 15
+  }
+}

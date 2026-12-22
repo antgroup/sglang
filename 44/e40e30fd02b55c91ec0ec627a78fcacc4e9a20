@@ -1,0 +1,27 @@
+python/sglang/srt/entrypoints/ollama/serving.py
+  s_c614833b183f3d::t_3b1b8e48678e96 115-117,136-139,141-161,188
+python/sglang/srt/entrypoints/openai/chat_encoding.py
+  s_c614833b183f3d::t_caaabd5584272b 11,123-166
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_c614833b183f3d::t_316bc1f19dca51 2866
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_c614833b183f3d::t_fa11c31be4f0b9 2023-2026,2742-2746,2883-2888,5049
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_c614833b183f3d::t_98621bb2b17f02 64,690-698
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "44e40e30fd02b55c91ec0ec627a78fcacc4e9a20",
+  "prompts": {},
+  "sessions": {
+    "s_c614833b183f3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a59-7f32-7433-9f46-87a64de693f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

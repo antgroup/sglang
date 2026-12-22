@@ -1,0 +1,30 @@
+scripts/dcp94l_trace_breakdown.py
+  s_83fef8e7c0a272::t_63c4d7362d01a8 59-64,94
+  s_83fef8e7c0a272::t_dcff2155f6945b 50-58,77-78,95-96,99-100,102-103,105-107,189-191,193,284-286,301-302,308,314,317-320
+  s_83fef8e7c0a272::t_05c207488df815 287-289,303-307
+  s_83fef8e7c0a272::t_4d74621e2063f9 65-76,79-85,92-93,97-98,101,108-127,216-221,313
+  s_83fef8e7c0a272::t_37c42bee03035e 86-91,104
+  s_83fef8e7c0a272::t_4b28a407fdaede 309-310
+test/manual/test_dcp94l_trace_breakdown.py
+  s_83fef8e7c0a272::t_63c4d7362d01a8 101-112
+  s_83fef8e7c0a272::t_4d74621e2063f9 71-83,93-96,116-117,122
+  s_83fef8e7c0a272::t_7e64b6674a5d05 84,92,118-121
+  s_83fef8e7c0a272::t_d97053b625fc25 20,65-70,91,97-100,113-115,147-150
+  s_83fef8e7c0a272::t_8ee2a0aa339473 14-19,21,85-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "7ac5b29cadc6c3cf26596236ca81609541676541",
+  "prompts": {},
+  "sessions": {
+    "s_83fef8e7c0a272": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29644-f59a-75e2-aa61-8f42843c8ce6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

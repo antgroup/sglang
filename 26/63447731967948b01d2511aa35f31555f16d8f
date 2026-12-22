@@ -1,0 +1,33 @@
+python/sglang/srt/layers/sampler.py
+  s_ecfab7b94fa0d5::t_26a5f4dce74e38 2,237-245,247,262-263,265,281-285,367,390-424,442,455,473,478-479,517,526-527,540,545-547,569-579,599-600,602-605,774,797-800
+python/sglang/srt/managers/scheduler.py
+  s_ecfab7b94fa0d5::t_e3691c456bd45a 2498-2531,2702-2705
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_ecfab7b94fa0d5::t_baf02490c571b5 310-312,921-925,1038
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_ecfab7b94fa0d5::t_11c47523685f11 516
+python/sglang/srt/managers/tokenizer_manager.py
+  s_ecfab7b94fa0d5::t_69faa0a3be8f4f 428-429,460,2744
+python/sglang/srt/sampling/sampling_batch_info.py
+  s_ecfab7b94fa0d5::t_a25bb1bc683681 82-83,236-238,505-508
+test/registered/sampling/test_sampling_mask.py
+  s_ecfab7b94fa0d5::t_63ebfc66a5d1fa 51,80,82,124-172,197-198,230,236,268,376
+test/registered/unit/managers/test_flat_raw_top_logprobs.py
+  s_ecfab7b94fa0d5::t_142db791775ce8 763,766-767,773-775
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "2663447731967948b01d2511aa35f31555f16d8f",
+  "prompts": {},
+  "sessions": {
+    "s_ecfab7b94fa0d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e6-4854-7661-ad0b-982feb298085",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

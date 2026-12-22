@@ -1,0 +1,178 @@
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 1265,1270-1307
+python/sglang/kernels/ops/gemm/fp8_kernel.py
+  h_0eaad948cda463 472-478
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 1265-1366,1405-1407,1840-1842
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/kernel/humming.cuh
+  h_0eaad948cda463 1-431
+python/sglang/kernels/ops/gemm/fp8_lm_head_swapab.py
+  s_0590a53f0ec20f::t_08c0bb0711f70c 89-90,92,95,133,165
+  h_0eaad948cda463 21-22,495-637,650,655-660,695-700,728-749
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_b.cuh
+  h_0eaad948cda463 1-305
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/gmem_writer.cuh
+  h_0eaad948cda463 1-295
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm_decode.py
+  h_0eaad948cda463 15,21,23,64-72,74
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_bs.cuh
+  h_0eaad948cda463 1-228
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  h_0eaad948cda463 1229-1232,1253-1254,1263,1293-1302,1304,1314-1328,1335-1339,1409-1465
+  s_0590a53f0ec20f::t_08c0bb0711f70c 95-96,98,101,138,170,480,482
+python/sglang/kernels/ops/quantization/fp8_block32_act_quant.py
+  h_0eaad948cda463 21,29-31,77-92,345,349-361,697-755,759-763,771-774,778-780,786-787,796-823,830-866
+python/sglang/kernels/jit/csrc/deepseek_v4/flashmla_sparse_sched.cuh
+  h_0eaad948cda463 56-57,60-67,72,75-76,89-97,104-110,165,170,172-201,208,219,232,266,273,276-303,316,318,333,337,345-346,354-355,358,363-364,374,379,409,414-415,422,483,495,497-503,508-511,527-528,565,589-591,597-687
+test/registered/unit/spec/test_v25_1214_dp_sps_opts.py
+  h_0eaad948cda463 1-943
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_prefill.py
+  h_0eaad948cda463 82,153,184,483,491,504,605-606
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 19,86-89,1931-1951
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_decode_sm90/kernel.cuh
+  h_0eaad948cda463 1-1481
+test/registered/unit/model_executor/runner/test_decode_fast_replay_prep.py
+  h_0eaad948cda463 1-292
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  h_0eaad948cda463 407-411
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2384-2389,2454-2462,3058-3087
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  h_0eaad948cda463 98,101-102
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_cp8.cuh
+  h_0eaad948cda463 1-253
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/utils/ptx/math.cuh
+  h_0eaad948cda463 1-28
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 230-262
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_0590a53f0ec20f::t_08c0bb0711f70c 225,227
+python/sglang/kernels/ops/attention/dsv4/sm90_candidate.py
+  h_0eaad948cda463 40,93
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  h_0eaad948cda463 150
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 146,369-436,776-779,1014,1064,1709,1725-1727,1735,1741-1743,2048-2060,2229,2239,3208,3248,3304,3309-3313,3316,3324-3337,3358,3428,3718-3731,3747-3754,3760,3795-3802,3805,3835-3854,3864,4226,4228-4234,4243,6103-6108,6110-6112,6284,6286-6287,6290-6294,6296-6297,6300,6303,6305-6337,6354-6393
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  h_0eaad948cda463 35-41,100-250,261-262,270-272,274-280
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  h_0eaad948cda463 33,93-97,145-149,200
+python/sglang/kernels/ops/attention/dsv4/flashmla_sparse_sched.py
+  h_0eaad948cda463 49-52,73-75,78-79,155-208,213-214,230-257,262-284,308-317,328-329,338-342,358-359,373-408
+test/registered/unit/layers/attention/test_dsv41_decode_indexer_bf16.py
+  h_0eaad948cda463 1-267
+python/sglang/kernels/ops/layernorm/mhc_post_combine_norm.py
+  h_0eaad948cda463 36-67
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  h_0eaad948cda463 557-575,580-584
+test/registered/unit/models/test_v25_p32k_cp_comm.py
+  h_0eaad948cda463 1-1571
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/pipeline.cuh
+  h_0eaad948cda463 1-186
+python/sglang/kernels/ops/speculative/ragged_verify_kernels.py
+  h_0eaad948cda463 10-17,25,34-40,141,148,174,190-214,218-249
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill.py
+  h_0eaad948cda463 473,523-526
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 6120-6136,6138
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 28-96
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 36,63-72,103-107,109-113,119-130,134-146,190,202,223-224,226-229,319-322,351,407-411,433-441,502-537,698,730,784-845,855-858,865-866,875,885-893
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/s2r_loader/loader_bs.cuh
+  h_0eaad948cda463 1-227
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90.py
+  h_0eaad948cda463 14,39-42,44-46,99-100,139-142,147
+python/sglang/srt/utils/jit_manifest.py
+  h_0eaad948cda463 38-39,44,100-406,965,983-992,994-995,998
+  s_0590a53f0ec20f::t_08c0bb0711f70c 53,77
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/mma/wgmma.cuh
+  h_0eaad948cda463 1-369
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_0590a53f0ec20f::t_953f2c08245534 1851
+  s_0590a53f0ec20f::t_a538be5898d40a 1852,1865
+  h_0eaad948cda463 34,138,164-224,428-429
+  s_0590a53f0ec20f::t_08c0bb0711f70c 737-754,1842-1850,1853-1854
+  s_0590a53f0ec20f::t_14a66b07060665 1855
+  s_0590a53f0ec20f::t_bcbbcfecdb4c07 1866
+  h_0eaad948cda463 1896-1897
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_0eaad948cda463 177-187
+python/sglang/srt/layers/attention/dsv4/sm90_decode.py
+  h_0eaad948cda463 43,91-93
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_decode_sm90.py
+  h_0eaad948cda463 1-347
+python/sglang/srt/layers/moe/moe_runner/humming_overlay.py
+  h_0eaad948cda463 28-29,35,47-50,57-60
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 31-34,41,63-66,797-801,803-808,1011-1016,1024-1025,1032,1058,1063,1153-1161,1172-1182,1201-1205,1207-1224,1226-1311,1313,1316-1317,1322-1324,1332-1342,1461-1474,1481-1490,1533-1534,1593-1595,1626-1634,1649-1651,1670-1673,1696,1718-1778,1880-1881,1888,1891-1892
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer_wgmma.py
+  h_0eaad948cda463 294-295,297-298,304,306-317,335,338-341,343-353,1202,1204-1205,1207-1361,1363-1387,1389-1390,1393-1395,1411,1421-1427
+  s_0590a53f0ec20f::t_08c0bb0711f70c 520,730,841,1151,1206
+python/sglang/srt/speculative/dflash_info.py
+  h_0eaad948cda463 140-141
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/utils/ptx/legacy_load.cuh
+  h_0eaad948cda463 1-274
+python/sglang/kernels/ops/layernorm/mhc_post_combine.py
+  h_0eaad948cda463 99-192
+python/sglang/kernels/ops/gemm/bf16_fp32_router_sm90.py
+  h_0eaad948cda463 473-496
+  s_0590a53f0ec20f::t_08c0bb0711f70c 179,185,196,199,295,313
+test/registered/unit/distributed/test_fast_input_ids_ag.py
+  h_0eaad948cda463 1-177
+python/sglang/srt/layers/quantization/fp8_lm_head.py
+  h_0eaad948cda463 410-415,422-434,437-439,456-461,467-481
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/utils/context.cuh
+  h_0eaad948cda463 1-221
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_loader/loader_a.cuh
+  h_0eaad948cda463 1-274
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/epilogue/smem_writer.cuh
+  h_0eaad948cda463 1-359
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/datatype/dequant_fused.cuh
+  h_0eaad948cda463 1-94
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/memory/g2s_pipeline.cuh
+  h_0eaad948cda463 1-570
+test/registered/unit/layers/test_dsv41_sm90.py
+  h_0eaad948cda463 293-363
+python/sglang/srt/layers/moe/moe_runner/humming_overlay_headers/v0_1_18_h20_v25/humming/scheduler.cuh
+  h_0eaad948cda463 1-425
+python/sglang/kernels/ops/attention/dsv4/sm90_fp8_prefill_keys_major.py
+  s_0590a53f0ec20f::t_08c0bb0711f70c 194,265
+  h_0eaad948cda463 510-524,634,640-646,698
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 180-184,224,233-237,249-269,285-304,402-404,406-408,412-416,424-430,439,441,580
+test/registered/unit/utils/test_jit_manifest.py
+  h_0eaad948cda463 6,8,14,540-608,626-913
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_decode_sm90/entry.cuh
+  h_0eaad948cda463 1-246
+test/registered/unit/models/test_lane4_cp_prefill.py
+  h_0eaad948cda463 1-180
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_decode_sm90/params.h
+  h_0eaad948cda463 1-74
+python/sglang/kernels/ops/attention/dsv4/sm90_fp4_indexer.py
+  h_0eaad948cda463 22-23,244-249,260-264,266-269,278-285,295-306,400-405,416-418,420-423,442-449,458-469,613,686-695,697,704-706
+test/registered/unit/models/test_v25_lane_d_ghost_mla_hygiene.py
+  h_0eaad948cda463 1-665
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d165ad171e09ab28c6f92e6339d53e86c3d89fff",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0590a53f0ec20f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37a9a881-759e-41ec-9ffa-b019ff154175",
+        "model": "claude-opus-5"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/quantization/act_quant_triton.py
+  s_06d9e79fc9317b::t_2ae1ab8e766b48 20,84-88,92-115
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_06d9e79fc9317b::t_4810a0b30219d2 69-80,116-121,125
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  s_06d9e79fc9317b::t_efe250176842b9 47,356,372,375-392,415-420,430,432,760-766,778,794,798-799
+python/sglang/srt/models/deepseek_common/glm53_verify_q.py
+  s_06d9e79fc9317b::t_64e0985ff4dfc4 7,11-14,49,51,71,110-187,198,205-223,228,237,262,265-270,272
+test/registered/unit/layers/attention/test_glm53_verify_query.py
+  s_06d9e79fc9317b::t_8ca85ee159ac77 216-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e384611fd9470f78eec977bf919bdcf74e41715a",
+  "prompts": {},
+  "sessions": {
+    "s_06d9e79fc9317b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2965c-27b0-7b32-a254-45bc4df9f019",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

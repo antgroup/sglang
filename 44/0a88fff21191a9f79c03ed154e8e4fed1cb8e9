@@ -1,0 +1,41 @@
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_a3ef7a7849a246::t_183c73026bbfc2 271,306,320
+  s_a3ef7a7849a246::t_3a0ecfd7ef8b93 1,13,54,243-251,255-270,272-305,307-317,319,321-346,348-363
+  s_a3ef7a7849a246::t_50ccdc99de28bc 252-254
+  s_a3ef7a7849a246::t_f0fc26f2b9e90b 347
+tests/unit_tests/models/test_gpt_model_position_attention_sideband.py
+  s_a3ef7a7849a246::t_183c73026bbfc2 31,94,101,103,124,248,292,324,356,386
+  s_a3ef7a7849a246::t_8cfe06297c5231 19-28,38-39,169,187,209,216,246,270,321,336
+  s_a3ef7a7849a246::t_f0fc26f2b9e90b 55,60,104,123,136-151,158-168,170-175,228,231,239,243-245,274,359-361,365,369,375,387-409
+megatron/training/training.py
+  s_a3ef7a7849a246::t_50ccdc99de28bc 1355-1359
+  s_a3ef7a7849a246::t_f0fc26f2b9e90b 1346,1353-1354,1467,1511
+  s_a3ef7a7849a246::t_3a0ecfd7ef8b93 1347-1352,1360-1363,1495-1497
+megatron/training/arguments.py
+  s_a3ef7a7849a246::t_f0fc26f2b9e90b 3574-3578
+megatron/core/models/gpt/gpt_model.py
+  s_a3ef7a7849a246::t_50ccdc99de28bc 1149,1151-1154,1158,1666
+  s_a3ef7a7849a246::t_183c73026bbfc2 1706
+  s_a3ef7a7849a246::t_f0fc26f2b9e90b 1144-1148,1667
+tests/unit_tests/models/test_gpt_model_terminal_metadata_sideband.py
+  s_a3ef7a7849a246::t_183c73026bbfc2 275,277,286,290,292
+megatron/core/model_parallel_config.py
+  s_a3ef7a7849a246::t_183c73026bbfc2 626-627,631
+  s_a3ef7a7849a246::t_f0fc26f2b9e90b 450-454,592-595,598
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "440a88fff21191a9f79c03ed154e8e4fed1cb8e9",
+  "prompts": {},
+  "sessions": {
+    "s_a3ef7a7849a246": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c03a-675f-77b1-aa46-cdc43beb545f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

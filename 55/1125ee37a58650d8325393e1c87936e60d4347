@@ -1,0 +1,27 @@
+benchmark/kernels/flash_ag_shared/pipeline.py
+  s_971b57d19135fa::t_f46282ed18179d 356-358
+benchmark/kernels/flash_ag_shared/joint_shape.py
+  s_971b57d19135fa::t_829c517837441d 1-137
+benchmark/kernels/flash_ag_shared/mega_shared.py
+  s_971b57d19135fa::t_38f562bab0d634 72,83,85,90,95,99,110,113-114,175,177,179-180,191-192,201,220,227,234,240,247,253,261,277-278,283-287,307,309,311,313-314,326,350-352,368,388
+benchmark/kernels/flash_ag_shared/prepare_bundle.py
+  s_971b57d19135fa::t_bf6e2dbd9b9faf 59
+benchmark/kernels/flash_ag_shared/shared_four.py
+  s_971b57d19135fa::t_b822adaf6f131f 171,180-183,208,219,241-243,274-278,285-292,298-303,411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "551125ee37a58650d8325393e1c87936e60d4347",
+  "prompts": {},
+  "sessions": {
+    "s_971b57d19135fa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27459-61e0-76f0-957d-600356c6b49f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

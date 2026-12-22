@@ -1,0 +1,31 @@
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  s_1c0bef6c3463a3::t_f996c4cc4db682 1,84,104,107-108,111-117,119,132,143,165,177
+python/sglang/srt/environ.py
+  s_1c0bef6c3463a3::t_058c6da9c35b5d 2492-2493
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  s_1c0bef6c3463a3::t_bffefa26a936d2 333-336,391-393
+test/manual/dsv4/check_w2_prefill_h20.py
+  s_1c0bef6c3463a3::t_917f2c0b5dcd32 1,8-13,18,37,90,275,413,470-471,474,487-488,495,502-505
+test/registered/kernels/ops/gemm/bench_v24_swapab_decode.py
+  s_1c0bef6c3463a3::t_e599841185a7b4 1-260
+test/registered/unit/models/test_dsv41_w2_prefill_opts.py
+  s_1c0bef6c3463a3::t_3de06dcb41c69a 1,123,126-127,141-151,156,181,261-265,268,270-272,283,288,295,297,299
+test/registered/unit/models/test_wave8_cp_prefill_moe_pull_and_shared.py
+  s_1c0bef6c3463a3::t_2d88080790ba5e 187-253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f31e9e9903e531abc8c9768939d8699ee4284746",
+  "prompts": {},
+  "sessions": {
+    "s_1c0bef6c3463a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2683c-0e79-7612-aaf3-bef758a4dd65",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

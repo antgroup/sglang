@@ -1,0 +1,25 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b56c85894a5655::t_6aa4bd4552f854 3820-3824,3827-3828
+megatron/core/extensions/sparse_attention/dsa_sparse_teacher.py
+  s_b56c85894a5655::t_0625db276b339c 6-7,15,23,31-33,49-53,56,58-59,61,64-67,81
+  s_b56c85894a5655::t_7fac2ba7bed514 46-48,54-55,57,63,84-86
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_b56c85894a5655::t_b7627c8acdab87 1161-1167,1170,1172-1174,1176-1177
+  s_b56c85894a5655::t_791494790c8826 1168-1169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9cbb4c7f8b0260641da9dffe5b65c89a50e6e73f",
+  "prompts": {},
+  "sessions": {
+    "s_b56c85894a5655": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2c8-ed2d-7dc0-b761-7f0e3dbe4cbf",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+python/sglang/srt/arg_groups/model_overrides/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_9bd0dcde7914df 104-128
+python/sglang/srt/layers/attention/attention_registry.py
+  s_d6e7bb870fdc2a::t_80839acdce42df 247-253
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d6e7bb870fdc2a::t_8424d65cb3e3d7 3,7,9-110,118,172-183
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d6e7bb870fdc2a::t_7bbf7ffd519a6e 330,342-344,376-379
+test/registered/unit/layers/test_ling_csa_runtime.py
+  s_d6e7bb870fdc2a::t_607d0fbc9aa055 129-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7bbfac1c53c7b65702dd75931ee4938cbc833ead",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  }
+}

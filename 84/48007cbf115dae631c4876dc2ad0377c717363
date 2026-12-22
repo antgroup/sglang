@@ -1,0 +1,49 @@
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_5bd0004765fa66::t_abca3b48509ffe 102-104,108,179,182
+megatron/core/transformer/moe/moe_layer.py
+  s_5bd0004765fa66::t_c7c23a477f105a 1555
+megatron/training/arguments.py
+  s_5bd0004765fa66::t_94e8475d473e78 4137-4141
+  s_5bd0004765fa66::t_c7c23a477f105a 4133,4135-4136
+megatron/training/yaml_arguments.py
+  s_5bd0004765fa66::t_94e8475d473e78 440
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_5bd0004765fa66::t_94e8475d473e78 269,705
+  s_5bd0004765fa66::t_abca3b48509ffe 233,239,246-247,260-262,268,276-286,322-325,328,631-636,638,672-681,698,703,709,711-715
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_5bd0004765fa66::t_ebf2ee96d144c5 17,64,70,77-78,91-94,96,129,137-146
+  s_5bd0004765fa66::t_94e8475d473e78 35,55,65-69,71,83,95,130
+  s_5bd0004765fa66::t_76584f25ae5861 72
+  s_5bd0004765fa66::t_e8e15de9d5b534 147-148
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_5bd0004765fa66::t_ebf2ee96d144c5 53-54,56-57,61-65,202-203
+  s_5bd0004765fa66::t_2ed7c35317ea8e 18-19,42,66-75,94-95,115-120,136-143,149-151,154-155,161-168,179-180,204-205
+  s_5bd0004765fa66::t_d6ebe1873d83aa 148,189-191
+  s_5bd0004765fa66::t_04da8c3f6c7b45 196-197
+  s_5bd0004765fa66::t_94e8475d473e78 50-52,55,58-60,195
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_5bd0004765fa66::t_97284c4f3a45cd 44,70,277-278,282,296
+  s_5bd0004765fa66::t_94e8475d473e78 157
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_5bd0004765fa66::t_94e8475d473e78 230,1480
+  s_5bd0004765fa66::t_c7c23a477f105a 282,287,1677
+megatron/core/transformer/transformer_config.py
+  s_5bd0004765fa66::t_c7c23a477f105a 749-750,756-757,759-762,2360-2361
+  s_5bd0004765fa66::t_94e8475d473e78 755,758
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8448007cbf115dae631c4876dc2ad0377c717363",
+  "prompts": {},
+  "sessions": {
+    "s_5bd0004765fa66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a4c-f1da-7fe1-9916-28d6811906e2",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yejiajun.yjj <yejiajun.yjj@antgroup.com>"
+    }
+  }
+}

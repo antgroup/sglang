@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/speculative/reject_sampling.py
+  s_be4af498711e82::t_a6be1ad7f41e58 16-67,263,266,290,300-311,484-485,597,611-622,1082,1101-1116
+python/sglang/srt/layers/logprob_processor.py
+  s_be4af498711e82::t_fee476eed7c133 516
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_be4af498711e82::t_031553a5e131c6 118,120-128
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_be4af498711e82::t_40481524dba7fa 1447
+test/registered/kernels/ops/speculative/test_block_verification.py
+  s_be4af498711e82::t_65fc8a6927c93b 191-194,233
+test/registered/kernels/ops/speculative/test_chain_reject_sampling.py
+  s_be4af498711e82::t_93df25c00ac1f8 1-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "93b17ea4a0e6e991263f812da91ebec4a0588dab",
+  "prompts": {},
+  "sessions": {
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

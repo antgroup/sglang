@@ -1,0 +1,60 @@
+python/sglang/srt/layers/moe/mega_moe_sm90_weight_reuse.py
+  s_da8746d2e1146d::t_a5c9a3a98af589 61-63,78-82,109-112
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 1-60,64-77,83-87,91-108,113-117
+  s_da8746d2e1146d::t_a6056bec0637df 88-89
+  s_da8746d2e1146d::t_7a6a4bbb315c84 90
+python/sglang/srt/eplb/expert_location_updater.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 232-239,427-429,478-480
+test/registered/unit/eplb/test_expert_location_updater.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 1-136
+python/sglang/srt/layers/moe/mega_moe.py
+  s_da8746d2e1146d::t_a5c9a3a98af589 401-404,408
+  s_da8746d2e1146d::t_6302663d8a1a5e 188,195,381
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 36-39,398
+  s_da8746d2e1146d::t_9254a07cfdd43f 703
+python/sglang/srt/layers/moe/mega_moe_sm90.py
+  s_da8746d2e1146d::t_9254a07cfdd43f 90,108-112,136,157
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 122-127,130-131,135
+  s_da8746d2e1146d::t_6302663d8a1a5e 50,52,236,272,298,319
+  s_da8746d2e1146d::t_875ad9518bdc91 22-24
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  s_da8746d2e1146d::t_6302663d8a1a5e 168-188,360,388,439-443
+python/sglang/srt/environ.py
+  s_da8746d2e1146d::t_fe6f4d8daadbcb 1711-1713
+python/sglang/srt/layers/attention/dsv4/metadata.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 25,217-222
+test/registered/unit/layers/moe/test_sm90_mxfp4_weight_reuse.py
+  s_da8746d2e1146d::t_a5c9a3a98af589 14-15
+  s_da8746d2e1146d::t_a6056bec0637df 1-12,16-69,71-72,74-77,81-110,112,114-131
+  s_da8746d2e1146d::t_8a8cc853120919 13,70,73,78-80,111,113
+test/registered/unit/layers/test_dsv4_nonpaged_indexer.py
+  s_da8746d2e1146d::t_ddadeb7b40a514 46-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45fe6bc41f2952bb7eb072fa642e8188390d4845",
+  "prompts": {},
+  "sessions": {
+    "s_da8746d2e1146d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d9b-af97-7270-b8c0-7b9bf56db0dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6302663d8a1a5e": 23,
+    "t_65c77371a015be": 9,
+    "t_8e2a1d33f8d112": 8,
+    "t_9254a07cfdd43f": 25,
+    "t_a5c9a3a98af589": 27,
+    "t_a6056bec0637df": 25,
+    "t_b6ddbf5e198f4a": 7,
+    "t_ddadeb7b40a514": 25,
+    "t_efb92a09632f69": 6,
+    "t_fe6f4d8daadbcb": 25
+  }
+}

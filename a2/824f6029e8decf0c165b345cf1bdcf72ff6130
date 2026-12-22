@@ -1,0 +1,41 @@
+benchmark/kernels/bench_glm53_flash_tp1_shared.py
+  s_d802e472b52ba9::t_cc2f744cc2accf 131,138,140-141,143-148,295-296
+  s_d802e472b52ba9::t_403b943dec0d5b 86-87,211-215,340,353-354
+  s_d802e472b52ba9::t_7c5c01fb59dcb5 1-85,88-130,132-137,139,142,149-210,216-294,297-312,314-339,341-352,355-369
+  s_5eb96b14077833::t_a500ac8273bf28 313
+benchmark/kernels/glm53_flash_q2_swiglu_clamp.patch
+  s_d802e472b52ba9::t_009a5539d611c6 1-12
+benchmark/kernels/freeze_glm53_flash_tp1_shared.py
+  s_d802e472b52ba9::t_5035e00ad97103 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a2824f6029e8decf0c165b345cf1bdcf72ff6130",
+  "prompts": {},
+  "sessions": {
+    "s_5eb96b14077833": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259a5-ebd2-7773-a111-42bd20698a5f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    },
+    "s_d802e472b52ba9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ae-2b1a-72e0-9a39-d857176c6b31",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_009a5539d611c6": 2,
+    "t_403b943dec0d5b": 2,
+    "t_5035e00ad97103": 2,
+    "t_7c5c01fb59dcb5": 2,
+    "t_cc2f744cc2accf": 2
+  }
+}

@@ -1,0 +1,143 @@
+test/registered/unit/layers/test_radix_linear_attention.py
+  s_6f9d67036befc1::t_4559a369e1aea0 3,88-130,133,135-136,143-145,147-148,155,157-158,164,167,170,188
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_6f9d67036befc1::t_2bad3851f3b289 24-25,160,192,241-253,1491-1509,1512-1665
+  s_6f9d67036befc1::t_00a5fd450d1052 1510-1511,1701-1707,1737,1857,1915,1969,2076
+  s_6f9d67036befc1::t_8db443d173b68b 1666-1667
+python/sglang/srt/multimodal/media_artifacts/base.py
+  s_6f9d67036befc1::t_344bfb7157c0c0 188-192,198-202,570-572,579-584,603-604,666,689,762,770,812-813,817
+  s_6f9d67036befc1::t_b55a4dc4b65ff0 29,47-51,59-60,119-120,280-281,552-569,573-574,578,585-602,605-665,667-688,690-701,723-738,749-759,761,763-767,769,771-773,775-790,792-798,803-809,811,818-835,839
+  s_6f9d67036befc1::t_a318f9792ac467 575-577,739-748,760,768,810
+test/registered/unit/model_loader/test_runai_model_streamer_loader.py
+  s_6f9d67036befc1::t_83a0d693a14907 4,18,35-39,270-352
+  s_6f9d67036befc1::t_e639f84ee6eddb 353
+test/registered/unit/mem_cache/test_dsv4_compressed_pools.py
+  s_6f9d67036befc1::t_83a0d693a14907 2,403,411-412,424-427,437,441-451,477-478,480,500,504
+test/registered/unit/multimodal/test_vit_geometry_cache_and_max_seqlen.py
+  s_6f9d67036befc1::t_158ba9e60569ad 1-605
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_6f9d67036befc1::t_1ecd24eecfd57f 41-46,54,1237-1285,1287,1347-1352,1359-1363,1365-1366,1373-1378,1420-1428,1435-1440,1446-1488,1490,1800-1810,1827-1828
+  s_6f9d67036befc1::t_300300de6820d7 20,100-107,506,1032,1183,1187-1188,1194-1196,1288-1291
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_6f9d67036befc1::t_6fa7ede698a48d 13,175,725,2275-2279,2286-2287,2660-2662,2776-2785,2796-2816,2818,2820,3256,3260,3262,3344-3349,3384-3385,3387,3625-3634,3767-3769,3782,5606-5615
+  s_6f9d67036befc1::t_3607984aae70bf 2133,2320,5552-5555
+  s_6f9d67036befc1::t_2c20ec8fcd3716 5616
+test/registered/unit/disaggregation/test_encode_server.py
+  s_6f9d67036befc1::t_00a5fd450d1052 211,216,240,242-252,261-313
+  s_6f9d67036befc1::t_39fc8c36205c7c 314
+python/sglang/srt/models/bailing_moe_linear.py
+  s_6f9d67036befc1::t_86a9f7b784aa65 66-69,186,529
+test/registered/kernels/ops/attention/test_vision_rope.py
+  s_6f9d67036befc1::t_4559a369e1aea0 1,10-11,15,21-30,74-206
+  s_6f9d67036befc1::t_1e3e21554e05c2 207
+python/sglang/srt/configs/deepseek_ocr.py
+  s_6f9d67036befc1::t_3a8897eb4c3bd7 17-18,148,295
+python/sglang/srt/arg_groups/field_order.py
+  s_6f9d67036befc1::t_c2b7b957c90bbd 637
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_6f9d67036befc1::t_d5746340e416eb 216-242,321-322,345,886,892,1312-1313,1333,1544-1549,1561,5524-5533,5542,5600,5650
+test/registered/unit/model_executor/model_runner_components/test_deferred_weight_load.py
+  s_6f9d67036befc1::t_c2b7b957c90bbd 329-330
+python/sglang/srt/models/qwen3.py
+  s_6f9d67036befc1::t_4559a369e1aea0 50,887
+python/sglang/srt/disaggregation/encoder/wire.py
+  s_6f9d67036befc1::t_00a5fd450d1052 4-9,14-81
+  s_6f9d67036befc1::t_fa067ee2ace444 82
+python/sglang/kernels/ops/attention/__init__.py
+  s_6f9d67036befc1::t_4559a369e1aea0 263-269,297-303,570
+test/registered/unit/entrypoints/openai/test_serving_completions.py
+  s_6f9d67036befc1::t_259e9983c17df6 85-101,105-117,143-156,591,686,715,835-837
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  s_6f9d67036befc1::t_6fa7ede698a48d 1097-1099,1297
+test/registered/unit/model_loader/test_default_model_loader.py
+  s_6f9d67036befc1::t_7769a1d09d43d6 49,60,62-74,99,406-412,422,451,496,536
+test/registered/unit/parser/test_reasoning_parser.py
+  s_6f9d67036befc1::t_259e9983c17df6 490-497,510-511,518,524,530,978-987,1003,1040
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_6f9d67036befc1::t_83a0d693a14907 1,376-399,412-414,420-421,439
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  s_6f9d67036befc1::t_cb8145c2901de7 248-324,327,333-336,338,342,381,387-390,392,399-400,589,622,718
+test/registered/unit/multimodal/test_cuda_vmm_transport.py
+  s_6f9d67036befc1::t_4e3122a6ec71a2 32-36,50-75,125-126,150
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_6f9d67036befc1::t_3607984aae70bf 1989-1991,3276,3278,3295,3303
+  s_6f9d67036befc1::t_259e9983c17df6 1232-1245,3040,3044,3050,3064-3071,3119-3120,3218-3271,3305-3348,3726-3732,3767,4212,4627,5114
+  s_6f9d67036befc1::t_6fa7ede698a48d 3294,3296,3299-3302
+  s_6f9d67036befc1::t_0fa3fdf38777b5 3272-3275,3277,3279-3293,3297-3298,3304
+python/sglang/srt/entrypoints/openai/serving_base.py
+  s_6f9d67036befc1::t_259e9983c17df6 28,30,84-93
+  s_6f9d67036befc1::t_7cbcfec750c271 94-95
+test/registered/unit/models/test_kimi_k25.py
+  s_6f9d67036befc1::t_4559a369e1aea0 870-872
+python/sglang/srt/multimodal/cache/identity.py
+  s_6f9d67036befc1::t_344bfb7157c0c0 232-233,361
+  s_6f9d67036befc1::t_acb10ac9f7f909 7,9,11,18,25-33,40-117,259-335,526-551,570-571,573-580,585-604,628-642
+  s_6f9d67036befc1::t_f48c119d9562f1 643-644
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_6f9d67036befc1::t_e2cc757115d789 33,50-53,617,636,640-656,1734,1740-1745,2151,2295,2420-2425,2513-2518,3438,3441,3445,3727
+test/registered/kernels/ops/attention/test_kda_decode_mtp.py
+  s_6f9d67036befc1::t_4559a369e1aea0 124-131,161,354,378-381,423,430
+python/sglang/srt/observability/metrics_collector.py
+  s_6f9d67036befc1::t_0ce4656748b1ee 386-398,402-403,405-406,408-410,412-413,415-416,418-419,425-427,435-436,438-439,441-443,449-450,452-454,456-458,460-462,482-484,486-488,490-492,494-496,498-500,502-504,525-555,567-569,571-573,575-576,578-580,598-600,602-604,606-609,620-622,624-626,628-630,633-635,637-639,641-643,645-647,649-651,653-656,658-661,705-707,709-711,719-721,723-725,727-729,731-732,756-758,764-765,772-773,785-787,789-791,793-795,812-814,816-818,820-822,824-826,833-834,836-838,844-846,949-950,952-953,955-956,958-959,1062-1066,1090-1092,1094-1096,1114-1117,1119-1122,1124-1127,1302-1304,1312-1314,1316-1317,1319-1321,1329-1331,1333-1334,1336-1340
+test/registered/unit/mem_cache/test_kv_cache_configurator_budget_hint.py
+  s_6f9d67036befc1::t_7769a1d09d43d6 38-46,50,79-83,110-117
+  s_6f9d67036befc1::t_3bde567379442d 118-119
+test/registered/unit/multimodal/test_vlm_prefwd_hotpath.py
+  s_6f9d67036befc1::t_a318f9792ac467 898-901
+  s_6f9d67036befc1::t_fb3652bcbc6487 1-897,902-1535
+test/registered/unit/server_args/test_server_args.py
+  s_6f9d67036befc1::t_c2b7b957c90bbd 184-185,1080-1095,1530-1546
+  s_6f9d67036befc1::t_76df32d0e65016 1547-1548
+python/sglang/srt/multimodal/processors/qwen_audio.py
+  s_6f9d67036befc1::t_9733d67d348656 9,11,18,23
+python/sglang/srt/models/qwen3_vl.py
+  s_6f9d67036befc1::t_158ba9e60569ad 17,56,73,90-93,118-261,632-637,640-646,1089-1090,1092-1094,1102,1104,1134,1138,1176,1179-1181,1183,1191,1195-1197,1200,1228,1239-1245,1821
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_6f9d67036befc1::t_83a0d693a14907 377-385,416,445,501-502,517-522,532-533
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_6f9d67036befc1::t_af3b39017d1d0d 529-544,1391-1480,1683
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "439650ea55a1d5591c87e21e3a8a5d86c783d192",
+  "prompts": {},
+  "sessions": {
+    "s_6f9d67036befc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2967b-17ad-7b01-8bae-522421267645",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00a5fd450d1052": 1,
+    "t_0ce4656748b1ee": 1,
+    "t_0fa3fdf38777b5": 1,
+    "t_158ba9e60569ad": 1,
+    "t_1ecd24eecfd57f": 1,
+    "t_259e9983c17df6": 1,
+    "t_2bad3851f3b289": 1,
+    "t_300300de6820d7": 1,
+    "t_344bfb7157c0c0": 1,
+    "t_3607984aae70bf": 1,
+    "t_3a8897eb4c3bd7": 1,
+    "t_4559a369e1aea0": 1,
+    "t_4e3122a6ec71a2": 1,
+    "t_6fa7ede698a48d": 1,
+    "t_7769a1d09d43d6": 1,
+    "t_83a0d693a14907": 1,
+    "t_86a9f7b784aa65": 1,
+    "t_9733d67d348656": 1,
+    "t_a318f9792ac467": 1,
+    "t_acb10ac9f7f909": 1,
+    "t_b55a4dc4b65ff0": 1,
+    "t_c2b7b957c90bbd": 1,
+    "t_cb8145c2901de7": 1,
+    "t_d5746340e416eb": 1,
+    "t_e2cc757115d789": 1,
+    "t_fb3652bcbc6487": 1
+  }
+}

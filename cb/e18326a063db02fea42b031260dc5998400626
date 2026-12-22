@@ -1,0 +1,27 @@
+test/manual/test_ling_prefill_m_split.py
+  s_15f8448037f6d1::t_8180f630e353f0 129-130,135
+  s_15f8448037f6d1::t_6415f47998f112 1-2,8,11-12,14,16-17,19-47,70-74,76-79,82,111-112,114-116,118-122,124-128,131-133,136-138,140-143,145-148,150,164-167
+  s_15f8448037f6d1::t_b9c9471e34a735 3-7,9-10,13,15,18,48-69,75,80-81,83-110,113,117,123,134,139,144,149,151-163
+DCP94L_PLAN.md
+  s_15f8448037f6d1::t_b1267dd0c4e9b7 3610-3625
+python/sglang/srt/environ.py
+  s_15f8448037f6d1::t_645a7a9cb0dcdd 1709-1713
+python/sglang/srt/models/bailing_moe_v3.py
+  s_15f8448037f6d1::t_26777f115c4f5c 1700-1717,1833-1889
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "cbe18326a063db02fea42b031260dc5998400626",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}
