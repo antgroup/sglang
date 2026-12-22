@@ -1,0 +1,33 @@
+megatron/core/models/audio/whisper_model.py
+  s_2aa1246b047ab9::t_8a1f943d378a54 512
+  s_2aa1246b047ab9::t_f06d346acf3520 172-182,184-212,462,492-501,530,548,673,694,841,891-895
+  s_2aa1246b047ab9::t_842fde1a708f3b 511,824-831,846-853
+  s_2aa1246b047ab9::t_892d6b101f885f 183
+tests/unit_tests/models/test_whisper_model.py
+  s_2aa1246b047ab9::t_842fde1a708f3b 140-141,149
+  s_2aa1246b047ab9::t_f5eacfdd1b98ab 349,371
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_2aa1246b047ab9::t_892d6b101f885f 3,585-588,595-596,602-603,613-614,634,636-641,649-663
+  s_2aa1246b047ab9::t_b896d6a0f05368 47-71
+  s_2aa1246b047ab9::t_7f4ac3c7743926 664-665
+tools/benchmark_whisper_dense_fa4.py
+  s_2aa1246b047ab9::t_f5eacfdd1b98ab 141
+  s_2aa1246b047ab9::t_4b5fe1cf47c1b6 1-41,44-51,53,71-140,142-160
+  s_2aa1246b047ab9::t_8a1f943d378a54 42-43,52,54-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0257215541e788075d93c8d59816ca92329201cb",
+  "prompts": {},
+  "sessions": {
+    "s_2aa1246b047ab9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec90-f668-7962-b513-2ac8199d571c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  }
+}

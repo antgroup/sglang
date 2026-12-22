@@ -1,0 +1,37 @@
+tests/test_dsa_global_kl_cp_overlap.py
+  s_ba00be62d2f934::t_5dd907942c93ac 361-385
+  s_ba00be62d2f934::t_fbd35103660d63 216,218-220,226,228,233,240,248,254,263,266-268,294,304-306,310,317,323,349-360,386-388
+docs/DSA主KV反向FP64开关.md
+  s_ba00be62d2f934::t_c4e088cd564fa7 1-46
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_ba00be62d2f934::t_c96652df5b60cd 287,312,432,442,444
+megatron/core/extensions/transformer_engine.py
+  s_ba00be62d2f934::t_a7c8d6899c1d4a 1132-1133,1163-1164
+megatron/core/transformer/transformer_config.py
+  s_ba00be62d2f934::t_ddb6fa704e783b 344-349,2990-2992
+megatron/training/arguments.py
+  s_ba00be62d2f934::t_3087675aead4c8 2808-2812
+megatron/training/yaml_arguments.py
+  s_ba00be62d2f934::t_fdaaf9b6f185c9 444
+tests/test_dsa_global_kl_config.py
+  s_ba00be62d2f934::t_9262902b323b91 231-263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "adaa42155c9fc92917a8a73edde3c5d018dc25e3",
+  "prompts": {},
+  "sessions": {
+    "s_ba00be62d2f934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305c-6fc6-7770-b450-d43695622129",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5dd907942c93ac": 61
+  }
+}

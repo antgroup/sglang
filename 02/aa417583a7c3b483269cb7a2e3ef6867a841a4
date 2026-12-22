@@ -1,0 +1,55 @@
+megatron/core/extensions/transformer_engine.py
+  s_9c0f35788c8bec::t_212fcbb2f20c22 82,84
+megatron/core/transformer/mlp.py
+  s_9c0f35788c8bec::t_64c906f3fcc519 50,87,98,114-116,118-120,123,126,131,350,365,665,674,989-991,996-999,1020-1022,1026-1029,1047
+megatron/core/transformer/moe/experts.py
+  s_9c0f35788c8bec::t_7c82162a9f755a 2102
+  s_9c0f35788c8bec::t_9e988112aa6108 2457
+  s_9c0f35788c8bec::t_7c089863fc3b39 58,1095,1109,1772,1785,2037,2103-2109,2188,2263-2269,2341,2359,2444,2506-2508,2510-2512,2522,2531,2555,2566,2574
+megatron/core/transformer/mxfp8_linear.py
+  s_9c0f35788c8bec::t_09953b93fb97e4 10,25-26,30,37-39,43,47,85,137,287-293,333,377-378,431,586-592,638,665,721,817-823,847
+tests/unit_tests/test_clip_grads.py
+  s_9c0f35788c8bec::t_aa15e07c33460e 5,108-110,112-116,118-122,126-130,132-139
+  s_9c0f35788c8bec::t_ce9c01287ac49f 111,117,123-125,131
+  s_9c0f35788c8bec::t_d330d2c49ab27d 140-141
+megatron/core/tensor_parallel/layers.py
+  s_9c0f35788c8bec::t_782818bd478ee2 30,522,533,593-595,623,627,655,662,667,681,762,1082,1318
+  s_9c0f35788c8bec::t_129df5dbc5fa26 440
+megatron/core/transformer/split_matmul.py
+  s_9c0f35788c8bec::t_212fcbb2f20c22 5,20,49,77-79,84,88,97,107,116
+megatron/core/model_parallel_config.py
+  s_9c0f35788c8bec::t_41aef223f95174 308-315,456-465
+megatron/core/ssm/kda.py
+  s_9c0f35788c8bec::t_8a15fd79c4c355 684,709,722-723,750,901-902,1037-1038,1095,1120-1121
+megatron/training/arguments.py
+  s_9c0f35788c8bec::t_eb6b336f865b4c 2210-2212
+  s_9c0f35788c8bec::t_41aef223f95174 2208-2209
+megatron/core/utils.py
+  s_9c0f35788c8bec::t_41aef223f95174 893-902
+  s_9c0f35788c8bec::t_782818bd478ee2 953-955,961,965
+megatron/core/transformer/moe/router.py
+  s_9c0f35788c8bec::t_212fcbb2f20c22 10,53-54,58,84,86,92,169,176
+  s_9c0f35788c8bec::t_b3ef2f79550806 85,89
+megatron/core/transformer/attention.py
+  s_9c0f35788c8bec::t_670d86db9c37cd 824
+megatron/core/transformer/multi_latent_attention.py
+  s_9c0f35788c8bec::t_97a5501f9c0b4c 404,418,692,705,743,756,799,818,855,874
+megatron/core/transformer/multi_token_prediction.py
+  s_9c0f35788c8bec::t_116d54631cf0f0 1381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02aa417583a7c3b483269cb7a2e3ef6867a841a4",
+  "prompts": {},
+  "sessions": {
+    "s_9c0f35788c8bec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21808-5df3-76a2-a739-c358bea73667",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "yyfs <yyfs@U-FX02F77F-0217.local>"
+    }
+  }
+}

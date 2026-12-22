@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_c8fad000d9717b 301
+python/sglang/srt/layers/dcp/comm.py
+  h_c8fad000d9717b 43,319-391,405,407-421,423-427,429-448,450-458,460-467,469-515,517-525,527-528,530,535-537,539-547,551,556
+python/sglang/srt/layers/dcp/metadata.py
+  h_c8fad000d9717b 25-39,57
+python/sglang/srt/layers/dcp/planner.py
+  h_c8fad000d9717b 28-31,35-106,139,145-151,155,160,164-165,168,170,181-250,254,261,267,277,279,282,296
+python/sglang/srt/model_executor/model_runner.py
+  h_c8fad000d9717b 415,967,976,984,986,990,1013-1018,1020-1027,1029-1030,1032
+python/sglang/srt/model_executor/runner/base_runner.py
+  h_c8fad000d9717b 257-260,262-273,275-279
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 5556,5579
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_c8fad000d9717b 805-814,827
+test/registered/dcp/test_bailing_qsa_collective.py
+  h_c8fad000d9717b 347-631,923,927
+test/registered/unit/layers/test_dcp_prefix_alignment.py
+  h_c8fad000d9717b 9-14,134-428
+test/registered/unit/model_executor/test_dcp_planner_wrapper_contract.py
+  h_c8fad000d9717b 186,189-261
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  h_c8fad000d9717b 198-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5db8a5db65a0a44395d71c8ec6ea31b1ca3ebcac",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

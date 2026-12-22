@@ -1,0 +1,47 @@
+python/sglang/kernels/jit/csrc/kvcacheio/staged_write_back.cuh
+  s_69ca916e58715e::t_02c61c7a47ce4d 80-85,97-102,119-132,145-147,205-215,247,266-269,272,275,279,295,389-391
+python/sglang/kernels/ops/embeddings/__init__.py
+  s_69ca916e58715e::t_b89532d2ccb339 76-85
+python/sglang/srt/managers/tp_worker.py
+  s_69ca916e58715e::t_10b226c250e1f5 52,92-98,295,302-303,462,604-608,610,619,693,700,703,705,708,711-717,720,738-741,751-757,760-764,779
+python/sglang/srt/mem_cache/allocation.py
+  s_69ca916e58715e::t_e725e31bba4467 49-52,77-89,129-143,497-523,533-551
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  s_69ca916e58715e::t_88979856272454 87-89,128-129,615-618
+python/sglang/srt/mem_cache/buffer_mode/pipeline.py
+  s_69ca916e58715e::t_6bf88653dd42f1 72,1635-1657,1796-1837,1842-1845,1853-1855,1858-1861,2135-2137
+python/sglang/srt/mem_cache/l2_transfer.py
+  s_69ca916e58715e::t_0eda0ac22af486 4,187-189,207-216,258-263,266-308,328-401
+python/sglang/srt/mem_cache/static_kv_storage.py
+  s_69ca916e58715e::t_e9b06dbde077f1 20,433,444-462,467,475
+python/sglang/srt/mem_cache/unified_cache/components/swa.py
+  s_60212b924e20fc::t_3e0cc7eda64197 8,78-79,116-125,328-375,550,591,593,691-696,741-742,750-751,776-786,797-800,805-818,847-867,873-874,880-884,980-982,1155-1165,1185-1192,1201-1204,1216-1220,1223-1231,1531-1534,1556-1561,1605-1607
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  s_69ca916e58715e::t_bc5e69b97058ca 32,481-482,505,517-519,585,588-589,880-881,886-889,1122-1145,1449,1597-1600,1606,1703-1706,1718-1719,1723,1727
+test/registered/kernels/ops/kvcache/test_hicache.py
+  s_69ca916e58715e::t_926453a83ccfc8 1,11,710-749
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "50835b98c66e5df3c4729facb3331ab24260834b",
+  "prompts": {},
+  "sessions": {
+    "s_60212b924e20fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fdc-896f-7021-8b8f-9eb7aae465ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    },
+    "s_69ca916e58715e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27538-5727-7263-8989-978eb441c411",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

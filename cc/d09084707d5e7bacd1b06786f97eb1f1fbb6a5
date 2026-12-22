@@ -1,0 +1,24 @@
+tests/unit_tests/transformer/moe/test_mxfp4_weight_qdq.py
+  s_eff4a0a87436c8::t_4fa75447798bf2 65,67-76,82-83
+  s_eff4a0a87436c8::t_8ad14255c6cc10 66,77-81
+megatron/core/extensions/mxfp4_weight_qdq.py
+  s_eff4a0a87436c8::t_8ad14255c6cc10 23-27
+  s_eff4a0a87436c8::t_98c011badc5ae3 28
+  s_eff4a0a87436c8::t_4fa75447798bf2 18,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ccd09084707d5e7bacd1b06786f97eb1f1fbb6a5",
+  "prompts": {},
+  "sessions": {
+    "s_eff4a0a87436c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee6b-d71a-76d1-8cb7-996aca939299",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kedanning.kdn <kedanning.kdn@antgroup.com>"
+    }
+  }
+}

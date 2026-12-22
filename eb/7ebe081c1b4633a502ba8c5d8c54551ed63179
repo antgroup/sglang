@@ -1,0 +1,28 @@
+megatron/training/checkpointing.py
+  s_57e1d47dd2f6d6::t_f4fe031f269755 918
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_57e1d47dd2f6d6::t_5d58de3bbc648b 334-335,344,370-371
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_57e1d47dd2f6d6::t_80aac53af35d0e 6525-6567
+  s_57e1d47dd2f6d6::t_5d58de3bbc648b 4283,4289-4295,4304,4348,4353-4354
+megatron/core/models/gpt/gpt_model.py
+  s_57e1d47dd2f6d6::t_f4fe031f269755 1499
+docs/max-rc3-qat-max.md
+  s_57e1d47dd2f6d6::t_5efa2d8745f244 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eb7ebe081c1b4633a502ba8c5d8c54551ed63179",
+  "prompts": {},
+  "sessions": {
+    "s_57e1d47dd2f6d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a531-0300-7011-b2a1-2f4ae173f669",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "liangchen.liangche <liangchen.liangche@antgroup.com>"
+    }
+  }
+}

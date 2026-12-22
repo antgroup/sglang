@@ -1,0 +1,42 @@
+megatron/core/transformer/moe/experts.py
+  s_bff3a807d5000f::t_78e13d74612b55 995,1001-1002,1005
+  s_604a110f237ced::t_fc8b91d55a5373 131,996-999,1003
+megatron/core/transformer/mxfp8_validation.py
+  s_bff3a807d5000f::t_78e13d74612b55 43-56,60-65
+  s_604a110f237ced::t_fc8b91d55a5373 57-59,66
+megatron/training/arguments.py
+  s_604a110f237ced::t_fc61e07d21b11e 1718,1720
+  s_bff3a807d5000f::t_78e13d74612b55 1716-1717,1719,1721
+  s_604a110f237ced::t_35de36329e0216 1724,1726
+megatron/core/transformer/transformer_config.py
+  s_604a110f237ced::t_fc61e07d21b11e 1052,1055
+  s_604a110f237ced::t_35de36329e0216 1061,1065
+  s_bff3a807d5000f::t_78e13d74612b55 1049-1051,1053-1054,1056-1057,1818,1823
+tests/unit_tests/transformer/test_expert_weight_precision.py
+  s_604a110f237ced::t_97831f667a3afc 16,24-25,30,32,34-36,39,43-44
+  s_bff3a807d5000f::t_6a2b5f7a9e1979 1-15,17-23,26-29,31,33,37-38,40-42,45-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "056101084697e5a25bff8a29837a01f91421cef4",
+  "prompts": {},
+  "sessions": {
+    "s_604a110f237ced": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d3c-e182-7812-a2f3-32223bf9eeb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

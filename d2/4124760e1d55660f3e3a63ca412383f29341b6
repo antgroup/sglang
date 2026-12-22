@@ -1,0 +1,46 @@
+python/sglang/srt/disaggregation/prefill.py
+  s_0b0ee2176077bc::t_9f66970fc9716d 1697
+  s_0b0ee2176077bc::t_fc917ca83f3943 1702-1704
+  s_0b0ee2176077bc::t_f9eef7a54700fb 1698,2055-2068
+  s_0b0ee2176077bc::t_cb908813123206 1654-1696,1699-1701,1705-1710,1784
+test/registered/unit/disaggregation/test_qwen_hicache_early_send.py
+  s_0b0ee2176077bc::t_7315ee12bdef8e 5,7-9,11,94-114,119-120,124,128-131,135,137,141,143,153,155-156,169,172-173,175-176,178-185,187,190,192,194-196,198-201,203-209,220,222-224,243,249
+  s_0b0ee2176077bc::t_2a7fbd47734436 115-118,121-123,125-127,132-134,136,138-140,142,144-152,154,157-168,170-171,174,177,186,188-189,191,193,197,202,210-219,221,225-242,244-248
+  s_0b0ee2176077bc::t_18a826928ece72 250-251
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_0b0ee2176077bc::t_cb908813123206 3449-3476
+python/sglang/srt/managers/schedule_batch.py
+  s_0b0ee2176077bc::t_cb908813123206 2884-2885
+python/sglang/srt/managers/scheduler.py
+  s_0b0ee2176077bc::t_0edffd0f26fc03 5251-5253,5255-5257
+  s_0b0ee2176077bc::t_cb908813123206 4849-4854,5258
+python/sglang/srt/environ.py
+  s_0b0ee2176077bc::t_cb908813123206 892-893
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d24124760e1d55660f3e3a63ca412383f29341b6",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0edffd0f26fc03": 3,
+    "t_2a7fbd47734436": 3,
+    "t_60d50b57243d8f": 3,
+    "t_7315ee12bdef8e": 3,
+    "t_9f66970fc9716d": 3,
+    "t_cb908813123206": 3,
+    "t_d61315523eaea3": 3,
+    "t_f9eef7a54700fb": 3,
+    "t_fc917ca83f3943": 3
+  }
+}

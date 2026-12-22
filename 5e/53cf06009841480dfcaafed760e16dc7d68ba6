@@ -1,0 +1,34 @@
+test/registered/kernels/ops/attention/qsa/test_qsa.py
+  s_70a62a457b8d26::t_f4a00430951010 12,2094-2173
+  s_70a62a457b8d26::t_fdebbe8f4f5909 2174-2175
+  s_70a62a457b8d26::t_c1240fa8598fba 12,2094-2173
+  s_70a62a457b8d26::t_29465a7c887f1f 2174-2175
+python/sglang/srt/layers/attention/qsa/sparse_attn.py
+  s_70a62a457b8d26::t_f4a00430951010 105-132,1214,1217,1224,1228-1229,1234-1237,1293,1296
+  s_70a62a457b8d26::t_c1240fa8598fba 105-132,1214,1217,1224,1228-1229,1234-1237,1293,1296
+python/sglang/srt/environ.py
+  s_70a62a457b8d26::t_f4a00430951010 1668-1669
+  s_70a62a457b8d26::t_c1240fa8598fba 1668-1669
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  s_70a62a457b8d26::t_f4a00430951010 44,1895-1916
+  s_70a62a457b8d26::t_c1240fa8598fba 44,1895-1916
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5e53cf06009841480dfcaafed760e16dc7d68ba6",
+  "prompts": {},
+  "sessions": {
+    "s_70a62a457b8d26": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27eb2-7b3c-7cd1-8680-9e6fd6dd2ac5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f4a00430951010": 10
+  }
+}

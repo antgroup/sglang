@@ -1,0 +1,62 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_869192c2bfab70 3660-3688,3695
+python/sglang/srt/layers/attention_residual.py
+  s_e4f6b4e83692e9::t_d1178f937732a0 10,615,627,743-759
+test/registered/unit/layers/test_attention_residual_bank.py
+  s_e4f6b4e83692e9::t_8a8728d3006b02 9,20,38-79
+  s_e4f6b4e83692e9::t_643669b1e29bc1 80
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_d1178f937732a0 1599
+test/registered/kernels/test_attention_residual.py
+  s_e4f6b4e83692e9::t_4fbdc4ef3e12d0 93-95
+  s_e4f6b4e83692e9::t_c7c30e81d7c28a 79-92,96
+  s_e4f6b4e83692e9::t_7d0f9a09c6e2ea 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "48ca15b38ebecc0a6c6d1516df8977902baa39af",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04aeb3264f3c5d": 2718,
+    "t_058da4b5e7b714": 2720,
+    "t_07c8ed848e9c51": 2718,
+    "t_31e1dc240dfbc2": 2720,
+    "t_3bfa5452bbf022": 2720,
+    "t_3e55d1a511c2e5": 2720,
+    "t_4f0e1ffcc34fb4": 2720,
+    "t_4fbdc4ef3e12d0": 2727,
+    "t_51728bb7cc397d": 2720,
+    "t_5348cc84e3cf72": 2720,
+    "t_6e3fad9c9310d3": 2727,
+    "t_73129f433295e6": 2718,
+    "t_737ea479d57834": 2727,
+    "t_74ac311a56ccd3": 2718,
+    "t_7d5375906c35b7": 2720,
+    "t_7d7c07d929d245": 2720,
+    "t_7ef2fc28589945": 2720,
+    "t_869192c2bfab70": 2727,
+    "t_8a8728d3006b02": 2727,
+    "t_ab7e4f4c65afbd": 2720,
+    "t_b1d8fb15a98abf": 2727,
+    "t_b4d757679976e8": 2720,
+    "t_c1310ddddf67ce": 2720,
+    "t_c36423dd769c26": 2718,
+    "t_c7c30e81d7c28a": 2727,
+    "t_c9b49141390c7f": 2720,
+    "t_d1178f937732a0": 2727,
+    "t_dff47224bf122e": 2727,
+    "t_e69e86990fe348": 2720,
+    "t_e75e56619abb17": 2727
+  }
+}

@@ -1,0 +1,41 @@
+tests/unit_tests/transformer/test_dspark_dt_checkpoint_contract.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 36-61
+tests/unit_tests/transformer/test_dspark_gate_conv_parallel.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 1-265
+tests/unit_tests/transformer/test_dspark_gate_conv.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 1-727
+megatron/core/transformer/transformer_config.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 91-127,1892-1895
+megatron/training/checkpointing.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 1870-1872,1875-1876,1894,1898-1943,1953,1963-1973,1978-1986,1993-2000,2036
+megatron/core/models/gpt/gpt_layer_specs.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 828-835,842
+megatron/core/transformer/dspark/gate_conv_config.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 1-124
+megatron/training/arguments.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 1510-1517,1579-1584,1933-1950
+megatron/core/transformer/dspark_prediction.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 771,800-816,820
+megatron/core/transformer/dspark/gate_conv.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 1-165
+megatron/training/dspark_dt.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 635-647
+tests/unit_tests/test_dspark_target_layer_initialization.py
+  s_ddc5ec7af22f3f::t_ef71a17689cb70 119-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b7136df0bea72b10255d41d26df8f767e94f748a",
+  "prompts": {},
+  "sessions": {
+    "s_ddc5ec7af22f3f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7cf-d036-7d10-8c56-2ec7843f8093",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "司翁 <siweng.syj@antgroup.com>"
+    }
+  }
+}

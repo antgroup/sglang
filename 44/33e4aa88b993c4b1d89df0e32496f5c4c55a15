@@ -1,0 +1,26 @@
+tests/test_dsa_determinism.py
+  s_b2e0ad005b501e::t_d98fa5b91e5e28 451,456-457,461,473,475
+  s_b2e0ad005b501e::t_106bf4318ba3d4 450,455,458-460,464,469-470,472,474
+  s_b2e0ad005b501e::t_ee18752d98f572 452-454,462-463,465-468,471,476-477
+megatron/core/extensions/sparse_attention/determinism.py
+  s_b2e0ad005b501e::t_ee18752d98f572 269,271,278-281,283-286
+  s_b2e0ad005b501e::t_106bf4318ba3d4 270,272-277,282
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_b2e0ad005b501e::t_ee18752d98f572 130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4433e4aa88b993c4b1d89df0e32496f5c4c55a15",
+  "prompts": {},
+  "sessions": {
+    "s_b2e0ad005b501e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e85d-de43-7d43-a69c-3542c8b986df",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}

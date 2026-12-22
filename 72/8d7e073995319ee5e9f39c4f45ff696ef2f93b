@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/layernorm/mhc.py
+  s_17d34898ca0204::t_4b700e6a1168d4 822,830,902-908,1743,1871-1877,1897
+test/registered/kernels/ops/layernorm/test_mhc_fma_h20.py
+  s_17d34898ca0204::t_620e9bb0c9263f 47,50
+  s_17d34898ca0204::t_649befe78dc699 43-46,48-49,51-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "728d7e073995319ee5e9f39c4f45ff696ef2f93b",
+  "prompts": {},
+  "sessions": {
+    "s_17d34898ca0204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23452-79be-7f70-9fe4-ec93be0b8ab2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4b700e6a1168d4": 1644,
+    "t_620e9bb0c9263f": 1644,
+    "t_649befe78dc699": 1644
+  }
+}
