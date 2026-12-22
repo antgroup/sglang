@@ -1,0 +1,92 @@
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_77dab9c77ba0d8::t_7d03153b31aecb 61-66
+test/registered/unit/mem_cache/test_ling_csa_session_radix_cache.py
+  s_77dab9c77ba0d8::t_1b64fd6e425e89 217-220,241-243
+  s_77dab9c77ba0d8::t_51bba8cdd5544c 251-254,260-262,266,272-277,279,285-286,299-309,316,319,321,348-350,359-362,376,381,385-386,388-395,400-402,410-420,425-431
+  s_77dab9c77ba0d8::t_e483c1d41f1d88 432-433,436-457,462-467,470-480,484-485,495-514
+  s_77dab9c77ba0d8::t_7d03153b31aecb 1-8,10-21,23-84,96,102-103,106-108,110,112-125,245-246,461,516-631,640,653,673-677,707-722,757-858
+  s_77dab9c77ba0d8::t_9af8b193b7c221 733-734
+  s_77dab9c77ba0d8::t_efc17e68b77d7e 9,155,198-201,240
+  s_77dab9c77ba0d8::t_a2fdef6d4704e2 88-91,231-234,248-250,255-259,263-265,267-271,287-298,310-313,315,317-318,351-358,377-379,382-384,396-399,421-424,434-435,468-469,481-483
+  s_77dab9c77ba0d8::t_8e28f1ba84a005 211-215,666,670
+  s_77dab9c77ba0d8::t_8783af9c0e4824 247,278,280-284,314,320,322-347,363-375,380,387,403-409
+  s_77dab9c77ba0d8::t_560a35eb4216ab 105,109,128-154,156-183,185-197,202-210,216,221-224,228
+  s_77dab9c77ba0d8::t_6576f6317ae702 22,86-87,93,98-101,104,111,126-127,184,225-227,229-230,235-239,244
+  s_77dab9c77ba0d8::t_393358cf2fb467 696-698
+  s_77dab9c77ba0d8::t_638ec83247cced 723-732,735-756
+  s_77dab9c77ba0d8::t_76558419635ce9 678-695,699-706
+  s_77dab9c77ba0d8::t_5baf612f2bd700 85,92,94-95,97,458-460,486-494,515,632-639,641-652,654-665,667-669,671-672
+python/sglang/srt/mem_cache/unified_cache/components/tree_component.py
+  s_77dab9c77ba0d8::t_c50aa374bff977 120-121,127,174,183,193,248-250
+python/sglang/srt/mem_cache/unified_cache/session_ref_tracker.py
+  s_77dab9c77ba0d8::t_7d03153b31aecb 18-21,57-59,77-80
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_77dab9c77ba0d8::t_7d03153b31aecb 82,139-144
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_77dab9c77ba0d8::t_7d03153b31aecb 979,1020-1022,1024,1027-1028,1030-1032,1056,1062
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_77dab9c77ba0d8::t_7d03153b31aecb 62,87,253-297
+  s_77dab9c77ba0d8::t_bf64187bd70d91 298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "956c7ae92fe3221473319db67e16596ec7ae320b",
+  "prompts": {},
+  "sessions": {
+    "s_77dab9c77ba0d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287e8-f31e-7ec2-8807-c1ac9fb69f9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liulu <luchen.ll@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ad94eb63e39a8": 17,
+    "t_0b3e920569d2a2": 17,
+    "t_1b64fd6e425e89": 12,
+    "t_1bec63f4796eef": 9,
+    "t_1ecd36f10e28d7": 19,
+    "t_24c22a3df7722f": 19,
+    "t_27ca1a00dbb999": 7,
+    "t_393358cf2fb467": 13,
+    "t_3b3abf8e349dd5": 17,
+    "t_42c73ac94c0ea9": 17,
+    "t_42f735e3001e46": 15,
+    "t_43fa23fb8d7e7f": 9,
+    "t_4419758a7cb1b3": 15,
+    "t_4455d79bda0f37": 17,
+    "t_47d655b45df569": 15,
+    "t_51bba8cdd5544c": 9,
+    "t_51eb21210182c9": 15,
+    "t_560a35eb4216ab": 12,
+    "t_595fb2741919e0": 15,
+    "t_638ec83247cced": 12,
+    "t_6576f6317ae702": 9,
+    "t_6664ab64a60a37": 17,
+    "t_68948c13e4488b": 17,
+    "t_706e93fe80c33d": 15,
+    "t_743e9e2e1bb42f": 17,
+    "t_76558419635ce9": 13,
+    "t_7d03153b31aecb": 6,
+    "t_84ffbf30471874": 19,
+    "t_86acd1cb7714d5": 13,
+    "t_8783af9c0e4824": 9,
+    "t_8e28f1ba84a005": 13,
+    "t_95c0ecc96faf2f": 15,
+    "t_9af8b193b7c221": 12,
+    "t_9c946d27bcc64d": 17,
+    "t_a2fdef6d4704e2": 9,
+    "t_af8c2c9041250a": 23,
+    "t_c50aa374bff977": 12,
+    "t_c9f7c47548edab": 17,
+    "t_cc0eee70791ea2": 15,
+    "t_d4840b19c17009": 15,
+    "t_d8dcc08251b5d6": 15,
+    "t_dea696a5722083": 17,
+    "t_e483c1d41f1d88": 9,
+    "t_efc17e68b77d7e": 12
+  }
+}

@@ -1,0 +1,32 @@
+python/sglang/kernels/ops/attention/linear/kda_ptx_prefill/__init__.py
+  h_c57971d5160727 176-179
+python/sglang/srt/afd/ffn/cohort.py
+  h_c57971d5160727 1600-1640,1649-1659,1701,1716,1850,1865,2384,2386-2389,2396,2398-2399,2412,2425,2437,2441,2443,2447-2449,2561-2563
+python/sglang/srt/afd/microbatch_overlap.py
+  h_c57971d5160727 801-802,816-827,1648-1649,1666-1684
+python/sglang/srt/afd/model_adapters/bailing_moe_v3.py
+  h_c57971d5160727 27,801-814,818-819,1426-1432,1435-1454
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_c57971d5160727 575-582
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_c57971d5160727 588-630,639,661-665,715,763-787,792-796,2014,2114-2119,2240-2245
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_c57971d5160727 811-834
+python/sglang/srt/layers/attention/linear/kernels/kda_ptx.py
+  h_c57971d5160727 265-275,303-310
+python/sglang/srt/layers/moe/topk.py
+  h_c57971d5160727 1305-1307
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c57971d5160727 499-773,1260-1263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "3ce51f7e1469a9a63aa6b26c6e4cf08495ad4f24",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+test/registered/unit/kernels/test_kernels_namespace.py
+  s_d6e7bb870fdc2a::t_db5ae54831bffd 194-202
+  s_d6e7bb870fdc2a::t_4a513dc6449483 102-103,180-193,203
+  s_d6e7bb870fdc2a::t_a1c31f5f041d6d 204-205
+python/sglang/kernels/ops/attention/__init__.py
+  s_d6e7bb870fdc2a::t_4a513dc6449483 1,5,581-614
+  s_d6e7bb870fdc2a::t_d42d82290034cd 615
+python/sglang/kernels/spec.py
+  s_d6e7bb870fdc2a::t_4a513dc6449483 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b033c01acaae3e4b623389620c68dc4bc42ec82a",
+  "prompts": {},
+  "sessions": {
+    "s_d6e7bb870fdc2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dca-700c-7b60-85a6-70e9325fc6e7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "panghaoran <panghaoran@U-PDYPMX5C-0444.local>"
+    }
+  },
+  "trace_turns": {
+    "t_4a513dc6449483": 99,
+    "t_db5ae54831bffd": 99
+  }
+}

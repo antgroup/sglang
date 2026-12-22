@@ -1,0 +1,31 @@
+rust/sglang-server/src/api_server/core/request_log/tests.rs
+  s_c818f598bd5972::t_a8fa5a6de21d6b 99-115,123-134,139,145-147
+  s_c818f598bd5972::t_e0696123660334 116-122,135-138,140-144,173-178
+python/sglang/srt/observability/request_logger.py
+  s_c818f598bd5972::t_1d4247667cc055 133-138
+  s_c818f598bd5972::t_eb943c3162d596 122-132,139-143,216-217,238-239,260,308-312
+test/registered/unit/observability/test_request_logger_redaction.py
+  s_c818f598bd5972::t_127ca10c3ce4cf 13-18,64-66,68-87,94-106
+  s_c818f598bd5972::t_cc3a54f29b4e02 22,67
+  s_c818f598bd5972::t_1d4247667cc055 88-93
+rust/sglang-server/src/api_server/core/request_log.rs
+  s_c818f598bd5972::t_2c569be64f5958 70-75,212-213,244,253,261-265,290,305,316-322,325,327,976-983,1058-1062,1069-1075
+  s_c818f598bd5972::t_e0696123660334 284-286,488-490,1063-1068
+  s_c818f598bd5972::t_589c9f99654ddf 1076
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dcd4741c1112cbb9abb0c57ca516c773970d8487",
+  "prompts": {},
+  "sessions": {
+    "s_c818f598bd5972": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a14-7cb3-7351-af62-bc8edeff79f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

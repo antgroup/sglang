@@ -1,0 +1,124 @@
+tests/standalone/test_attention_residual_block_ready_symmetric_cpu.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 1-376
+tests/standalone/test_attention_residual_block_ready_checkpoint_cpu.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 1-27,29-226
+  s_05e2b0a0d6a604::t_38ee96d90c654c 28
+tests/standalone/test_attention_residual_block_ready_cpu.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 1-402
+megatron/core/transformer/attention_residual_recompute.py
+  s_05e2b0a0d6a604::t_86546232b99d4d 1-257
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_05e2b0a0d6a604::t_d0659203b7be58 37-48
+megatron/core/transformer/transformer_layer.py
+  s_05e2b0a0d6a604::t_38ee96d90c654c 673-675,679-683,706-708,714-718
+tests/standalone/test_symmetric_critical_backward_cpu.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 260-262
+docs/attention_residual_block_ready_forward.md
+  s_05e2b0a0d6a604::t_60e6fe719596f5 1-160
+megatron/core/transformer/transformer_config.py
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 539,548,550-551,2077-2078,2080-2083
+  s_05e2b0a0d6a604::t_d0659203b7be58 540-547,2067-2071
+  s_05e2b0a0d6a604::t_60e6fe719596f5 585-591,2107-2131
+  s_05e2b0a0d6a604::t_38ee96d90c654c 536-538,549,2072-2076,2079,2084-2098
+  s_05e2b0a0d6a604::t_86546232b99d4d 2586
+docs/attention_residual_rc28_port.md
+  s_05e2b0a0d6a604::t_f3360ad0716e93 1-25
+megatron/core/transformer/attention_residual.py
+  s_05e2b0a0d6a604::t_38ee96d90c654c 651-654,656,968-989
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 655
+  s_05e2b0a0d6a604::t_d0659203b7be58 40-44
+  s_05e2b0a0d6a604::t_eda3360daac671 990
+megatron/training/yaml_arguments.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 426
+  s_05e2b0a0d6a604::t_f3360ad0716e93 427-428,432-435
+docs/attention_residual_fp8.md
+  s_05e2b0a0d6a604::t_d0659203b7be58 34-36,167-170
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1-4,8-14,17-26,29-33,37-41,44-57,96-100,102-115,117-129,131-133,136-155,158-166,171-174,177-183,185-188,190-193,199-211
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 5-7,15-16,27-28,42-43,58-95,101,116,130,134-135,156-157,175-176,184,189,194-198
+megatron/core/attention_residual_pipeline.py
+  s_05e2b0a0d6a604::t_38ee96d90c654c 31-33,475-476,479-482,484,695-700
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 34,477-478,483
+  s_05e2b0a0d6a604::t_60e6fe719596f5 60-62,124-169,282,307-311,448-450,569-571
+megatron/core/pipeline_parallel/symmetric_p2p.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 694,710-712,766,795-797,833-835,842-844
+megatron/core/pipeline_parallel/packet_pool_plan.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 135-138,193-198
+tests/standalone/test_attention_residual_fp8_cpu.py
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1-4,6-22,37-42,44,53-58,80-82,85-216,219,221-294,296-312,315-340,342-423,425-438,440-444,449-450,454-456
+  s_05e2b0a0d6a604::t_d0659203b7be58 23-30,45-48
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 5,31-36,43,49-52,59-79,83-84,217-218,220,295,313-314,341,424,439,445-448,451-453
+docs/attention_residual_region_recompute.md
+  s_05e2b0a0d6a604::t_86546232b99d4d 1-210
+megatron/core/fusions/fused_attnres.py
+  s_05e2b0a0d6a604::t_38ee96d90c654c 71-72,74-81,91-107,128,130-131,150,159-161,163,186-188,190,233,235-236,256,278-280,282,316-318,320,399-407,411-416,424-428,484-485,511,539,551-552
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 73,82-90,115,132,162,189,216,237,281,319,462,486,508,553
+megatron/core/transformer/transformer_block.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 942,1214-1220
+  s_05e2b0a0d6a604::t_d0659203b7be58 474-537,1097-1100,1103-1124,1229
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1037-1039,1042-1046,1049
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 1040
+megatron/training/arguments.py
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 1954-1955,1957
+  s_05e2b0a0d6a604::t_60e6fe719596f5 2001-2009
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1947-1948,1956
+  s_05e2b0a0d6a604::t_86546232b99d4d 2340
+  s_05e2b0a0d6a604::t_d0659203b7be58 1949-1953,2362-2365
+megatron/core/extensions/transformer_engine.py
+  s_05e2b0a0d6a604::t_d0659203b7be58 1934-1941
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1932
+  s_05e2b0a0d6a604::t_dfc166780c6e7d 1933
+megatron/core/transformer/attention_residual_quantization.py
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 1-140
+megatron/core/models/gpt/gpt_model.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 376,877-916,2152-2157,2165
+tests/standalone/test_attention_residual_fp8_gpu.py
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 36-37,45,71-79,81-100
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1-35,38-44,46-70,80
+megatron/core/pipeline_parallel/packet_communication.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 109,196-198,203,211
+  s_05e2b0a0d6a604::t_38ee96d90c654c 113-116,118-123,135,137,139-140,175-177,187,189,192,194,199-200,202,204,255-257,259-261,265
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 117,258
+megatron/core/pipeline_parallel/schedules.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 567,569-570,856-880,967-987,1063-1089,1094,1134,1189-1206,3450,3477-3490,3494-3495
+tests/standalone/test_attention_residual_block_ready_transport_cpu.py
+  s_05e2b0a0d6a604::t_60e6fe719596f5 1-134
+tests/standalone/test_attention_residual_quantization_cpu.py
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 1-146
+megatron/core/transformer/moe/deepep_overlap.py
+  s_05e2b0a0d6a604::t_d0659203b7be58 96-99,111-115,209
+tests/standalone/test_attention_residual_region_recompute_cpu.py
+  s_05e2b0a0d6a604::t_86546232b99d4d 1-479,481-778
+  s_05e2b0a0d6a604::t_f3360ad0716e93 480,779-792
+megatron/core/transformer/attention_residual_fp8.py
+  s_05e2b0a0d6a604::t_38ee96d90c654c 1-13,17,19-23,25-28,30,32-56,66-67,70-72,75-76,79-82,84-88,91-97,102-104,107-158,164-168,170,172-198,200,202-225
+  s_05e2b0a0d6a604::t_ab0caa95cdb337 14-16,18,24,29,31,57-65,68-69,73-74,77-78,83,89-90,98-101,105-106,159-163,169,171,199,201
+tests/standalone/test_attention_residual_region_recompute_gpu.py
+  s_05e2b0a0d6a604::t_86546232b99d4d 1-75
+megatron/core/transformer/moe/moe_utils.py
+  s_05e2b0a0d6a604::t_d0659203b7be58 388-389
+tests/unit_tests/transformer/moe/test_router_topk_recompute.py
+  s_05e2b0a0d6a604::t_f3360ad0716e93 5,20-29
+  s_05e2b0a0d6a604::t_498ece7f45bf87 30-31
+megatron/core/transformer/moe/router.py
+  s_05e2b0a0d6a604::t_d0659203b7be58 1324-1335,1337-1381,1383-1385,1387-1409,1434-1454,1456-1466,1468-1477,1479-1490,1492-1511,1557-1612,1614-1626,1628-1642,1644,1646-1667
+  s_05e2b0a0d6a604::t_86546232b99d4d 1411-1414,1417-1428,1430-1433,1478
+megatron/core/tensor_parallel/random.py
+  s_05e2b0a0d6a604::t_d0659203b7be58 605-610,759-767,802-803,1010-1011,1058-1059,1112-1123,1149-1150,1220-1221
+  s_05e2b0a0d6a604::t_38ee96d90c654c 604,757-758,1129-1131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee6f38f5a6e3a78d1ce75eb1b4821dc1a52022cf",
+  "prompts": {},
+  "sessions": {
+    "s_05e2b0a0d6a604": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b425-0e08-7882-b523-64304af6b140",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

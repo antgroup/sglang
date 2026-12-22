@@ -1,0 +1,50 @@
+test/registered/kernels/ops/attention/dsv4/test_h20_verify_folds.py
+  s_907bf771064a6b::t_765fcab04ff572 1-89
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_907bf771064a6b::t_765fcab04ff572 5855,6132
+python/sglang/kernels/ops/communication/h20_humming_push.py
+  s_907bf771064a6b::t_765fcab04ff572 20-29,37-39,69-95
+python/sglang/srt/models/deepseek_v4.py
+  s_907bf771064a6b::t_765fcab04ff572 4103-4122,4132,4136-4137
+python/sglang/kernels/jit/csrc/distributed/h20_ffn_push.cuh
+  s_907bf771064a6b::t_0e7a655b8911ae 92-96,139-144,178-186
+  s_907bf771064a6b::t_765fcab04ff572 1-91,97-138,145-177,187-189
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_907bf771064a6b::t_765fcab04ff572 1419,1459-1461,1491,1543,1620-1663
+python/sglang/kernels/ops/attention/dsv4/h16_paged_attention.py
+  s_907bf771064a6b::t_765fcab04ff572 25-36,52-76,146,175-201
+python/sglang/srt/models/deepseek_v4_attn_proj.py
+  s_907bf771064a6b::t_765fcab04ff572 224,233-237
+python/sglang/srt/layers/attention/dsv4/v41_indexer/sm90_decode.py
+  s_907bf771064a6b::t_765fcab04ff572 26,34,118-133,137-145,168,171,186-190,226,234-238
+test/registered/kernels/ops/communication/test_h20_push.py
+  s_907bf771064a6b::t_765fcab04ff572 121-134
+python/sglang/kernels/ops/attention/dsv4/sm90_candidate.py
+  s_907bf771064a6b::t_765fcab04ff572 220-257
+python/sglang/srt/environ.py
+  s_907bf771064a6b::t_765fcab04ff572 705-707
+python/sglang/srt/models/deepseek_v4_boundary.py
+  s_907bf771064a6b::t_765fcab04ff572 604,722-746
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_decode.cuh
+  s_907bf771064a6b::t_765fcab04ff572 143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "01cb9c97558546faa8bb7a683af8ecbd29902536",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e7a655b8911ae": 498,
+    "t_765fcab04ff572": 498
+  }
+}

@@ -1,0 +1,30 @@
+tests/unit_tests/transformer/moe/test_dt_target_moonep.py
+  s_4be100bc007cb8::t_0875c92d6697f4 203-222
+  s_4be100bc007cb8::t_19e6b88b79d46e 177-197
+  s_4be100bc007cb8::t_bb5d1a1ec2a5a2 175-176,198-202,223
+megatron/core/transformer/moe/dt_target_moonep.py
+  s_4be100bc007cb8::t_13ba031e9c0725 75,87,158-159,201-214,229,249-250,270
+  s_4be100bc007cb8::t_0875c92d6697f4 257,259-263
+megatron/core/transformer/moe/experts.py
+  s_4be100bc007cb8::t_7470b396f294bc 1108,1941,1943-1949,1960
+  s_4be100bc007cb8::t_13ba031e9c0725 1082-1099,1942,1950-1959,1963,1974-1990,1994
+  s_4be100bc007cb8::t_769ffc16a64d6f 1961-1962
+megatron/core/transformer/moe/moe_layer.py
+  s_4be100bc007cb8::t_13ba031e9c0725 1425-1431
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d49d2ede650db07227fe283e05e2931246caf029",
+  "prompts": {},
+  "sessions": {
+    "s_4be100bc007cb8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21fea-213b-7092-a5c3-bd62881a1275",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shuyan.ycf <shuyan.ycf@antgroup.com>"
+    }
+  }
+}

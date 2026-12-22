@@ -1,0 +1,30 @@
+python/sglang/test/kernels/kda_verify.py
+  s_7a64d91f26e78a::t_b71cc8f8631334 8-17
+  s_7a64d91f26e78a::t_52622c9732de81 1-7,18-116
+test/registered/kernels/test_dspark_kda_verify_accuracy.py
+  s_7a64d91f26e78a::t_b71cc8f8631334 110-115
+  s_7a64d91f26e78a::t_63b7a597d793a3 1-109,116-130
+benchmark/bench_linear_attention/bench_dspark_kda_verify.py
+  s_7a64d91f26e78a::t_7ca75488b6b3d5 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5a8c22652873f8eb52be40682e2f4d5d09a34416",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_52622c9732de81": 1230,
+    "t_63b7a597d793a3": 1230,
+    "t_7ca75488b6b3d5": 1230
+  }
+}

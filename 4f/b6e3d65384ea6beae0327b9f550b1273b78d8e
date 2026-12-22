@@ -1,0 +1,118 @@
+python/sglang/api/v1/api_types.py
+  s_6c00077c54b818::t_398c492be16e40 6899
+  s_6c00077c54b818::t_c473c2183c1448 1481,6972-6973,7046-7047
+python/sglang/srt/multimodal/multimodal_processor_mixin.py
+  s_6c00077c54b818::t_9081ee8965be46 29
+  s_6c00077c54b818::t_f47d4260722c14 382-391
+python/sglang/srt/parser/deepseek_recipe_renderer.py
+  s_6c00077c54b818::t_9081ee8965be46 305-309,320,376-380
+  s_6c00077c54b818::t_fbe773b2e7359f 23-26,381-384,395-396,455
+test/registered/unit/observability/test_trace.py
+  s_6c00077c54b818::t_9081ee8965be46 12
+  s_6c00077c54b818::t_6a008142d82f8a 545-550
+  s_6c00077c54b818::t_3163c285573352 11,522-544,551-607
+python/sglang/srt/sampling/sampling_params.py
+  s_6c00077c54b818::t_8b2c6452d57026 287
+  s_6c00077c54b818::t_f6d2c8af6a7b74 207-212,323-329
+python/sglang/srt/hardware_backend/sail/attention/gdn_backend.py
+  s_6c00077c54b818::t_aad3a159026100 25-31
+  s_6c00077c54b818::t_ef117f37a74fe7 1-24,32-104
+rust/sglang-server/src/message/sampling.rs
+  s_6c00077c54b818::t_8b2c6452d57026 282-286,333,601-616,845,936-937
+  s_6c00077c54b818::t_4d8c86782e96fd 1359-1379
+proto/sglang/api/v1/sampling.proto
+  s_6c00077c54b818::t_2979e58fba1002 121
+  s_6c00077c54b818::t_dfafc57b8121e6 120,122-124
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_6c00077c54b818::t_8eb7728b0bcbae 2099
+  s_6c00077c54b818::t_c6644f50e4f8ca 1614-1615,1637,2065-2098,2100-2112,2125
+rust/sglang-server/src/message/request.rs
+  s_6c00077c54b818::t_398c492be16e40 1697
+  s_6c00077c54b818::t_0233acd362465a 1698-1722
+rust/sglang-processor/src/render/models/deepseek_v4.rs
+  s_6c00077c54b818::t_790a7dc60c8b4b 88
+  s_6c00077c54b818::t_1f603557792b46 46,50-51,79-80,84-87,89-97,114-121,620-652
+rust/sglang-api-types/src/generated/sglang.api.v1.rs
+  s_6c00077c54b818::t_2979e58fba1002 1185
+  s_6c00077c54b818::t_6158aa995e0661 1184,1186
+test/registered/unit/sampling/test_sampling_params.py
+  s_6c00077c54b818::t_8b2c6452d57026 752-759
+  s_6c00077c54b818::t_751777ec8b13f0 175,206-212
+rust/sglang-api-types/testdata/json_parity.json
+  s_6c00077c54b818::t_d3d2efc088dcb1 170,183
+  s_6c00077c54b818::t_502f7dcb6e5919 128,157,240,268,590
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  s_6c00077c54b818::t_6a008142d82f8a 239-242
+  s_6c00077c54b818::t_330833d57b934d 57-58
+test/registered/unit/spec/test_dflash_tp_sync.py
+  s_6c00077c54b818::t_6a008142d82f8a 318-321,362,522-524,536-537,581,653-654,656,660-663,665
+  s_6c00077c54b818::t_4d3b3de4a0ad40 655,664
+  s_6c00077c54b818::t_d768c66f256499 516-521,657-659
+test/registered/unit/observability/test_metrics_server.py
+  s_6c00077c54b818::t_8eb7728b0bcbae 17
+  s_6c00077c54b818::t_b72a4049f415cb 15,220,242-257,659-660
+test/registered/unit/layers/attention/test_gdn_pla_prefill.py
+  s_6c00077c54b818::t_4d3b3de4a0ad40 86
+  s_6c00077c54b818::t_78f934bfe780c1 1-85,87-750
+python/sglang/srt/managers/scheduler.py
+  s_6c00077c54b818::t_9081ee8965be46 4419
+  s_6c00077c54b818::t_af85c28f9af3ec 1648-1652,1684,1691-1694,3306,4265-4267,4411-4418,4430-4431,4435,4440-4442,4446-4464,4610-4619,5520-5542,5719-5721,5741-5743,5750-5752,5759-5761,5960,5968-5972
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  s_6c00077c54b818::t_aad3a159026100 382-383,395
+  s_6c00077c54b818::t_d8a9d0e42b607b 8-10,691,742-743,761,991-993,1467-1470,1477,1492,1494-1498,1604-1673,1808,1895-1904,2273
+test/registered/unit/test_model_overrides.py
+  s_6c00077c54b818::t_9081ee8965be46 1635,1643,1684-1774,1795-1798,1973-1976,2120,2128,2137
+  s_6c00077c54b818::t_3c057fb46ffca4 1633-1634,1636-1642,1644-1683,2114-2119,2121-2127,2129-2136,2138-2142
+python/sglang/srt/hardware_backend/sail/attention/gdn_triton.py
+  s_6c00077c54b818::t_aad3a159026100 23,28-32,37,42,58,109,139,186,234,282,307,354
+  s_6c00077c54b818::t_b0021513e30ec3 24-27,93,189,238,285
+  s_6c00077c54b818::t_aa505e88c128c1 1-22,33-36,38-41,43-57,59-92,94-108,110-138,140-185,187-188,190-233,235-237,239-281,283-284,286-306,308-353
+test/registered/unit/layers/attention/test_pla_kda_dispatch.py
+  s_6c00077c54b818::t_c2654884379e32 126,134,162,215,274,316,337-339,366,395,424,440,486,522,586,607,616,624,649,696,802,815
+  s_6c00077c54b818::t_5ce8ae329488fa 291,330,340-348,378,491,494,500,573,590,631,679,822
+  s_6c00077c54b818::t_b276ab10afd48d 1-125,127-133,135-161,163-214,216-273,275-290,292-315,317-329,331-336,349-365,367-377,379-394,396-423,425-439,441-485,487-490,492-493,495-499,501-521,523-572,574-585,587-589,591-606,608-615,617-623,625-630,632-648,650-678,680-695,697-801,803-814,816-821,823-1108
+test/registered/unit/test_repetition_detector.py
+  s_6c00077c54b818::t_6a008142d82f8a 245-246,251,260-264
+rust/sglang-processor/Cargo.toml
+  s_6c00077c54b818::t_790a7dc60c8b4b 23
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_6c00077c54b818::t_dd5d620f0e5d0b 7,72,655,777-786,888,895,897,963,1293-1295,2096-2098,3057-3088,3520-3597,3901,3982-3999,4001-4010,4058,4073,4079,4085,4089,4100,4102,4105-4109,4130-4140,4142-4144,4494-4496
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_6c00077c54b818::t_369265eccd34ba 375-376
+test/registered/unit/managers/test_schedule_policy.py
+  s_6c00077c54b818::t_154f54a08455d4 713-728
+test/registered/unit/managers/test_scheduler_weight_version_tracking.py
+  s_6c00077c54b818::t_794e7f1a6076e1 55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "4fb6e3d65384ea6beae0327b9f550b1273b78d8e",
+  "prompts": {},
+  "sessions": {
+    "s_6c00077c54b818": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2994d-8ff1-7282-b42f-e37f4cef6574",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2979e58fba1002": 2,
+    "t_398c492be16e40": 2,
+    "t_4d3b3de4a0ad40": 2,
+    "t_5ce8ae329488fa": 2,
+    "t_6a008142d82f8a": 2,
+    "t_790a7dc60c8b4b": 2,
+    "t_8b2c6452d57026": 2,
+    "t_8eb7728b0bcbae": 2,
+    "t_9081ee8965be46": 2,
+    "t_aad3a159026100": 2,
+    "t_b0021513e30ec3": 2,
+    "t_c2654884379e32": 2,
+    "t_d3d2efc088dcb1": 2,
+    "t_d768c66f256499": 2
+  }
+}

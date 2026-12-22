@@ -1,0 +1,38 @@
+megatron/core/ssm/kda.py
+  s_a85096d93b5a78::t_13fa804fe3a8ed 1029
+megatron/training/arguments.py
+  s_a85096d93b5a78::t_13fa804fe3a8ed 4126-4131
+megatron/core/ssm/kda_cp_conv.py
+  s_a85096d93b5a78::t_13fa804fe3a8ed 6,32-40,61-65,95-126,135,145,158,164-169,175,187-192,205-207,215,226,240,297,301,306,311-312,335
+megatron/core/transformer/transformer_config.py
+  s_a85096d93b5a78::t_13fa804fe3a8ed 520-527,1668-1669
+megatron/core/ssm/kda_cp_conv_triton.py
+  s_a85096d93b5a78::t_39e9fad9799b30 1,16,31-32,34,36,38,82,89-91,127-132,149,154-155,160,166,168-169,179-189,193,216-231
+  s_a85096d93b5a78::t_c866f387f9a559 232
+docs/kda_custom_cp_split_contiguous.md
+  s_a85096d93b5a78::t_f41030e6324946 167-176
+tests/unit_tests/ssm/test_kda_custom_cp_split_layout.py
+  s_a85096d93b5a78::t_2c01517792abb9 145
+tests/unit_tests/ssm/test_kda_cp_conv.py
+  s_a85096d93b5a78::t_2c01517792abb9 102,136-140,230,241-244,290-291,294,313,317,395-451,455-461
+  s_a85096d93b5a78::t_cc5a77260d0c91 300-312,394
+  s_a85096d93b5a78::t_b46d926c806f18 452-454
+  s_a85096d93b5a78::t_5262014d84de7e 561-598
+  s_a85096d93b5a78::t_33fe8c4b231702 462-463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "61d938d9864d2bb41ff55a9c990629ff293d70ff",
+  "prompts": {},
+  "sessions": {
+    "s_a85096d93b5a78": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be55-26cc-7d12-a189-2d67f5cedea5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yanxiu <yanxiu.yyf@antgroup.com>"
+    }
+  }
+}

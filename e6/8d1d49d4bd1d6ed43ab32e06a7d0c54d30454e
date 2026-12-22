@@ -1,0 +1,31 @@
+python/sglang/srt/multimodal/processors/glm4v.py
+  s_aad65b39c9303e::t_4d7da4d8188378 650-670
+  s_25094e99a4c511::t_0ac98f7987a7ae 650-670
+test/registered/unit/multimodal/test_glm4v_mixed_offsets.py
+  s_aad65b39c9303e::t_720ee72efe4fd9 280-290
+  s_25094e99a4c511::t_55916c31d3c225 280-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e68d1d49d4bd1d6ed43ab32e06a7d0c54d30454e",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}
