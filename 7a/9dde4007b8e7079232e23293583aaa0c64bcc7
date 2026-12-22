@@ -1,0 +1,31 @@
+experiments/20261215_v1.4_357047238_256g_stage2_lingb_r2/check_cudnn.py
+  s_38caef72b31c1f::t_67aa69223c42f1 1-14
+experiments/20261215_v1.4_357047238_256g_stage2_lingb_r2/check_gpu_apis.py
+  s_38caef72b31c1f::t_33fe45b30d7642 1-18
+experiments/20261215_v1.4_357047238_256g_stage2_lingb_r2/check_tokenizers.py
+  s_38caef72b31c1f::t_a41560075a4855 1-65
+experiments/20261215_v1.4_357047238_256g_stage2_lingb_r2/model.yaml
+  s_38caef72b31c1f::t_e964ddeba92a6d 1-559
+experiments/20261215_v1.4_357047238_256g_stage2_lingb_r2/select_cuda_env.py
+  s_38caef72b31c1f::t_476e1c911779f4 1-179
+experiments/20261215_v1.4_357047238_256g_stage2_lingb_r2/submit.yaml
+  s_38caef72b31c1f::t_b0a1df4352e875 1-299
+scripts/submit/submit_v14_256g_lingb_r2.sh
+  s_38caef72b31c1f::t_df0ce2e17c1cd3 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7a9dde4007b8e7079232e23293583aaa0c64bcc7",
+  "prompts": {},
+  "sessions": {
+    "s_38caef72b31c1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278e0-281f-78f1-a2a3-8d5f5d3a7f81",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

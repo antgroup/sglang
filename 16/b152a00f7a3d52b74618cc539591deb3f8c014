@@ -1,0 +1,24 @@
+test/manual/q38p/check_epd_consistency.py
+  s_0b0ee2176077bc::t_01b0f9fa36ccdd 135-137
+  s_0b0ee2176077bc::t_499a8532020c20 63-65,120-123,128-132,139-140,143,150-152,163-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "16b152a00f7a3d52b74618cc539591deb3f8c014",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01b0f9fa36ccdd": 3,
+    "t_499a8532020c20": 3
+  }
+}

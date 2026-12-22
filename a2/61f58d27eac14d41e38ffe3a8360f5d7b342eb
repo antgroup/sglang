@@ -1,0 +1,34 @@
+tests/test_dsa_determinism.py
+  s_00f927b749736e::t_4c684c5d04ffa6 1132-1134,1140-1141,1149
+  s_00f927b749736e::t_ed3182a3ed7435 278-279,295-309,1119-1124,1129,1200,1239,1587
+  s_00f927b749736e::t_c80c7eb6c44994 475,483,1138,1143-1148,1150-1151,1153-1155,1168-1169
+  s_00f927b749736e::t_d9d08281b04ee4 478,481-482,484-485,1125-1128,1130-1131,1135-1137,1139,1142,1152,1156-1167,1170
+  s_00f927b749736e::t_65807f21b71b2c 1171-1172
+megatron/core/extensions/sparse_attention/determinism.py
+  s_00f927b749736e::t_06e3d88a829911 487-489,519-520,524,529-534,536-539,552,559,564,568,575-577,582-583
+  s_00f927b749736e::t_356f094dadc0d4 523,540
+  s_00f927b749736e::t_71c367b01f05ee 545-546,551
+  s_00f927b749736e::t_96ff3c46026798 497-503,518,522
+  s_00f927b749736e::t_70781d34e6c3bb 526-528,535
+  s_00f927b749736e::t_55fd8ab4b0d35f 510-514,525,544
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_00f927b749736e::t_4c58884588f3c6 8,13-16,29-31,34-35,38-40,43,45-46
+  s_00f927b749736e::t_13f222647be154 9-12,17-27,32-33,36-37,41-42,44
+  s_00f927b749736e::t_35bf751ec7ac7e 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a261f58d27eac14d41e38ffe3a8360f5d7b342eb",
+  "prompts": {},
+  "sessions": {
+    "s_00f927b749736e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ced6-1d22-72b0-90da-a7d2e2f52ba8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

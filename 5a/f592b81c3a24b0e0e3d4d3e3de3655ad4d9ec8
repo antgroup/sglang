@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/attention/fla/l2norm.py
+  s_e1da5260bf2df7::t_addbaae3cf7a73 147-152,198-205,217-219
+test/registered/kernels/ops/attention/test_kda_prefill_prepare.py
+  s_e1da5260bf2df7::t_addbaae3cf7a73 17-19,49-53,55-56
+test/registered/unit/utils/test_jit_manifest.py
+  s_e1da5260bf2df7::t_af492bcb220d73 107,194-248
+  s_e1da5260bf2df7::t_ad497e4ba3fd53 249
+python/sglang/srt/utils/jit_manifest.py
+  s_e1da5260bf2df7::t_af492bcb220d73 282-283,289,296-297,628-629,833
+  s_e1da5260bf2df7::t_cdaf0311f5213f 35-36,269-270,275-281,285-288,290-293,295,299-306,308,310-325,346,348-351,358,449,474,478-479,513,528-531,533,540,549,683-711,847,911
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5af592b81c3a24b0e0e3d4d3e3de3655ad4d9ec8",
+  "prompts": {},
+  "sessions": {
+    "s_e1da5260bf2df7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f24e-20d0-77e0-8efc-9acee9f62b2d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  }
+}

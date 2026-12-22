@@ -1,0 +1,44 @@
+python/sglang/srt/models/deepseek_v4_boundary.py
+  s_907bf771064a6b::t_ca6cafc292f35e 133-135,144,164-182,468-475,590-606,678,799-813
+  s_907bf771064a6b::t_54fdd88fae8cde 8
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_907bf771064a6b::t_ca6cafc292f35e 1206,1234-1243,1419-1541
+  s_907bf771064a6b::t_c1755c9cc7944b 1542-1543
+python/sglang/srt/environ.py
+  s_907bf771064a6b::t_ca6cafc292f35e 704-705
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm_decode.cuh
+  s_907bf771064a6b::t_ca6cafc292f35e 23,50,93-95,140-145,179,185,403-415,772-773,793
+test/registered/kernels/ops/communication/test_h20_push.py
+  s_907bf771064a6b::t_ca6cafc292f35e 1-11,14-160
+  s_907bf771064a6b::t_54fdd88fae8cde 12-13
+python/sglang/kernels/jit/csrc/distributed/h20_humming_push.cuh
+  s_907bf771064a6b::t_ca6cafc292f35e 1-179
+python/sglang/kernels/ops/communication/h20_attn_push.py
+  s_907bf771064a6b::t_54fdd88fae8cde 4
+  s_907bf771064a6b::t_ca6cafc292f35e 1-3,5-23
+python/sglang/kernels/jit/csrc/distributed/h20_attn_push.cuh
+  s_907bf771064a6b::t_ca6cafc292f35e 1-122
+python/sglang/kernels/ops/communication/h20_humming_push.py
+  s_907bf771064a6b::t_ca6cafc292f35e 1-5,7-60
+  s_907bf771064a6b::t_54fdd88fae8cde 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1972e51969fea80df5165d9ab6b436cf2f250b2e",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_54fdd88fae8cde": 498,
+    "t_ca6cafc292f35e": 498
+  }
+}

@@ -1,0 +1,39 @@
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_ec846efc3e8032::t_93e087d6909497 2312-2317,4251
+python/sglang/srt/entrypoints/openai/chat_encoding.py
+  s_ec846efc3e8032::t_93e087d6909497 130-132,149
+test/registered/unit/entrypoints/openai/test_encoding_dsv41.py
+  s_ec846efc3e8032::t_679ed55fe40f23 2940-2942
+  s_ec846efc3e8032::t_219abc9a7ffc2b 2668-2670,2777-2780,2784,2795-2799,2920-2925
+  s_ec846efc3e8032::t_2818669dff25a0 2425,2460-2461,2470,2658,2661,2667,2672,2690,2707-2711,2713,2737,2752,2769,2775-2776,2785-2794,2800-2805,2807-2812,2828,2832,2840,2875,2889,2895-2919,2926-2927
+  s_ec846efc3e8032::t_182da7321b4c88 2781-2783,2928-2939,2943-2944
+  s_ec846efc3e8032::t_12c3f820c502d2 2671,2706,2712,2806
+  s_ec846efc3e8032::t_6c58e9411e884c 2945
+python/sglang/srt/entrypoints/ollama/serving.py
+  s_ec846efc3e8032::t_93e087d6909497 119-122,124,126,128-136,138-145,152,171
+  s_ec846efc3e8032::t_219abc9a7ffc2b 125,127,137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c6a159c6b0cead3e5104e699666b48ecfd9b66b7",
+  "prompts": {},
+  "sessions": {
+    "s_ec846efc3e8032": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297c3-9b4c-78b2-883c-bbbefd980195",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12c3f820c502d2": 2,
+    "t_182da7321b4c88": 2,
+    "t_219abc9a7ffc2b": 2,
+    "t_2818669dff25a0": 2,
+    "t_679ed55fe40f23": 2,
+    "t_93e087d6909497": 2
+  }
+}

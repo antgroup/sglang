@@ -1,0 +1,53 @@
+experiments/20261205_v1.1_357018245_16g_10steps_r3/manifest.json
+  s_384816e49d6dff::t_96f420d00245cb 1-127
+experiments/20261205_v1.1_357018245_16g_10steps_r3/model-strict.yaml
+  s_384816e49d6dff::t_91faaace7d0b99 1-539
+experiments/20261205_v1.1_357018245_16g_10steps_r3/model-transition.yaml
+  s_384816e49d6dff::t_39988304804466 1-539
+experiments/20261205_v1.1_357018245_16g_10steps_r3/model.yaml
+  s_384816e49d6dff::t_9c6547889ccf35 1-540
+experiments/20261205_v1.1_357018245_16g_10steps_r3/run_stages.py
+  s_384816e49d6dff::t_8b0ebb2efd4aee 1-26
+experiments/20261205_v1.1_357018245_16g_10steps_r3/submit.yaml
+  s_384816e49d6dff::t_9aa5262dc41515 1-105
+experiments/20261205_v1.1_357018245_16g_10steps_r3/worker.py
+  s_384816e49d6dff::t_8435201dbab823 1-189
+submit_v11_16g.sh
+  s_384816e49d6dff::t_ccc26a5591e37a 5,7
+validation_logs/20261205_v1.1_16g_r3/antllm.json
+  s_384816e49d6dff::t_e7f523232c6635 1-15
+validation_logs/20261205_v1.1_16g_r3/antmmf.json
+  s_384816e49d6dff::t_5e2e3d70daae9f 1-80
+validation_logs/20261205_v1.1_16g_r3/check_config.py
+  s_384816e49d6dff::t_619809c28828de 1-41
+validation_logs/20261205_v1.1_16g_r3/check_import_launch.py
+  s_384816e49d6dff::t_b2d3b1e7aa2c8d 1-98
+validation_logs/20261205_v1.1_16g_r3/entry-and-scope.json
+  s_384816e49d6dff::t_a1b4301da97ffb 1-51
+validation_logs/20261205_v1.1_16g_r3/import-launch.json
+  s_384816e49d6dff::t_3cc4bbcf2e83ed 1-61
+validation_logs/20261205_v1.1_16g_r3/preflight.log
+  s_384816e49d6dff::t_873ac219115e1b 1-20
+validation_logs/20261205_v1.1_16g_r3/preflight.xml
+  s_384816e49d6dff::t_72d347f7481ba7 1
+validation_logs/20261205_v1.1_16g_r3/static.json
+  s_384816e49d6dff::t_ddf72b0cae4b74 1-31
+validation_logs/20261205_v1.1_16g_r3/test_checkpoint_preflight.py
+  s_384816e49d6dff::t_a3f430b483dac8 1-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d95a34410239a9a1476e94e3352fd0698ad5ccc",
+  "prompts": {},
+  "sessions": {
+    "s_384816e49d6dff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa5-9d6d-7be1-b1b4-a6d974f2b928",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}
