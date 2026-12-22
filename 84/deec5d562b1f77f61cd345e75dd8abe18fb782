@@ -1,0 +1,31 @@
+megatron/core/distributed/param_and_grad_buffer.py
+  s_3ff1757157955e::t_8ac6795d64204e 188-192,269-270,275-277,358,361-421,435-439,502-541,547-558,572-651,1183-1211,1216,1218-1228,1230-1236,1238-1281,1287-1297,1299-1329,1336-1338,1353,1366-1367,1369-1373
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_8e70dceea19ba4::t_01195010a97e32 4,38-44,61-132,340-345,427-434,471-472,475-482,486-489,511,524,548,551
+tests/unit_tests/distributed/test_layerwise_grad_reduce_pr2.py
+  s_8e70dceea19ba4::t_7ab6efa690c888 1-615
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84deec5d562b1f77f61cd345e75dd8abe18fb782",
+  "prompts": {},
+  "sessions": {
+    "s_3ff1757157955e": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2651d-ba0b-74fe-9190-d291305f6b51",
+        "model": "gemini-4-hydrogen"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    },
+    "s_8e70dceea19ba4": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a264ae-907b-76b8-ac15-c6a9685d47f1",
+        "model": "gemini-4-carbon"
+      },
+      "human_author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

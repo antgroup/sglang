@@ -1,0 +1,21 @@
+python/sglang/kernels/ops/sampling/fast_gumbel_sample.py
+  h_1d635ecd767a49 12,31-32,55-62,101-104,106-107,115-119,136-143,145,160-161,163,174-175,192-193,199-200,203-204,209-210,223-224,234,237-238,258-259
+python/sglang/srt/layers/sampler.py
+  h_1d635ecd767a49 239,248-251,268-273,282-283,292-293
+python/sglang/kernels/jit/csrc/sampling/fast_gumbel_sample.cuh
+  h_1d635ecd767a49 2,7-8,32-43,547,553-555,563,565-568,577,597-601,615-623,638,641-642,659,668,676,680-1022,1024,1030-1031,1033,1044-1045,1064-1086,1106-1111,1113-1119,1122,1133-1138,1146-1147,1149,1160,1164,1169-1171,1179,1181-1196,1200-1203,1205,1207,1210-1213,1215,1217
+test/registered/sampling/test_fast_gumbel_sample.py
+  h_1d635ecd767a49 241-278,464,475,516-524,619-853
+  h_1d635ecd767a49 161-165,370-374,458-462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "805c768c630389c3fcc61b0feb765ea65d63edc8",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

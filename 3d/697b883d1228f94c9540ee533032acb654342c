@@ -1,0 +1,38 @@
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_121fecfa2c84ed::t_d8af975a4dff97 860-862,866-870,883-889,893-896,913-921
+megatron/core/transformer/moe/lingep/training.py
+  s_121fecfa2c84ed::t_a2fa39c75d9079 4,312-313,322-328,360-364
+  s_121fecfa2c84ed::t_360d2e54a34b00 430-432
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_121fecfa2c84ed::t_360d2e54a34b00 326-327
+  s_121fecfa2c84ed::t_54273799a7d700 233-234,236,240-251,256-267,273-274,277-281,293-304,308,310-313,315,319-325,328-330,335-336,346,349-355,360,363-364,366-368,372-374
+  s_121fecfa2c84ed::t_a2fa39c75d9079 235,252-255,356-359
+docs/moe_scheduler_lingep.md
+  s_121fecfa2c84ed::t_123e744407802f 39-44
+megatron/core/transformer/moe/experts.py
+  s_121fecfa2c84ed::t_a2fa39c75d9079 2715
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3d697b883d1228f94c9540ee533032acb654342c",
+  "prompts": {},
+  "sessions": {
+    "s_121fecfa2c84ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232fa-8e2c-7150-a452-b9adc1e210ec",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    },
+    "s_8db914db2137ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25070-d091-7f41-ba9f-0ae020bdda87",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

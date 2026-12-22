@@ -1,0 +1,31 @@
+megatron/core/pipeline_parallel/schedules.py
+  s_7080c77d7c3e74::t_3f1adeea043a48 1809-1820,2014-2015,4511-4512,5217-5218
+megatron/core/pipeline_parallel/fine_grained_activation_offload.py
+  s_7080c77d7c3e74::t_328e63e38204a6 1-1697
+megatron/core/pipeline_parallel/pinned_activation_buffer.py
+  s_7080c77d7c3e74::t_d9255c9856753e 1-205
+megatron/core/ssm/kda.py
+  s_7080c77d7c3e74::t_12a659656abfd0 1544-1574
+megatron/core/transformer/transformer_block.py
+  s_7080c77d7c3e74::t_9e092c49cb8ca6 349-353,1067-1077
+megatron/core/transformer/transformer_config.py
+  s_7080c77d7c3e74::t_371cfbb0095580 938-940,2519-2524
+megatron/training/arguments.py
+  s_7080c77d7c3e74::t_96dd8e53bd5630 2360-2361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ae9bf586464a5edc6677af7fcd0b672b9e0440a8",
+  "prompts": {},
+  "sessions": {
+    "s_7080c77d7c3e74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20838-3899-78a2-8e64-964208f07d76",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "博愿 <mengboyuan.mby@antgroup.com>"
+    }
+  }
+}

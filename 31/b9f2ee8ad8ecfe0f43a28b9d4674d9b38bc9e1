@@ -1,0 +1,34 @@
+tests/unit_tests/transformer/moe/test_grouped_mlp_bf16_chunk_config.py
+  s_c17a1ef0cb2088::t_fb264e9de25390 51-54,58,60,69,92-93,145,154-155
+  s_c17a1ef0cb2088::t_021d4979d4957a 97-103,114-118,150-151,177-178
+  s_c17a1ef0cb2088::t_9d4ac61ba3ed58 1-50,55-57,59,61-68,70-91,94-96,104-113,119-144,146-149,152-153,156-176,179-184
+megatron/core/transformer/moe/deepep_overlap.py
+  s_c17a1ef0cb2088::t_0ec923bbd4351c 70-71,74-83,85
+  s_c17a1ef0cb2088::t_edfb810f5dca2e 72-73,84
+megatron/training/arguments.py
+  s_c17a1ef0cb2088::t_0ec923bbd4351c 3804-3807,4020-4034
+megatron/training/yaml_arguments.py
+  s_c17a1ef0cb2088::t_0ec923bbd4351c 428-429,432-436
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_c17a1ef0cb2088::t_fb264e9de25390 271
+megatron/core/transformer/transformer_config.py
+  s_c17a1ef0cb2088::t_0ec923bbd4351c 763-767,913-915,918-931,1788-1793,1802-1806
+  s_c17a1ef0cb2088::t_edfb810f5dca2e 916-917,1794-1801
+  s_c17a1ef0cb2088::t_b015d262c1e1ec 1807
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "31b9f2ee8ad8ecfe0f43a28b9d4674d9b38bc9e1",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

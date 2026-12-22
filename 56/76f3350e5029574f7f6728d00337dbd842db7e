@@ -1,0 +1,57 @@
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_c661cfe452ed36::t_e9c4e86ef345a9 594-603,1001-1003,1299-1300
+  s_c661cfe452ed36::t_6fdb51c0423e26 179-193,373,584,586,588,593,768,798,800,809,1113,1164,1230,1237,1257,1297-1298,1301
+  s_c661cfe452ed36::t_40916cc2c81eea 585,587,589-592,604
+  s_c661cfe452ed36::t_74b728423e46ed 194,996-1000,1004
+  s_74307569e04d5f::t_a1136c8388bf8b 1005
+python/sglang/srt/managers/scheduler.py
+  s_c661cfe452ed36::t_6fdb51c0423e26 1371-1383,1393,3500,3561
+test/registered/unit/managers/test_dspark_pp_refill.py
+  s_c661cfe452ed36::t_1ac83d09a20008 106-126
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_c661cfe452ed36::t_e9c4e86ef345a9 1303-1304
+  s_c661cfe452ed36::t_6fdb51c0423e26 1282,1299-1302
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_c661cfe452ed36::t_e9c4e86ef345a9 94-106,388-390
+  s_c661cfe452ed36::t_40916cc2c81eea 4,86-93,107-113,134,272,274-277,326-387,391-402
+  s_74307569e04d5f::t_0c52752f8f3029 403
+python/sglang/srt/environ.py
+  s_c661cfe452ed36::t_6fdb51c0423e26 523-524
+test/registered/unit/speculative/test_dspark_pp_decode.py
+  s_c661cfe452ed36::t_8ac221f40bd903 32-36,58-65,73-78,82-83,89-93,103,109-110
+  s_c661cfe452ed36::t_1ac83d09a20008 1-31,37-57,66-72,79-81,84-88,94-102,104-108,111-128
+test/registered/unit/speculative/test_dspark_dcp_context.py
+  s_c661cfe452ed36::t_40916cc2c81eea 178-180,194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5676f3350e5029574f7f6728d00337dbd842db7e",
+  "prompts": {},
+  "sessions": {
+    "s_74307569e04d5f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28db0-63ed-77b3-9484-86ad16ec5e09",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    },
+    "s_c661cfe452ed36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28dae-78b1-7c30-8ec4-e77cb156b279",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ac83d09a20008": 2,
+    "t_40916cc2c81eea": 1,
+    "t_6fdb51c0423e26": 1,
+    "t_74b728423e46ed": 2,
+    "t_8ac221f40bd903": 2,
+    "t_e9c4e86ef345a9": 2
+  }
+}

@@ -1,0 +1,50 @@
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_cec61f44157899::t_1999bf85563cc9 266-269,275-276,301-304
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_cec61f44157899::t_fb830acc13ae47 1304,1379-1389,1429,2040,2079,2460,2486-2503,3240
+  s_cec61f44157899::t_1999bf85563cc9 1180-1186,2456-2459,2461-2485,2504-2544,3188-3190,3192,3200-3201,3238-3239,3241-3244
+  s_cec61f44157899::t_5727e3a659d3d5 3193-3198,3228-3230,3265-3266,4866
+  s_cec61f44157899::t_ae3697ea5c721c 3191
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_cec61f44157899::t_ddc2dbaaa9719e 1985
+tests/unit_tests/extensions/test_dsa_compressed_segment_scoring.py
+  s_cec61f44157899::t_4470ed12b4bbc7 80-81
+  s_cec61f44157899::t_d0fcc1b4aee00a 240-272
+  s_cec61f44157899::t_ddc2dbaaa9719e 1-79,82-102,161-165,168-186,189-196,204-205,207-214,276-277,279-283,287-294,309-313
+  s_cec61f44157899::t_8376f68ea0f8b9 166-167,187-188,278,295,305-308
+  s_cec61f44157899::t_40ab7d7ff51dbb 215,275,284-286,296-304
+  s_cec61f44157899::t_aaaf1b2e0aae81 103-160
+  s_cec61f44157899::t_1ebb5e6151766a 197-203,206
+  s_cec61f44157899::t_e88e4639fb6f93 216-239,273-274
+tests/unit_tests/extensions/test_dsa_compressed_indexer.py
+  s_cec61f44157899::t_aae644e99fc72c 2225-2375
+  s_cec61f44157899::t_ddc2dbaaa9719e 380-382
+  s_cec61f44157899::t_74eb645671f926 984-985,987-988
+  s_cec61f44157899::t_769dbf6b8f0da2 1143-1153,1207,1215,1225,1241,1258,1271,1294,1303,1323-1327,1448,1456,1466-1468,1483,1556,1573,1598-1599,1762,1774,1790-1791,2142-2147,2166,2177-2179
+tests/unit_tests/extensions/benchmark_dsa_compressed_segments.py
+  s_cec61f44157899::t_0e860f2888bb98 102,108
+  s_cec61f44157899::t_91cb76c10f66fe 1-55,60,62-73,78-101,103-107,109-113,115-126
+  s_cec61f44157899::t_8376f68ea0f8b9 74-77
+  s_cec61f44157899::t_0fa5156468ec6c 56-59,61,114
+megatron/core/extensions/sparse_attention/dsa_cudnn_plan.py
+  s_cec61f44157899::t_b1932e59ff44c2 352-353,579-581
+  s_cec61f44157899::t_1999bf85563cc9 116,118,121-123,138-142
+  s_cec61f44157899::t_fb830acc13ae47 34,137,636-700
+  s_cec61f44157899::t_dd71f9ef37e28d 701-702
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "791b646fe99fbb24414b500a12140990716f2ff5",
+  "prompts": {},
+  "sessions": {
+    "s_cec61f44157899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f07-846b-7b02-bfd7-26cd982a36be",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

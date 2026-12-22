@@ -1,0 +1,51 @@
+python/sglang/srt/configs/model_config.py
+  s_044f7dce3f3825::t_2e22526d110380 387-399,1103-1111
+python/sglang/srt/model_loader/loader.py
+  s_044f7dce3f3825::t_4ef40c8c72f13e 476-481,518-523,566-571,602,605-616,644
+  s_044f7dce3f3825::t_522fdba6679b40 603-604
+  s_044f7dce3f3825::t_beaa0395b24989 617-619
+  s_044f7dce3f3825::t_09d2891f2069ab 643
+python/sglang/srt/speculative/dspark_components/dspark_config.py
+  s_044f7dce3f3825::t_b1956e6fefd56e 142-143
+  s_044f7dce3f3825::t_1b1ea06bf7e7c6 5-6,20-21
+  s_5f9aba458c38a4::t_58802b8268fe84 144-145,195-243,344-345
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_044f7dce3f3825::t_ef2cba84cec34a 527-528
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  s_044f7dce3f3825::t_151432f332c11f 387-390
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_044f7dce3f3825::t_8c20061b0f13df 373
+python/sglang/srt/models/ling_v3_dspark.py
+  s_044f7dce3f3825::t_b3582911162bb8 1-190
+  s_044f7dce3f3825::t_bb28d589a7a8a2 191-193
+test/registered/spec/dspark/test_rc7_ling_mla_draft.py
+  s_044f7dce3f3825::t_83278f05a7bcaa 1-131
+  s_044f7dce3f3825::t_7c1e0bfdc35d6f 132-134
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  s_044f7dce3f3825::t_a8052889928706 14,46-47,53-71,76,260
+  s_044f7dce3f3825::t_b981accf204e65 51-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18fa61582508a6a95c41027a74d8796c7428efe0",
+  "prompts": {},
+  "sessions": {
+    "s_044f7dce3f3825": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a9b-8994-7b53-aa71-11ce2e722a4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    },
+    "s_5f9aba458c38a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23615-bd66-7631-b89a-c8b0b423768c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  }
+}

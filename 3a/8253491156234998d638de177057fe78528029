@@ -1,0 +1,24 @@
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_2563d82c56eba3::t_d7f4e47563068c 11,16,300-378
+  s_2563d82c56eba3::t_2833bcdb671483 379-380
+megatron/core/transformer/moe/router.py
+  s_2563d82c56eba3::t_18f64c774be8d2 1437-1439,1447-1449
+megatron/core/distributed/finalize_model_grads.py
+  s_2563d82c56eba3::t_18f64c774be8d2 358-366,371-374
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a8253491156234998d638de177057fe78528029",
+  "prompts": {},
+  "sessions": {
+    "s_2563d82c56eba3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a6b6-40a8-7063-ab98-73faa824cc7e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}
