@@ -1,0 +1,60 @@
+test/registered/unit/spec/test_ngram_mask.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 5,13-14,16,24-31,34-35,38-39,42-56,58-59
+python/sglang/srt/speculative/ngram_info.py
+  s_54c5c0a766cacd::t_647511ca596bd6 23
+python/sglang/kernels/ops/speculative/spec_tree.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 15,53-147
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 885,888-891,1884,3338,3691
+python/sglang/srt/layers/attention/verify_mask.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 33-36
+python/sglang/kernels/ops/speculative/__init__.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 35
+python/sglang/srt/layers/attention/base_attn_backend.py
+  s_54c5c0a766cacd::t_616be36738efe0 257
+python/sglang/srt/managers/overlap_utils.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 33-34,57,71-72
+python/sglang/srt/speculative/ngram_worker.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 189,295-297,323-348,713-719
+  s_54c5c0a766cacd::t_4bfe811270db04 13-14
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 2365
+test/registered/unit/managers/test_overlap_seq_lens_policy.py
+  s_54c5c0a766cacd::t_4fa7ff34332f15 6,16,28,35,45,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f40c72ed158d5f363a528466bc3a2d16cd6d6f2d",
+  "prompts": {},
+  "sessions": {
+    "s_54c5c0a766cacd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ed480-e716-7d90-9189-96688f9eb54f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10ca28e4634c6b": 1,
+    "t_18f72e5d1da0cd": 1,
+    "t_2bc9c4646a4004": 1,
+    "t_498b3945126b22": 1,
+    "t_4bfe811270db04": 1,
+    "t_4fa7ff34332f15": 1,
+    "t_616be36738efe0": 1,
+    "t_61b179e7c2389a": 1,
+    "t_647511ca596bd6": 1,
+    "t_6c890907438eb7": 1,
+    "t_8617eca600a23d": 1,
+    "t_87d6263ebb3798": 1,
+    "t_a1b67b1ececb5b": 1,
+    "t_ba1b44642af273": 1,
+    "t_de229bba0f44e4": 1,
+    "t_e5669457f70ff6": 1,
+    "t_eb462d0bcab3db": 1,
+    "t_ebd09bf69ef53e": 1
+  }
+}

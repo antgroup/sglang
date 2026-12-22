@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/attention/ling_csa_ntp.py
+  s_02051b9a63fc3d::t_51c1a1503dfc90 1-225
+python/sglang/srt/configs/ling.py
+  s_02051b9a63fc3d::t_c63dd94163b064 222-230,287-289,418-427,429-432
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_02051b9a63fc3d::t_c6955684787c13 17-26,255-256
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_02051b9a63fc3d::t_96177967abdedd 2238-2244,2665-2671,4377-4379
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_02051b9a63fc3d::t_32c6c93ed315d5 94-95,282-292,386-387,443-457
+python/sglang/srt/layers/attention/ling/csa_ntp.py
+  s_02051b9a63fc3d::t_5810cfe719e2f0 1-132
+python/sglang/srt/mem_cache/ling_csa_cache.py
+  s_02051b9a63fc3d::t_c1bd2f4aeeca69 137-147,398
+python/sglang/srt/model_executor/pool_configurator.py
+  s_02051b9a63fc3d::t_221c4b1fdc0f90 404-405
+test/registered/unit/layers/test_ling_csa_math.py
+  s_02051b9a63fc3d::t_55a9deed4098a4 172-174,191,205-207
+test/registered/unit/layers/test_ling_csa_ntp.py
+  s_02051b9a63fc3d::t_96bf576e6370c5 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c693430b888233f7c02e3e033f087d6debd7b4df",
+  "prompts": {},
+  "sessions": {
+    "s_02051b9a63fc3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29755-62aa-7100-9f60-b4c6b0919a1f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

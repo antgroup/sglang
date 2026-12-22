@@ -1,0 +1,75 @@
+tests/standalone/dynamic_cp_mask_routing_gloo.py
+  s_82138139659950::t_fae833e746634a 57,134-135
+tests/test_dsa_global_kl_integration.py
+  s_9676992e82e7e7::t_ca55112af1095d 40,214-215,217-220
+megatron/core/datasets/dynamic_cp_data_schedule.py
+  s_82138139659950::t_6cc8487da02113 55,2433-2435
+tests/unit_tests/transformer/test_mtp_vision_cp.py
+  s_82138139659950::t_0160a676b39576 39,89-91,131,282,285,299-308
+  s_82138139659950::t_07adef8a066e01 243-273,275-281
+megatron/core/extensions/sparse_attention/dsa_global_kl_logging.py
+  s_82138139659950::t_4658a093eb0770 69-70,84-85
+  s_82138139659950::t_3413a8c61f8341 20,39,72,77,103-106,148-151
+megatron/core/extensions/transformer_engine.py
+  s_82138139659950::t_3413a8c61f8341 1171,1493
+megatron/core/pipeline_parallel/schedules.py
+  s_9676992e82e7e7::t_36384fe3d4f005 1690-1697
+megatron/core/extensions/sparse_attention/dsa_global_kl_loss.py
+  s_82138139659950::t_3413a8c61f8341 146,163,171,194,225-229,247,282-283,319,339-341,369
+megatron/core/extensions/sparse_attention/dsa_global_kl.py
+  s_82138139659950::t_3413a8c61f8341 27,54-70,91-101,103-104
+  s_82138139659950::t_4658a093eb0770 29,33-34
+megatron/training/arguments.py
+  s_82138139659950::t_6cc8487da02113 2830-2832
+megatron/core/extensions/sparse_attention/dsa_global_kl_repack.py
+  s_82138139659950::t_448a602d2d78be 1-31,34-74,109,111-118,120
+  s_82138139659950::t_42491de3d95d09 32-33,75-108,110,119
+tests/test_dsa_global_kl_logging.py
+  s_82138139659950::t_810d0ea0c4ddaf 139-152
+tests/unit_tests/data/test_dynamic_cp_mxfp8_alignment.py
+  s_9676992e82e7e7::t_ca55112af1095d 109-112
+  s_9676992e82e7e7::t_36384fe3d4f005 96-97,105,113-114
+megatron/core/datasets/dynamic_cp_vl.py
+  s_82138139659950::t_6cc8487da02113 18
+megatron/core/transformer/transformer_config.py
+  s_82138139659950::t_6cc8487da02113 418-424,2640-2642
+tests/test_dsa_global_kl_repack.py
+  s_82138139659950::t_6cb3a33a97f963 188-203
+  s_82138139659950::t_2e495ca1f76d32 49-50
+  s_82138139659950::t_3852433d6518e0 1-48,51-78,101-102,105-107,109-121,125-126,134-135,137-144,146-147,152-163,167-187,204-211
+  s_82138139659950::t_42491de3d95d09 79-100
+  s_9676992e82e7e7::t_7ed7eac5661164 103-104,108,122-124,127-133,136,145,148-151,164-166
+tests/test_dsa_global_kl_config.py
+  s_9676992e82e7e7::t_cf2fb882eac685 139-145
+  s_82138139659950::t_0160a676b39576 99,107
+  s_9676992e82e7e7::t_ca55112af1095d 114-138,146-154
+  s_82138139659950::t_e009206de9e8ed 98,100-102,104-106,108-113
+  s_82138139659950::t_7fc9b71a8e6e01 9,24,35-37
+  s_82138139659950::t_f046a8c6a436f5 103
+tests/unit_tests/data/test_dynamic_cp_vl.py
+  s_9676992e82e7e7::t_36384fe3d4f005 233-261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f7d609d57c92ba62a81a735b458a31fcd56fd3d8",
+  "prompts": {},
+  "sessions": {
+    "s_82138139659950": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fde-ec34-7da2-89b2-65088e9968ab",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    },
+    "s_9676992e82e7e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1775a-7671-7e10-b973-905993707623",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

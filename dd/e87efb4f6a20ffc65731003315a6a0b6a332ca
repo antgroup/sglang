@@ -1,0 +1,40 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_1d635ecd767a49 785-786,918
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_1d635ecd767a49 1133-1137
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_fusion.cuh
+  h_1d635ecd767a49 853-855,860,873,936-1080,1610-1611,1627-1628,1630-1632,1637,1647-1656
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 38-39,43,62-72,1201-1204,1493-1520,1533-1535,1562-1565,1570-1575,1583-1588,1593-1600,1605-1623,1753-1764,1772-1782,1786-1796,1847-1879,1883-1889,1898-1899,1959-1963,1972-1975,1991-1993,2020,2027,2040-2043,2047-2058
+python/sglang/kernels/ops/attention/dcp_kernels.py
+  h_1d635ecd767a49 699,710-711,716,773-777,798,822-825,832,843-844,849
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1362-1364,1423
+python/sglang/kernels/ops/kimi_k3/all_reduce.py
+  h_1d635ecd767a49 366,368,376
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 320,334,337-339,341-343,345-346,350,355,370-373,375,397-400
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1d635ecd767a49 257-261
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1595-1596,1638-1646
+python/sglang/srt/layers/dcp/comm.py
+  h_1d635ecd767a49 516,524-525,530-535,579-582,593,642-645
+python/sglang/srt/layers/k3_ar_fusion.py
+  h_1d635ecd767a49 21,410-415,420-422,450-461
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 1868-1873,1932-1935,2288,2298-2300,2305-2322,2396,2445,2498,2510,2520,2525,2605,2748,2761,2764-2765,2783-2784,3135-3136,3153,3174-3178,3181-3192,3194-3196,6274-6278
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_1d635ecd767a49 927-940,948,950-951
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dde87efb4f6a20ffc65731003315a6a0b6a332ca",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+python/sglang/srt/models/glm53_repeat_probe.py
+  s_0cf167466956e0::t_0b3c23167533b3 12-13,18-20,32,94-95
+python/sglang/srt/layers/attention/dsa/kpool_fp8_index.py
+  s_0cf167466956e0::t_0b3c23167533b3 811-887
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  s_0cf167466956e0::t_0b3c23167533b3 415-417,449-451
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "9c9f3af209de3a4b1177e20afa1e812970826d30",
+  "prompts": {},
+  "sessions": {
+    "s_0cf167466956e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28888-0a84-72b3-ac35-1beb0d97999e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b3c23167533b3": 20
+  }
+}

@@ -1,0 +1,64 @@
+python/sglang/srt/configs/ling_csa_runtime.py
+  h_5b710c0a1cb0fe 79-80,121-122,185-191
+python/sglang/srt/disaggregation/base/conn.py
+  h_5b710c0a1cb0fe 65
+python/sglang/srt/disaggregation/common/conn.py
+  h_5b710c0a1cb0fe 607-613,621-622,626-627,666-689,848-858,1712-1713,1802-1807,1886-1899
+python/sglang/srt/disaggregation/decode.py
+  h_5b710c0a1cb0fe 1407-1413
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_5b710c0a1cb0fe 978-1053,1324-1331,1385-1394,1479-1482,1820-1827,1923-1932
+python/sglang/srt/disaggregation/utils.py
+  h_5b710c0a1cb0fe 1109-1111
+python/sglang/srt/distributed/parallel_state.py
+  h_5b710c0a1cb0fe 54,2476,2478-2482
+python/sglang/srt/environ.py
+  h_5b710c0a1cb0fe 1500-1501,1551-1553
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_5b710c0a1cb0fe 81,262-264,472,475-477,912,1085,1088-1095,1097-1114,1218,2035-2088,2322-2323,2382,2384-2392,2405,2415,2440,2451,2789,2793,3995
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  h_5b710c0a1cb0fe 317-318
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  h_5b710c0a1cb0fe 214
+python/sglang/srt/layers/attention/ling/qsa_dcp.py
+  h_5b710c0a1cb0fe 124-136
+python/sglang/srt/layers/dcp/planner.py
+  h_5b710c0a1cb0fe 27-30,68-69,72,116-128
+python/sglang/srt/managers/schedule_policy.py
+  h_5b710c0a1cb0fe 534,586-587,589,1011-1015,1050-1053,1204-1207,1421
+python/sglang/srt/managers/scheduler.py
+  h_5b710c0a1cb0fe 3405-3408,3410,3426
+python/sglang/srt/models/bailing_moe_v3.py
+  h_5b710c0a1cb0fe 135,1760-1761,1764-1765,1796,1830-1861,2164-2170,2244,2410-2413,2534-2551,2679-2693
+test/registered/dcp/test_dcp_layout_unit.py
+  h_5b710c0a1cb0fe 25,145-198
+test/registered/spec/dspark/test_csa_batched_verify_commit.py
+  h_5b710c0a1cb0fe 4,9,16,20,22,26-29,33,35,39-40,42-43,47,49,51,57-106
+test/registered/unit/disaggregation/test_register_to_bootstrap.py
+  h_5b710c0a1cb0fe 8-9,11-12,191-236,330,337-398
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_5b710c0a1cb0fe 176-216,1623-1636,1962-1972
+test/registered/unit/layers/test_ling_csa_attention_guards.py
+  h_5b710c0a1cb0fe 191-208
+test/registered/unit/layers/test_ling_csa_metadata.py
+  h_5b710c0a1cb0fe 55-57
+test/registered/unit/managers/test_prefill_adder.py
+  h_5b710c0a1cb0fe 568-599
+test/registered/unit/mem_cache/test_ling_csa_pd_state_transfer.py
+  h_5b710c0a1cb0fe 12,17,21,23-29,31,69-74,76,81,205-207,211-433
+test/registered/unit/model_executor/test_flashattention_mtp_dcp.py
+  h_5b710c0a1cb0fe 143-163
+test/registered/unit/models/test_bailing_moe_v3_humming_attnres.py
+  h_5b710c0a1cb0fe 194,207,216,220,222,293,309-314,367-408,413
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9cb08b3f43dca70d5a0ab6fbe353be37af87a1cf",
+  "prompts": {},
+  "humans": {
+    "h_5b710c0a1cb0fe": {
+      "author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  }
+}

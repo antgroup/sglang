@@ -1,0 +1,51 @@
+docker/ant/build_kernel_wheel.py
+  s_982563a78b5037::t_c58644c5bebccc 1-85
+python/sglang/kernels/aot/Dockerfile
+  s_982563a78b5037::t_82444fbe4d6193 2,9,103,112-114
+python/sglang/kernels/aot/build.sh
+  s_982563a78b5037::t_84110370ffce2f 10,74-127,170-175
+python/sglang/srt/mem_cache/allocator/swa.py
+  s_fd9648b8f9b37f::t_eb7e712ebb002d 154,167-182
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_fd9648b8f9b37f::t_01aff8d7ae041f 1473,1607
+rust/sglang-server/Cargo.toml
+  s_fd9648b8f9b37f::t_61e9a7425ce94b 61
+rust/sglang-server/src/api_server/http/openai/completions.rs
+  s_fd9648b8f9b37f::t_37a8c07cddd7bd 987-988,1001-1002,1026,1029-1030,1043
+rust/sglang-server/src/message/io_struct.rs
+  s_fd9648b8f9b37f::t_2b18d34663618c 412,1200-1205,1232
+test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py
+  s_0f1608240e131b::t_73655172dc3fbf 22,276,279,302-310,312,314,316-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e276aff9b740317dfaae16ce700901af5bc3b52f",
+  "prompts": {},
+  "sessions": {
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

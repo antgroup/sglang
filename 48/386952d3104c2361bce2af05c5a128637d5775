@@ -1,0 +1,30 @@
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_d61e67a1a89562 35-36,44-45,247,281
+test/registered/jit/test_ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_d61e67a1a89562 269
+test/registered/unit/layers/moe/test_ling_tp8_moe_rows.py
+  s_e4f6b4e83692e9::t_d61e67a1a89562 38
+test/registered/kernels/ops/communication/test_ling_latent_up.py
+  s_e4f6b4e83692e9::t_d61e67a1a89562 231
+  s_e4f6b4e83692e9::t_d35aab5724406c 247-249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "48386952d3104c2361bce2af05c5a128637d5775",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d35aab5724406c": 2877,
+    "t_d61e67a1a89562": 2877
+  }
+}

@@ -1,0 +1,29 @@
+examples/ling_csa/README.md
+  s_c60274260fcfce::t_25d4d8a5158d83 7,13-20,41,50-57,84
+examples/ling_csa/check_pd.py
+  s_c60274260fcfce::t_f4f83c15a7940f 7,14,26-27,34-37,52-59,61-66,68-69,71,90-93,97,100-104,111-112,114-119,121-122
+python/sglang/srt/disaggregation/dspark_pp.py
+  s_c60274260fcfce::t_e701bab8fda7c6 17-29
+python/sglang/srt/managers/schedule_policy.py
+  s_c60274260fcfce::t_7cbd87c9f58aec 1268-1285,1318,1627-1637
+test/registered/unit/disaggregation/test_ling_dspark_pp_pd.py
+  s_c60274260fcfce::t_55cc855ebe3596 56-82
+test/registered/unit/managers/test_prefill_adder.py
+  s_c60274260fcfce::t_4ffe5249f03a50 500-550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "4c0ad2a51a898e23ce5982a9ad477b113a807c48",
+  "prompts": {},
+  "sessions": {
+    "s_c60274260fcfce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e9f-d2ea-79d2-b51e-976e94077e58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  }
+}

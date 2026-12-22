@@ -1,0 +1,55 @@
+python/sglang/srt/multimodal/processors/glm4v.py
+  s_8781070a43dc7f::t_98759520f22abd 598
+test/registered/unit/disaggregation/test_common_sender_lifecycle.py
+  s_8781070a43dc7f::t_5307c84cd51e99 10,66-82
+  s_8781070a43dc7f::t_8704a585cc4d6a 83
+test/registered/unit/managers/test_data_parallel_controller.py
+  s_8781070a43dc7f::t_5307c84cd51e99 30,120-139,143-155
+  s_8781070a43dc7f::t_3ca17336c3af3e 140-142
+  s_8781070a43dc7f::t_103144a08413f9 156-157
+python/sglang/srt/arg_groups/fields/parallel.py
+  s_8781070a43dc7f::t_98759520f22abd 98
+python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py
+  s_8781070a43dc7f::t_98759520f22abd 165
+python/sglang/srt/utils/jit_manifest.py
+  s_8781070a43dc7f::t_98759520f22abd 70
+python/sglang/srt/managers/data_parallel_controller.py
+  s_8781070a43dc7f::t_5307c84cd51e99 879
+test/registered/unit/disaggregation/test_pd_spec_kv_layout.py
+  s_8781070a43dc7f::t_5307c84cd51e99 178-188
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_8781070a43dc7f::t_98759520f22abd 1092
+python/sglang/srt/managers/tokenizer_manager.py
+  s_8781070a43dc7f::t_98759520f22abd 1780
+python/sglang/srt/disaggregation/common/conn.py
+  s_8781070a43dc7f::t_5307c84cd51e99 2509
+python/sglang/srt/arg_groups/model_overrides/deepseek_v2.py
+  s_8781070a43dc7f::t_98759520f22abd 121-122,125
+python/sglang/srt/disaggregation/encoder/http_server.py
+  s_8781070a43dc7f::t_98759520f22abd 886-894
+test/registered/unit/utils/test_jit_manifest.py
+  s_8781070a43dc7f::t_5307c84cd51e99 86-89
+python/sglang/srt/disaggregation/prefill.py
+  s_8781070a43dc7f::t_98759520f22abd 1096,1099
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b947cd16aa42f3f4124c6926681015226decf5b7",
+  "prompts": {},
+  "sessions": {
+    "s_8781070a43dc7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a292bd-951e-7100-bd1a-09875bbbe5df",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3ca17336c3af3e": 26,
+    "t_5307c84cd51e99": 26,
+    "t_98759520f22abd": 26
+  }
+}
