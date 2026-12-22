@@ -1,0 +1,20 @@
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  h_5b710c0a1cb0fe 117,195
+python/sglang/srt/environ.py
+  h_5b710c0a1cb0fe 1103-1104
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  h_5b710c0a1cb0fe 33,105-141,821-831
+test/registered/moe/test_triton_moe_block_fp8_tail.py
+  h_5b710c0a1cb0fe 130-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "24ceb79553bf2f1fa18b026c0e27750217a4bc32",
+  "prompts": {},
+  "humans": {
+    "h_5b710c0a1cb0fe": {
+      "author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  }
+}

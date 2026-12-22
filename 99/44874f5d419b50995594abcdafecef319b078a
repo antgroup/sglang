@@ -1,0 +1,48 @@
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  s_21150a1c910b15::t_7d25b534576748 1048-1050,1091-1092,1094-1095
+  s_21150a1c910b15::t_57c84c27fa9510 56,1036-1047,1051-1060,1063-1071,1087-1090,1093,1096-1105
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,prefill_v3.json
+  s_21150a1c910b15::t_005293eec0e760 1-28
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_21150a1c910b15::t_b28f5c5d0a0ac8 109
+  s_21150a1c910b15::t_5145e2ae3ae1f5 116-118,146-150
+  s_21150a1c910b15::t_4ef4cb2590cfb1 20-21,105,110-115,119-120,145,151
+  s_21150a1c910b15::t_7605ae18115a96 152
+python/sglang/srt/environ.py
+  s_21150a1c910b15::t_4ef4cb2590cfb1 2369-2371
+python/sglang/srt/layers/quantization/fp8_block32_sm90.py
+  s_21150a1c910b15::t_57c84c27fa9510 31-32,149-158
+  s_21150a1c910b15::t_5145e2ae3ae1f5 161-163
+  s_21150a1c910b15::t_7d25b534576748 188-190
+test/registered/kernels/ops/mhc/test_decode_fused_moe_scatter_mhc.py
+  s_21150a1c910b15::t_0444fd47192f50 95-100,104-116,143
+  s_21150a1c910b15::t_5145e2ae3ae1f5 101-103
+python/sglang/srt/layers/communication/dp_moe_scatter_mhc.py
+  s_21150a1c910b15::t_4ef4cb2590cfb1 12-13,98,111,123
+test/registered/unit/layers/quantization/test_fp8_block32_sm90.py
+  s_21150a1c910b15::t_0444fd47192f50 3,17-18,26,83,97,144,229-239,249-254,265-268
+  s_21150a1c910b15::t_5145e2ae3ae1f5 4,82,84-96,98-102,106-111,113-130,132-142,240-245,255-258,260-261,263-264
+  s_21150a1c910b15::t_b28f5c5d0a0ac8 103-105,112,131,143
+  s_21150a1c910b15::t_e502ca8b92c0b9 246-248,259,262
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,decode_v3.json
+  s_21150a1c910b15::t_005293eec0e760 1-26
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_21150a1c910b15::t_20422380e120bb 11,181-182,186-190,193-201,206-216,222-229,236-246,349
+  s_21150a1c910b15::t_5145e2ae3ae1f5 180,183-185,191-192,202-205,217-221,230-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9944874f5d419b50995594abcdafecef319b078a",
+  "prompts": {},
+  "sessions": {
+    "s_21150a1c910b15": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a242e6-8497-7d00-9703-23d452e15d24",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

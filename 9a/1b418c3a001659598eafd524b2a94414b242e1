@@ -1,0 +1,165 @@
+.github/workflows/_docker-build-and-publish.yml
+  s_982563a78b5037::t_bae1fb4bfe0f5d 9-12,169,172,250,253
+.github/workflows/release-docker-dev.yml
+  s_982563a78b5037::t_d588fb57f46954 144,176
+.github/workflows/release-docker-runtime.yml
+  s_982563a78b5037::t_1cce44ba4180f7 1-57
+.github/workflows/release-docker.yml
+  s_982563a78b5037::t_0971eeff5a330b 46
+docker/Dockerfile.community
+  s_982563a78b5037::t_ec6f51a5b2f648 655,664
+docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx
+  s_fd9648b8f9b37f::t_369fae5a17b7ba 1-548
+docs/docs/sglang-diffusion/api/cli.mdx
+  s_fd9648b8f9b37f::t_6eed8b54d620c1 342
+docs/docs/sglang-diffusion/api/openai_api.mdx
+  s_fd9648b8f9b37f::t_4902a0ac4f6a8a 133-138,698,702,709,715-716
+docs/docs/sglang-diffusion/fused_kernels.mdx
+  s_982563a78b5037::t_d2538239e785f1 136,260,274
+docs/docs/supported-models/decision_models.mdx
+  s_fd9648b8f9b37f::t_08f6740b0abf45 9
+docs/src/snippets/configs/Qwen/qwen4.jsx
+  s_fd9648b8f9b37f::t_5860134a7eeb0f 1-1675
+python/pyproject_other.toml
+  s_fd9648b8f9b37f::t_580e62f51c5d94 131
+python/sglang/api/v1/api_types.py
+  s_982563a78b5037::t_772b67f45359c6 1550,7145-7146,7230-7231
+python/sglang/multimodal_gen/test/unit/test_pi05_runtime_helpers.py
+  s_ceb0b6914ee56e::t_c1c47beef90efe 676-677,681,686,688-689,694-695,697,767-813
+python/sglang/multimodal_gen/test/unit/test_server_args.py
+  s_0dd46b0183cd70::t_59f9854cfbac2f 3457-3485
+python/sglang/srt/disaggregation/common/conn.py
+  s_982563a78b5037::t_e42f66439d5a0a 45,340,792-793,804-817,820-843
+python/sglang/srt/dllm/mixin/scheduler.py
+  s_0dd46b0183cd70::t_e6a4614c9e3cf0 37-47,119-122
+python/sglang/srt/layers/attention/attention_registry.py
+  s_0dd46b0183cd70::t_605c425403a889 63-109,375-376,380-388,516,546
+python/sglang/srt/layers/attention/linear/utils.py
+  s_0dd46b0183cd70::t_076ae49903a644 8,71,78-79,81,83-89
+python/sglang/srt/mem_cache/hicache_storage.py
+  s_fd9648b8f9b37f::t_516c562e64c0c6 135-147,458-487,494-496,794-811
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  s_0f1608240e131b::t_f4b40fd030ea76 198-199,204-206,220,223-225,337-365,1502,1512,1542,1554,1557-1558,1859-1860,1868,1986-1988,2262,2304
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_0dd46b0183cd70::t_a51bd5074bf36d 43,3653-3655
+python/sglang/srt/mem_cache/storage/kvcr/README.md
+  s_0dd46b0183cd70::t_105ce163d37077 94,128-132,170,172-177,179-249,251-271,302,305-307
+python/sglang/srt/mem_cache/storage/kvcr/kvcr_store.py
+  s_0dd46b0183cd70::t_5f6079529b57a4 37,53,117,237-239,335-360,371-372,437,442-464,485-487,491-497,640-645,720-724,787-788,923-953,992-997
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_982563a78b5037::t_679e5bf56d56b8 95,211-214,271-279,708,926-966,5769-5772,5779,6037-6049,6061,7551-7562,7573,7610-7611,7615,7637-7700
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_fd9648b8f9b37f::t_f5d39aabbfc067 127-134,136,302-328,343
+python/sglang/srt/model_loader/loader.py
+  s_982563a78b5037::t_670bdc2daaf441 10,82,97,315-344,350-355,370-371,406-411,956,1124,1248,1637,1766,2046,2267,2622,3155,3276,3343,3657,3686,3718-3727,3755,3829-3838,4344
+python/sglang/srt/models/gpt_oss.py
+  s_ceb0b6914ee56e::t_406eb5f1824c85 209,280
+python/sglang/srt/models/inkling_common/inkling2_moe.py
+  s_982563a78b5037::t_f1492fc2f01753 161,330,401,422
+python/sglang/srt/models/qwen2_moe.py
+  s_fd9648b8f9b37f::t_c29bc471c75f5b 251,297-298,470,477,492,845-849
+python/sglang/srt/models/qwen3_5.py
+  s_982563a78b5037::t_8263ba5fd0f8f4 3027-3028
+python/sglang/srt/models/qwen3_moe.py
+  s_982563a78b5037::t_429b25efdb8b13 247,329-331
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_fd9648b8f9b37f::t_0fdea0a0690936 13,235,348,361,1781,1799,1833,1892,1946,1969,2096
+python/sglang/srt/weight_cache/ipc_loader.py
+  s_ceb0b6914ee56e::t_204608b2f51d67 22,28,599,621-622
+rust/Cargo.lock
+  s_982563a78b5037::t_42f5198f6a80f9 4062
+rust/sglang-api-types/src/generated/sglang.api.v1.rs
+  s_982563a78b5037::t_12f9a998a8b006 1298-1302
+rust/sglang-api-types/src/generated/sglang.api.v1.serde.rs
+  s_982563a78b5037::t_4ccde41f1e3632 7600-7607,7664,7960-7968,8015
+rust/sglang-api-types/tests/json_contract.rs
+  s_982563a78b5037::t_1321a2bf2315b4 144-169
+sgl-router/REFERENCE.md
+  s_fd9648b8f9b37f::t_a75ce6336d7f3e 555-560
+sgl-router/sgl-kv-indexer/src/bridge.rs
+  s_ceb0b6914ee56e::t_6f3d01507e2801 644-649,1566-1586
+sgl-router/src/server/routes/chat.rs
+  s_fd9648b8f9b37f::t_29c03cdb228837 6
+sgl-router/src/server/routes/chat/forward.rs
+  s_fd9648b8f9b37f::t_b8c5a8073bec7b 7,348-350,540-543,605-610,614,620-625
+sgl-router/src/server/routes/chat/preparation.rs
+  s_fd9648b8f9b37f::t_7d5180b938ef27 8,287,388,400-402,404-409,493,620,677
+test/registered/unit/configs/test_linear_state_dtype.py
+  s_fd9648b8f9b37f::t_146d65a8667180 1-121
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_982563a78b5037::t_ff334167ab08c3 1651-1657,1659-1661,1665-1668,1670,1674-1678,1689
+test/registered/unit/disaggregation/test_nixl_backend_basic.py
+  s_0dd46b0183cd70::t_4832a4735d78cd 3,16,28,670,718,720-724,742-744,754,759-764,767-769,1662-1732
+test/registered/unit/kernel_plugins/nvidia/test_megakernel_runtime.py
+  s_fd9648b8f9b37f::t_74d53be4ba8441 307,383-410
+test/registered/unit/layers/attention/test_linear_attn_config.py
+  s_fd9648b8f9b37f::t_abb8be406be3ea 1,4-8,12-13,15-28,30,32,34-41,47-52,55-59,62-66,69-80,82-92,94-98,100-112,114-139,141-146,148-176,178-180,182-184,186-188,195-290
+test/registered/unit/layers/attention/test_linear_attn_draft_state.py
+  s_fd9648b8f9b37f::t_6c06896fc585ca 1-118
+test/registered/unit/layers/moe/test_topk_routing_inputs.py
+  s_982563a78b5037::t_989e1d45942203 55-62,141,159,434,609
+test/registered/unit/managers/test_scheduler_moe_config.py
+  s_fd9648b8f9b37f::t_9d7af38b54902d 7,95-112
+test/registered/unit/mem_cache/test_kvcr_storage.py
+  s_0dd46b0183cd70::t_bad090c43a6ca0 1,3,7-9,12,29,32-35,40,57,67,72,82,252-255,260-261,265-271,273,282-338,343,383-389,527,611,717-732,741-745,809-817,878,886-892,900-902,960,1061-1075,1083,1093,1095-1105,1108,1115-1251,1256,1259,1266,1280-1306,1308-1318,1344-1348,1350,1353-1360,1362-1368,1374,1380,1385-1478,1481-1488,1492,1494-1520,1524,1527,1532-1651,1740,1772,1780,1794,1797,1814-1815,1944-1945,1960,1975,1989-1999,2011,2078,2093,2106-2116,2135,2162-2170,2172,2187,2191,2244,2253,2264
+test/registered/unit/model_executor/test_deep_gemm_budget_participation.py
+  s_fd9648b8f9b37f::t_76b77a1a3fbc6d 1-214
+test/registered/unit/model_executor/test_model_scope_phases.py
+  s_fd9648b8f9b37f::t_71cfd2a5ce03b8 1-92
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_982563a78b5037::t_73fd03dc279233 50,265,267-269,273-283,319
+test/registered/unit/models/test_shared_experts_layout_per_role.py
+  s_fd9648b8f9b37f::t_271540ddf33fdf 1-68
+test/registered/unit/spec/test_draft_model_calls_scoped.py
+  s_fd9648b8f9b37f::t_accc21d2fb56a5 1-169
+test/registered/unit/spec/test_draft_moe_backends_agree.py
+  s_fd9648b8f9b37f::t_c45979e0ab604a 1-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a1b418c3a001659598eafd524b2a94414b242e1",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
