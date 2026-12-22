@@ -1,17 +1,28 @@
 python/sglang/srt/layers/attention/dsa/mxfp8_q_replica.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 1-51
+  s_833dc809c71b56::t_0b97df13f30457 1-51
 python/sglang/srt/models/deepseek_v2.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 1921-1922
+  s_833dc809c71b56::t_0b97df13f30457 1921-1922
 python/sglang/srt/models/bailing_moe_v3.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 5374,5380,5387,5391-5396
+  s_833dc809c71b56::t_0b97df13f30457 5374,5380,5387,5391-5396
 python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 138,469-474
+  s_833dc809c71b56::t_0b97df13f30457 469-474
+  s_833dc809c71b56::t_b2d130897f5ae5 138
 python/sglang/srt/model_executor/model_runner.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 970-972,982-987,998-1012,1015-1016,1021-1031,1034
+  s_833dc809c71b56::t_b2d130897f5ae5 1003,1007-1011,1031,1034
+  s_833dc809c71b56::t_0b97df13f30457 970-972,982-987,998-1002,1004-1006,1012,1015-1016,1021-1030
 test/registered/dcp/test_bailing_qsa_collective.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 27,346-422,798-799
+  s_833dc809c71b56::t_fb6a3ef9687428 365-367,375-377,402-404,406,409-410
+  s_833dc809c71b56::t_2367a60be308c9 27,346-361,363-364,368-374,378-401,405,407-408,411-422,798-799
+  s_833dc809c71b56::t_61d82d3eb85f92 362
 test/registered/unit/models/test_bailing_mla_qrep_reload.py
   s_833dc809c71b56::t_f6acb27cd1ef0e 27,30-31
+  s_833dc809c71b56::t_82a34feadb7d8f 27,30-31
 ---
 {
   "schema_version": "authorship/3.0.0",
