@@ -1,0 +1,156 @@
+python/sglang/kernels/jit/csrc/dsa/dcp_push_combine.cuh
+  h_0eaad948cda463 45-47,215-361,364,412-424
+python/sglang/kernels/jit/csrc/dsa/dcp_topk_merge.cuh
+  h_0eaad948cda463 93,105,215-216,309,357,363-371,417-423,425-430,437-438,440-442,452,479,494,501-549
+python/sglang/kernels/jit/csrc/kda_replayssm_fold/kda_replayssm_fold.cuh
+  h_0eaad948cda463 1-1433
+python/sglang/kernels/jit/csrc/kimi_k3/add_rmsnorm_mxfp4.cuh
+  h_0eaad948cda463 1-323
+python/sglang/kernels/jit/csrc/kimi_k3/attn_res/fast_bank_copy.cuh
+  h_0eaad948cda463 1-205
+python/sglang/kernels/jit/csrc/kimi_k3/attn_res/fused_tma.cuh
+  h_0eaad948cda463 85-90,93-148,203-212,216,221,224,252-256,258-274,326-331,529-592,607,611,618,651-654,658,668,671-673,678,944-1256
+python/sglang/kernels/jit/csrc/kimi_k3/fast_ep_scatter_mxfp4.cuh
+  h_0eaad948cda463 1-277
+python/sglang/kernels/jit/csrc/kimi_k3/fast_post_reorder.cuh
+  h_0eaad948cda463 1-477
+python/sglang/kernels/jit/csrc/kimi_k3/hier_ep16_fused_step1.cuh
+  h_0eaad948cda463 1-366
+python/sglang/kernels/jit/csrc/kimi_k3/situ_and_mul.cuh
+  h_0eaad948cda463 32-49,51,54
+python/sglang/kernels/jit/csrc/sail/kimi_k3_situ_and_mul.cuh
+  h_0eaad948cda463 2-3,9,122-125,175-176,195-205,215-337,384,398-1085
+python/sglang/kernels/ops/activation/kimi_k3_situ_and_mul.py
+  h_0eaad948cda463 3,25-79,161,170-174,236-573
+python/sglang/kernels/ops/attention/attn_res.py
+  h_0eaad948cda463 10-15,66-96,196-271
+python/sglang/kernels/ops/attention/dcp_push_combine.py
+  h_0eaad948cda463 11,24,36-52,54-63,96-102
+python/sglang/kernels/ops/attention/dsa/dcp_topk_merge.py
+  h_0eaad948cda463 6,23-26,53,73-89
+python/sglang/kernels/ops/attention/kda_decode_mtp.py
+  h_0eaad948cda463 1166,1295,1338
+python/sglang/kernels/ops/attention/kda_decode_mtp_wy.py
+  h_0eaad948cda463 41,119-254,293-294,313,354-363,500-509,561-570,620-629,938-941,943-990,1010-1011,1032,1109-1110,1129,1181,1198,1201-1216,1235-1236,1258,1294,1302-1303
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  h_0eaad948cda463 35-36,42-50,57-624,815-823,835-884,919,953-961,973-1022,1057
+python/sglang/kernels/ops/attention/mla_qk_prep.py
+  h_0eaad948cda463 362-369,434-436
+python/sglang/kernels/ops/attention/utils.py
+  h_0eaad948cda463 48,84-101,121-122,124
+python/sglang/kernels/ops/communication/__init__.py
+  h_0eaad948cda463 66,68
+python/sglang/kernels/ops/communication/attn_res_collective.py
+  h_0eaad948cda463 14,181-341
+python/sglang/kernels/ops/communication/sp_collective.py
+  h_0eaad948cda463 127-128,130-133,149
+python/sglang/kernels/ops/grammar/bitmask_ops.py
+  h_0eaad948cda463 12-24,155-282
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_0eaad948cda463 371-385,454,456,475,605-640,691-692,696,880,897
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  h_0eaad948cda463 1593-1620,2098-2365
+python/sglang/kernels/ops/moe/k3_add_rmsnorm_mxfp4.py
+  h_0eaad948cda463 1-169
+python/sglang/kernels/ops/moe/k3_fast_ep_scatter_mxfp4.py
+  h_0eaad948cda463 1-174
+python/sglang/kernels/ops/moe/k3_fast_post_reorder.py
+  h_0eaad948cda463 1-304
+python/sglang/kernels/ops/moe/k3_hier_ep16_fused_step1.py
+  h_0eaad948cda463 1-151
+python/sglang/kernels/ops/moe/triton_pad_expert_counts.py
+  h_0eaad948cda463 1-2,16,23-27,30,36-39,41-47,57,61-197
+python/sglang/kernels/ops/quantization/fp4_indexer_quant.py
+  h_0eaad948cda463 168-176,238-336
+python/sglang/srt/arg_groups/mega_moe_hook.py
+  h_0eaad948cda463 34-42
+python/sglang/srt/constrained/base_grammar_backend.py
+  h_0eaad948cda463 178-183,246-280
+python/sglang/srt/constrained/reasoner_grammar_backend.py
+  h_0eaad948cda463 333-393
+python/sglang/srt/disaggregation/common/dcp_pack.py
+  h_0eaad948cda463 48-49,79-83,87-90
+python/sglang/srt/disaggregation/mooncake/conn.py
+  h_0eaad948cda463 140-147,1427-1429,1510-1613,1660-1664,1898-1900,1938-1939,2075-2080,2082-2087,2089-2095,2097-2114,2116-2123,2125,2127-2156,2219-2220,2235-2236,2361-2362,2375-2376,2904,2911-2923,3017,3033,3176-3207,3231-3235,3239-3248,3301-3306,3379,3422-3424,3445,3479,3535-3537,3786-3791,3956,4493-4500,4549-4564
+python/sglang/srt/disaggregation/prefill.py
+  h_0eaad948cda463 24,206-212,222,910-968,970-974,980-981,1457-1484,1566-1569,1575-1586,1957-1960,1970-1973,2392-2397,2446-2449,2665-2667
+python/sglang/srt/disaggregation/shm_all_reduce.py
+  h_0eaad948cda463 1-559
+python/sglang/srt/disaggregation/utils.py
+  h_0eaad948cda463 669-674
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_0eaad948cda463 1115
+python/sglang/srt/layers/attention/dsa/dsa_dcp_sharded.py
+  h_0eaad948cda463 33,264,280,448,452-456,509-520,537,540-563
+python/sglang/srt/layers/attention/dsa/dsa_indexer.py
+  h_0eaad948cda463 5,519-534,2044,2275-2330
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_0eaad948cda463 1316-1324,3970-4064,5191-5198,5200-5222,5226-5242
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_0eaad948cda463 2,41,66-74,865-914,1177-1189,1240-1245,2195-2204,2247
+python/sglang/srt/layers/attention/mamba/mamba2_metadata.py
+  h_0eaad948cda463 49
+python/sglang/srt/layers/attention/trtllm_mla_backend.py
+  h_0eaad948cda463 9,120-131,336,366-388,1578,1581-1582,1590,1592,1597-1613,1690,1724-1738,1749,1751-1752,1777,1818,1906-1911
+python/sglang/srt/layers/attn_residual.py
+  h_0eaad948cda463 19,29-52,124,131-134,141-174,441,468,482,502,533,538-559,571-585,611,657,671,719,741,757,780
+python/sglang/srt/layers/communication/k3_ar_fusion.py
+  h_0eaad948cda463 104-117,153-154,184-188,223-229,238-239,316-320,325,327-330,369-380,390,409,414-417,419,500-501,504
+python/sglang/srt/layers/communication/k3_sp_collective.py
+  h_0eaad948cda463 12,41-128,241-283,291-297,302-307,468-469,500-503,514-545,626,648-667,674,676-689,698-744,755
+python/sglang/srt/layers/dcp/__init__.py
+  h_0eaad948cda463 32,38,69,75
+python/sglang/srt/layers/dcp/comm.py
+  h_0eaad948cda463 315-362,638-655
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  h_0eaad948cda463 1,4,179-194,201-202,204-206,214-218,220
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 1608-1621
+python/sglang/srt/layers/layer_boundary/residual/attn_bank.py
+  h_0eaad948cda463 16,51-57,60-64,129-160,163-171,173,175-176,184,186-188,199-206,214,228,234,246,252-257,264,266-268,271,276-280,289,293-294
+python/sglang/srt/layers/logits_processor.py
+  h_0eaad948cda463 587,965-968,996-999,1038-1041,1413-1429
+python/sglang/srt/layers/moe/hier_ep16_megamoe.py
+  h_0eaad948cda463 1-1214
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_0eaad948cda463 4,16-20,27,96-167,635-649,659,661-662,667-670,672,675-676,678,689,691-692,966-1033,1534-1548,1550-1563,1579,1607-1629,1676-1754,1774-1787,1866-1928,1936,1944
+python/sglang/srt/layers/quantization/mxfp4.py
+  h_0eaad948cda463 76-79,842,858-923,925-926
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  h_0eaad948cda463 4,14,86-119,376-386,390-391,464-467,473-476,481-501,504-509,513,515-547,675-678,694-705,1089-1116,2366-2368
+python/sglang/srt/managers/tp_worker.py
+  h_0eaad948cda463 685-686,708-714,722-723
+python/sglang/srt/mem_cache/memory_pool.py
+  h_0eaad948cda463 1008-1027
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 722-728,996-997,1159-1160
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_0eaad948cda463 1679-1686
+python/sglang/srt/models/deepseek_common/attention_forward_methods/forward_mla.py
+  h_0eaad948cda463 4,6,29,32,72,78-109,202-213,448-449,455-569,679-701,745-769,796-822,949,958-975,978-981,1002,1005,1127-1189,1210-1237,1408
+python/sglang/srt/models/dflash.py
+  h_0eaad948cda463 8,464-475,549-562,593-594
+python/sglang/srt/models/kimi_k3.py
+  h_0eaad948cda463 9,18,67,78,183,310-314,318-329,331-342,535-544,548-551,554-588,620-629,656-661,663,666,670,695,698-716,743-744,865,868,942-1234,1259-1312,1327,1329,1382-1383,1393-1394,1423-1424,1426,1429,1434,1517-1521,1571-1587,1592-1663,1712,1725-1726,1729-1730,1737-1738,1763-1771,1866,1879-1882,1913,1915,1977-2029,2081,2084-2088,2095,2099-2101,2107,2114-2118,2125,2133-2140,2142,2144,2611,2696-2722,2724-2725,2741,2744-2748,2754-2755,2758,2846,2850-2864,2894,2930-2933,2950-2951,2960-3018,3130-3154,3160,3162-3164,3166-3183,3188-3189,3194-3208,3216,3297,3314-3345,3364-3368,3372-3377,3382-3386,3388,3391,3398-3403,3482-3509,3512-3520,3522-3538,3565-3615,3617-3622,3624-3647,3649-3650,4036,4047,4138,4153-4158,4170,4489-4507,4838-4841,4879-4881,4904-4906,4915-4917,4929-4951,4959-4962,4966,4968-4976,4982,5006-5009,5013-5026,5028-5035,5049,5051-5055,5061-5069,5143-5187,5284-5287,5295-5299,5307-5310,5313-5324,5395-5396,5400-5408,5410-5414,5416,5426,5431-5435,5437-5443,5490,5502,5506-5513,5520-5526,5538-5542,5770,5772-5813,5815,5830-5831,5833-5835,5863,5866-5872,5887,5907-5916,5922,5948-5952,5954-5958,5964-5968,5988,5994,5998-6013,6019-6116,6134,6294-6303,6311,6313-6325,6330,6332,6339-6340,6343-6345,6348,6351-6352,6377-6383,6395-6398,6418-6421,6424-6427,6432-6463,6466-6467,6493-6495,6498-6499,6501-6534,6536,6541-6559,6649-6655,6658-6662,6678-6688,6777-6779,6781,7328-7330,7332,7504-7510
+python/sglang/srt/sampling/grammar_mask.py
+  h_0eaad948cda463 21,23,29,33,43-132,331,335-405,408-410
+python/sglang/srt/sampling/host_verify_tree.py
+  h_0eaad948cda463 6-8,14-115,125-132,135-138,146-147,155,158,178-197,201-203,208-217
+python/sglang/srt/speculative/dflash_candidate_topk.py
+  h_0eaad948cda463 88-89,93,104,110
+python/sglang/srt/speculative/dflash_fused_select.py
+  h_0eaad948cda463 8,27,45-53,71-77,181
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_0eaad948cda463 5,55,101,149,203-272,696-698,3531-3633,3641-3643,3648-3649,3669-3671,3678-3679,3721-3732,3738-3762,3769-3805,3807-3899,3901,3910
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7dc6786b8cc0bf719a8ea8492d845cbf74042550",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

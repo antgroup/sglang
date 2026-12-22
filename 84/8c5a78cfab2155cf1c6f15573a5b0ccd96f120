@@ -1,0 +1,22 @@
+test/registered/dcp/test_bailing_qsa_collective.py
+  s_3d09a3e3306d12::t_2180cbf8e09502 221-232,300
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_3d09a3e3306d12::t_ea4d79ef88ab55 90-106,121-123,125,127-128,142-148,155
+  s_3d09a3e3306d12::t_2180cbf8e09502 107-110,124,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "848c5a78cfab2155cf1c6f15573a5b0ccd96f120",
+  "prompts": {},
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    }
+  }
+}

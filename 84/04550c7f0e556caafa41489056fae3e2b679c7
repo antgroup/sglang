@@ -1,0 +1,40 @@
+test/registered/unit/layers/quantization/test_modelslim_mapping.py
+  s_a94c81f18acb66::t_587bf808df1ef5 116
+  s_a94c81f18acb66::t_18ed69082a914b 113-115
+  s_a94c81f18acb66::t_0b19007be8bc45 117-119
+test/registered/unit/npu/dsv4/test_npu_dsv4_memory_pool.py
+  s_a94c81f18acb66::t_11c35a3a6903bf 22
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  s_a94c81f18acb66::t_587bf808df1ef5 91-95,102,109-110,144,307-319,323-335
+  s_a94c81f18acb66::t_0d2e9c1b337daf 320-322
+  s_a94c81f18acb66::t_669f0c3cd99ae8 336
+test/registered/unit/managers/test_scheduler_timeouts.py
+  s_a94c81f18acb66::t_11c35a3a6903bf 97
+  s_a94c81f18acb66::t_587bf808df1ef5 273-283
+python/sglang/srt/managers/scheduler.py
+  s_a94c81f18acb66::t_11c35a3a6903bf 4871-4872
+  s_a94c81f18acb66::t_6228447ebfca37 5875
+  s_a94c81f18acb66::t_e2f1c4c1090fc0 5876-5878
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8404550c7f0e556caafa41489056fae3e2b679c7",
+  "prompts": {},
+  "sessions": {
+    "s_a94c81f18acb66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cb6-c539-7eb0-a07a-04c636c9730d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d2e9c1b337daf": 2,
+    "t_11c35a3a6903bf": 2,
+    "t_587bf808df1ef5": 2,
+    "t_6228447ebfca37": 2
+  }
+}

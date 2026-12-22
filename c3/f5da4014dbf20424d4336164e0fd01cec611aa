@@ -1,0 +1,40 @@
+python/sglang/kernels/jit/csrc/sampling/dflash_air_top_p.cuh
+  h_a106f9ff26c4f1 1-318
+python/sglang/kernels/ops/sampling/dflash_air_top_p.py
+  h_a106f9ff26c4f1 1-78
+python/sglang/kernels/ops/speculative/dflash.py
+  h_a106f9ff26c4f1 251-338,392,395-405
+python/sglang/kernels/ops/speculative/dflash_block_verify.py
+  h_a106f9ff26c4f1 1-494
+python/sglang/srt/environ.py
+  h_a106f9ff26c4f1 1712-1715,1718-1721
+python/sglang/srt/mem_cache/allocation.py
+  h_a106f9ff26c4f1 811-813,818,820-821
+python/sglang/srt/models/dflash.py
+  h_a106f9ff26c4f1 15-18,119,153-162,1484,1490-1493
+python/sglang/srt/speculative/dflash_accept_graph.py
+  h_a106f9ff26c4f1 1-295
+python/sglang/srt/speculative/dflash_info_v2.py
+  h_a106f9ff26c4f1 67,81-82,88,91-97,152-164,176-177,202-209,216,218
+python/sglang/srt/speculative/dflash_worker_v2.py
+  h_a106f9ff26c4f1 17,253-279,282-288,306-313,317,356-361,363-375,379,485,1038-1040,1043-1101,1130,1137-1140,1143,1753,1756-1767,2495,2507,3254-3261
+test/registered/kernels/ops/speculative/test_dflash_selector_air.py
+  h_a106f9ff26c4f1 1-139
+test/registered/unit/spec/test_dflash_b300_accept_graph.py
+  h_a106f9ff26c4f1 1-300
+test/registered/unit/spec/test_dflash_b300_verify.py
+  h_a106f9ff26c4f1 234-312
+test/registered/unit/spec/test_dflash_kv_length_upload.py
+  h_a106f9ff26c4f1 1-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c3f5da4014dbf20424d4336164e0fd01cec611aa",
+  "prompts": {},
+  "humans": {
+    "h_a106f9ff26c4f1": {
+      "author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  }
+}

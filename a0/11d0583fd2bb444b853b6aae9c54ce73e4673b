@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_dc5f47692d0dfc::t_620d366ef95077 355,357-359,448-449
+python/sglang/launch_server.py
+  s_dc5f47692d0dfc::t_9814e7503af95d 78
+python/sglang/srt/environ.py
+  s_dc5f47692d0dfc::t_0eeae83b578c73 259-261
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_dc5f47692d0dfc::t_40fa1fc885ceb9 18,33,39,54-60,63,78,80-81,84-90,92,95
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_dc5f47692d0dfc::t_6b75b3b683f9c4 1643
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_dc5f47692d0dfc::t_30cf92b38bd324 20,211-215,1449-1452,1458-1462
+python/sglang/srt/mem_cache/memory_pool.py
+  s_dc5f47692d0dfc::t_dd4dd1aad0afb1 4943
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_dc5f47692d0dfc::t_0d83afa347ad6a 376
+python/sglang/srt/speculative/dflash_info.py
+  s_dc5f47692d0dfc::t_f0666dbd56e3c7 19
+python/sglang/srt/speculative/dflash_tree_commit.py
+  s_dc5f47692d0dfc::t_294adc2e637960 83-118
+python/sglang/srt/speculative/dflash_tree_verify.py
+  s_dc5f47692d0dfc::t_0ed66e6a177b3c 1,62-137
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_dc5f47692d0dfc::t_38224912ec0b5a 349,592-593,625-634,2268-2271,2275-2277,2317,2360-2364,2366-2373,2463-2466,2469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a011d0583fd2bb444b853b6aae9c54ce73e4673b",
+  "prompts": {},
+  "sessions": {
+    "s_dc5f47692d0dfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27280-7e3c-7381-b94e-855f43a96d8d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+test/manual/q38p/check_epd_turns.py
+  s_0b0ee2176077bc::t_5b96bbf1aa34eb 1-6,8-18,23,30,37,39,41,62-64,67-68,84,88-89,97-99,108-109,112-113,123-124,131,142
+  s_0b0ee2176077bc::t_7bdf0a5721165f 7,19-22,24-29,31-36,38,40,42-61,65-66,69-83,85-87,90-96,100-107,110-111,114-122,125-130,132-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "747998245e9cc8c2f6e57e3f631371739d123cd6",
+  "prompts": {},
+  "sessions": {
+    "s_0b0ee2176077bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fda-59ee-7e12-ab37-c7c830bb1118",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "TheBasy <chengpeipeng.cpp@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5b96bbf1aa34eb": 3,
+    "t_7bdf0a5721165f": 3
+  }
+}

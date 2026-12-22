@@ -1,0 +1,47 @@
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_82d93497b0546a::t_8336078557fb12 152-154,163-165
+  s_82d93497b0546a::t_c1e3980e672e4f 166
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  s_82d93497b0546a::t_8336078557fb12 328,330,332-340
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_82d93497b0546a::t_3e944695ff8ae4 789-806
+  s_82d93497b0546a::t_7b8736bea035d1 781,784-786,788,807-813
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  s_82d93497b0546a::t_610dd8e559fa5c 444,446-448
+test/registered/unit/spec/test_dspark_ring_prefix_pages.py
+  s_82d93497b0546a::t_4f004429d6c003 25,31-33,50-52,67,76-80,159-190
+  s_82d93497b0546a::t_7995146d3c9ea7 192-210
+  s_82d93497b0546a::t_dd014a0b5c28a2 191
+python/sglang/srt/mem_cache/swa_radix_cache.py
+  s_82d93497b0546a::t_610dd8e559fa5c 604
+python/sglang/srt/mem_cache/mamba_radix_cache.py
+  s_82d93497b0546a::t_610dd8e559fa5c 833
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_82d93497b0546a::t_610dd8e559fa5c 1161
+python/sglang/srt/mem_cache/draft_ring_prefix.py
+  s_82d93497b0546a::t_7995146d3c9ea7 145-148,163,166,173,185-186,189-190,214-215,218-222
+  s_82d93497b0546a::t_610dd8e559fa5c 16,149-160,165,177-178,184,187,195,217,223-224,228,242-244
+python/sglang/srt/mem_cache/radix_cache.py
+  s_82d93497b0546a::t_610dd8e559fa5c 588
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "801336920ee5006e5a79c2cd4004c2478ae2682e",
+  "prompts": {},
+  "sessions": {
+    "s_82d93497b0546a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a268e4-d4a1-7c43-a54a-354aeb5eed1a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3e944695ff8ae4": 19,
+    "t_7b8736bea035d1": 19,
+    "t_8336078557fb12": 19
+  }
+}

@@ -1,0 +1,32 @@
+tests/unit_tests/transformer/moe/test_fused_moe_expanded.py
+  s_c17a1ef0cb2088::t_b337e37813ae0f 192,231-238
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_grad_cache.py
+  s_c17a1ef0cb2088::t_b337e37813ae0f 55-57
+tests/unit_tests/transformer/moe/test_expert_chunking.py
+  s_c17a1ef0cb2088::t_7ce0c4cb40969c 1-51
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_c17a1ef0cb2088::t_62f9b824245d3f 30-33
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_lifecycle.py
+  s_c17a1ef0cb2088::t_b337e37813ae0f 77,79-80
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_c17a1ef0cb2088::t_4010f2becf2d9a 158,871
+  s_c17a1ef0cb2088::t_b337e37813ae0f 150,152-153,368
+megatron/core/transformer/moe/expert_chunking.py
+  s_c17a1ef0cb2088::t_62f9b824245d3f 1-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3e82ef1b63a9a19a8360520c3b41bfbacb7c0255",
+  "prompts": {},
+  "sessions": {
+    "s_c17a1ef0cb2088": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-d009-78b1-b697-42833cb5a106",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_b33122948828d3::t_b4c165a792bdc9 789,795
+  s_b33122948828d3::t_38fb070131a53b 795
+  s_b33122948828d3::t_9d2a518ab5f342 795
+  s_b33122948828d3::t_af20e729b83111 795
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_b33122948828d3::t_9e6363a210e9bc 72
+python/sglang/srt/arg_groups/model_hook.py
+  s_b33122948828d3::t_fee2f59bc129b8 147
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  s_b33122948828d3::t_b6b28497314ea6 207
+python/sglang/srt/layers/attention/dsv4/v41_indexer/full_topk.py
+  s_b33122948828d3::t_5ba4c53f5e47c3 27
+python/sglang/srt/models/deepseek_v4.py
+  s_96fd01fde03dbf::t_6824dc51f10e69 2701
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "21ef22b439ad573d7c0ead8cd38dc6b8bfdcb179",
+  "prompts": {},
+  "humans": {
+    "h_a03120ac5f9110": {
+      "author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "sessions": {
+    "s_96fd01fde03dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cd1-d180-7e43-aa4d-9159e490b90a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    },
+    "s_b33122948828d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15814-6857-7390-bcd0-0974a07af080",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  }
+}

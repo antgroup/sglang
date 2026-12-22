@@ -1,0 +1,71 @@
+python/sglang/srt/model_executor/model_runner_components/mega_moe_gluon_setup.py
+  s_f87b44416f5948::t_39f6111cd69027 1-169
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_f87b44416f5948::t_565582478bd842 447,451-452
+  s_f87b44416f5948::t_aee487dcc276ac 448-450
+python/sglang/srt/layers/moe/mega_moe_gluon.py
+  s_f87b44416f5948::t_565582478bd842 169
+  s_f87b44416f5948::t_e7ab16b7e6de80 1-117,119-168,170-205
+  s_f87b44416f5948::t_7e0b0ea588e9ed 118
+test/registered/unit/layers/moe/test_gluon_prefill.py
+  s_f87b44416f5948::t_29f71045bbc56d 1-135,137-185,188-189,195,199,205,208-370,372-437,439,441-543
+  s_f87b44416f5948::t_7e0b0ea588e9ed 371
+  s_f87b44416f5948::t_ba33651c6fd070 136,186-187,190-194,196-198,200-204,206-207,438,440
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  s_f87b44416f5948::t_565582478bd842 431-436
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  s_f87b44416f5948::t_efcaa24d923e99 1-453
+python/sglang/kernels/ops/moe/mega_moe_gluon_w4afp8.py
+  s_f87b44416f5948::t_ea0a596c6e0e33 1-3771
+python/sglang/srt/model_executor/model_runner.py
+  s_f87b44416f5948::t_565582478bd842 785,793-794,828,832-833,2082,2084
+  s_f87b44416f5948::t_aee487dcc276ac 786-792,829-831
+python/sglang/srt/arg_groups/fields/exec_.py
+  s_f87b44416f5948::t_045333708e0d97 965-969
+python/sglang/srt/arg_groups/mega_moe_hook.py
+  s_f87b44416f5948::t_d8cfcb2131a38d 345-357,359-489
+  s_f87b44416f5948::t_aee487dcc276ac 40-43
+  s_f87b44416f5948::t_565582478bd842 4,20-29,33-39,44,358
+python/sglang/srt/models/deepseek_v2.py
+  s_f87b44416f5948::t_6f3109d8407a6c 825-829
+  s_f87b44416f5948::t_565582478bd842 682,764-766,770,787,789,1131
+  s_f87b44416f5948::t_aee487dcc276ac 679-681,767-769,771-773
+python/sglang/srt/layers/moe/utils.py
+  s_f87b44416f5948::t_565582478bd842 1051,1062-1063
+  s_f87b44416f5948::t_946ad6279bb323 1052
+python/sglang/srt/mem_cache/dsa_cache_layer_split.py
+  s_f87b44416f5948::t_5f30117082fcc8 752-762
+python/sglang/srt/layers/moe/mega_moe_gluon_config.py
+  s_f87b44416f5948::t_03166e241a3c8b 1-40
+python/sglang/srt/environ.py
+  s_f87b44416f5948::t_e4e092a58c12fb 1710
+python/sglang/srt/layers/moe/mega_moe.py
+  s_f87b44416f5948::t_aee487dcc276ac 268-271
+  s_f87b44416f5948::t_565582478bd842 211-212,262,264-267,272-273
+python/sglang/srt/runtime_context.py
+  s_f87b44416f5948::t_aee487dcc276ac 1321-1326
+  s_f87b44416f5948::t_565582478bd842 1307-1320,1327-1331
+python/sglang/srt/arg_groups/fields/spec.py
+  s_f87b44416f5948::t_54435f0eedf0ca 29-31
+python/sglang/srt/arg_groups/pipeline.py
+  s_f87b44416f5948::t_565582478bd842 401-404
+python/sglang/srt/layers/quantization/gluon_w4afp8_moe.py
+  s_f87b44416f5948::t_c5363767c2eb62 1-99,104-123
+  s_f87b44416f5948::t_565582478bd842 100-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d4b8315143b180a3340275dcace7af2dcc52b169",
+  "prompts": {},
+  "sessions": {
+    "s_f87b44416f5948": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b4f-a147-73a3-9b48-5b40cdb4e3a0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

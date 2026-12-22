@@ -1,0 +1,46 @@
+python/sglang/kernels/ops/moe/sequence_counts.py
+  s_c34399b1839882::t_e113d621b7ac5c 16-17,28,36-41,55-60,62-65,69-71,83-84,95,98-150
+python/sglang/srt/eplb/online_sequence_counts.py
+  s_c34399b1839882::t_e113d621b7ac5c 32-33,39-40
+python/sglang/srt/managers/scheduler_components/weight_updater.py
+  s_c34399b1839882::t_e113d621b7ac5c 108-109
+docs/asystem/eplb_sequence_recorder.md
+  s_c34399b1839882::t_e113d621b7ac5c 78-81,93-109
+  s_c34399b1839882::t_e2427e425dc868 110
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_c34399b1839882::t_e113d621b7ac5c 239,1964-1966,1976-1980,1994-2001
+python/sglang/srt/managers/schedule_batch.py
+  s_c34399b1839882::t_e113d621b7ac5c 2202,2477,2579-2591
+python/sglang/srt/eplb/sequence_counts.py
+  s_c34399b1839882::t_e113d621b7ac5c 9-68,128,154-155,449-465,494-503,514-515,520,530-535
+python/sglang/srt/managers/scheduler.py
+  s_c34399b1839882::t_e113d621b7ac5c 578-579,5194-5225
+  s_c34399b1839882::t_4dd0937c3a61cc 5226
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_c34399b1839882::t_e113d621b7ac5c 496,875
+test/registered/unit/managers/test_online_expert_count_slices.py
+  s_c34399b1839882::t_e113d621b7ac5c 6,8,125-138,151-185
+test/registered/unit/mem_cache/test_online_radix_sequence_counts.py
+  s_c34399b1839882::t_e113d621b7ac5c 1-237
+python/sglang/srt/eplb/expert_distribution.py
+  s_c34399b1839882::t_e113d621b7ac5c 233-238
+python/sglang/srt/model_executor/model_runner.py
+  s_c34399b1839882::t_e113d621b7ac5c 177,578-601,630,883-895
+  s_c34399b1839882::t_8d956687ce3e2e 896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fee22eccfdab4895ea878811f50119d0fcdff573",
+  "prompts": {},
+  "sessions": {
+    "s_c34399b1839882": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2086d-382b-73d0-b1f8-53fcfbb198d8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

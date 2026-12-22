@@ -1,0 +1,31 @@
+docker/Dockerfile
+  s_be4af498711e82::t_7ce3ae1647c5cf 823-830
+python/sglang/srt/disaggregation/decode.py
+  s_be4af498711e82::t_6d3c1c1f80c84e 32,320-322,2303,2343,2411,2475-2482,2494,2532-2548,2560,2565-2566,2573-2580,2645-2652,3290-3292,3680,3837-3839,4549
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_be4af498711e82::t_52ce0a18bbf01c 1138-1140,1177,2732,2781-2783,2786,2838,4118,4302
+python/sglang/srt/multimodal/deepseek_v41_image_processing.py
+  s_be4af498711e82::t_4faccfe8b05ba2 17,103-104,106-110,112-113,131-132,135,139-142,152-157,189-192
+python/sglang/srt/multimodal/processors/deepseek_v41.py
+  s_be4af498711e82::t_37f82a06dc69c7 52-63,75
+test/registered/unit/disaggregation/test_decode_request_state_clear_order.py
+  s_be4af498711e82::t_454f3e79f508a9 1-165
+test/registered/unit/multimodal/test_deepseek_v41_processor.py
+  s_be4af498711e82::t_01e608b5dc98a5 9,14-15,17,60-111,214-216,229-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "eabb67f29694240ccf2cf335078faa3a3229ede5",
+  "prompts": {},
+  "sessions": {
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

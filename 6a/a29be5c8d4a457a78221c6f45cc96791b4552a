@@ -1,0 +1,30 @@
+tests/standalone/test_dsa_kv_lengths.py
+  s_ba00be62d2f934::t_c88411a379e266 1-587
+docs/DSA优化计划.md
+  s_ba00be62d2f934::t_c88411a379e266 11,414
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_ba00be62d2f934::t_c88411a379e266 17,101,121-123,156-160,275-276,327,337,371
+docs/DSA阶段2工程师AB分工.md
+  s_ba00be62d2f934::t_c88411a379e266 91,124,135-167
+  s_ba00be62d2f934::t_441f4dd809caa5 168
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_ba00be62d2f934::t_c88411a379e266 37,216,2944-2946,2955,2963,3895,4066,4073,4075,4397-4407,4446,4537,4564,4593,4666,4672-4675,4677-4679,4703-4706,4746,4821-4822
+megatron/core/extensions/sparse_attention/dsa_kv_lengths.py
+  s_ba00be62d2f934::t_c88411a379e266 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6aa29be5c8d4a457a78221c6f45cc96791b4552a",
+  "prompts": {},
+  "sessions": {
+    "s_ba00be62d2f934": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2305c-6fc6-7770-b450-d43695622129",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}
