@@ -1,0 +1,40 @@
+test/registered/unit/spec/test_eagle_verify_tp_broadcast.py
+  s_f9b6ccef1ce03b::t_ac66f7126ec304 30,57-58,61,81
+test/registered/unit/model_executor/test_cuda_graph_buffer_registry.py
+  s_f9b6ccef1ce03b::t_179a5d1f9afef3 90,619,773,788
+  s_f9b6ccef1ce03b::t_4e27a08140301d 91-93
+  s_f9b6ccef1ce03b::t_e8029b380ebbab 620
+  s_f9b6ccef1ce03b::t_c3830a6b4a90bf 774-776,785-787
+  s_f9b6ccef1ce03b::t_82ad2755093c02 789
+python/sglang/srt/arg_groups/deepseek_v4_hook.py
+  s_f9b6ccef1ce03b::t_186a3511a0dafe 467-469
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  s_f9b6ccef1ce03b::t_c5118bbc7c0f2b 132-198,563,607-608,610,1122,1137,1808,1875-1876,1907-1908,1998-1999,2041,2046,2058,2069,2078,2107,2131-2132,2169,2190,2316,2332,2343,2376-2377,2683,2841,2929,2962,2987,3045-3046,3062-3063,3082,3132-3133,3172,3329-3330,3419,3428,3730,3784-3796,3859,3949,3996,4045,4047,4065-4066,4104,4153,4202-4203,4217,4258-4259,4282,4297,4361,4369,4471-4472,4475,4520-4521,4606,4697,4710,4935,4965-4967,4980-4981,5151,5154,5179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "da30a0c3bf99ce2429d55460122af0428bdc4bee",
+  "prompts": {},
+  "sessions": {
+    "s_f9b6ccef1ce03b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2820c-8cd0-7ee2-a409-eeb3865fca15",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d949c423f8ec6": 2,
+    "t_179a5d1f9afef3": 2,
+    "t_58eb03e72d02a5": 2,
+    "t_634d2721cc2e22": 2,
+    "t_971397d448cd7f": 2,
+    "t_a3cd7af44d7a7c": 2,
+    "t_ac66f7126ec304": 2,
+    "t_ad021dca550c4f": 2,
+    "t_f2dca2651412eb": 2
+  }
+}

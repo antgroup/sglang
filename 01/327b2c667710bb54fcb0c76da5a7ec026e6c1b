@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py
+  s_25094e99a4c511::t_d8f5be93e88a85 330,529,674,686-692,712,812
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_25094e99a4c511::t_d8f5be93e88a85 1374-1378
+test/registered/kernels/test_dflash_branch_scratch.py
+  s_25094e99a4c511::t_d8f5be93e88a85 40,63-67,69,152-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "01327b2c667710bb54fcb0c76da5a7ec026e6c1b",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d8f5be93e88a85": 26
+  }
+}

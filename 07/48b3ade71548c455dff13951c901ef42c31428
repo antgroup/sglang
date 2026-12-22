@@ -1,0 +1,62 @@
+megatron/core/distributed/distributed_data_parallel.py
+  h_11c2160c4efe2b 440-445,453-457
+megatron/core/optimizer/replica_sync.py
+  h_11c2160c4efe2b 22,27-28,46-51,73-74,76-81,88-89
+megatron/core/transformer/moe/experts.py
+  h_11c2160c4efe2b 866-870,1022-1024,1060,1062,1094-1095,1167-1171,1174-1177,1191,1206-1209,1247-1251,1279,1313,1320-1324,1355,1362-1363,1368,1375-1376,1427,1451,1462,1480-1481,1999-2048,2082-2084,2299-2301,2307,2487-2493,2498-2505,2554-2555,2559-2562,2572-2574,2577-2578,2587,2674,2682-2684,2699,2717-2738,2755,2757-2759,2787-2791,2808-2823,2835,2899-2901,3020,3023,3027,3041-3042,3056-3057,3081,3084,3088,3108-3111,3141-3159,3181-3185
+megatron/core/transformer/moe/fused_a2a.py
+  h_11c2160c4efe2b 1521-1523,1542,1653-1654
+megatron/core/transformer/moe/fused_moe_expert.py
+  h_11c2160c4efe2b 462,501-521,1186,1403,1421-1422,1424-1425,1631-1635,1748-1749
+megatron/core/transformer/moe/lingep/__init__.py
+  h_11c2160c4efe2b 1
+megatron/core/transformer/moe/lingep/blockwise.py
+  h_11c2160c4efe2b 1-232
+megatron/core/transformer/moe/lingep/execution.py
+  h_11c2160c4efe2b 1-410
+megatron/core/transformer/moe/lingep/mxfp8.py
+  h_11c2160c4efe2b 1-86
+megatron/core/transformer/moe/lingep/training.py
+  h_11c2160c4efe2b 1-507
+megatron/core/transformer/moe/moe_layer.py
+  h_11c2160c4efe2b 236,238,387-390,392-396,431-442,444-445,448-449,478-483,490,551-558,1017-1020,1030-1031,1038-1039,1050-1052,1127-1130,1151-1154,1185-1187,1189,1215-1217,1341,1344,1392-1402,1450-1452,1524-1525,1670-1679,1686
+megatron/core/transformer/moe/token_dispatcher.py
+  h_11c2160c4efe2b 1167-1171,1250,1264,1319-1326,1521,1541,1594,1644,1685-1691,1733-1734,1818-1820,1843,1919-1920,2003,2012,2185,2201,2203,2210,2215,2229,2233,2243,2246,2248,2319-2344
+megatron/core/transformer/transformer_block.py
+  h_11c2160c4efe2b 619-622
+megatron/core/transformer/transformer_config.py
+  h_11c2160c4efe2b 913-933
+megatron/training/arguments.py
+  h_11c2160c4efe2b 3942-3955
+megatron/training/training.py
+  h_11c2160c4efe2b 1808-1816,2286-2294
+tests/unit_tests/transformer/moe/lingep/test_admission.py
+  h_11c2160c4efe2b 1-204
+tests/unit_tests/transformer/moe/lingep/test_blockwise_wgrad.py
+  h_11c2160c4efe2b 1-151
+tests/unit_tests/transformer/moe/lingep/test_execution.py
+  h_11c2160c4efe2b 1-421
+tests/unit_tests/transformer/moe/lingep/test_mxfp8_wgrad.py
+  h_11c2160c4efe2b 1-146
+tests/unit_tests/transformer/moe/lingep/test_training.py
+  h_11c2160c4efe2b 1-612
+tests/unit_tests/transformer/moe/test_deepepv2_expanded_dispatch.py
+  h_11c2160c4efe2b 94,100,122,127-129,132-133,138,199-287,399,413-426,472-491
+tests/unit_tests/transformer/moe/test_hybridep_dispatch_permute_recompute.py
+  h_11c2160c4efe2b 197
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  h_11c2160c4efe2b 53-54,90,217-218,231,269-288,319-323,330,365-374
+tests/unit_tests/transformer/moe/test_replica_routing.py
+  h_11c2160c4efe2b 1-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0748b3ade71548c455dff13951c901ef42c31428",
+  "prompts": {},
+  "humans": {
+    "h_11c2160c4efe2b": {
+      "author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+megatron/core/models/gpt/gpt_model.py
+  s_1eb418fe355740::t_fd94c1c3ed227a 246-269
+megatron/core/transformer/transformer_config.py
+  s_1eb418fe355740::t_fd94c1c3ed227a 2437-2440
+tests/unit_tests/transformer/test_dspark_loss_normalization.py
+  s_1eb418fe355740::t_8dc7829534f9f8 336,350,352-384
+  s_1eb418fe355740::t_c080db0af04fc3 332-335,337-349,351
+megatron/core/transformer/dspark_prediction.py
+  s_1eb418fe355740::t_3e3c40a5fdf390 1165-1167
+megatron/core/transformer/moe/router.py
+  s_1eb418fe355740::t_2b6eded341498d 1404-1412,1933-1935
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "49775fd0a6daf4c432b75a16f0d1564137a784a0",
+  "prompts": {},
+  "sessions": {
+    "s_1eb418fe355740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed5-6772-7d31-a7e1-3d2f9ce24020",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8dc7829534f9f8": 169,
+    "t_fd94c1c3ed227a": 169
+  }
+}

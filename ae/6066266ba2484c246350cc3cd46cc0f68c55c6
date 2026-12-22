@@ -1,0 +1,78 @@
+docker/ant/build_kernel_wheel.py
+  s_982563a78b5037::t_6c1d668536ba77 76-87,96-98
+  s_982563a78b5037::t_43bd86d1a51b28 57-59,61-63
+  s_982563a78b5037::t_1406580702d709 12,26
+  s_982563a78b5037::t_af605afa4cc6c8 6,10,20-22,31-33,69-75,88-92
+docker/ant/generate_fast_auto.py
+  s_982563a78b5037::t_8f1d0e120e9b76 134,140,145,150,216
+  s_982563a78b5037::t_63725792b3d109 153-157
+docker/Dockerfile
+  s_982563a78b5037::t_b6648f72045daa 226
+  s_982563a78b5037::t_9eacc0fa9322d3 198,204,212-213,215-225,227-228,237,240,865-868
+  s_982563a78b5037::t_8731465a584da3 14
+  s_982563a78b5037::t_6cc90576ffe9f8 864
+docker/ant/README.md
+  s_982563a78b5037::t_dc0a524d4a8dd5 7,29,37-50,54,64-65,67-68,72,79,101-102,122,154-155,158,235
+docker/ant/aci/sglang_runtime.aci.yml
+  s_982563a78b5037::t_6cc90576ffe9f8 347
+  s_982563a78b5037::t_8f1d0e120e9b76 35,68-73,239-241,243-249,251-254,256,382-384,404
+  s_982563a78b5037::t_08ceff0eb87f33 348
+docker/ant/aci/sglang_auto.aci.yml
+  s_982563a78b5037::t_6cc90576ffe9f8 366-367,601,605-606,640,650-655
+  s_982563a78b5037::t_8f1d0e120e9b76 3,18,41-46,258-260,262-268,270-273,275,536-538,554,570,595-600,602-604,607-610,642-643
+docker/ant/cu130_pyproject.py
+  s_982563a78b5037::t_1218779f9af314 11-12,36,38,48-49
+  s_982563a78b5037::t_d2ea10acfe0e5f 43,47
+  s_982563a78b5037::t_63725792b3d109 40-42
+  s_982563a78b5037::t_6c1d668536ba77 20-26,44-46
+  s_982563a78b5037::t_f739e15912ca7d 17-19,27-28,39
+docker/ant/aci/sglang_fast.aci.yml
+  s_982563a78b5037::t_6cc90576ffe9f8 88,92-93,127,137-142
+  s_982563a78b5037::t_8f1d0e120e9b76 24,41,57,82-87,89-91,94-97,129-130
+docker/ant/build_deepep_wheel.py
+  s_982563a78b5037::t_6c1d668536ba77 1-123
+docker/ant/build_native_wheels.sh
+  s_982563a78b5037::t_6c1d668536ba77 1-18
+docker/ant/build_sglang_wheel.sh
+  s_982563a78b5037::t_c03dbc2a3a9a12 156,173-180,182-184
+  s_982563a78b5037::t_1e6856496ab37a 2,6,137-155,157-160
+  s_982563a78b5037::t_b6648f72045daa 135
+  s_982563a78b5037::t_ac05b11a3dc2f9 181
+docker/ant/Dockerfile.compile
+  s_982563a78b5037::t_8f1d0e120e9b76 12,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ae6066266ba2484c246350cc3cd46cc0f68c55c6",
+  "prompts": {},
+  "sessions": {
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1218779f9af314": 8,
+    "t_1406580702d709": 8,
+    "t_1e6856496ab37a": 8,
+    "t_43bd86d1a51b28": 8,
+    "t_63725792b3d109": 8,
+    "t_6c1d668536ba77": 8,
+    "t_6cc90576ffe9f8": 8,
+    "t_8731465a584da3": 8,
+    "t_8f1d0e120e9b76": 8,
+    "t_9eacc0fa9322d3": 8,
+    "t_ac05b11a3dc2f9": 8,
+    "t_af605afa4cc6c8": 8,
+    "t_b6648f72045daa": 8,
+    "t_c03dbc2a3a9a12": 8,
+    "t_d2ea10acfe0e5f": 8,
+    "t_dc0a524d4a8dd5": 8,
+    "t_f739e15912ca7d": 8
+  }
+}

@@ -1,0 +1,60 @@
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  h_c57971d5160727 543-544,609-610,623-624,666-667
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  h_c57971d5160727 1057-1097,1111-1159,1339-1413,1466-1509,1621-1629
+python/sglang/kernels/jit/csrc/elementwise/attnres_prefill_fused.cuh
+  h_c57971d5160727 1-409
+python/sglang/srt/layers/attention_residual.py
+  h_c57971d5160727 3,107-215,1064-1176
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_c57971d5160727 2,409,412-416,426-442,461-466,479-481
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c57971d5160727 4,525-582,701-720,722-728,730-752,754-755,757-768,1803-1826,1829-1830,1832-1833,1835-1836,1838-1839,1841-1849,1851,1862,1868-1904,1907-1975
+  h_c57971d5160727 1828
+python/sglang/kernels/ops/elementwise/attnres_prefill_fused.py
+  h_c57971d5160727 1-58
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_c57971d5160727 1036,1039-1041,1048-1050,1052-1054
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_c57971d5160727 2153-2185,2187,2195-2197
+  h_c57971d5160727 2518-2533
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_c57971d5160727 599,608-612,615
+python/sglang/kernels/ops/attention/linear/kda_ptx_prefill/__init__.py
+  h_c57971d5160727 18-60,195
+python/sglang/kernels/ops/quantization/_per_token_group_quant_jit.py
+  h_c57971d5160727 140-148,240,271-484
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_c57971d5160727 38-39,49-50,71-73,81-83,99-108,198-200,221-226,250-251,261-262,266-272,361-405
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_c57971d5160727 120,130,137
+python/sglang/kernels/jit/csrc/gemm/per_token_group_quant.cuh
+  h_c57971d5160727 218-229,410-506,592-931,1092-1095,1097,1109-1374
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_c57971d5160727 191-194,213-222
+python/sglang/srt/distributed/parallel_state.py
+  h_c57971d5160727 822-828
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  h_c57971d5160727 465-472
+python/sglang/srt/layers/quantization/fp8.py
+  h_c57971d5160727 1309-1326,1333,1343,1734,1736-1739,1741-1745,1759-1760,1763-1767,1769,1776,1779-1784
+python/sglang/srt/layers/attention/linear/kernels/kda_ptx.py
+  h_c57971d5160727 98-120,299-320
+  h_c57971d5160727 325
+python/sglang/srt/layers/moe/topk.py
+  h_c57971d5160727 19,2243-2251,2271
+python/sglang/kernels/ops/moe/router_weight.py
+  h_c57971d5160727 29-73,89-106
+  h_c57971d5160727 110-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f03262fed5f1e55c532a4f7b0a83ac9807fd2c05",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

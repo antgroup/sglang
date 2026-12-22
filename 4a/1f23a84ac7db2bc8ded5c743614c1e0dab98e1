@@ -1,0 +1,32 @@
+tools/fix_global_kl_label_tail.sh
+  s_9676992e82e7e7::t_681b336029d41a 14-15,40
+  s_8210eab1aac6ea::t_d39237f9154494 1-13,16-39,41-117
+tests/test_dsa_global_kl_repack.py
+  s_8210eab1aac6ea::t_0ae9370a3bd7fb 101-161,165,172-177
+megatron/core/extensions/sparse_attention/dsa_global_kl_repack.py
+  s_8210eab1aac6ea::t_00bf705726f581 28-49,77,88,106-107,115-118,125-129,136,154-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4a1f23a84ac7db2bc8ded5c743614c1e0dab98e1",
+  "prompts": {},
+  "sessions": {
+    "s_8210eab1aac6ea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17cb2-fa94-78a2-9160-357f4eea0687",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    },
+    "s_9676992e82e7e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1775a-7671-7e10-b973-905993707623",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

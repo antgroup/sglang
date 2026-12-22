@@ -1,0 +1,26 @@
+tests/standalone/probe_max_dummy_step.py
+  s_48da3e9ee2bd53::t_9038cb91516198 118-119,157-158,485,505-516
+  s_48da3e9ee2bd53::t_0cffa91b4290cf 527,535-536,541-542
+tests/standalone/probe_max_head_envelopes.py
+  s_48da3e9ee2bd53::t_0cffa91b4290cf 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c64e49ee2c344233720cdf1c834d8777f4dcea1",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0cffa91b4290cf": 165,
+    "t_9038cb91516198": 165
+  }
+}

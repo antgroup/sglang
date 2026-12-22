@@ -1,0 +1,39 @@
+megatron/core/pipeline_parallel/encoder_comm/p2p.py
+  s_e88261b9de03db::t_f52b59d6cef52a 1-439,441-493,495-697
+  s_e88261b9de03db::t_62a4375967cc83 440,494
+megatron/core/pipeline_parallel/encoder_comm/window.py
+  s_e88261b9de03db::t_f52b59d6cef52a 1-821
+megatron/core/pipeline_parallel/encoder_comm/schedule.py
+  s_e88261b9de03db::t_f52b59d6cef52a 1-51
+megatron/core/pipeline_parallel/encoder_comm/replicas.py
+  s_e88261b9de03db::t_4d235f69d4ba74 11,24,41,49,54,76,96-97,102
+  s_e88261b9de03db::t_f52b59d6cef52a 1-10,12-23,25-40,42-48,50-53,55-75,77-95,98-101,103-121
+tests/unit_tests/pipeline_parallel/test_encoder_nccl4py_channel.py
+  s_e88261b9de03db::t_1fd050b0ea1d67 1-374
+megatron/core/pipeline_parallel/encoder_comm/__init__.py
+  s_e88261b9de03db::t_f52b59d6cef52a 1
+megatron/core/pipeline_parallel/encoder_comm/backward.py
+  s_e88261b9de03db::t_8816c25da2f7d7 1-15,17-29,31-36,38,51-76,78-111
+  s_e88261b9de03db::t_62a4375967cc83 16,37,39-50,77
+  s_e88261b9de03db::t_4d235f69d4ba74 30
+megatron/core/pipeline_parallel/encoder_comm/multi_pp.py
+  s_e88261b9de03db::t_62a4375967cc83 186-187,201,204
+  s_e88261b9de03db::t_f52b59d6cef52a 1-184,190-198,200,202-203,205-284
+  s_e88261b9de03db::t_8816c25da2f7d7 185,188-189,199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cce6634779f4900d80d228ee887e2c4552c901da",
+  "prompts": {},
+  "sessions": {
+    "s_e88261b9de03db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6e9-0651-7303-9892-2937ce48f46c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "乙划 <zht108229@antgroup.com>"
+    }
+  }
+}
