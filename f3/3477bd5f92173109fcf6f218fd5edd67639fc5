@@ -1,0 +1,68 @@
+python/sglang/srt/managers/scheduler_components/dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 117-166,178,337-344,437-445,468-471
+  s_e4f6b4e83692e9::t_f34138bfc1b641 472
+test/registered/unit/layers/moe/test_ling_deepgemm_owner_route.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 5,13,15,25-52
+python/sglang/srt/speculative/spec_utils.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1001
+python/sglang/srt/speculative/dspark_components/dspark_lookup.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1-124
+test/registered/unit/spec/test_dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 19,415-529
+  s_e4f6b4e83692e9::t_09d4e785309f47 530
+python/sglang/srt/layers/attention_residual.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 628-629,716-717,720-727,765-767
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 531-534,1241-1242,1620
+python/sglang/srt/layers/moe/ling_owner_route.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 93,111-115
+test/registered/unit/spec/test_dspark_lookup.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1-114
+python/sglang/srt/layers/moe/ling_deepgemm_owner_route.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 3-4,55,59-69,148-194,240,247-250,252-253
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 29-43,46-48,56-58,60-61,101,117-119,263,295
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1757-1765,1782-1785,2984-2990,3006,3066-3069,3866-3875
+python/sglang/kernels/ops/kimi_k3/kda_decode_mtp.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 170,274-276,445,468-469,480,502-504,573,674-676,784,873,971,988-989,1030-1031,1036-1045,1058-1059,1064,1132,1153
+test/registered/unit/layers/moe/test_ling_tp8_moe_rows.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 38,43-65
+  s_e4f6b4e83692e9::t_b9e7bb266fe338 66
+test/registered/jit/test_ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 269-271,323,325-327
+test/registered/unit/spec/test_dspark_history_device.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1-141
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 444,466-492,1003-1006,1037,1039-1040,1439,1509
+python/sglang/srt/speculative/dspark_components/dspark_history_device.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1-196
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1322
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 352,366-395
+python/sglang/kernels/ops/attention/fla/kda_update_replay.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 1-105
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 459-473,785,787,789-791,812,853-857,1029-1035,1125-1150,1237-1244,1303-1306,1315
+test/registered/kernels/ops/communication/test_ling_latent_up.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 231-233,249-251
+test/registered/kernels/test_kda_mtp_cutedsl_replayssm_ring.py
+  s_e4f6b4e83692e9::t_b4cf4be55df79e 18-20,50,75-77,132,138-176,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "f33477bd5f92173109fcf6f218fd5edd67639fc5",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}
