@@ -1,0 +1,148 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/c2.cuh
+  h_0eaad948cda463 329-771,783-785,799-803,886-947
+python/sglang/kernels/jit/csrc/deepseek_v4/main_norm_rope.cuh
+  h_0eaad948cda463 282,290-337,368-373,418,653,734,752-753
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_0eaad948cda463 14-18,127-133,406-468,483-502,619,823-925
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_prefill_sm90/kernel.cuh
+  h_0eaad948cda463 231,833
+python/sglang/kernels/ops/attention/dsv4/c2_epilogue_sm90.py
+  h_0eaad948cda463 1-170
+python/sglang/kernels/ops/attention/dsv4/low_ratio_compress.py
+  h_0eaad948cda463 110-149,292-372
+python/sglang/kernels/ops/attention/dsv4/norm_rope.py
+  h_0eaad948cda463 101
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_prefill_sm90.py
+  h_0eaad948cda463 216,242-244,266-268,330-331,377-379
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_0eaad948cda463 273-316
+python/sglang/kernels/ops/communication/cp_moe_scatter.py
+  h_0eaad948cda463 1-180
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 1-307
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_0eaad948cda463 298-311,316-317,329
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_0eaad948cda463 46,48,99,233-240,337-339,543-547,690-714,735-738,758-840,843-868,896-898
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2374-2388,2389-2399,2409-2414,3019,3030-3038
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 1-1132
+python/sglang/srt/layers/communication/dp_moe_scatter_mhc.py
+  h_0eaad948cda463 1-319
+python/sglang/srt/managers/mm_schedule.py
+  h_0eaad948cda463 204-211,353-361,364,472-479,486,565-568,572
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 1-2073
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_0eaad948cda463 1-105,107-204,247-692,696-698,701-704,707-1198
+python/sglang/srt/multimodal/deepseek_v41_vision_parallel.py
+  h_0eaad948cda463 1-143
+python/sglang/kernels/jit/THIRDPARTYNOTICES.txt
+  h_0eaad948cda463 1-27
+python/sglang/kernels/jit/csrc/deepseek_v4/flashmla_sparse_sched.cuh
+  h_0eaad948cda463 1-691
+python/sglang/kernels/jit/csrc/deepseek_v4/moe_fused_mul_sum_p2p_scatter.cuh
+  h_0eaad948cda463 1-385
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm.cuh
+  h_0eaad948cda463 50-51,59-78,295-302,317-322,324-332,373,393-405,460,565,573-574,577-583,591,607-609,617-620,626-627,640-643,664-676,680-702
+python/sglang/kernels/jit/csrc/distributed/nvlink_comm_planes.cuh
+  h_0eaad948cda463 1-205
+python/sglang/kernels/jit/csrc/distributed/segment_a2a.cuh
+  h_0eaad948cda463 1-179
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_decode_sm90/entry.cuh
+  h_0eaad948cda463 1-246
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_decode_sm90/kernel.cuh
+  h_0eaad948cda463 1-1481
+python/sglang/kernels/jit/csrc/sparse_mla_q8kv8_decode_sm90/params.h
+  h_0eaad948cda463 1-74
+python/sglang/kernels/ops/attention/dsv4/c2_decode_pool.py
+  h_0eaad948cda463 1-3,32,58-93,96-97,152,158-161,163,171-172,191
+python/sglang/kernels/ops/attention/dsv4/decode_glue.py
+  h_0eaad948cda463 1-59
+python/sglang/kernels/ops/attention/dsv4/flashmla_sparse_sched.py
+  h_0eaad948cda463 1-409
+python/sglang/kernels/ops/attention/sparse_mla_q8kv8_decode_sm90.py
+  h_0eaad948cda463 1-347
+python/sglang/kernels/ops/communication/__init__.py
+  h_0eaad948cda463 88-96,153-198
+python/sglang/kernels/ops/communication/moe_scatter_mhc_decode.py
+  h_0eaad948cda463 1-265
+python/sglang/kernels/ops/communication/nvlink_comm.py
+  h_0eaad948cda463 3,29-30,32-34,39-40,48-56,61-170,205,208-209,219-261,283
+python/sglang/kernels/ops/communication/segment_a2a.py
+  h_0eaad948cda463 1-65
+python/sglang/kernels/ops/embeddings/__init__.py
+  h_0eaad948cda463 67-77
+python/sglang/kernels/ops/embeddings/engram_gate.py
+  h_0eaad948cda463 11-12,96-257
+python/sglang/kernels/ops/speculative/ragged_verify_kernels.py
+  h_0eaad948cda463 10-17,25,34-40,141,148,174,190-214,218-249
+python/sglang/srt/arg_groups/cuda_graph_hook.py
+  h_0eaad948cda463 7,599-615,635-647
+python/sglang/srt/arg_groups/overrides.py
+  h_0eaad948cda463 1162-1178,1207
+python/sglang/srt/distributed/device_communicators/head_a2a.py
+  h_0eaad948cda463 1-211
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_0eaad948cda463 5,7,9,54,88-94,133,136,144-148,164-168,183,372-439,447-451,455-463,531-628,713-720,743-750,817-838,853,859,865,900-904,985,996,1002,1005,1035,1048,1078,1088-1090,1191-1193,1195-1197,1214,1299-1301,1315-1335,1345-1470,1580-1584,1599-1603,1628-1630,1662-1664,1680,1696-1698,1706,1712-1714,1750-1752,1761,1789-1799,1801-1803,1868-1874,1876-1942,2026-2048,2207,2238,2248,2523,2528-2538,2540-2558,2622,2624-2629,2726,2734-2966,2970,2973,2977-3062,3065-3066,3070-3072,3074,3077,3081,3083-3084,3087-3092,3110-3134,3140-3142,3192-3195,3217,3257,3313,3318-3322,3325,3333-3346,3367,3437,3584,3591,3593-3594,3794-3807,3823-3830,3836,3871-3878,3881,3911-3930,3940,4069,4078-4080,4090,4096-4125,4164-4165,4173,4223,4311,4313-4319,4328,4348-4350,4367-4375,4380-4385,4611-4612,4646-4648,4652-4659,4676,4679,4709-4712,4723-4732,4763-4794,4828-4906,4908-4917,4930-4940,4942-5029,5033-5046,5060-5066,5069-5076,5148-5164,5207,5215,5219-5228,5232-5235,5260-5268,5276,5283,5294,5315,5342-5485,5487-5495,5497-5504,5507,5509-5525,5530,5542,5597,5600-5609,5639-5640,5654-5688,5700-5701,5703-5704,5722,5724-5725,5734,5752-5755,5774-5775,5778,5787-5806,5818,5820-5821,5962-5967,6011-6030,6053-6054,6057-6059,6114-6115,6122-6127,6129-6131,6156-6172,6175-6177,6179-6181,6195-6198,6232-6234,6303-6357,6373-6412,6505,6515,6563-6586,6602-6604,6606-6616,6620-6624,6626-6637,6639-6641,6706,6708,6710,6712,6726-6733,6735-6745,6749-6755,6757-6785,6791,6793,6796-6799,6803,6810,7223-7234
+python/sglang/srt/layers/attention/dsv4/metadata.py
+  h_0eaad948cda463 434,449-453
+python/sglang/srt/layers/attention/dsv4/sm90_decode.py
+  h_0eaad948cda463 1-178
+python/sglang/srt/layers/cp/interleave.py
+  h_0eaad948cda463 32,86-210,414,416-418,423-424,441-444,446-453
+python/sglang/srt/layers/cp/padding.py
+  h_0eaad948cda463 24-48,59-97,102
+python/sglang/srt/layers/cp/utils.py
+  h_0eaad948cda463 472,474-476,478-479,481,483-486,506-507
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 6-7,9,39,45,313,315-326,574,800-1816,1822-1824,1835-1843,1989-1990,1992,2184-2186,2228-2233,2320-2322,2330-2331,2395-2400,2584-2776,2784-2787,2800-2808
+python/sglang/srt/layers/engram.py
+  h_0eaad948cda463 20,26-27,30,32-37,68-71,83,88-91,133-290,970-976,1013-1017,1020-1028,1033,1057-1066,1123-1127,1670-1678,1730-1737,1763,1772,1887-1890,1897-1944,1985-1999,2058,2252-2346,2393-2398,2412-2415,2440-2459,2494-2496,2502-2684
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_0eaad948cda463 11-15,73-154,168-181,298-320,380,389,401-403,405-426,452,455,471-473,476-479,481-483,490-497,503,542,979-983,1040-1042
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  h_0eaad948cda463 520,546-564,569-573,770-772,782-783,788
+python/sglang/srt/model_executor/forward_batch_info.py
+  h_0eaad948cda463 64,92,164-172,679-681,691,699-701,969-971,990-1013,1320-1341,1344-1356,1503-1518,1912-1935,2484-2487
+python/sglang/srt/model_executor/forward_context.py
+  h_0eaad948cda463 56-58
+python/sglang/srt/model_executor/runner/base_cuda_graph_runner.py
+  h_0eaad948cda463 105-110,113
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  h_0eaad948cda463 33-34,66,72,147,183-243,247,259-317,448-451,742-794,1496-1497,1710-1716,1736-1739,1876-1902,1922-1940,2506-2525
+python/sglang/srt/model_executor/runner/eager_runner.py
+  h_0eaad948cda463 366,379-384,396,428-431
+python/sglang/srt/model_executor/runner/row_bucket_graph_runner.py
+  h_0eaad948cda463 114-116,122,225,267,349,364-378,393-395
+python/sglang/srt/model_executor/runner_utils/buffers.py
+  h_0eaad948cda463 125,132,269,275
+python/sglang/srt/models/deepseek_common/moe_transport.py
+  h_0eaad948cda463 17-18,24-26,61-81,148-149,151-152,181-184,214-233,259-260,262-304,360-364,504-505
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 6-7,71-74,76,90-94,96-99,104,107-108,120-124,134-138,151-154,189,217,219,221-222,242-251,269-275,280-281,627-638,839,890-892,1071-1123,1132-1133,1182,1203-1208,1219,1234,1281-1283,1302-1304,1425-1427,1590-1592,1718,1729-1735,1779-1787,1994-2439,2449-2451,2453,2455,2458-2498,2500,2503-2517,2527-2542,2544,2546,2548,2551-2570,2612,2616-2642,3043-3096,3108-3110,3112-3113,3115-3131,3133-3139,3152-3202,3261-3279,3440-3478,3491-3513,3538-3546,3548-3555,3590-3594,3609-3614,3679-3753,3765-3766,3787,3871-3877,3880-3881,3912-3943,4021-4023,4091-4100,4125-4132,4186-4201,4229-4237,4428,4502,4901-4930,4938-4965,4997-5002,5032-5057,5182,5184-5185,5266-5268,5270-5280,5320-5332,5341-5343,5350-5352,5358,5366-5368,5376,5491-5510,5531-5533,5606-5633,5675-5682,5717-5723,5729-5734,5753-5773,5806-5807,5811,5884-5906,6109-6120,6122-6127,6131-6132,6173-6191,6296-6306,6359-6362,6402-6413,6416,6419-6421,6425-6433,6435-6436,6438-6441,6443,6447-6448,6463-6471,6493-6506,6577,6581-6614,6692,6695-6723,6735,6739,6780-6790,6801-6810,6813-6816,6818,6823-6830,6866,6882-6959,7093-7100,7152-7161,7174-7177,7191-7203,7211,7227-7251,7254-7259,7262-7278,7281-7283,7302-7304,7366-7375,7392,7395,7591-7593,7689-7693,7702-7706,7727-7729
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_0eaad948cda463 3,8-13,15,25,38-39,49,162,212-221,254-255,258-262,356-358,394-418,429-430,566-607,615-631,641-642,645-653,665-733,737,739-741,760-771
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_0eaad948cda463 3-4,8-9,11,19,25,37-38,45-48,63,65,76,79,99,168-170,173-183,191-193,197-267,303,308,321-336,380,383-385,402-408,421-425,431-449,455,463,466,474,491,504-536,565-568,609-618,660,723-751,753-756,787-788,837-841,872,926-930,940,1007,1043-1052,1056-1061,1088,1112,1116-1117,1130-1131,1205-1206,1247,1249-1252,1302-1304,1343-1388,1390-1446,1448,1450-1459,1461-1466,1474-1479,1483-1527,1529-1552
+python/sglang/srt/models/deepseek_v4_head_a2a.py
+  h_0eaad948cda463 1-309
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_0eaad948cda463 73-75,1204-1317,1408,1418-1421,1426-1431
+python/sglang/srt/models/deepseek_v4_tp_sp.py
+  h_0eaad948cda463 1-324
+python/sglang/srt/speculative/dflash_info.py
+  h_0eaad948cda463 140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2458139d9b2714ac81f6387d94f1d2e696ed313d",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

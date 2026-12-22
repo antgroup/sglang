@@ -1,0 +1,33 @@
+python/sglang/srt/disaggregation/mooncake/conn.py
+  s_0569972d7a97e9::t_ea1772550800cd 10,109,264-321,339-340,358,490-494,496-499,502-504,507-509
+python/sglang/srt/disaggregation/prefill.py
+  s_0569972d7a97e9::t_27f64233497bce 141,415,482,496-498,635-636
+python/sglang/srt/entrypoints/engine.py
+  s_0569972d7a97e9::t_2c845b9a5bf887 1212,1424-1426
+python/sglang/srt/entrypoints/http_server.py
+  s_0569972d7a97e9::t_28f19c725b876d 80,593,3084-3133,3505,3559-3560,3702-3703,3749-3769,3784,3832,3837-3838
+python/sglang/srt/entrypoints/multi_worker_server.py
+  s_0569972d7a97e9::t_016bc775f9dc86 5,8,19,22-29,52-91,104,107-121
+python/sglang/srt/managers/scheduler.py
+  s_0569972d7a97e9::t_91952dedb20e28 77,698-708,846,1836-1917,1970-1971,2010-2013,2026
+test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+  s_0569972d7a97e9::t_942077520df99c 5,23-27,41-124
+test/registered/unit/entrypoints/test_multi_worker_fatal_exit.py
+  s_0569972d7a97e9::t_522e349f3b0d32 22,69-79,81-90,92-94,97,100-102,112-114,120-126,129-131,145-156,174-175,197,201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8a54601aa9d36c848b6697d227e5e71595da3e83",
+  "prompts": {},
+  "sessions": {
+    "s_0569972d7a97e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2829c-24b9-7461-815e-9972f1d2e0f5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

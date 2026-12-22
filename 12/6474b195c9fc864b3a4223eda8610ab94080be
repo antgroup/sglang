@@ -1,0 +1,29 @@
+test/registered/unit/multimodal/test_qwen_vl_preprocess_chunking.py
+  s_be4af498711e82::t_eccab37db12ee1 85,87,101-102
+python/sglang/srt/multimodal/media_artifacts/base.py
+  s_be4af498711e82::t_eccab37db12ee1 66,527-544,606-609
+  s_be4af498711e82::t_ae6848f46d7c2b 28
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  s_be4af498711e82::t_eccab37db12ee1 275-282,998-1000,1008-1010,1029-1030,1041-1044,1064-1076,1078-1092,1199
+test/registered/unit/multimodal/test_media_artifact_processor.py
+  s_be4af498711e82::t_eccab37db12ee1 92-110,112-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "126474b195c9fc864b3a4223eda8610ab94080be",
+  "prompts": {},
+  "sessions": {
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_eccab37db12ee1": 65
+  }
+}

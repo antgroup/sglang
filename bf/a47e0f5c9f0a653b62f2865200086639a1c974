@@ -1,0 +1,33 @@
+tests/unit_tests/extensions/test_dsa_global_query_count_nccl.py
+  s_6ac4cd2333a846::t_9132a9bccd3260 4,39
+megatron/core/packed_seq_params.py
+  s_6ac4cd2333a846::t_9132a9bccd3260 5,30,35
+  s_6ac4cd2333a846::t_a0f378f8c948db 22-23,31-34,36-37
+  s_6ac4cd2333a846::t_8c7a0b101ce1b3 38-39
+aci_pipeline/config.yaml
+  s_6ac4cd2333a846::t_a0f378f8c948db 443-449
+megatron/core/models/gpt/gpt_model.py
+  s_6ac4cd2333a846::t_a0f378f8c948db 24,1211
+  s_6ac4cd2333a846::t_45dba90d149cf4 1207-1210,1212,1349-1352,1423,1428,1441,1534
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_6ac4cd2333a846::t_9132a9bccd3260 17
+  s_6ac4cd2333a846::t_a0f378f8c948db 212-213
+tests/unit_tests/models/test_dsa_query_count_metadata.py
+  s_6ac4cd2333a846::t_9132a9bccd3260 7,14,16-22,25-26,30,32,43,46-48,51-52,54,59,61,63-65,67,69-70,80-103,118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bfa47e0f5c9f0a653b62f2865200086639a1c974",
+  "prompts": {},
+  "sessions": {
+    "s_6ac4cd2333a846": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d3fb-367c-7b61-bc9e-1b2754868e8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

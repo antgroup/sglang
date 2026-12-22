@@ -1,0 +1,30 @@
+megatron/core/extensions/sparse_attention/determinism.py
+  s_00f927b749736e::t_2979144dd2421e 546
+tests/test_dsa_determinism.py
+  s_00f927b749736e::t_2979144dd2421e 1153-1158,1160-1161,1164-1165,1167-1168
+  s_00f927b749736e::t_b1776ce314dd74 1159,1162-1163,1166
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_00f927b749736e::t_9cc302ce44d2b6 12,2009-2052,2056,2074-2080
+  s_00f927b749736e::t_b1776ce314dd74 2053-2055,2057-2073
+  s_00f927b749736e::t_15ec7118599798 2081-2082
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_00f927b749736e::t_2979144dd2421e 70-75
+megatron/core/transformer/transformer_config.py
+  s_00f927b749736e::t_2979144dd2421e 326-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "754aa08f79338a93031b571c694c0e2909962ec7",
+  "prompts": {},
+  "sessions": {
+    "s_00f927b749736e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ced6-1d22-72b0-90da-a7d2e2f52ba8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

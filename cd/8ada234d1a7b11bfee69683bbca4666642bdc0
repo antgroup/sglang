@@ -1,0 +1,32 @@
+python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py
+  s_8323ef13e3123f::t_2e4d0625f1cfce 792-851,1141-1142
+  s_8323ef13e3123f::t_ee082416ca6bc2 1144-1167,1169,1171-1183
+  s_8323ef13e3123f::t_2762a5af1269a6 725-791,852-853,1140,1143,1168,1170,1184-1189
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  s_8323ef13e3123f::t_2762a5af1269a6 63-64,173-174,219
+  s_8323ef13e3123f::t_41cf090de83dbd 8
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_8323ef13e3123f::t_2762a5af1269a6 624-638,643,655-657,689,708,935-936,953-955
+  s_8323ef13e3123f::t_ee082416ca6bc2 644-654,937-952,1027-1029
+  s_8323ef13e3123f::t_41cf090de83dbd 641-642
+  s_8323ef13e3123f::t_dbaf339e1f8c4b 639-640,956,960,996,1030
+test/manual/moe/test_ling_gate32_sm90.py
+  s_8323ef13e3123f::t_90c9f71373f437 1-23,33,35-116
+  s_8323ef13e3123f::t_ed8401caec1d1b 24-32,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cd8ada234d1a7b11bfee69683bbca4666642bdc0",
+  "prompts": {},
+  "sessions": {
+    "s_8323ef13e3123f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28308-b8d4-7b13-8744-44198e95cdbf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_320adec19d9f7e::t_23dea2a8776384 4641-4644
+tests/test_dsa_checkpoint_aux_loss.py
+  s_320adec19d9f7e::t_f58b85034ca7bc 215-216,245-250,252-254
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_320adec19d9f7e::t_23dea2a8776384 27-28,68-69
+tests/unit_tests/transformer/test_dsa_config.py
+  s_320adec19d9f7e::t_f58b85034ca7bc 102-103,109,113,116,125
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_320adec19d9f7e::t_f58b85034ca7bc 111-112,126,148-150,183,191-194,197-209,211-217
+tests/test_dsa_full_attn_checkpoint.py
+  s_320adec19d9f7e::t_9683e0b8453c09 1,37-44,46-47,54,57-58,62-63,69-70,135-136,148-201
+megatron/core/transformer/transformer_config.py
+  s_320adec19d9f7e::t_23dea2a8776384 2776-2777,2787
+megatron/core/transformer/transformer_layer.py
+  s_320adec19d9f7e::t_23dea2a8776384 643-653,670-675
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "76c3f04dcfd474bcb14cc72e16737e28a7e590bd",
+  "prompts": {},
+  "sessions": {
+    "s_320adec19d9f7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c01e-2850-7861-ac98-1bed41172836",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

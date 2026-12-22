@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/moe/ling_megamoe_replicas.py
+  s_7a64d91f26e78a::t_edc3a4ef950f2f 11,14-15,30,35-37,50
+python/sglang/kernels/jit/csrc/moe/ling_megamoe_replicas.cuh
+  s_7a64d91f26e78a::t_edc3a4ef950f2f 8-9,83-84,90-91,138,149,154-157,160-164,168-176,179-184
+  s_7a64d91f26e78a::t_1421fb44974f50 166-167
+test/registered/kernels/ops/moe/test_ling_megamoe_replica_dispatch.py
+  s_7a64d91f26e78a::t_425207b6096950 28,33,37-40,65,67-72,159-160
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7a64d91f26e78a::t_ec7aa6c0b79b43 1181-1186
+  s_7a64d91f26e78a::t_1421fb44974f50 1178-1180
+python/sglang/srt/layers/moe/ling_megamoe_replicas.py
+  s_7a64d91f26e78a::t_1421fb44974f50 76-81
+  s_7a64d91f26e78a::t_ec7aa6c0b79b43 13-18,21,24,28,44,63,72-73,83-84
+test/registered/unit/layers/moe/test_ling_megamoe_replicas.py
+  s_7a64d91f26e78a::t_425207b6096950 33-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bbe2421deddcdca7c73a8da75ef1fbc779cdc7d0",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_425207b6096950": 906,
+    "t_ec7aa6c0b79b43": 906,
+    "t_edc3a4ef950f2f": 906
+  }
+}

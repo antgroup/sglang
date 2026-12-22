@@ -1,0 +1,37 @@
+megatron/core/transformer/moe/router.py
+  s_cba8bef558d756::t_8d866ce30facb8 323-325
+tests/unit_tests/transformer/moe/test_router_topk_reuse.py
+  s_cba8bef558d756::t_5744d1c5281c8c 1-55,58-73,76-106,112-130,133-160,165-202,203-222,224-506
+  s_cba8bef558d756::t_61110b79c8b26e 56-57,74-75,107-111,131-132,161-164
+  s_cba8bef558d756::t_79386d2427686f 223
+megatron/core/transformer/transformer_config.py
+  s_cba8bef558d756::t_6921ad996755a2 1528-1541,1544-1552,2318
+  s_cba8bef558d756::t_8d866ce30facb8 1168-1172
+  s_cba8bef558d756::t_423a87c28b5fe6 1542-1543
+  s_cba8bef558d756::t_40a0f2be6b5309 2319
+megatron/core/transformer/moe/moe_utils.py
+  s_cba8bef558d756::t_8d866ce30facb8 871-894
+megatron/training/arguments.py
+  s_cba8bef558d756::t_8d866ce30facb8 3704-3705
+megatron/core/transformer/moe/token_dispatcher.py
+  s_cba8bef558d756::t_6921ad996755a2 2057-2058
+  s_cba8bef558d756::t_8d866ce30facb8 2046-2056,2059
+  s_cba8bef558d756::t_f6f1e75fb44656 2060
+  s_cba8bef558d756::t_79386d2427686f 120-121,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d2428aadf35b819f915fe0a5c001ab6de0ec1d5d",
+  "prompts": {},
+  "sessions": {
+    "s_cba8bef558d756": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1586b-f112-7d40-a3e2-ce0fd788a2ed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "淳肇 <syb544241@antgroup.com>"
+    }
+  }
+}

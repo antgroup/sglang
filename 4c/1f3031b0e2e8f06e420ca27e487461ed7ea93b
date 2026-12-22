@@ -1,0 +1,39 @@
+megatron/core/distributed/dt_gpu_direct.py
+  s_5259a8f86af81e::t_d3d7ce1ca994b4 105,167,170,173,175,181,184-185,321,343-360,362-365,374
+  s_5259a8f86af81e::t_c49935aa51961e 361
+megatron/training/checkpointing.py
+  s_5259a8f86af81e::t_85637717d833c4 138-139
+  s_5259a8f86af81e::t_c84dcb273472b6 137
+megatron/training/dspark_dt.py
+  s_5259a8f86af81e::t_d029f7c1dcf732 134-140,206,367
+  s_5259a8f86af81e::t_d3d7ce1ca994b4 104-107,207-210,214-215,217-218,376-379,908,1643-1644,1653,1655
+megatron/core/distributed/dt_feature_pool.py
+  s_5259a8f86af81e::t_d3d7ce1ca994b4 16-17
+megatron/core/distributed/dt_store.py
+  s_5259a8f86af81e::t_d3d7ce1ca994b4 41,44-47
+  s_5259a8f86af81e::t_c49935aa51961e 3-4
+tests/unit_tests/transformer/test_dspark_dt_checkpoint_contract.py
+  s_5259a8f86af81e::t_c84dcb273472b6 3,15-26,30-52
+tests/unit_tests/transformer/test_dspark_dt_unequal_cp.py
+  s_5259a8f86af81e::t_d7a05e98e012b2 44,194-218
+  s_5259a8f86af81e::t_121092622b064b 1-43,45-75,79-80,82-85,87-99,101,103-172,174-193
+  s_5259a8f86af81e::t_85637717d833c4 76-78,81,86,100,102,173
+megatron/core/distributed/dt_pool_server.py
+  s_5259a8f86af81e::t_d3d7ce1ca994b4 20,38-40,42,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4c1f3031b0e2e8f06e420ca27e487461ed7ea93b",
+  "prompts": {},
+  "sessions": {
+    "s_5259a8f86af81e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a217cc-c822-7e92-b19d-a687393ba94e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xiangwan <longlingkun.llk@antgroup.com>"
+    }
+  }
+}

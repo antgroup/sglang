@@ -1,0 +1,26 @@
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  s_cab16b7e8c64cd::t_fc36ea84d2489d 11,36-37
+python/sglang/kernels/ops/attention/dcp_a2a_lse_fast.py
+  s_cab16b7e8c64cd::t_fc36ea84d2489d 28,50-54
+test/registered/dcp/test_dcp_helix.py
+  s_cab16b7e8c64cd::t_fc36ea84d2489d 38,47-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4a7eeb4dbbb44510d7db316a3822e5fb2bdadcc6",
+  "prompts": {},
+  "sessions": {
+    "s_cab16b7e8c64cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27862-5881-7c82-aaf8-445eb90924a1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fc36ea84d2489d": 17
+  }
+}
