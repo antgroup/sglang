@@ -1,0 +1,36 @@
+rust/sglang-processor/tests/openai_parity.rs
+  s_a1894ed33932ac::t_fb7bdd7ca01301 228
+  s_a1894ed33932ac::t_3a8e59e6f7c689 225-227,229-240
+rust/sglang-processor/src/openai/chat.rs
+  s_a1894ed33932ac::t_a0315b60cdfae8 1425-1433,1437,1441,1464,1481,1562,1595
+  s_a1894ed33932ac::t_81e12f749ba9d9 1368,1379,1390,1461,1566-1571
+  s_a1894ed33932ac::t_3df885d5c9fd14 1572-1573
+rust/sglang-processor/tests/scripts/generate_openai_parity.py
+  s_a1894ed33932ac::t_334bedb95e3ccd 221
+rust/sglang-processor/tests/fixtures/openai_parity/deepseek-v4-flash-0731.json
+  s_a1894ed33932ac::t_132eee35abb847 2405,2407-2411,2414,3384-3392,3395,3508-3515,3798,3800-3801,3803-3806,3808,3810-3811,3813-3815,3817-3818,3821,3823-3824,3826-3828,3830-3831,3833,4185,4187-4209,4213
+rust/sglang-processor/tests/fixtures/openai_parity/deepseek-v4.1-flash.json
+  s_a1894ed33932ac::t_6e4855e6fbf7ef 1110,1112,1115,2006-2013,2016,2126-2133,2406,2408-2409,2411-2412,2414-2416,2419,2421-2423,2425-2426,2428-2429,2431,2790,2792-2814,2818,3373-3388
+rust/sglang-processor/tests/fixtures/openai_parity/kimi-k3.json
+  s_a1894ed33932ac::t_d35a067d43ff14 738,820-821
+rust/sglang-processor/tests/fixtures/openai_parity/qwen3.8-27b.json
+  s_a1894ed33932ac::t_555bebac7f244a 759-762
+rust/sglang-server/src/api_server/http/openai/lowered.rs
+  s_a1894ed33932ac::t_52474a07a6f104 1109,1113-1116,1118-1126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "535e1972262eef42cb5c518578778c9e6538d2e9",
+  "prompts": {},
+  "sessions": {
+    "s_a1894ed33932ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21670-302d-7120-b208-fc60381e470d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

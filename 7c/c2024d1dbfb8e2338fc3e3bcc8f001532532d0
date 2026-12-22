@@ -1,0 +1,32 @@
+python/sglang/kernels/ops/attention/flash_mla_interface.py
+  h_4b260d30a53a95 98,153
+python/sglang/kernels/ops/layernorm/hc_combine_norm.py
+  h_4b260d30a53a95 36-37,69-74,78-80,87
+python/sglang/srt/arg_groups/choices.py
+  h_4b260d30a53a95 181,344
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  h_4b260d30a53a95 61,305,310-312,317-324,333-339,347-384,4733,4737,4800-4823,4849
+python/sglang/srt/layers/quantization/mxfp4_flashinfer_trtllm_moe.py
+  h_4b260d30a53a95 17-19,485,502,507,509-514,576,583-584
+python/sglang/srt/models/deepseek_v2.py
+  h_4b260d30a53a95 661-672
+python/sglang/srt/models/deepseek_v4.py
+  h_4b260d30a53a95 55,551,554,594,3152-3154
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_4b260d30a53a95 21,360
+python/sglang/srt/models/deepseek_v4_mhc.py
+  h_4b260d30a53a95 602,607,623,635-641,794-798,988,990
+test/registered/unit/models/test_deepseek_v41_batch_invariance.py
+  h_4b260d30a53a95 1-944
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7cc2024d1dbfb8e2338fc3e3bcc8f001532532d0",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+test/registered/unit/layers/moe/test_clamped_swiglu_semantics.py
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 219-224
+test/registered/unit/multimodal/test_glm4v_video_backend.py
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 43-50
+  s_f9b6ccef1ce03b::t_f90748b733cfe8 28
+test/registered/unit/models/test_qwen3_async_weight_loading.py
+  s_f9b6ccef1ce03b::t_f90748b733cfe8 34,40,44
+  s_f9b6ccef1ce03b::t_daab26a967680f 41-43
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 120-125
+test/registered/unit/models/test_seed_oss_tied_weights.py
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 41-46
+test/registered/unit/disaggregation/test_dispatch_affinity_runs.py
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 280-287
+test/registered/unit/multimodal/test_video_decoder_wrapper.py
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 254-257
+test/registered/unit/multimodal/test_qwen_video_preprocess_api.py
+  s_f9b6ccef1ce03b::t_170e6b3cdaddb5 80-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "66f1f850a7ff77cc71b286bcbce498b918fa78d1",
+  "prompts": {},
+  "sessions": {
+    "s_f9b6ccef1ce03b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2820c-8cd0-7ee2-a409-eeb3865fca15",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4ca749f9bdabf8": 3,
+    "t_5c893a05d69766": 3,
+    "t_daab26a967680f": 3,
+    "t_f90748b733cfe8": 3
+  }
+}

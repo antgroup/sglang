@@ -1,0 +1,34 @@
+benchmark/bailing_vl/ling_flash_h20_3e.sh
+  s_e5916a8aabdb5a::t_2453d274c29129 18
+  s_e5916a8aabdb5a::t_178a94b32cd924 10-12,19,30-44
+  s_7a64d91f26e78a::t_3a3727fc1682c7 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9fb3871df7d9ba583c8e912b471d0ebc92b8fcd1",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_178a94b32cd924": 25,
+    "t_2453d274c29129": 25,
+    "t_4f0ac37e2d57cf": 25
+  }
+}

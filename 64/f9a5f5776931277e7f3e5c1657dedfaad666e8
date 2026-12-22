@@ -1,0 +1,28 @@
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_3e6238736197e9::t_f615a7f47ff765 2262-2265
+python/sglang/srt/layers/quantization/fp8.py
+  s_3e6238736197e9::t_54982f485f9c57 69,1724-1726,1728,1742,1744-1745
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_3e6238736197e9::t_eef45414579e74 2245-2266
+test/registered/unit/layers/test_w4a8_tic_quantization.py
+  s_3e6238736197e9::t_5f384f95e836de 5,11,22-23,25-30,33-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "64f9a5f5776931277e7f3e5c1657dedfaad666e8",
+  "prompts": {},
+  "sessions": {
+    "s_3e6238736197e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20730-687c-7a91-94ab-a1a3a91e780d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lunhengrui.lhr <lunhengrui.lhr@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d4a8e99c400d0e": 556
+  }
+}
