@@ -1,0 +1,51 @@
+test/registered/kernels/test_dflash_clock8_position.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-55
+python/sglang/srt/speculative/dflash_tree/clock8.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-10,12-236,238-281
+  s_25094e99a4c511::t_91bba7560fb22e 11,237
+test/registered/kernels/test_dflash_clock8_shared8.py
+  s_25094e99a4c511::t_91bba7560fb22e 7,87
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-6,8-86,88-140
+python/sglang/srt/speculative/dflash_tree/commit.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-113
+python/sglang/srt/speculative/dflash_tree/proposal.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-491
+test/registered/kernels/test_dflash_clock_batch.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-5,7-67,69-132
+  s_25094e99a4c511::t_91bba7560fb22e 6,68
+benchmark/glm53_flash_humming/test_b300_tree_scorer.py
+  s_25094e99a4c511::t_a47dfc945efb5e 1-65
+python/sglang/srt/speculative/dflash_tp_sync.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 57-92
+benchmark/glm53_flash_humming/test_prompt_lookup.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-107
+python/sglang/srt/speculative/dflash_tree/__init__.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1
+python/sglang/srt/speculative/dflash_tree/sampling.py
+  s_25094e99a4c511::t_91bba7560fb22e 9,88,307-309
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-8,10-87,89-306,310-400
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_25094e99a4c511::t_b4cec2a7dcc455 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "45f3d297af89cf12b44f2ff77024064305e58b5b",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_91bba7560fb22e": 22,
+    "t_a47dfc945efb5e": 22,
+    "t_b4ae910e69bf9d": 22,
+    "t_b4cec2a7dcc455": 22
+  }
+}
