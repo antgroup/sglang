@@ -1,0 +1,30 @@
+test/manual/test_dcp94l_router_gemv.py
+  s_d22e1d7dfaeef6::t_46f81bc58babaa 54-56
+scripts/bench_dcp94l_router_gemv.py
+  s_d22e1d7dfaeef6::t_3df16ab7700a45 52,73,86,88,131,156
+python/sglang/kernels/jit/csrc/gemm/router_gate_gemm_fp32.cuh
+  s_d22e1d7dfaeef6::t_2bc8d75cf159ca 196,212-217,222-223,227-262,264,267-286,320,361
+python/sglang/kernels/ops/moe/router.py
+  s_d22e1d7dfaeef6::t_3df16ab7700a45 521-525,530-531,566-568
+test/manual/kernels/test_ling_router_v52.py
+  s_d22e1d7dfaeef6::t_46f81bc58babaa 128-130,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "9c9bcf9da6b017453b952556ce95bf7f9aeb1203",
+  "prompts": {},
+  "sessions": {
+    "s_d22e1d7dfaeef6": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "dd8dc3de-3073-429a-a6c6-2e64a299b61d",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_b7afa23e652923": 985
+  }
+}

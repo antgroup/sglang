@@ -1,0 +1,59 @@
+python/sglang/srt/constrained/base_grammar_backend.py
+  s_cdd3da25dc5c52::t_22a003970e4a77 385-390
+  s_aa46e01e828984::t_2725f79650fb16 389-390
+  s_cdd3da25dc5c52::t_487bd451191b68 385-388
+python/sglang/srt/constrained/grammar_cache.py
+  s_cdd3da25dc5c52::t_1ba7f79a665ea7 12-17,20
+  s_aa46e01e828984::t_2725f79650fb16 12-17,20
+python/sglang/srt/constrained/grammar_manager.py
+  s_cdd3da25dc5c52::t_46625f729726f8 14,58-62,165-178,182-192
+  s_aa46e01e828984::t_2725f79650fb16 14,58-62,182-184,186,188-190,191-192
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 172-175
+  s_cdd3da25dc5c52::t_487bd451191b68 165-171,176-178,185,187
+python/sglang/srt/constrained/reasoner_grammar_backend.py
+  s_cdd3da25dc5c52::t_ce00aed7bf5f28 574-590,625-632,669
+  s_aa46e01e828984::t_2725f79650fb16 589-590
+  s_cdd3da25dc5c52::t_487bd451191b68 574-579,584-588,625-632,669
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 580-583
+test/registered/unit/constrained/test_grammar_cache_limits.py
+  s_cdd3da25dc5c52::t_4cf05a55d07905 4,11,13,299-343
+  s_aa46e01e828984::t_2725f79650fb16 13,299-304,309-342
+  s_aa46e01e828984::t_ddcc877f98b1fa 4,305-308
+  s_aa46e01e828984::t_0c2c2a5e6cf0c3 11
+  s_aa46e01e828984::t_25d7db7d85fbde 343
+test/registered/unit/constrained/test_grammar_manager.py
+  s_cdd3da25dc5c52::t_b7a196d90993f2 36,67,1118-1234
+  s_aa46e01e828984::t_ddcc877f98b1fa 1223-1225
+  s_aa46e01e828984::t_2725f79650fb16 36,1119-1152,1208-1222,1226-1232
+  s_aa46e01e828984::t_0c2c2a5e6cf0c3 67
+  s_aa46e01e828984::t_92dac9a58c2d31 1233-1234
+  s_cdd3da25dc5c52::t_ce9464994068fb 1186-1188,1190-1192,1199-1200,1202-1206
+  s_cdd3da25dc5c52::t_ddc65188662c6a 1118,1153-1174,1177,1182-1185,1189,1201
+  s_cdd3da25dc5c52::t_487bd451191b68 1175-1176
+  s_cdd3da25dc5c52::t_bcd2f6e5772b18 1178-1181,1193-1198
+  s_cdd3da25dc5c52::t_541b2d392b1c62 1207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4592a3bd504b209e1eb4f3e97138d286d7c9ef46",
+  "prompts": {},
+  "sessions": {
+    "s_aa46e01e828984": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bbd-0d67-71d2-823a-22894980c86d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_cdd3da25dc5c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d4d-492a-7592-b0a6-945f2167302e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

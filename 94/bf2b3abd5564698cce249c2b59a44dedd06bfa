@@ -1,0 +1,40 @@
+python/sglang/kernels/ops/attention/dsa/qsa_verify_commit.py
+  h_1c061c07072f6a 37,261
+python/sglang/kernels/ops/attention/dsa/triton_kernel.py
+  h_1c061c07072f6a 9
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  h_1c061c07072f6a 399-435
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  h_1c061c07072f6a 183,496,631,739,833
+python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py
+  h_1c061c07072f6a 733,866
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_1c061c07072f6a 93-118
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  h_1c061c07072f6a 865,897
+python/sglang/srt/layers/attention/hybrid_attn_backend.py
+  h_1c061c07072f6a 245-250
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1c061c07072f6a 999-1000,1005-1018,1274-1280
+python/sglang/srt/speculative/dflash_info_v2.py
+  h_1c061c07072f6a 154-158,178
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1c061c07072f6a 60,444-577,763,927-950,1006,1008,1021-1025,1027,1031-1038,1047,1050-1051
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  h_1c061c07072f6a 10,13,99-100,145,147-253,264-266,273-285,342-344,368-370,383-384
+test/registered/unit/layers/test_mamba_state_scatter_triton.py
+  h_1c061c07072f6a 543-724
+test/registered/unit/spec/test_pipeline_dspark_worker.py
+  h_1c061c07072f6a 108-115,119-120,167,179-181,196-411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "94bf2b3abd5564698cce249c2b59a44dedd06bfa",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  }
+}

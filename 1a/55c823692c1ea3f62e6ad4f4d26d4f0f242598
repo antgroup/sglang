@@ -1,0 +1,36 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  h_1d635ecd767a49 788-923
+python/sglang/kernels/jit/csrc/bailing_v3/skinny_bf16_moe.cuh
+  h_1d635ecd767a49 16-50,96,104,130-152,154-175,219,227,249-277,308-309,334-340,351-357
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  h_1d635ecd767a49 274-275,495-496,841-861
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  h_1d635ecd767a49 1465-1487,1501,1518-1521,1523-1531,1534-1572,1574-1634,1638,1749,1758,1817-1818,1892-1901,1903,1905
+python/sglang/kernels/ops/attention/dsa/qsa_dcp.py
+  h_1d635ecd767a49 232-245
+python/sglang/kernels/ops/attention/dsa/qsa_select.py
+  h_1d635ecd767a49 359,424-432
+python/sglang/kernels/ops/gemm/cutedsl_bf16_gemm.py
+  h_1d635ecd767a49 1356,1359,1413,1417-1421
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  h_1d635ecd767a49 34,277-278,364-365,389
+python/sglang/kernels/ops/moe/bailing_skinny_bf16_moe.py
+  h_1d635ecd767a49 52-53,64
+python/sglang/srt/environ.py
+  h_1d635ecd767a49 1595,1629-1636
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_1d635ecd767a49 1060-1061
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1d635ecd767a49 2033,2283-2288,2528-2532,2565-2570,2813,2836-2840,3083-3086,3094-3113,3130-3134,3152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1a55c823692c1ea3f62e6ad4f4d26d4f0f242598",
+  "prompts": {},
+  "humans": {
+    "h_1d635ecd767a49": {
+      "author": "mubai <chaokun.yck@antgroup.com>"
+    }
+  }
+}

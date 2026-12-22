@@ -1,0 +1,46 @@
+docs/docs/advanced_features/server_arguments.mdx
+  h_0eaad948cda463 509-532
+python/sglang/kernels/ops/kimi_k3/glm53_gate_bmm.py
+  h_0eaad948cda463 47-83,86,90,102
+python/sglang/srt/arg_groups/field_order.py
+  h_0eaad948cda463 603-606
+python/sglang/srt/arg_groups/fields/schedule.py
+  h_0eaad948cda463 74-89
+python/sglang/srt/arg_groups/glm53_h20_defaults.py
+  h_0eaad948cda463 10,57,59,62-67,126-135,137-159,164,171,193-199,215,217-223,231-235,243-260,262-263,265,267-277,279-280,284-289,298-301,303-306,317-335,339,354-359
+python/sglang/srt/arg_groups/validation_hook.py
+  h_0eaad948cda463 407-410,980-997
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1639-1641
+python/sglang/srt/layers/attention/linear/glm53_gate_fusion.py
+  h_0eaad948cda463 3,69-78,81,84-86,92-116,122
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 295,303
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 253,285,386-388,714-718,727-728,730,759,762-765,767-769
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 513-557,590-595,1530-1539,1626-1633,1635-1643,4797-4812,4823,4840-4842
+python/sglang/srt/managers/shortest_prefill_load.py
+  h_0eaad948cda463 71-84
+python/sglang/srt/models/glm5_next.py
+  h_0eaad948cda463 133,162-167,509-510,515-517,798,801-804,947-952
+test/registered/unit/managers/test_scheduler_dynamic_pdi.py
+  h_0eaad948cda463 1-317
+test/registered/unit/models/test_glm5_next_bfg_fusion.py
+  h_0eaad948cda463 9-12,15,296-494
+test/registered/unit/test_glm53_h20_defaults.py
+  h_0eaad948cda463 1-210
+test/unit/test_humming_tuning_override.py
+  h_0eaad948cda463 90-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa458623d7c1506779cd8a7215bd0c1e65c219fa",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

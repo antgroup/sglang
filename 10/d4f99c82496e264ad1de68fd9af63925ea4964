@@ -1,0 +1,22 @@
+python/sglang/kernels/ops/attention/fla/fused_norm_gate.py
+  h_c8fad000d9717b 246-253,265-270,559,569-570
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_c8fad000d9717b 467-472
+python/sglang/srt/layers/attention/linear/kda_prefill_graph.py
+  h_c8fad000d9717b 104,125,127-129,172,260-283,371,412-413,445-446
+python/sglang/srt/models/kimi_linear.py
+  h_c8fad000d9717b 605-609,617-620
+test/registered/kernels/ops/attention/test_kda_prefill_graph.py
+  h_c8fad000d9717b 11,18,298-549
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "10d4f99c82496e264ad1de68fd9af63925ea4964",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}
