@@ -1,0 +1,75 @@
+megatron/core/ssm/kda_fused_gate_mxfp8.py
+  s_594cd26cedbabf::t_ef5211067cdfff 172-340
+  s_594cd26cedbabf::t_b52a58430466ad 1-130,556
+  s_594cd26cedbabf::t_2905d0915de8d2 131-133,169-171
+  s_594cd26cedbabf::t_2478624abac5fc 341-343,553-555
+  s_594cd26cedbabf::t_b434cd8288206b 557-559
+megatron/core/ssm/kda_cp_conv_gluon.py
+  s_594cd26cedbabf::t_674cba5c65a382 89-302
+  s_594cd26cedbabf::t_8e1b29011cba74 1-88,303-567
+megatron/core/transformer/moe/fused_cat_mxfp8.py
+  s_594cd26cedbabf::t_b52a58430466ad 17-203
+  s_594cd26cedbabf::t_ef5211067cdfff 274-510
+  s_594cd26cedbabf::t_92c9d2597c3778 14-16
+  s_594cd26cedbabf::t_62425dcab0bc97 204-206,271-273
+  s_594cd26cedbabf::t_78c16ed570d7f4 511-513
+megatron/training/yaml_arguments.py
+  s_594cd26cedbabf::t_674cba5c65a382 427
+megatron/core/ssm/kda_cp_state.py
+  s_594cd26cedbabf::t_62300ca7ccbe07 17-29,75-104,108-159,265,363
+  s_594cd26cedbabf::t_c755be4360faba 32,105-107
+  s_594cd26cedbabf::t_96e5ac595ec7b0 14-16
+  s_594cd26cedbabf::t_4c898399cb9e6f 30-31
+  s_594cd26cedbabf::t_b48724992e06b4 33-35,72-74
+  s_594cd26cedbabf::t_7c51bd5812c74d 160-162,262-264
+  s_594cd26cedbabf::t_308b52ecb1c9d1 266-268,360-362
+  s_594cd26cedbabf::t_0416cbed03a0fe 364-366
+megatron/core/ssm/kda_opt.py
+  s_594cd26cedbabf::t_c755be4360faba 5-6,40,71-76
+  s_594cd26cedbabf::t_b52a58430466ad 4,35,44-70,77
+  s_594cd26cedbabf::t_674cba5c65a382 3,21-29,41-43,78-98
+  s_594cd26cedbabf::t_0e93baa0d655d7 1-2,7-20,30-34,36-39
+megatron/core/ssm/kda.py
+  s_594cd26cedbabf::t_c43b4ba8d7fa68 578
+  s_594cd26cedbabf::t_674cba5c65a382 40,533-542,565-570,574-577,1075,1078-1088,1274,1298-1302,1472-1473
+  s_594cd26cedbabf::t_c755be4360faba 571-573,765
+  s_594cd26cedbabf::t_62300ca7ccbe07 1074
+  s_594cd26cedbabf::t_d68475a9577381 760-764,766-767,867,1025,1061-1073,1076-1077,1474-1475,1477,1521-1524,1549-1551
+megatron/core/ssm/kda_cp_conv_fused.py
+  s_594cd26cedbabf::t_c755be4360faba 19-21,79-81
+  s_594cd26cedbabf::t_49ee41b932a961 85
+  s_594cd26cedbabf::t_62300ca7ccbe07 59-65,77-78,82-84
+  s_594cd26cedbabf::t_674cba5c65a382 70,137-265
+  s_594cd26cedbabf::t_9bccec5443b6c8 1-18,22-58,66-69,71-76,86-136
+tests/unit_tests/ssm/test_kda_long_seq_opt.py
+  s_594cd26cedbabf::t_c755be4360faba 74-77,334-336,434,584-585
+  s_594cd26cedbabf::t_1d7664a16544a4 632
+  s_594cd26cedbabf::t_3281c5ac9539fe 5-73,78-333,337-367,438-583,586-631
+  s_594cd26cedbabf::t_4325cec756f7d7 1-4,368-433,435-437,633-667
+megatron/core/ssm/kda_cp_halo.py
+  s_594cd26cedbabf::t_c755be4360faba 41-42
+  s_594cd26cedbabf::t_62300ca7ccbe07 17-40,43-151
+  s_594cd26cedbabf::t_01f927a380c4f1 14-16
+  s_594cd26cedbabf::t_010843a77f5e81 152-154
+megatron/core/parallel_state.py
+  s_594cd26cedbabf::t_674cba5c65a382 1067-1070
+  s_594cd26cedbabf::t_d66a568da4e95e 531,537-539,1061-1066,1078-1085,2502-2507
+megatron/core/ssm/kda_cp_conv_fast.py
+  s_594cd26cedbabf::t_12f5a020a12eb7 1-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5093f787f10fc51934d362575f0eeaaeb697bd36",
+  "prompts": {},
+  "sessions": {
+    "s_594cd26cedbabf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212be-b474-7823-a5eb-b476c9f25ca0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

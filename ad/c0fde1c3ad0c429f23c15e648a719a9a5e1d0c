@@ -1,0 +1,36 @@
+megatron/core/ssm/kda_cp_conv_kernels.py
+  h_283ce2169356b7 365-371
+megatron/core/ssm/kda_cp_state.py
+  h_283ce2169356b7 62-72
+megatron/core/ssm/kda_cp_state_window.py
+  h_283ce2169356b7 42-43,50-51,56-57,60-61,64-65,72-73,95-96,103-104,229,383,390,401,546-547
+megatron/core/ssm/kda_fla_adapter.py
+  h_283ce2169356b7 39,59
+megatron/core/transformer/mxfp8_sm100_ext.py
+  h_283ce2169356b7 7-10
+tests/unit_tests/ssm/test_kda_cp_conv_fused.py
+  h_283ce2169356b7 156-165,181-184,186
+tests/unit_tests/ssm/test_kda_cp_halo.py
+  h_283ce2169356b7 48-51,59,221,524-533,535
+tests/unit_tests/ssm/test_kda_cp_state.py
+  h_283ce2169356b7 268-273,280-288,290,295,355,463-469,485-491
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_admission.py
+  h_283ce2169356b7 41-44,77,82,113-117,119
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_lifecycle.py
+  h_283ce2169356b7 55-56,131-138,145-149,151,177-183,267-272,274,281-282,292,355-360,371-372,387,393,404-405,433-434
+tests/unit_tests/ssm/test_kda_cp_state_adaptive_window.py
+  h_283ce2169356b7 80-81,88-89,98-99,189-195,233-234,246-247,249-250,261,263-264,273-284,287,291,312,314-315,321,325-326,328,332-334,336-337,373,375-376,380-381,383-388,395-396,398-399,427,430-434,465-466,469-471,473-475,477-478,484,489,497,502,504-505,514-518,527,531-532,538-541,545-546,549-550,557-558,564-570,587-588,591-594,598-599,628-629,634-635,639-640,687-688,694-695
+tests/unit_tests/ssm/test_kda_mxfp8_kernels.py
+  h_283ce2169356b7 3-8,90,182,194,198-201,204,209-210,221,240-246,270-271,274-275,292,297-300,305,312,318,321-322,325,358-359,396,400-405,421,426,473,478,482,487,501,504-505,526-529,570,575,579,584,592,612,748,752-753,806-807,820-821,839-840,843-844,849-850,877-878,938-943
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "adc0fde1c3ad0c429f23c15e648a719a9a5e1d0c",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

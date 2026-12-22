@@ -1,0 +1,33 @@
+python/sglang/dflash_config.py
+  s_aad65b39c9303e::t_f70e889672e73b 14
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_aad65b39c9303e::t_9ee196a1f2fddf 536-538
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_aad65b39c9303e::t_0fef3d1f76335f 1082,1104,1106-1110,1218,1230,1238,1240-1241,1243-1244,1300
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_aad65b39c9303e::t_d266cdb2a73e7a 207
+python/sglang/srt/mem_cache/memory_pool.py
+  s_aad65b39c9303e::t_21dc53dc114f86 805-807,813
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_aad65b39c9303e::t_5f6c7f649bdbad 384-386,1410-1414,1419,1423-1424,1490-1491,1693-1697
+python/sglang/srt/speculative/dflash_info.py
+  s_aad65b39c9303e::t_46211e8c58a90e 19,53
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_aad65b39c9303e::t_fe7eb7b04bc89d 16,20-46,56-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8e421cee454a26c56ab99d3dfccc2fc07cf39dc4",
+  "prompts": {},
+  "sessions": {
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

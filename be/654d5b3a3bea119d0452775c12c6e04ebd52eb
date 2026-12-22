@@ -1,0 +1,33 @@
+docker/ant/precompile_gluon_cache.py
+  s_cebe6c6d9561df::t_e62e082900b087 348-352,392-398,400
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  s_cebe6c6d9561df::t_1d9de6b38487a0 9,32-55,1937-1940,3121,3669
+python/sglang/srt/arg_groups/pipeline.py
+  s_cebe6c6d9561df::t_0d89bd881189cf 421-426
+python/sglang/srt/layers/moe/dsv41_q2_prefill.py
+  s_cebe6c6d9561df::t_8c38717cb726ae 28-71,150,152-155
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  s_cebe6c6d9561df::t_feeabae3413eec 645-652
+python/sglang/srt/models/deepseek_v4_q2_transport.py
+  s_cebe6c6d9561df::t_6c5626abaf193c 15-31,123
+test/registered/unit/layers/moe/test_dsv41_q2_prefill.py
+  s_cebe6c6d9561df::t_3a9234a86c881d 124-198,240-260
+test/registered/unit/layers/moe/test_gluon_cache.py
+  s_cebe6c6d9561df::t_d5e1283337b25b 531-533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "be654d5b3a3bea119d0452775c12c6e04ebd52eb",
+  "prompts": {},
+  "sessions": {
+    "s_cebe6c6d9561df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29821-ee12-76f1-aaee-53739ce9b18b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

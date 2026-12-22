@@ -1,0 +1,40 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/fp4_indexer_rope.cuh
+  h_0eaad948cda463 642-646
+python/sglang/kernels/ops/attention/dsv4/fp4_indexer_rope.py
+  h_0eaad948cda463 118-128
+python/sglang/srt/environ.py
+  h_0eaad948cda463 2942-2944
+python/sglang/srt/layers/dp_attention.py
+  h_0eaad948cda463 1097-1113
+python/sglang/srt/layers/dsv41_sm90.py
+  h_0eaad948cda463 68,207-208,212
+python/sglang/srt/managers/data_parallel_controller.py
+  h_0eaad948cda463 344-350
+python/sglang/srt/models/deepseek_v4.py
+  h_0eaad948cda463 4626
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 51,739-740
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 50,60,190-194,199,201,208,555-556,826-830,832-835
+test/registered/kernels/ops/attention/dsv4/test_dsv41_v22_wave2_attn_prefill.py
+  h_0eaad948cda463 73-80
+test/registered/kernels/ops/gemm/test_dsv41_v22_sm90_kernels.py
+  h_0eaad948cda463 163-183
+test/registered/unit/layers/test_dsv41_sm90.py
+  h_0eaad948cda463 172-175,187,191-193,196-197
+test/registered/unit/managers/test_v23_dp8_sparse_cost_balance.py
+  h_0eaad948cda463 30,39,211-221
+test/registered/unit/speculative/test_dsv41_v221_verify_graph.py
+  h_0eaad948cda463 55-57,177,218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f2b1fdb89c4b0cbfeafb4cb67e2848c90f1176ed",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

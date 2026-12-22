@@ -1,0 +1,35 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_aad65b39c9303e::t_5318391b7fa813 4193-4195
+python/sglang/srt/layers/quantization/humming.py
+  s_aad65b39c9303e::t_7667f122a8fd5d 1318-1321
+python/sglang/srt/refill_paths.py
+  s_aad65b39c9303e::t_878bc950606bf7 1,6-7,11,21-23,223-224,229,247-250,252-259,264-265
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_aad65b39c9303e::t_7959f17f5e4b53 2017-2018,2021,2035,2040
+test/manual/core/test_refill_paths.py
+  s_26135503b97a7c::t_9b140d3a8e7694 5,19-34,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d413df57c6757e2c4801fdc7d702603dd85ef56d",
+  "prompts": {},
+  "sessions": {
+    "s_26135503b97a7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287fd-68e3-77c1-b53d-65f6aab4708d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    },
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

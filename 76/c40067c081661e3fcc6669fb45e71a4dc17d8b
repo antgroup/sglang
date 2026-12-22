@@ -1,0 +1,28 @@
+megatron/core/fusions/fused_bias_swiglu.py
+  h_e94f2b5704cbef 35-37,80
+megatron/core/fusions/fused_powlu.py
+  h_e94f2b5704cbef 701,752-753,890,921-922,1225-1226,1247-1248,1279-1285,1304,1313,1323,1334,1356
+megatron/core/transformer/moe/experts.py
+  h_e94f2b5704cbef 278,2830
+tests/unit_tests/fusions/test_fp32_intermediates.py
+  h_e94f2b5704cbef 36-37,45,54-100
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  h_e94f2b5704cbef 105,108,111-113
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_memory.py
+  h_e94f2b5704cbef 194,202
+tests/unit_tests/transformer/moe/test_powlu_router_precision.py
+  h_e94f2b5704cbef 166-170,181,187,192,194,198,200
+tests/unit_tests/transformer/test_powlu_deterministic_dispatch.py
+  h_e94f2b5704cbef 89-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "76c40067c081661e3fcc6669fb45e71a4dc17d8b",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

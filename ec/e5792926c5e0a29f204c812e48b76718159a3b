@@ -1,0 +1,33 @@
+python/sglang/srt/layers/moe/cutlass_moe.py
+  s_d7333ced899681::t_0a8427699fd184 137-139,645
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d7333ced899681::t_0a8427699fd184 229-232,996-1000,1165-1171,1181,1488-1544
+  s_d7333ced899681::t_a738304dc17e51 1545
+test/registered/unit/layers/test_bailing_mrope_yarn.py
+  s_d7333ced899681::t_0a8427699fd184 16,61-63,75
+test/registered/unit/models/test_bailing_moe_v3_shared_padding.py
+  s_d7333ced899681::t_0a8427699fd184 74,179
+tests/test_ling_sync_integration.py
+  s_d7333ced899681::t_9da7343ee8d9b7 21-127
+  s_d7333ced899681::t_caf8b3f2ad8ec1 1-20,128-136
+tests/test_bailing_vl_merge_rope.py
+  s_d7333ced899681::t_0a8427699fd184 4,22-28,31
+tests/test_bailing_vl_cleanup.py
+  s_d7333ced899681::t_938c5203232a7c 89-90,92-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ece5792926c5e0a29f204c812e48b76718159a3b",
+  "prompts": {},
+  "sessions": {
+    "s_d7333ced899681": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ba6-839c-77a2-95c2-5c15d424110b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan@U-PYT97723-2329.local>"
+    }
+  }
+}

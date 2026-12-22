@@ -1,0 +1,41 @@
+megatron/core/optimizer/optimizer_config.py
+  s_48da3e9ee2bd53::t_030c35ca8c8ede 304-307,312-322
+megatron/core/optimizer/layer_wise_offload.py
+  s_48da3e9ee2bd53::t_030c35ca8c8ede 207,348,379-380,386-387
+  s_48da3e9ee2bd53::t_9dd9c481bc1346 1-14,16-99,102-151,159-162,165,171,177-206,208-289,301-347,349-378,381-385,388-430
+  s_48da3e9ee2bd53::t_0647d275324507 15,290-300
+  s_48da3e9ee2bd53::t_d57ac38b4b64e8 100-101,152-158,163-164,166-170,172-176
+  s_48da3e9ee2bd53::t_b5aba5aa1f7b8c 431-477
+megatron/core/optimizer/optimizer.py
+  s_48da3e9ee2bd53::t_9dd9c481bc1346 825-826,855-857
+megatron/core/optimizer/muon_master_weight_offload.py
+  s_48da3e9ee2bd53::t_9dd9c481bc1346 539,549-550
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_48da3e9ee2bd53::t_030c35ca8c8ede 36,106,108-111,119-127,412-414
+  s_48da3e9ee2bd53::t_dbd2f1507be25b 107,118
+megatron/core/optimizer/layer_wise_muon.py
+  s_48da3e9ee2bd53::t_d57ac38b4b64e8 36,46,63-65,77,80-92,107-108,646,653,656-657,666-667,669-675,1218-1222,1224-1231,1576-1592
+  s_48da3e9ee2bd53::t_030c35ca8c8ede 55-56,711
+  s_48da3e9ee2bd53::t_6264c68ebbd8b1 676-677
+  s_48da3e9ee2bd53::t_8191e80afbb8a9 1593-1595
+megatron/training/arguments.py
+  s_48da3e9ee2bd53::t_030c35ca8c8ede 1330-1333,1339-1349
+tests/unit_tests/test_layer_wise_muon_offload_config.py
+  s_48da3e9ee2bd53::t_dbd2f1507be25b 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "20fab96a8e0c11eb2adf580cf4c81b9fac9d5d6d",
+  "prompts": {},
+  "sessions": {
+    "s_48da3e9ee2bd53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0aa39-af77-7c43-8164-12d62dab6028",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wc530486 <wc530486@antgroup.com>"
+    }
+  }
+}

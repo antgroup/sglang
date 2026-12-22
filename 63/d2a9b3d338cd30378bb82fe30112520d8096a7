@@ -1,0 +1,36 @@
+megatron/core/transformer/moe/router.py
+  s_63a3bdd4badaa8::t_a0e62ad1ed8a00 1958-1962,1982,1994,1997,2009,2024,2042,2047-2055
+  s_63a3bdd4badaa8::t_9d910bda6904c2 1339-1340,1344,1347-1348
+  s_63a3bdd4badaa8::t_2bca76eb59abae 37,1327-1328
+  s_63a3bdd4badaa8::t_e593af06cb7711 1967,2027,2031-2032
+  s_63a3bdd4badaa8::t_07f116f9756377 1309,1385-1386,1395-1404,1410-1413,1423-1427,1503-1506
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_63a3bdd4badaa8::t_8dee17bf724c58 349,352,398
+  s_63a3bdd4badaa8::t_3e75f42e6f871e 78,85-86
+  s_63a3bdd4badaa8::t_92068761e50ef3 83,96,114,235,263,312,484
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_63a3bdd4badaa8::t_92068761e50ef3 117,132
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  s_63a3bdd4badaa8::t_92068761e50ef3 359-361,363-364
+megatron/core/transformer/moe/moe_utils.py
+  s_63a3bdd4badaa8::t_8dee17bf724c58 234,438-439
+  s_63a3bdd4badaa8::t_fd00fbfd3f986b 426-430,440-441
+  s_63a3bdd4badaa8::t_e4e57370c22a5d 348-350,393,398-399,402,404-405,413,418,447-448,455
+  s_63a3bdd4badaa8::t_2bca76eb59abae 396,419-425,453-454,456-461,471
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "63d2a9b3d338cd30378bb82fe30112520d8096a7",
+  "prompts": {},
+  "sessions": {
+    "s_63a3bdd4badaa8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ac3-b8a6-7ab2-bf75-dbe939ef345e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shixin.tyx <shixin.tyx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+python/sglang/kernels/jit/csrc/attention/ling_csa_topk.cuh
+  s_e5916a8aabdb5a::t_9486977ae135b9 129,148-157,160-165,182,218
+  s_e5916a8aabdb5a::t_2fda5d931bba11 1-4,7-20,27-30,34-36,63-65,131-132,135-136,139,142,147,167-169,176,184,189-191,203,205-207,215-217,219,227,234-236,241-251,256-257,266-269
+  s_e5916a8aabdb5a::t_a191221a2cc67f 143-145,177-178,193-195,198-202,204
+  s_e5916a8aabdb5a::t_daaa2b7e1cf3a8 33,37,39-40,57,59,140,209,211,213,240
+  s_e5916a8aabdb5a::t_b82ad750f06b59 208,210
+  s_e5916a8aabdb5a::t_87442b205eb5fb 66-69,72-128,175,196
+  s_e5916a8aabdb5a::t_816de3a512f998 21-26,141,146,181,185,187,192
+  s_e5916a8aabdb5a::t_c92b4a5c03bfef 5-6,70-71,130,133-134,158-159,166,179-180,220-226,228-233,237-239,252-255,258-265
+  s_e5916a8aabdb5a::t_c45e5616f1ad8e 45-49,56,170-174,183,186,188,197,212,214
+  s_e5916a8aabdb5a::t_4cc73d4a1fe599 31-32,38,41-44,50-55,58,60-62
+  s_e5916a8aabdb5a::t_ddf87ed91bba77 137-138
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_e5916a8aabdb5a::t_080393757bd5e2 422-431,433-435,440-443,450-475,479-483
+  s_e5916a8aabdb5a::t_c92b4a5c03bfef 521-523,525,528-529
+  s_e5916a8aabdb5a::t_a2b84b95b4e26c 516-520,526,530-541,543-544
+  s_e5916a8aabdb5a::t_03024ddbf37ad7 436-439,444-449,476-478
+  s_e5916a8aabdb5a::t_5c679f8cb53059 432
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_e5916a8aabdb5a::t_bd355fc1ff35f5 251-261,265
+  s_e5916a8aabdb5a::t_49d0737a1fbd0d 18,43-53,983,986-989,992-993
+  s_e5916a8aabdb5a::t_9f83c88aa5d6be 234,242,1010
+  s_e5916a8aabdb5a::t_925a47e6ab8c4a 238,250
+  s_e5916a8aabdb5a::t_02b00e7d19d78f 243-244,268
+  s_e5916a8aabdb5a::t_39b77fe3238fdd 893,900-903,982,984,1014
+  s_e5916a8aabdb5a::t_c92b4a5c03bfef 262-264
+  s_e5916a8aabdb5a::t_ca96058effae17 266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "5fb07ba45bc147197bb03e64c3a161f461957992",
+  "prompts": {},
+  "sessions": {
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d51efee40a9e7a": 163
+  }
+}

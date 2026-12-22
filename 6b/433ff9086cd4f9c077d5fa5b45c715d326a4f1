@@ -1,0 +1,23 @@
+python/sglang/kernels/ops/speculative/dflash.py
+  s_986a8cccd4f4e3::t_8cce115916c394 165-170,173-194,229-233,256-268,287-292
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_986a8cccd4f4e3::t_d726f214809fd1 2972,2974-2984,2995-2998,3001,3075-3084,3090
+test/registered/unit/spec/test_dflash_overlap_hostsync.py
+  s_986a8cccd4f4e3::t_3fa90bc05384a7 166-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "6b433ff9086cd4f9c077d5fa5b45c715d326a4f1",
+  "prompts": {},
+  "sessions": {
+    "s_986a8cccd4f4e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29382-189e-7fb2-a884-ded9d5f7d25b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}
