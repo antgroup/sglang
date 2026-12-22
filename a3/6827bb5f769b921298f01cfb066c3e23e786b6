@@ -1,0 +1,41 @@
+test/registered/unit/managers/test_schedule_policy.py
+  s_c818f598bd5972::t_811b0cea72fdb3 605-641,670,673,731
+  s_c818f598bd5972::t_4ec65ed7c7eb56 2,7-8,10,13,20,22,604,642-669,671-672,674-730,732-756
+test/registered/unit/entrypoints/anthropic/test_serving.py
+  s_c818f598bd5972::t_811b0cea72fdb3 21,1806
+  s_c818f598bd5972::t_429a70ab38de8c 329,1798-1805,1807-1827
+  s_c818f598bd5972::t_f5ccffe23bc436 3,6,12,14,28-29,41,73,107-150,185-205,322-328,330-341,488,625-627,640-644,842,1201-1202,1206,1343,1678,1743-1797,1828-1908
+python/sglang/srt/entrypoints/anthropic/serving.py
+  s_c818f598bd5972::t_429a70ab38de8c 13-14,16,34-35,46,55-56,70-85,115-122,391,393-394,431-473,497-765,795-806,812-830,1123-1125,1307-1312,1316-1321,1351-1368,1532,1535-1716,1724
+  s_c818f598bd5972::t_8ff4939ecdcc01 1717-1719,1721-1723
+  s_c818f598bd5972::t_c9f92fff4a9db4 1725
+python/sglang/srt/mem_cache/radix_cache.py
+  s_c818f598bd5972::t_d74a7043c7b8ff 150-156
+  s_c818f598bd5972::t_d5b8652230a4e9 148-149,157-158
+python/sglang/multimodal_gen/test/server/gpu_cases.py
+  s_c818f598bd5972::t_42470c80a4e868 45,1398
+  s_c818f598bd5972::t_7a0d403d30b026 1394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a36827bb5f769b921298f01cfb066c3e23e786b6",
+  "prompts": {},
+  "sessions": {
+    "s_c818f598bd5972": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a14-7cb3-7351-af62-bc8edeff79f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_42470c80a4e868": 10,
+    "t_429a70ab38de8c": 10,
+    "t_7a0d403d30b026": 10,
+    "t_811b0cea72fdb3": 10,
+    "t_d74a7043c7b8ff": 10
+  }
+}

@@ -1,0 +1,50 @@
+python/sglang/kernels/ops/attention/linear/gdn_replayssm_spec_decode.py
+  h_1f940cd96f2dab 675-677,695-697,704-706,713,722,726-728
+python/sglang/srt/disaggregation/encoder/preprocessor.py
+  h_1f940cd96f2dab 1335
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_1f940cd96f2dab 3351-3354
+python/sglang/srt/entrypoints/openai/protocol.py
+  h_1f940cd96f2dab 37,948-963,1228-1229,1241-1252,1256-1259,1266-1268,1974-1976,1980-1981,2169
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_1f940cd96f2dab 438-565,584,1193-1195,1235,1268-1301,1304-1313,1415-1490,1635,1693-1695,2379-2388,2942-2950,3128-3129,3485,3517-3524,3532,3555-3557
+python/sglang/srt/entrypoints/openai/serving_responses.py
+  h_1f940cd96f2dab 99,103,232,747-753,771-780,803-805,918-919,921-941,1185,1204,1209,1228-1240,1267,1270-1271,1283-1284,1930,1936-1952,2420-2429,2851-2859,2862-2864,2880,2885-2886,3088-3104
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  h_1f940cd96f2dab 1771-1778,1780-1803,1805,1807-1816,1818,1820-1830,1833-1834
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  h_1f940cd96f2dab 18,132-134,338-345
+python/sglang/srt/managers/schedule_batch.py
+  h_1f940cd96f2dab 511
+python/sglang/srt/managers/tokenizer_manager.py
+  h_1f940cd96f2dab 4733-4736,4782,4784-4790,4848-4855
+python/sglang/srt/mem_cache/qwen_state.py
+  h_1f940cd96f2dab 70,72
+python/sglang/srt/multimodal/cache/identity.py
+  h_1f940cd96f2dab 329-338,345,352-353,370-397
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  h_1f940cd96f2dab 643-649,658,1579
+python/sglang/srt/speculative/spec_utils.py
+  h_1f940cd96f2dab 1333-1344
+test/registered/kernels/ops/attention/qsa/test_qsa.py
+  h_1f940cd96f2dab 481,490-491,494,497,499,501
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  h_1f940cd96f2dab 1036,1046,1049-1054
+test/registered/unit/layer_boundary/test_qwen4_exp_ple_rows.py
+  h_1f940cd96f2dab 43-46
+test/registered/unit/models/test_qwen4_h20_epd_review_fixes.py
+  h_1f940cd96f2dab 1-486
+test/registered/unit/multimodal/test_qwen_tokenized_media.py
+  h_1f940cd96f2dab 1,3,10-12,16-23,25-53,56-59,61-66,68-71,73-87,89,92-99,101-106,108-113,116-139,141-143,146-181,183-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "19c27aa67b4225d2ca9d41864b36c70f412788b8",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

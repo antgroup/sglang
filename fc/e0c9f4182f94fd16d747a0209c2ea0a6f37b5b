@@ -1,0 +1,41 @@
+python/sglang/kernels/ops/embeddings/__init__.py
+  s_a94c81f18acb66::t_9b328707808323 9,14,20,23,28,31,39,42
+  s_a94c81f18acb66::t_6cecf303182055 3-5,7-8,19,26
+test/registered/unit/mem_cache/test_hisparse_allocator.py
+  s_a94c81f18acb66::t_9e98bd353b1284 33-46
+  s_a94c81f18acb66::t_fca41f81132da8 30-32
+  s_a94c81f18acb66::t_9ba7d77180ad6c 47-49
+python/sglang/kernels/ops/activation/__init__.py
+  s_a94c81f18acb66::t_9b328707808323 225
+  s_a94c81f18acb66::t_4e5697fee40247 15,17-18,39-41,168,174,177,181,184,196,199,204,207,213,216,220,234-235,239,242,247,250,253-258
+test/registered/unit/disaggregation/test_pp_hybrid_kv_transfer.py
+  s_a94c81f18acb66::t_3bc659fc90fffa 610-612,641,658-662,673
+test/registered/unit/observability/test_prealloc_token_usage.py
+  s_a94c81f18acb66::t_d992ecede3324c 102-104
+python/sglang/kernels/ops/attention/__init__.py
+  s_a94c81f18acb66::t_9b328707808323 78,268,277,283,286,289,292,295,298,307,310,313,316,327,337,344,356,362,365,368,371,374,377,380,389,413,428,434,448,473,476,479,493,510,517,543,546,612,615,619,628,631,649
+  s_a94c81f18acb66::t_040364696a17d8 13-15,17,72,75-77,79-84,148,168,182-185,200-203,217,263,269-272,280,305,308,319,322-326,330,340,342-343,345-348,354,359,388,396,399,406-411,414-417,426,429-432,441,444,451,471,482,491,496,505-506,513,518-525,528-532,536-540,556-560,570-574,580-597,600-611,622,626,639,642,647,650-655,660-664
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fce0c9f4182f94fd16d747a0209c2ea0a6f37b5b",
+  "prompts": {},
+  "sessions": {
+    "s_a94c81f18acb66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cb6-c539-7eb0-a07a-04c636c9730d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3bc659fc90fffa": 6,
+    "t_9b328707808323": 5,
+    "t_9e98bd353b1284": 6,
+    "t_a0232ca6376b1e": 6,
+    "t_d992ecede3324c": 6
+  }
+}

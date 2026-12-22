@@ -1,0 +1,42 @@
+python/sglang/kernels/jit/csrc/attention/ling_csa_topk.cuh
+  h_1f940cd96f2dab 1-604
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  h_1f940cd96f2dab 18,43-53,139-155,234,238,242-244,250-266,268,841-845,891,893,900-903,936-938,970-973,982-987,989-994,1010,1014
+python/sglang/kernels/ops/attention/ling_csa_verify_commit.py
+  h_1f940cd96f2dab 1,27-28,75,84,89,110-111,126-127,133-135,185,225-226,249-250,276
+python/sglang/kernels/ops/attention/ling_csa_verify_prepare.py
+  h_1f940cd96f2dab 99-101
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 1669-1671
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  h_1f940cd96f2dab 310-312
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  h_1f940cd96f2dab 24-30,51,222,225-235,238-242,577,788-810,817-818,833,849-856
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  h_1f940cd96f2dab 169-170,201-207
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  h_1f940cd96f2dab 135-137,157-158,160-166
+test/registered/kernels/ops/attention/test_ling_csa_flashmla_heads.py
+  h_1f940cd96f2dab 45-47,80-107
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  h_1f940cd96f2dab 5,9,99-137,271,315,328-330,362-639
+test/registered/kernels/ops/attention/test_ling_csa_verify_prepare.py
+  h_1f940cd96f2dab 112,125,154-179
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_1f940cd96f2dab 776-843,846-853,855-858,860,862,3751-3752,4242-4244
+test/registered/unit/layers/test_ling_csa_backends.py
+  h_1f940cd96f2dab 585,650-695
+test/registered/unit/layers/test_ling_csa_math.py
+  h_1f940cd96f2dab 61-106,234,248-250,311-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "041e57813b4ceec611d228b6d3c7d0391b5eea8f",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

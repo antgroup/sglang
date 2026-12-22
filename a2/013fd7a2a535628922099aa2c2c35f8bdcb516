@@ -1,0 +1,38 @@
+python/sglang/kernels/jit/csrc/sampling/argmax.cuh
+  h_0eaad948cda463 17,137,139-274,343-348
+python/sglang/srt/managers/detokenizer_manager.py
+  h_0eaad948cda463 186-192,194-195,202-207,210-211
+python/sglang/srt/managers/io_struct.py
+  h_0eaad948cda463 1891-1893
+python/sglang/srt/managers/req_types.py
+  h_0eaad948cda463 579,582,585,589-591
+python/sglang/srt/managers/schedule_batch.py
+  h_0eaad948cda463 186-232,1545,1547,1551-1564
+python/sglang/srt/parser/deepseek_recipe_output.py
+  h_0eaad948cda463 154-158
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_0eaad948cda463 39,798,859,1677-1678,1680-1687,1739-1741,1743-1748,1751-1765
+test/registered/kernels/ops/sampling/test_argmax.py
+  h_0eaad948cda463 133-216
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  h_0eaad948cda463 1664-1743
+test/registered/unit/managers/test_incremental_detokenize.py
+  h_0eaad948cda463 325-404
+test/registered/unit/managers/test_msgpack_ipc_roundtrip.py
+  h_0eaad948cda463 45,388-402
+test/registered/unit/managers/test_vocab_boundary_finish.py
+  h_0eaad948cda463 73-114
+test/registered/unit/speculative/test_dspark_sampling_accept_graph.py
+  h_0eaad948cda463 347-606
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "a2013fd7a2a535628922099aa2c2c35f8bdcb516",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

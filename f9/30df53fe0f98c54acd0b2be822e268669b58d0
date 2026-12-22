@@ -1,0 +1,33 @@
+megatron/core/distributed/dt_gpu_direct.py
+  s_1eb418fe355740::t_599a69523dfee9 29,34-35,37-81,87-98,100-104,106,126-129
+  s_1eb418fe355740::t_743bd09ffbcf1d 155,160,162-165,542
+  s_1eb418fe355740::t_32bc5e3b6f82a8 156-159,161,166-178
+  s_1eb418fe355740::t_c7ffa86c99f76e 539-541
+tests/test_dt_gpu_direct_source_leases.py
+  s_1eb418fe355740::t_d6331b6e6239d6 160,164,172
+  s_1eb418fe355740::t_9617bd18b7e959 184-238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f930df53fe0f98c54acd0b2be822e268669b58d0",
+  "prompts": {},
+  "sessions": {
+    "s_1eb418fe355740": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed5-6772-7d31-a7e1-3d2f9ce24020",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "shiyi <shiyi.lxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_32bc5e3b6f82a8": 330,
+    "t_599a69523dfee9": 330,
+    "t_743bd09ffbcf1d": 330,
+    "t_9617bd18b7e959": 330,
+    "t_c7ffa86c99f76e": 330,
+    "t_d6331b6e6239d6": 330
+  }
+}

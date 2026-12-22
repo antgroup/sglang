@@ -1,0 +1,483 @@
+tests/unit_tests/transformer/test_dspark_swa_module.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-235
+tests/unit_tests/transformer/moe/test_hybridep_dispatch_permute_recompute.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 305-342
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_121fecfa2c84ed::t_514c72754a293b 13
+  s_121fecfa2c84ed::t_ad4cc89bf569bd 16,86
+tests/unit_tests/transformer/test_dspark_multimodal_rope.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-198
+tests/unit_tests/transformer/test_dspark_packed_cp_distributed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-215
+megatron/core/transformer/moe/experts.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 2139,2315-2329,2335-2341,2346-2349,2591-2596,2623-2624,2658,2662-2683,2703,2800,2810,2822,2829-2830,2851-2852,2862-2863,2879,2898,2905,2920
+  s_121fecfa2c84ed::t_d829665b4b2bcf 2652
+  s_121fecfa2c84ed::t_44989c64381a0a 2140-2182,2223-2239,2739-2799,2877,3114-3116,3327-3329
+  s_121fecfa2c84ed::t_d9389ddbb398e1 1218-1227,2088-2091,2095,2097,2100,2102,2644,2650,2713,2717,2727,2888-2889
+  s_121fecfa2c84ed::t_08500185b8fb29 13,18,40-41,45,47-48,54-55,57-60,65-66,70,76,81
+  s_121fecfa2c84ed::t_ed096d86ce5156 1178-1181,1183,1241,1248-1251,3404,3410-3411,3414,3418,3421,3454-3459,3479,3502-3504,3506,3508,3526-3528,3531,3550,3580,3583-3585,3612-3615,3619-3624,3629,3642,3646-3663,3670,3675,3701,3704,3710-3713
+megatron/core/transformer/moe/eplb_manager.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 30-34,61-62,118-119,121-132,140,143,160-161,307,319,325-326,330-331
+megatron/core/transformer/moe/fused_moe_expert.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 24-27,230,259,276-278,280-292,294,302-304,351,386,397-398,1509,1709
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 25,30,34-36,70-75,214,334,340,365,470-471,475,480,502-509,1132,1243,1250-1252,1297-1298,1437,1469,1489,1510,1718,1733-1735,1761,1803,1871,1919-1920,1988,1991-1995,2025-2026,2101,2130-2131,2164,2182-2183,2220,2236,2268,2293-2294,2423,2468-2475,2674,2706,2818,2969-2988,3011-3012,3031,3048-3053,3055-3056,3063-3064,3104-3105,3138,3162,3166-3168,3183,3199,3211,3224,3239,3257,3279,3296,3314,3319-3322,3337,3341,3343,3359-3365,3368-3370,4286,4657-4658,4671,4675-4677,4691-4697,4729
+tests/unit_tests/transformer/test_dspark_e2e_tv_loss.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-57
+tests/unit_tests/transformer/moe/test_moe_layer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 44,70,157,277-278,282,296
+tests/unit_tests/transformer/test_dspark_sampling_strategy_distributed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-136
+tests/unit_tests/test_checkpoint_master_weights.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 111-121,529-532,596-616,642-645,647
+tests/unit_tests/transformer/moe/test_router_metric_logging.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-119
+tests/unit_tests/transformer/test_dspark_zigzag_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-90
+tests/unit_tests/transformer/test_transformer_block.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 4,7-8,188,190-218,224-229,231,247-250,252-256
+tests/unit_tests/transformer/test_dspark_anchor_sampling.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-126
+megatron/core/transformer/dspark/vocab_softmax.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-74
+tests/unit_tests/transformer/moe/test_router_aux_loss_token_scale_source.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 105,109,111-114
+megatron/training/checkpoint_master_weights.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 184,194-195,356,362,388,396-398,404-405,425,431,467
+tests/unit_tests/test_dspark_target_layer_initialization.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-142
+tests/unit_tests/transformer/moe/test_dy_offload_buffer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3,5,10,87-100,247,253,260-261,274-276,282-283,290-300,302-305,314,324-333,349-352,355,405-804
+megatron/core/transformer/moe/ultraep_layer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 7,13-23,27,31-32,36-39,43,54-56,65,72-73,80-81,113,157-163,170,176,188-189,210-216,231-235,237-246,248-250,252,278,285,391-394,432-440,447-460,463-465,602-604
+  s_121fecfa2c84ed::t_c97d30dc60a7c4 74-79
+megatron/core/transformer/dspark/packed_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-782
+megatron/core/transformer/transformer_block.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 6,515-571,636-639,653,857,1066-1068,1090-1091,1156-1160,1246-1249,1311-1314
+  s_121fecfa2c84ed::t_6b482d98888973 16,19,21,28-36,45-50,1315
+megatron/core/transformer/dspark/projection.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-85
+tests/unit_tests/pipeline_parallel/test_step_memory_schedule.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 123-124,143-144
+tests/unit_tests/transformer/moe/test_mxfp8_group_mlp_function.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3,6,73-131
+tests/unit_tests/pipeline_parallel/test_schedules.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 25-57
+megatron/core/transformer/dspark/cp_sparse_metadata.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-142
+tests/unit_tests/transformer/test_dspark_packed_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-807
+megatron/core/models/vision/qwen3_vit_model.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1433-1448,1451-1452,1454,1456,1459
+tests/unit_tests/transformer/test_dspark_target_layer_mapping.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-427
+tests/unit_tests/transformer/test_mtp_vision_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 139-140,257-260
+megatron/core/models/gpt/fine_grained_callables.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 27,490-492
+megatron/core/transformer/multi_token_prediction.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 4,30,1301-1304,1306,1776,1899-1903,2034,2094,2133,2227,2371-2372
+  s_121fecfa2c84ed::t_849a9c26433678 2373
+megatron/core/transformer/multi_latent_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 841-855,1194,1199-1201,1224-1239
+tests/test_moe_router_prob_histogram.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 19
+megatron/core/transformer/fa4_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 22,26,95-103,141-145,251-283
+megatron/core/fusions/fa4_max_logits.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-80
+megatron/training/checkpointing.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 22-23,25,27,31,45-51,58-59,135-173,536,895,1195-1196,1278-1280,1325-1329,1359,1711-2185,2197-2243,2302,2364-2371,2393-2395,2398-2399,2408-2409,2496-2504,2565-2567,2639-2646,2656-2697,2699-2703,2813-2824,2828-2829,2831,2850-2851,2853-2855
+  s_121fecfa2c84ed::t_f0369801ddb1bc 15,21,24,26,28-30,36,39-42
+tests/unit_tests/extensions/test_flash_mla_native_h96_adapter.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-77
+tests/unit_tests/test_dspark_checkpoint_loading.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-184
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 102-104,106-109,143,150-151,163-175,177-179,181-186
+tests/unit_tests/transformer/moe/test_router_cpo_recompute.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 24-27,32,58,114,179,394,400-404,406-407,409-410,520,524,545-546,567,585-626
+  s_121fecfa2c84ed::t_32839f76e0db14 627-628
+megatron/core/transformer/moe/router.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 32,37,282-284,286,432-433,440-449,457,469-470,472-492,1267,1380-1401,1403-1405,1473-1483,1578,1765,1793-1800,1864,1873-1874,1953,1955,1959,1961-1969,1991-1995,2019,2021-2022,2037,2041-2042,2180-2181
+aci_pipeline/run_ut_init.sh
+  s_121fecfa2c84ed::t_98fc6a22a4212d 23
+tests/unit_tests/transformer/test_dspark_packed_rope_bounds.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-76
+tests/unit_tests/transformer/test_dspark_projection.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-171
+tests/test_dt_gpu_direct_source_leases.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-151
+tests/unit_tests/transformer/test_fa4_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 12-14,22-28,34-53,59-78,94,112,128,143,159,182,205,228,273-274,319,325,330-336,343-344,348-351,354,380
+tests/unit_tests/transformer/test_dspark_sampling_strategy.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-389
+megatron/core/transformer/moe/lingep/mxfp8.py
+  s_121fecfa2c84ed::t_229cac08aa6714 65-68,74-75,77-81,89-96,101,107-108,110-157,159,170
+  s_121fecfa2c84ed::t_29c4c1c4ffc137 7-8,20-59
+  s_121fecfa2c84ed::t_e503688fae5df5 60-61
+tests/unit_tests/transformer/moe/test_lingep_training_safety.py
+  s_121fecfa2c84ed::t_6a05017168bafe 100
+tests/unit_tests/diagnostics/test_external_cuda_memory.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 344
+megatron/core/extensions/sparse_attention/determinism.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 440-451,460,463-468,470-489,494-510,515-521,525-527,529-547,549,552-555,559-560,567,572,576,583-591,593
+megatron/core/transformer/dspark/fa4_sparse.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-316
+megatron/core/optimizer/layer_wise_muon.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1963,1992,2016,2027-2029
+tests/test_dsa_global_kl_config.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 61
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3,12,77-78,95,98-100,102-105,107,2009-2082,2454,3809,3887,4818-4856,5329-5368,5559-5560,5574,5576,5590
+tests/unit_tests/transformer/test_dspark_swa_architecture.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-672
+tests/unit_tests/transformer/test_mtp_loss_reweight_integration.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 31,275,537,783
+tests/unit_tests/transformer/moe/test_aux_loss_token_scale_integration.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 461
+tests/unit_tests/transformer/moe/lingep/test_weight_compute_order.py
+  s_121fecfa2c84ed::t_08500185b8fb29 5
+  s_121fecfa2c84ed::t_29c4c1c4ffc137 1-4,6-54
+megatron/core/transformer/moe/lingep/bf16.py
+  s_121fecfa2c84ed::t_852d7d65702678 8-9,11-12
+  s_121fecfa2c84ed::t_2b55d95d720877 3,26
+  s_121fecfa2c84ed::t_610961f19d5dd2 1-2,4-5,10,13-25,27-44
+  s_121fecfa2c84ed::t_56937d3ea921c6 6-7
+tests/unit_tests/transformer/moe/lingep/test_bf16_operands.py
+  s_121fecfa2c84ed::t_8cd1a56f721d32 12,24,35-38
+  s_121fecfa2c84ed::t_4d56a269d7381c 1-11,13-23,25-34,39-45
+tests/unit_tests/transformer/test_dspark_loss_normalization.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-328
+megatron/core/transformer/moe/dy_offload_buffer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3,23-24,34-35,38-39,84-167
+megatron/core/transformer/moe/lingep/training.py
+  s_121fecfa2c84ed::t_5869f9608d0aba 14,74-80,168-171,257-266,280,307,313,321,323-324,328,333,338,348,359,361,363,376,408,425,429,432,456-458
+  s_121fecfa2c84ed::t_852d7d65702678 12,66,83-84,142-143,161,185-187,326-327,329,391-392
+  s_121fecfa2c84ed::t_2ce7bebafd67e0 65,73,89-94,99-100,293,296,430
+  s_121fecfa2c84ed::t_fc86e53e889df2 106-109,134,136-138
+  s_121fecfa2c84ed::t_f64961e2ee5b63 442-443
+  s_121fecfa2c84ed::t_d829665b4b2bcf 216,394-401,405-406,409,453-454,475
+  s_121fecfa2c84ed::t_88e7e527a7bde1 487,535
+  s_121fecfa2c84ed::t_9cff6d8f978f38 105,271,325,330-332,337,431,433-434
+  s_121fecfa2c84ed::t_2d064324ca32e6 63,67,124-125,145,149,157-158
+  s_121fecfa2c84ed::t_e185f7074f408d 64
+megatron/core/models/gpt/gpt_model.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 6,26,69,139-141,168-171,193,215-217,241,243,322-336,346,439,488-540,1232-1239,1241,1243-1258,1268-1274,1610-1614,1759-1765,1767-1773,1795-1803,2054-2060,2118-2123,2228-2256,2262-2267,2412,2424-2428,2444,2538-2562,2604,2730-2734
+aci_pipeline/install_fa4.sh
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-7
+megatron/core/fusions/mla_rope_layout_fusion.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1,3-6,8,136-167
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 98,124
+docs/moe_scheduler_lingep.md
+  s_121fecfa2c84ed::t_97e120d824190b 3-5,15-20,25-27,33-40,49-54,68-70,81,84-89,99,101-104,123-127
+megatron/core/pipeline_parallel/p2p_communication.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 626-627,630-631,839,922,1020,1053
+megatron/core/transformer/dspark/csa.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-164
+megatron/core/model_parallel_config.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 265-273
+tests/unit_tests/transformer/moe/test_fused_moe_latent_recompute_order.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 6,135,142-143,149
+tests/unit_tests/transformer/test_dspark_cp_fa4_distributed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-195
+tests/unit_tests/transformer/test_dspark_dt_unequal_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-496
+megatron/core/models/common/embeddings/rope_utils.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 10,45,48-70
+megatron/core/transformer/dspark/csa_backend.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-133
+tests/unit_tests/transformer/test_dspark_vocab_parallel_softmax.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-86
+megatron/core/transformer/moe/lingep/scheduler.py
+  s_121fecfa2c84ed::t_d1c060baedf5f6 175
+  s_121fecfa2c84ed::t_9cff6d8f978f38 70-73,75-81,274,330,459,479,485-486,498,584-585,631-656,664,678,684-691,697,701-704,723,728-740,772
+  s_121fecfa2c84ed::t_4fd8cd1ce7f7df 270,314,337,468,478,481-482,512-523,564,581-582,619-630,827,829-830
+  s_121fecfa2c84ed::t_be1f1a98c408ba 281-282,284-290
+  s_121fecfa2c84ed::t_175f52debc7499 448,460,565,575,779-780,822-823
+  s_121fecfa2c84ed::t_f64961e2ee5b63 27,44-58,131,176-177,204-214,236-241,277,387-413,416-417,432,435-437
+  s_121fecfa2c84ed::t_736078975aa720 163-168,172-173,275,477
+  s_121fecfa2c84ed::t_c97d30dc60a7c4 331-333
+  s_121fecfa2c84ed::t_85c03569a54143 6,10,74,93-98,178,182,310-313,315,320
+  s_121fecfa2c84ed::t_852d7d65702678 23,130,134-143,351-354,593-599
+  s_121fecfa2c84ed::t_bbc5fa74603f24 428-429
+  s_121fecfa2c84ed::t_d829665b4b2bcf 133,426-427,430
+  s_121fecfa2c84ed::t_d9f84ff93680e8 600
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3-4,17,19-20,27,29,268-613
+  s_121fecfa2c84ed::t_f9267968d98c66 614-615
+megatron/core/pipeline_parallel/dt_async_forward.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-293
+megatron/core/transformer/dspark/packed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-514
+megatron/core/transformer/dspark/csa_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-84
+megatron/core/optimizer/distrib_optimizer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1075,1097-1102,1356,1366-1368,1474,1496-1497,1794,1902-1903
+megatron/core/models/common/embeddings/yarn_rotary_pos_embedding.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 146,214
+tests/unit_tests/transformer/moe/test_moe_scheduler.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 20,569-570,669-819,894-967
+  s_121fecfa2c84ed::t_ca966aea55f3f1 2,14-17
+tests/unit_tests/transformer/test_dspark_max_vl_migration.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-242
+docs/source/api-guide/fused_moe_backward_dy_offload.md
+  s_121fecfa2c84ed::t_98fc6a22a4212d 10,18-19,42,50-75,94-95,102,106-116,120-125,141-160,166-173,184-188,193-196,200-210
+docs/moe_scheduler_ultraep.md
+  s_121fecfa2c84ed::t_98fc6a22a4212d 54-66,108-134
+tests/test_dt_async_forward_timeout.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-86
+tests/unit_tests/models/test_gpt_model_terminal_metadata_sideband.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 21
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1509-1510,1692-1693,1706-1710,1724-1728,1734-1735
+tests/unit_tests/models/test_frame_cp_host_metadata.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 210-254
+tests/unit_tests/transformer/moe/test_dspark_router_metric_counts.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-131
+tests/unit_tests/transformer/moe/test_padded_synthetic_gmv.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 8-9,17-18,67-71,85-86,89,97-98,101-102,114,134,162-179,246-381,450,588,598,614,624-701,719-720,734,758
+megatron/core/distributed/distributed_data_parallel.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 157-163
+.aci.yml
+  s_121fecfa2c84ed::t_98fc6a22a4212d 18
+tests/unit_tests/transformer/test_dspark_sparse_metadata_dispatch.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-85
+tests/unit_tests/transformer/test_dspark_grouped_cp_config.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-419
+megatron/training/training.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1406-1410,1453,1459-1460,1576-1577,1635-1636,2961-2963
+  s_121fecfa2c84ed::t_6e58af545ce31b 2327
+  s_121fecfa2c84ed::t_fef50db266dc5f 13,15-16,19,22,25,32-33,38-45,47,53,55,66-72,74,89-93,95-115,117,119-127,133-135,138,209,1203,1784,2225,2964,3413-3414
+tests/unit_tests/transformer/moe/test_ultraep_mxfp8_cache.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-127
+aci_pipeline/config.yaml
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3-5,7,9,26-73,79-86,93,114-116,118-146,148-160,163-173,195-205,211,214-217,253-254,257,267,275,277,284-287,303-412,447-448,462,466-472,484,494-498,503,519,533,536-540,564-573,577-592,599,601-608,614-617,625-692,695-697,699-703,705,726,736-738,746,755,757-777
+tests/unit_tests/transformer/test_dspark_target_residual_mean.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-146
+tests/unit_tests/models/test_gpt_model_aux_scale_sideband.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1,4,7,13-14,31,104-164
+megatron/core/transformer/dspark/sampling.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-127
+megatron/core/transformer/moe/moe_scheduler_shadow.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 17,294
+megatron/core/transformer/moe/moe_utils.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3,6,234-237,397-475,1036-1044,1091-1114,1117-1126,1146-1150,1190-1193,1197-1198,1284-1286,1302-1305,1419-1448,1465-1468,1471,1535-1538,1543-1545,1581-1582,1617-1625,1627-1634,1644-1647
+tests/unit_tests/transformer/test_dspark_dt_multimodal_positions.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-145
+megatron/core/transformer/moe/lingep/weight_compute_order.py
+  s_121fecfa2c84ed::t_29c4c1c4ffc137 1-14
+tests/unit_tests/test_dspark_random_init_router.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-264
+megatron/core/transformer/moe/moe_layer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1440,1490,1493,1495-1520,1522,1524-1567,1574-1599,1601-1612,1616,1618-1619,1621-1623,1625,1690-1697,1699-1705,1722-1726,1729-1753,1755-1760,1762,1764-1769,1771,1778
+  s_121fecfa2c84ed::t_f64961e2ee5b63 1774-1777
+  s_121fecfa2c84ed::t_08500185b8fb29 3-4,12,15-16,18-20,33-40,47-52
+  s_121fecfa2c84ed::t_84f8946f758dd4 1491-1492,1494,1568-1569,1600,1613-1614,1706-1710,1712-1719,1754,1761
+  s_121fecfa2c84ed::t_d829665b4b2bcf 1570-1573
+  s_121fecfa2c84ed::t_9cff6d8f978f38 1152-1153,1167-1168,1220-1221,1345-1346
+megatron/core/models/common/embeddings/rotary_pos_embedding.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 168,369
+megatron/training/yaml_arguments.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 419,451
+  s_121fecfa2c84ed::t_74ee0d6d896265 424-428
+  s_121fecfa2c84ed::t_41b1026ea322d3 422
+  s_121fecfa2c84ed::t_edc5b513159d3d 423
+tests/unit_tests/transformer/test_dspark_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-344
+megatron/core/transformer/dspark/csa_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-282
+tests/conftest.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-8
+tests/unit_tests/transformer/test_dspark_dt_checkpoint_contract.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-90
+megatron/core/transformer/moe/token_dispatcher.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1405-1407
+tests/unit_tests/extensions/test_dsa_sparse_backward.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 97-98,103,146-149
+tests/unit_tests/transformer/test_dspark_sampling.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-118
+megatron/core/transformer/dspark/mla_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-338
+megatron/core/distributed/dt_pool_server.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-149
+megatron/core/transformer/moe/ultraep_mxfp8_cache.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-109
+tests/unit_tests/transformer/test_dspark_attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-221
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 98-99,374
+megatron/core/models/gpt/gpt_layer_specs.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 5,15-18,748-834
+megatron/core/pipeline_parallel/packet_communication.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 285,292,381-385
+megatron/core/distributed/dt_repartition.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-578
+megatron/core/transformer/dspark/zigzag_cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-64
+megatron/core/transformer/moe/ultraep_overlap.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 15-16,23
+  s_121fecfa2c84ed::t_8b9e09ee853748 139-140
+  s_121fecfa2c84ed::t_4fd8cd1ce7f7df 107-116,129
+megatron/training/arguments.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 18,1458-1462,1464,1466-1468,1470,1566,1570-1618,1630,1632,1635,1641,1671-1673,2052-2054,2063-2251,3032-3043,4242-4244,4334-4335,4350-4351,4442-4444,4446,4448-4454,4487-4488
+  s_121fecfa2c84ed::t_41b1026ea322d3 4354-4355
+  s_121fecfa2c84ed::t_edc5b513159d3d 4356-4357
+tests/unit_tests/fusions/test_multi_rope_cat_fusion.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 89-112,647-648
+megatron/core/pipeline_parallel/schedules.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 746,748-750,761-771,821-823,826-827,1428-1430,1439,1444-1448,1457-1458,1468,1478,1682-1685,1928-1937,4974-5000
+  s_121fecfa2c84ed::t_ff92d771fd4435 5001
+megatron/core/profiling.py
+  s_121fecfa2c84ed::t_9cff6d8f978f38 204-205
+tests/unit_tests/pipeline_parallel/test_dt_continuous_boundaries_cpu.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-140
+megatron/core/transformer/moe/moe_scheduler.py
+  s_121fecfa2c84ed::t_b520ceee0023f2 804,808-809,866
+  s_121fecfa2c84ed::t_d829665b4b2bcf 805-807,810-814,848-851
+  s_121fecfa2c84ed::t_74ee0d6d896265 55-56,281-282
+  s_121fecfa2c84ed::t_592fc3671151d6 34-37,84,832,841-847
+  s_121fecfa2c84ed::t_f64961e2ee5b63 81-82,85-86
+  s_121fecfa2c84ed::t_c97d30dc60a7c4 331
+  s_121fecfa2c84ed::t_2d931ff65e071c 23
+tests/unit_tests/transformer/conftest.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-10
+megatron/core/distributed/dt_feature_pool.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-326
+tests/unit_tests/transformer/moe/test_routers.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 126-163,1079-1094
+  s_121fecfa2c84ed::t_933aee963b5805 125,1095
+tests/unit_tests/transformer/test_dspark_csa.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-131
+megatron/core/transformer/transformer_config.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 39-40,94-331,571-582,1003-1005,1014-1015,1020-1027,1063,1115-1116,1546-1547,1729-1730,1932-1933,1935-1938,1940,1958-1967,1971-1974,2101-2127,2202-2426,2583-2591,2964-2965,2972-2973,2976-2979,3077-3083,3188-3194,3221-3231,3257-3259,3261-3262,3372-3377,3449-3454,3695-3696,3701-3744,3936-3940,3942,3948,3960
+  s_121fecfa2c84ed::t_e51cb32d9428e3 3256
+  s_121fecfa2c84ed::t_8ed53483b66224 1747-1749,3272-3274
+  s_121fecfa2c84ed::t_c3e591137da7f9 1744-1746,2189-2195
+  s_121fecfa2c84ed::t_c54b36ed391294 13-19,32,1731,2128
+megatron/core/transformer/dspark_prediction.py
+  s_121fecfa2c84ed::t_f64961e2ee5b63 2433
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-2432,2434-3019
+tests/unit_tests/models/test_gpt_model_position_attention_sideband.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 32
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 8-46
+megatron/core/distributed/finalize_model_grads.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 14-19,207-210,215,224-225,227,349,482,521-540,593,597-605,643-650
+tests/unit_tests/pipeline_parallel/test_packet_communication.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 42,45-52
+tests/unit_tests/transformer/test_dspark_tiled_l1.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-145
+tests/unit_tests/transformer/moe/test_draft_layer_count.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-69
+tests/unit_tests/transformer/test_dspark_cp_distributed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-140
+tests/test_dsa_determinism.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 244,248-251,253,272,278-282,295-309,343-368,429-432,449,467-468,488-490,494-583,801-803,811-830,1153-1248,1271-1280,1282-1285,1288-1289,1291,1296-1297,1299-1300,1304-1306,1309-1320,1322,1330,1337-1340,1679
+tests/unit_tests/transformer/test_dspark_target_attn_input.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-212
+tests/unit_tests/transformer/test_dspark_teacher_zigzag_distributed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-347
+tests/unit_tests/transformer/moe/test_moe_scheduler_lingep.py
+  s_121fecfa2c84ed::t_9ae82e995571ae 1249
+  s_121fecfa2c84ed::t_8b9e09ee853748 358-359
+  s_121fecfa2c84ed::t_08500185b8fb29 270-273
+  s_121fecfa2c84ed::t_b61c60bab9463b 1227,1240-1248,1250
+  s_121fecfa2c84ed::t_94098df9244f19 82-97,311-312,356
+  s_121fecfa2c84ed::t_cb0bbfc4b5fb73 105-130
+  s_121fecfa2c84ed::t_c97d30dc60a7c4 131,133,138-139,597,605-673
+  s_121fecfa2c84ed::t_d585141cfc97c8 350
+  s_121fecfa2c84ed::t_f47d61f8d00270 899-928
+  s_121fecfa2c84ed::t_6de7a9b81f959a 98-99
+  s_121fecfa2c84ed::t_cac1176e963fec 674-675
+  s_121fecfa2c84ed::t_ef7cf95189168d 1251-1252
+megatron/core/optimizer/__init__.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 309-312,321,347,372-378
+  s_121fecfa2c84ed::t_da291bce499f4a 11,32-33,36-43,46-47
+megatron/core/transformer/dspark/attention.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-538
+tests/features/freeze_main_model_for_mtp.yaml
+  s_121fecfa2c84ed::t_98fc6a22a4212d 9
+tests/unit_tests/test_dspark_zero_init_expert_bias.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-136
+tests/unit_tests/transformer/test_dspark_attnres_confidence.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-305
+megatron/core/distributed/dt_store.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-397
+megatron/training/dspark_dt.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-2025
+tests/unit_tests/transformer/test_dspark_output_compaction.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-180
+aci_pipeline/gpu_scheduler.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 22,48,52,245,273,275-276,278,281-291,300-302,306-345,348-353,401,452,464-465,479-484,508-517,519,526,544-545,553,744-760,771,800-801
+megatron/core/extensions/sparse_attention/dsa_kernels.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 25-37,55-59,96-98
+megatron/core/models/common/language_module/language_module.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 94-97,153-160,166-168,188,198-199
+megatron/training/utils.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 466-474,505,553
+tests/unit_tests/fusions/test_mla_yarn_rope_apply.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 3-4,463-478
+tests/unit_tests/extensions/test_dsa_backward_layout.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 11,40,388-422,903-907,939,942
+tests/unit_tests/transformer/moe/test_fused_moe_backward_dy_offload_config.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 17,35,48-50,58,67-75,80-81,86,94-99,105-106,128,134-135,142-147,151,161-166,173,175-178,189
+megatron/core/distributed/dt_prefetch.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-152
+tests/unit_tests/transformer/test_dspark_lk_loss.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-165
+megatron/core/transformer/dspark/ultraep.py
+  s_121fecfa2c84ed::t_f64961e2ee5b63 68-72
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-7,13-36,38-67
+  s_121fecfa2c84ed::t_4fd8cd1ce7f7df 8-12,37
+megatron/core/transformer/transformer_layer.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 43-50,481-487,701-703,705,841-844,931,1015,1065-1083,1091-1094,1430-1433,1808-1809,1932,1944-1962
+aci_pipeline/run_cmd.sh
+  s_121fecfa2c84ed::t_98fc6a22a4212d 47-48
+megatron/core/distributed/dt_gpu_direct.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-456
+tests/unit_tests/transformer/moe/test_deepep_capacity.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 19,55-58,62,94-137,165-171,174,177-201,261-263
+tests/unit_tests/transformer/test_dspark_fp8.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-55
+megatron/core/transformer/moe/README.md
+  s_121fecfa2c84ed::t_98fc6a22a4212d 542,570-626
+tests/unit_tests/transformer/test_draft_freeze_config.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-110
+megatron/core/transformer/dspark/csa_fixed.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-80
+megatron/core/distributed/dt_transport.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-308
+megatron/core/transformer/dspark/tiled_l1.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-206
+tests/test_dsa_padding_mask.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 9,65,100,156,162,237,301,304,322-323,330-331,338-342,373-377,380,389-390,399-403,409-410
+tests/unit_tests/pipeline_parallel/test_bootstrap_warmup_sideband_cpu.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 123-125,131-132,145-147,159,161,203,206-207,228,230,235,418-423,425,427-430
+tests/unit_tests/transformer/test_dspark_swa_kernel.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-274
+megatron/core/transformer/dspark/cp.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-818
+tests/unit_tests/transformer/test_dspark_cp_sparse_metadata.py
+  s_121fecfa2c84ed::t_98fc6a22a4212d 1-228
+tests/unit_tests/transformer/moe/test_lingep_blockwise_grouped_linear.py
+  s_121fecfa2c84ed::t_70b7a23b61653d 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4bdb680196ee5008cd4526b2ebe42c1e7ba91434",
+  "prompts": {},
+  "sessions": {
+    "s_121fecfa2c84ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232fa-8e2c-7150-a452-b9adc1e210ec",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "范坤 <fankun@U-Q0542J2D-0225.local>"
+    }
+  }
+}

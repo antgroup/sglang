@@ -1,0 +1,49 @@
+python/sglang/launch_server.py
+  s_efcbbe869d6614::t_20b0dceb6923e8 8-20,53-55,70-72,89-98,118-128
+python/sglang/srt/entrypoints/http_server.py
+  s_efcbbe869d6614::t_fd6a10a3edc808 223,336-345,3155-3159,3169-3172,3303-3304,3329-3336,3397-3440,3806,3846,3879-3897,4172-4174,4339,4387-4389
+python/sglang/srt/entrypoints/multi_worker_server.py
+  s_efcbbe869d6614::t_37d2eedf8c9350 7,17-20,60,67-92
+python/sglang/srt/mem_cache/pool_host/common.py
+  s_efcbbe869d6614::t_e0ea5c538b2204 8,210-213,227-228,241-244,253-285,288-320,326-332,341-355,625-630
+python/sglang/srt/mem_cache/pool_host/shared_host_prealloc.py
+  s_efcbbe869d6614::t_e3340578c8e5b9 1-244
+python/sglang/srt/mem_cache/pool_host/shared_layer_shm.py
+  s_efcbbe869d6614::t_913ae6a68294fd 635-636,650,652-684,959-1015,1026-1027,1051-1056,1102-1107,1174-1177,1179-1182,1184,1233-1234,1239-1240
+python/sglang/srt/model_loader/fast_moe_loader.cpp
+  s_efcbbe869d6614::t_c768bf23b0e62b 1-155
+python/sglang/srt/model_loader/fast_moe_loader.py
+  s_efcbbe869d6614::t_e5d302b50a738a 1-440
+python/sglang/srt/utils/compile_cache.py
+  s_efcbbe869d6614::t_717d9b3ce2e74e 1013-1043,1045-1056
+python/sglang/srt/utils/fast_prefill.py
+  s_efcbbe869d6614::t_6c4344d97a0ec2 1-60
+test/registered/unit/disaggregation/test_mooncake_transfer_batching.py
+  s_efcbbe869d6614::t_5033aec366b14d 761-845
+test/registered/unit/mem_cache/test_hicache_host_register.py
+  s_efcbbe869d6614::t_e272939d951cd0 628-689
+test/registered/unit/mem_cache/test_shared_host_prealloc.py
+  s_efcbbe869d6614::t_eef2d4df35ba7d 1-340
+test/registered/unit/model_loader/test_fast_moe_loader.py
+  s_efcbbe869d6614::t_e643772c5625a8 1-427
+test/registered/unit/utils/test_compile_cache.py
+  s_efcbbe869d6614::t_a4e2355c568286 1154-1206
+test/registered/unit/utils/test_compile_cache_startup_logging.py
+  s_efcbbe869d6614::t_210fd38283c1e0 106,153,167-171,185-202,204-305,345-354,375-391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2d1248b6d14d4b61c81e904769468eb6776f46a0",
+  "prompts": {},
+  "sessions": {
+    "s_efcbbe869d6614": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2315c-991b-7ea1-b64f-c9a0028d24b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "归夏 <yanfeng.jyf@antgroup.com>"
+    }
+  }
+}

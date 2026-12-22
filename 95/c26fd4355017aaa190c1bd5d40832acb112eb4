@@ -1,0 +1,41 @@
+python/sglang/srt/multimodal/media_artifacts/base.py
+  s_be4af498711e82::t_20bb8b4380aa04 39,53-56,416-461,463-466,468,473-474,477,498-499,501-508,609-610,612-613,621,638-640,651,677-680,682-683
+test/registered/unit/multimodal/test_media_artifact_processor.py
+  s_be4af498711e82::t_20bb8b4380aa04 11-15,115-219,424-500
+  s_be4af498711e82::t_43dc2a1e50492e 501
+python/sglang/srt/multimodal/cache/__init__.py
+  s_be4af498711e82::t_20bb8b4380aa04 18,29
+python/sglang/srt/multimodal/cache/preprocess_cache.py
+  s_be4af498711e82::t_20bb8b4380aa04 60-67,352-353,360-366,370-382,412-416,467-472,474-478
+test/registered/unit/multimodal/test_preprocess_cache.py
+  s_be4af498711e82::t_20bb8b4380aa04 407-428
+test/registered/unit/disaggregation/test_decode_queue_cleanup.py
+  s_60212b924e20fc::t_856ae39048ba1a 10,85-88,90-91,95-138,140-152,158-201,203-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "95c26fd4355017aaa190c1bd5d40832acb112eb4",
+  "prompts": {},
+  "sessions": {
+    "s_60212b924e20fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fdc-896f-7021-8b8f-9eb7aae465ee",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    },
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20bb8b4380aa04": 67
+  }
+}

@@ -1,0 +1,30 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/mhc_post_combine_norm.cuh
+  h_0eaad948cda463 238,280
+python/sglang/kernels/ops/communication/cp_prefill_symm.py
+  h_0eaad948cda463 60-64
+python/sglang/kernels/ops/layernorm/mhc_post_combine.py
+  h_0eaad948cda463 40-41,44,46,48-52,57,59,61-63,65,67,70
+python/sglang/srt/layers/communication/cp_prefill_symm.py
+  h_0eaad948cda463 751-753
+python/sglang/srt/mem_cache/hybrid_cache/dsv4_l3_read_dedup.py
+  h_0eaad948cda463 8,24-33,36,42,45-54,58,137-145
+python/sglang/srt/mem_cache/hybrid_cache/hybrid_cache_controller.py
+  h_0eaad948cda463 578-579,2039,2082
+python/sglang/srt/models/deepseek_v4_cp_prefill.py
+  h_0eaad948cda463 793
+test/registered/unit/mem_cache/test_dsv4_mooncake_read_dedup.py
+  h_0eaad948cda463 195-213,220
+test/registered/unit/models/test_lane4_cp_prefill.py
+  h_0eaad948cda463 212-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1fb00a3233675a3f0c56db43a15b6bc6b7f2f9c6",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+megatron/core/models/vision/qwen3_vit_model.py
+  s_15f4fb425c9eb6::t_b5ce82210030b1 593-594,600-605,779,818,825,915
+megatron/core/fusions/vision_rope_pad.py
+  s_15f4fb425c9eb6::t_a25e0410447bbc 174
+  s_15f4fb425c9eb6::t_b512a52cf7f72c 18,40-43,45-47,155-156
+  s_15f4fb425c9eb6::t_0c7a264ba1c760 3,35,49,73,76-78,95,126-129
+  s_15f4fb425c9eb6::t_8d35a44b02c1bf 191
+  s_15f4fb425c9eb6::t_8899dbaab44540 165
+  s_15f4fb425c9eb6::t_a839c0d269e2a0 36,74-75,96-97,117,130-134,137,141,143,152-153,162,164,166-167,178-179,182,189-190,192,195-197
+  s_15f4fb425c9eb6::t_3e4ef7783fa041 125,168-171,180
+  s_15f4fb425c9eb6::t_ce8b18e2cd3bad 4
+tests/unit_tests/models/test_vision_rope_pad.py
+  s_15f4fb425c9eb6::t_911bacc725298b 189-196
+  s_15f4fb425c9eb6::t_5697a3b33a0a6b 169,172,180,183,208-210,219,222
+  s_15f4fb425c9eb6::t_71be42474d927c 32,61-63
+  s_15f4fb425c9eb6::t_4004d9a84dee1d 19-24,26,33,59,74,181,225,238
+  s_15f4fb425c9eb6::t_57088df72c9705 15-18,72,77,138-140,143-145,147-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "121040362ee1d5e058f03dd1e3ca83b1f87415b8",
+  "prompts": {},
+  "sessions": {
+    "s_15f4fb425c9eb6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0be3a-bc5a-7a91-9ad4-ff2a7bea2ad9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_0c7a264ba1c760": 25,
+    "t_3e4ef7783fa041": 25,
+    "t_4004d9a84dee1d": 48,
+    "t_5697a3b33a0a6b": 25,
+    "t_57088df72c9705": 25,
+    "t_71be42474d927c": 25,
+    "t_8899dbaab44540": 21,
+    "t_8d35a44b02c1bf": 25,
+    "t_908355aadae4ec": 40,
+    "t_911bacc725298b": 25,
+    "t_a25e0410447bbc": 39,
+    "t_a839c0d269e2a0": 21,
+    "t_b512a52cf7f72c": 44,
+    "t_b5ce82210030b1": 21,
+    "t_ce1aa36fe26c4d": 40,
+    "t_ce8b18e2cd3bad": 48,
+    "t_dd1f3a859cced6": 40
+  }
+}

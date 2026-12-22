@@ -1,0 +1,36 @@
+megatron/training/arguments.py
+  s_8862fe82d2db54::t_907a8f8e249fb1 3878-3880
+  s_8862fe82d2db54::t_58c040ebbd49cc 3877
+megatron/core/transformer/transformer_config.py
+  s_8862fe82d2db54::t_907a8f8e249fb1 706-708,2561-2566
+  s_8862fe82d2db54::t_b01037b136029a 2567
+tests/standalone/tiny_moe_ep4_ab.py
+  s_8862fe82d2db54::t_b4a8c0d0197059 1-100,102,104-114,116,120-138,141-165,168,170-184,186-192,194-197,200-226,229-315,318,320,322-327
+  s_8862fe82d2db54::t_287ac11e443b9f 101,103,115,117-119,139-140,166-167,169,185,193,198-199,227-228,316-317,319,321
+tests/standalone/test_mok_backend_cpu.py
+  s_8862fe82d2db54::t_d0f22b3bfcf732 1-2,4-48,52-54,60-64,68-105
+  s_8862fe82d2db54::t_287ac11e443b9f 3,49-51,55-59,65-67
+megatron/core/transformer/moe/moe_layer.py
+  s_8862fe82d2db54::t_907a8f8e249fb1 557-558,565-569,1119-1120,1706-1711,1800-1801
+  s_8862fe82d2db54::t_287ac11e443b9f 556,559-564
+megatron/core/transformer/moe/mok_backend.py
+  s_8862fe82d2db54::t_907a8f8e249fb1 1-2,4-27,30-50,57-60,65,67-71,73-80,83-104,110
+  s_8862fe82d2db54::t_287ac11e443b9f 3,28-29,51-56,61-64,66
+  s_8862fe82d2db54::t_d0f22b3bfcf732 72,81-82,105-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d0e964b02d1031a31576a21a96a7090d4af37c3a",
+  "prompts": {},
+  "sessions": {
+    "s_8862fe82d2db54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20b6c-c849-7160-b8d1-f545d074d8b8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "boer <wangerji.wej@antgroup.com>"
+    }
+  }
+}

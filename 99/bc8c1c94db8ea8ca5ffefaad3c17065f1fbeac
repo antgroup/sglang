@@ -1,0 +1,44 @@
+python/sglang/srt/entrypoints/http_server.py
+  h_623190b123231f 957-959
+python/sglang/srt/entrypoints/openai/chat_encoding_adapters.py
+  h_623190b123231f 434-435,449,520
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_623190b123231f 761
+python/sglang/srt/entrypoints/openai/serving_deepseek_recipe.py
+  h_623190b123231f 81,85
+python/sglang/srt/function_call/deepseekv32_detector.py
+  h_623190b123231f 171-172
+python/sglang/srt/managers/long_prompt_tokenizer.py
+  h_623190b123231f 1-269
+python/sglang/srt/managers/tokenizer_manager.py
+  h_623190b123231f 168,759-760,989,995-1021,1601-1606,1608-1611,4143-4159,4161-4207,4209-4247,4249-4250,4252-4253,4255-4260,4263-4265,4268-4305,4308-4328,4331-4344,4352-4375,4377-4389,4396-4400,4402,4405-4456,4458-4462,4464-4470,4472-4477,4480-4485,4487-4490,4492,4494-4542
+python/sglang/srt/parser/deepseek_recipe_renderer.py
+  h_623190b123231f 13-14,43-47,190-205,208-210,212-218,250-256,260-264,271-333,422-427,429-436
+test/registered/unit/entrypoints/openai/test_serving_deepseek_recipe.py
+  h_623190b123231f 50
+test/registered/unit/entrypoints/openai/utils.py
+  h_623190b123231f 57
+test/registered/unit/entrypoints/test_server_info.py
+  h_623190b123231f 131-132,157-158
+test/registered/unit/function_call/test_deepseekv32_detector.py
+  h_623190b123231f 3,8,12,424-470
+test/registered/unit/function_call/test_deepseekv41_detector.py
+  h_623190b123231f 232-270
+test/registered/unit/managers/test_long_prompt_tokenizer.py
+  h_623190b123231f 1-286
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  h_623190b123231f 3608-3679
+test/registered/unit/parser/test_deepseek_recipe_renderer.py
+  h_623190b123231f 2,262-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "99bc8c1c94db8ea8ca5ffefaad3c17065f1fbeac",
+  "prompts": {},
+  "humans": {
+    "h_623190b123231f": {
+      "author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}
