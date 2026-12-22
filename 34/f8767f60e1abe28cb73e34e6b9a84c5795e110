@@ -1,0 +1,25 @@
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_6f64f89b303587::t_ab328e78902d46 462-464
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_6f64f89b303587::t_54bb832166a41d 36
+  s_6f64f89b303587::t_6d5b2169ef60c4 37-39,47
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_6f64f89b303587::t_6d5b2169ef60c4 4838-4839,4876
+  s_6f64f89b303587::t_ab328e78902d46 4859
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "34f8767f60e1abe28cb73e34e6b9a84c5795e110",
+  "prompts": {},
+  "sessions": {
+    "s_6f64f89b303587": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7fc-9ddc-7af1-8764-420d3aaefc82",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+tests/unit_tests/transformer/moe/test_deepep_overlap.py
+  s_65b01b634cb143::t_c783748ff25e69 153-157
+  s_65b01b634cb143::t_918fc915191115 135-139,141-144
+tests/unit_tests/transformer/moe/test_fused_moe_backward_x_offload_config.py
+  s_65b01b634cb143::t_c783748ff25e69 91-98,101
+tests/unit_tests/transformer/moe/test_fused_moe_expert_token_chunk.py
+  s_65b01b634cb143::t_c783748ff25e69 631-635,718-722,989-992
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eab87a67f5b388fae3a490277a4a3c43c2434b76",
+  "prompts": {},
+  "sessions": {
+    "s_65b01b634cb143": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ca06-31e5-7e62-9bea-140fb0bcb3cf",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

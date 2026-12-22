@@ -1,0 +1,29 @@
+python/sglang/srt/distributed/parallel_state.py
+  s_81d3cac4eb0df0::t_eaa02514b6f533 476
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_81d3cac4eb0df0::t_a8219f03eb72ab 308-315,318,347,355
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_81d3cac4eb0df0::t_eaa02514b6f533 289,328-333
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_81d3cac4eb0df0::t_eaa02514b6f533 2157-2164,2574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a1b09681a9b7f8504a6031974322ddb04efe6dee",
+  "prompts": {},
+  "sessions": {
+    "s_81d3cac4eb0df0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f71-d34a-7010-8185-01f4c0efc35f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a8219f03eb72ab": 3,
+    "t_eaa02514b6f533": 3
+  }
+}

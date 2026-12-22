@@ -1,0 +1,48 @@
+dockerfile/Dockerfile.x86_64
+  s_5914e55bf33101::t_1f53da85eaea47 1-49,51-115,117-118,120-121,123-129,132-139,142,144,148-151,153-158,161-163,178-209,214-223,225,228-230
+  s_5914e55bf33101::t_5f10127863a1b4 50,116,119,122,130-131,140-141,143,145-147,152,159-160,164-177,210-213,224,226-227
+components/atorch/dev/scripts/update_atorch_auto_detect.sh
+  s_5914e55bf33101::t_d0fb3bc3fe4b2d 1-10
+components/atorch/dev/scripts/README.update_atorch.md
+  s_5914e55bf33101::t_c7c38b37462709 1-66
+  s_5914e55bf33101::t_7839235df52e93 67-74
+components/atorch/dev/scripts/update_atorch_rebuild_ops.sh
+  s_5914e55bf33101::t_d0fb3bc3fe4b2d 1-8
+dockerfile/MERGED_REPOSITORY_GUIDE.md
+  s_5914e55bf33101::t_1eef29da8ad918 204-207
+  s_5914e55bf33101::t_6a51871ee9f378 79-197
+  s_5914e55bf33101::t_f0a0005a5f3009 1-78,198-203
+components/atorch/dev/scripts/test_update_atorch.py
+  s_5914e55bf33101::t_c7c38b37462709 1-5,8-38,51-68
+  s_5914e55bf33101::t_4cda01b44b9ffd 6-7,39-49
+  s_5914e55bf33101::t_621ad238dab8ab 50
+components/atorch/dev/scripts/update_atorch_only_python.sh
+  s_5914e55bf33101::t_d0fb3bc3fe4b2d 1-10
+components/atorch/dev/scripts/_update_atorch.py
+  s_5914e55bf33101::t_d0fb3bc3fe4b2d 1-88,98-300
+  s_5914e55bf33101::t_4cda01b44b9ffd 89-97
+components/antmmf/tools/envs/upload_image_merged.py
+  s_5914e55bf33101::t_585e29c0cca7a1 1-170
+dockerfile/pin_commits.yaml
+  s_5914e55bf33101::t_d52cd64c345398 1-4
+dockerfile/pipeline-validation.json
+  s_5914e55bf33101::t_86c063c0c6b92f 1-11
+dockerfile/pipeline.merged-x86.yml
+  s_5914e55bf33101::t_3263c2d300480e 1-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e5404a338a2b08cf8223028b4b40970ec6f0c4e7",
+  "prompts": {},
+  "sessions": {
+    "s_5914e55bf33101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af1-c00f-7dd2-8036-ffcef4609d3c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "duck7216 <chengkun.dck@antgroup.com>"
+    }
+  }
+}

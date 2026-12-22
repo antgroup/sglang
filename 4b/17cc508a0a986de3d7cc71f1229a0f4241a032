@@ -1,0 +1,53 @@
+python/sglang/srt/environ.py
+  s_a7b02fa4e9c48e::t_bc7ad614575652 579
+python/sglang/srt/managers/io_struct.py
+  s_a7b02fa4e9c48e::t_bdeb59851de2fc 2225-2231
+python/sglang/srt/managers/load_snapshot.py
+  s_a7b02fa4e9c48e::t_81231ab8e1f727 208
+python/sglang/srt/managers/schedule_batch.py
+  s_a7b02fa4e9c48e::t_0de3c7e7e69e32 1047
+python/sglang/srt/managers/scheduler.py
+  s_a7b02fa4e9c48e::t_f33ab22b8bbd85 130,1582,3493-3498,3524-3526,3538-3539,3555-3566,3568-3573,3583-3585,5236-5246
+python/sglang/srt/managers/scheduler_components/load_inquirer.py
+  s_a7b02fa4e9c48e::t_834ec3392ba9e2 124-133,227
+python/sglang/srt/managers/tokenizer_control_mixin.py
+  s_a7b02fa4e9c48e::t_489da91e76ca86 30,1417-1427
+python/sglang/srt/mem_cache/mamba_radix_cache.py
+  s_a7b02fa4e9c48e::t_9feb0a7d4c62d1 1360-1361
+python/sglang/srt/mem_cache/unified_cache/components/full_component.py
+  s_a7b02fa4e9c48e::t_f365acdacafed2 188-194
+python/sglang/srt/mem_cache/unified_cache/components/mamba_component.py
+  s_a7b02fa4e9c48e::t_f7caf7edb46563 364,366,372-380,398,411,427-429
+python/sglang/srt/mem_cache/unified_cache/components/tree_component.py
+  s_a7b02fa4e9c48e::t_523fbeaa7ac1aa 226-228,249-250
+python/sglang/srt/mem_cache/unified_cache/session_ref_tracker.py
+  s_a7b02fa4e9c48e::t_8ee5aed79fb592 13-17,50-51,61,84-86,90-109,129-153,162-164,166-167,172-174
+python/sglang/srt/mem_cache/unified_cache/unified_tree_core.py
+  s_a7b02fa4e9c48e::t_77226539b894c4 118-119,237-241,247,253-255,759,828,1074-1075,1193,1201-1202
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_a7b02fa4e9c48e::t_97a87801920daf 750-751
+test/registered/unit/managers/test_pp_micro_batch.py
+  s_a7b02fa4e9c48e::t_41a9c5f2c9c37f 308-322
+test/registered/unit/mem_cache/test_mamba_unittest.py
+  s_a7b02fa4e9c48e::t_73011f25729ac7 445-457
+test/registered/unit/mem_cache/test_session_unified_radix_cache.py
+  s_a7b02fa4e9c48e::t_50c883687a330b 156,171-172,221-255
+test/registered/unit/mem_cache/test_unified_radix_cache_unittest.py
+  s_a7b02fa4e9c48e::t_df61449f6b5798 345,475,1270-1315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4b17cc508a0a986de3d7cc71f1229a0f4241a032",
+  "prompts": {},
+  "sessions": {
+    "s_a7b02fa4e9c48e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19aef-96a4-7041-a0ef-4fa0badb52f6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "hujiakai.hjk <hujiakai.hjk@antgroup.com>"
+    }
+  }
+}

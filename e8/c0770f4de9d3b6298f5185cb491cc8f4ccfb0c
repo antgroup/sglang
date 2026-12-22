@@ -1,0 +1,40 @@
+python/sglang/kernels/jit/csrc/attention/qsa_decode_select.cuh
+  s_7a64d91f26e78a::t_9b6cc1466d0e65 1-370
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_71d1d0ce20f847 1646
+python/sglang/srt/layers/attention/ling/qsa_dcp.py
+  s_7a64d91f26e78a::t_71d1d0ce20f847 395,410-411,413-419
+python/sglang/srt/layers/attention/ling/qsa_dcp_kernels.py
+  s_7a64d91f26e78a::t_4a7ac0afd88bbe 5-6,90-91,95-96,115-117
+  s_7a64d91f26e78a::t_01b43a79250df9 92-94
+  s_7a64d91f26e78a::t_71d1d0ce20f847 11-12,78-89,121-128
+  s_7a64d91f26e78a::t_770e0b5172c103 99-101,112-114,118-120
+  s_7a64d91f26e78a::t_7403d983cad06d 97-98
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_7a64d91f26e78a::t_71d1d0ce20f847 415
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_7a64d91f26e78a::t_01b43a79250df9 923-925
+  s_7a64d91f26e78a::t_dd2fd0e204d380 926,933,935,954
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e8c0770f4de9d3b6298f5185cb491cc8f4ccfb0c",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4a7ac0afd88bbe": 892,
+    "t_71d1d0ce20f847": 892,
+    "t_770e0b5172c103": 892,
+    "t_dd2fd0e204d380": 892
+  }
+}

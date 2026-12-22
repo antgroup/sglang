@@ -1,0 +1,33 @@
+examples/ling_csa/README.md
+  s_c60274260fcfce::t_fb33103f8b288e 29,31-37
+examples/ling_csa/check_kda_tail.py
+  s_c60274260fcfce::t_6f809e71913049 18-26,58-59,61-62,78-87
+examples/ling_csa/launch_maxvl.sh
+  s_c60274260fcfce::t_2e40453ec4f36f 126
+python/sglang/srt/environ.py
+  s_c60274260fcfce::t_e9714cd3871fa9 1664
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_c60274260fcfce::t_e7a195b91dd403 501
+python/sglang/srt/layers/attention/ling/kda_tail_graph.py
+  s_c60274260fcfce::t_fcdb516fd1be33 14,18,87,119,121-122,133-135,208-247
+python/sglang/srt/models/bailing_moe_v3.py
+  s_c60274260fcfce::t_76e77114435deb 2104-2119
+test/registered/unit/layers/attention/test_ling_kda_tail_graph.py
+  s_c60274260fcfce::t_fbd9f7fdebc432 137,152,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "06dd83506bb375137983e047b719604fe2ea2acb",
+  "prompts": {},
+  "sessions": {
+    "s_c60274260fcfce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e9f-d2ea-79d2-b51e-976e94077e58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  }
+}

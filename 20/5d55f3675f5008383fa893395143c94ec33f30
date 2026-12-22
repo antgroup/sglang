@@ -1,0 +1,33 @@
+python/sglang/srt/entrypoints/http_server.py
+  s_44e5bb64219860::t_62842f45a88536 615,2733-2754,2768-2772,2784-2789,2806-2814,2816-2818,3564-3569
+python/sglang/srt/environ.py
+  s_be4af498711e82::t_0525f1c6be92f3 417-418
+scripts/serving/precompile_flashinfer_sampling.py
+  s_be4af498711e82::t_ff979bc5d6f18e 1-30
+test/registered/unit/entrypoints/test_ready.py
+  s_44e5bb64219860::t_32ccbed4f13a45 9-11,13,61-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "205d55f3675f5008383fa893395143c94ec33f30",
+  "prompts": {},
+  "sessions": {
+    "s_44e5bb64219860": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29868-f233-72a1-a593-b3758d01d272",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    },
+    "s_be4af498711e82": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a274a7-7871-7f70-95d4-568b84ba2824",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  }
+}

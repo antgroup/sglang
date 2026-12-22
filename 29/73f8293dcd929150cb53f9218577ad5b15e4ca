@@ -1,0 +1,44 @@
+megatron/training/arguments.py
+  s_384816e49d6dff::t_0dad47d4ff1f66 2750-2754
+megatron/core/transformer/yoco_shared_window.py
+  s_384816e49d6dff::t_1b1147bdb94e6a 23-61
+  s_384816e49d6dff::t_0984b63f3c47c0 361-362,364-370
+  s_384816e49d6dff::t_0dad47d4ff1f66 16-22,270-287,311-316,318,354-360,363,371-373,379-380,456-459,490-492,539-541
+megatron/core/transformer/transformer_config.py
+  s_384816e49d6dff::t_0dad47d4ff1f66 302-306
+megatron/core/ssm/kda.py
+  s_384816e49d6dff::t_0dad47d4ff1f66 1277-1278,1286-1289,1320,1334,1361
+megatron/training/checkpointing.py
+  s_384816e49d6dff::t_1b1147bdb94e6a 881-884,1502-1510
+  s_384816e49d6dff::t_f0710cd0e2aaa5 1511-1512
+megatron/training/initialize.py
+  s_384816e49d6dff::t_1b1147bdb94e6a 85-87
+tests/standalone/test_yoco_shared_window.py
+  s_384816e49d6dff::t_2cbb5780ee3c49 477-478,511-512,548,555-564
+  s_384816e49d6dff::t_741e10bf413abe 608,656,665-671,673,692-695,700-701,724,727
+  s_384816e49d6dff::t_5938f8008edcfc 301-366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2973f8293dcd929150cb53f9218577ad5b15e4ca",
+  "prompts": {},
+  "sessions": {
+    "s_384816e49d6dff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa5-9d6d-7be1-b1b4-a6d974f2b928",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0984b63f3c47c0": 2,
+    "t_0dad47d4ff1f66": 2,
+    "t_1b1147bdb94e6a": 2,
+    "t_2cbb5780ee3c49": 2,
+    "t_5938f8008edcfc": 2,
+    "t_741e10bf413abe": 2
+  }
+}

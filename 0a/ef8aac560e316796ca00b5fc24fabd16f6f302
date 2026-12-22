@@ -1,0 +1,39 @@
+megatron/core/extensions/jit_utils.py
+  s_4bde9b289116e2::t_39d6b2bc4a3583 1-88
+megatron/core/extensions/sparse_attention/dsa_cudnn_teacher_av.py
+  s_4bde9b289116e2::t_cdd308d592600c 73,75-83
+megatron/core/extensions/sparse_attention/fast_topk.py
+  s_4bde9b289116e2::t_685186eda9b3d9 14-15,920-929
+megatron/core/extensions/sparse_attention/triton_kernel.py
+  s_4bde9b289116e2::t_b11aa1888caa22 7-8,140-148,327-329
+megatron/core/fusions/fused_attnres.py
+  s_4bde9b289116e2::t_d9bc401c6b1f1d 16-20,55-62,66-74,79-85,90,94,190,321,323
+megatron/core/fusions/fused_mla_yarn_rope_apply.py
+  s_4bde9b289116e2::t_7f0379e4705316 12,16,21-36,78,91,163,176,408,420,524,536
+megatron/core/fusions/fused_powlu.py
+  s_4bde9b289116e2::t_f47f8e815e7be7 8,311,414,525,785
+megatron/core/fusions/multi_rope_cat_fusion.py
+  s_4bde9b289116e2::t_97f384956853e0 23-26,278,280,317,333-337,359,362,366,379,390-394,400,467,480,488-492,498
+megatron/core/transformer/moe/permute_functions.py
+  s_4bde9b289116e2::t_dde4bd6773fbae 9-10,28
+megatron/core/triton_utils.py
+  s_4bde9b289116e2::t_d7f67e31d83718 1-37
+tests/unit_tests/test_fwd_bwd_jit_optimizations.py
+  s_4bde9b289116e2::t_ff9064e0cf1895 1-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0aef8aac560e316796ca00b5fc24fabd16f6f302",
+  "prompts": {},
+  "sessions": {
+    "s_4bde9b289116e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2071f-cfae-7a30-8de4-6ccdebf44763",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

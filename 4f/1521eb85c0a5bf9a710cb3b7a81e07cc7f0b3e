@@ -1,0 +1,31 @@
+test/registered/unit/layers/test_ling_csa_rope_fusion.py
+  s_15f8448037f6d1::t_a2a5f80ba981f8 1-30,32-353,357-529
+  s_15f8448037f6d1::t_ade0301da5fe14 31
+  s_15f8448037f6d1::t_c4be9537f480c6 354-356
+bench/bench_csa_rope_hadamard.py
+  s_15f8448037f6d1::t_a2a5f80ba981f8 6,12-18,59,65-68,74-78,81-82,84,87-93,97-130,133,147,184,187-188,191,220,222,225,227-241,249,313,332,459-464,481-487,506,521,589-590,657-658,682,732
+python/sglang/kernels/ops/attention/ling_csa_rope_hadamard_quant.py
+  s_15f8448037f6d1::t_a2a5f80ba981f8 6-8,59-60,63-66,75-92,106-114,141,151,154-157,172-173,176-179,189-191,196,206,215,218-221,235-236,239-242,255,257-274,284-287,296-300,303,308-310,329-332,338-343,346-349,355-357,372,375-378,401-404,410,413-416,430-435,438-441,445-447,457,460-463
+  s_15f8448037f6d1::t_5c7a5b1a9aa36d 256
+  s_15f8448037f6d1::t_7070ac6ebbb734 301-302
+  s_15f8448037f6d1::t_4bf4a329176504 344-345
+  s_15f8448037f6d1::t_221016cb8ba1c1 436-437
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_15f8448037f6d1::t_a2a5f80ba981f8 168-176,288,307,350,369,477,490
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f1521eb85c0a5bf9a710cb3b7a81e07cc7f0b3e",
+  "prompts": {},
+  "sessions": {
+    "s_15f8448037f6d1": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "a06a8104-64d1-4572-9285-996db0173f0f",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  }
+}

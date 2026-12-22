@@ -1,0 +1,57 @@
+python/sglang/srt/arg_groups/model_hook.py
+  s_181c8454db8f9b::t_03a01f627e5e46 297
+python/sglang/srt/arg_groups/model_overrides/deepseek_v2.py
+  s_181c8454db8f9b::t_92536687979095 73,97,120
+python/sglang/srt/arg_groups/overrides.py
+  s_181c8454db8f9b::t_ede4f3b64c1e8b 923
+python/sglang/srt/configs/all_configs.py
+  s_181c8454db8f9b::t_d7797e27a5d019 27,165-166
+python/sglang/srt/configs/hy_v4.py
+  s_181c8454db8f9b::t_dde14c985ef958 3-27,74-78,81-96,140,196-199,236,239-243,288-387
+python/sglang/srt/configs/hy_v4_vl_processing.py
+  s_181c8454db8f9b::t_f8c275dbf93930 25,421-424,426-431,457,525-531
+python/sglang/srt/configs/model_config.py
+  s_181c8454db8f9b::t_768b5debd01467 220,484-509,531-533,536-540,934-938,1671,2798,2916
+python/sglang/srt/hf_transformers/common.py
+  s_181c8454db8f9b::t_d9213f423d61cc 53,170
+python/sglang/srt/layers/layer_boundary/residual/ihc.py
+  s_181c8454db8f9b::t_3966a7d9d2690d 21,101-111
+python/sglang/srt/layers/layernorm.py
+  s_181c8454db8f9b::t_3f314732393e7c 85-86
+python/sglang/srt/layers/linear.py
+  s_181c8454db8f9b::t_100cfb2030b3f8 283-289,957,1058,1251,1317
+python/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py
+  s_181c8454db8f9b::t_53d99bb531f480 12,148-153,241-243,339-348,1036-1042,1044-1046,1056,1409-1420
+python/sglang/srt/models/deepseek_common/deepseek_weight_loader.py
+  s_181c8454db8f9b::t_42c771122bc62c 19,36,151-158,172,179-181,186,195,200,227,240,257-258,339,427-431,442-451,453,483,512,587,621,634-637,640-654
+python/sglang/srt/models/deepseek_v2.py
+  s_181c8454db8f9b::t_106252f90c4374 694,797,839,841
+python/sglang/srt/models/hunyuan_v4.py
+  s_181c8454db8f9b::t_ba7fe3775d250e 1,4,10,19,24-34,40,82-91,107-169,412-475,485-487,514-527,553-557,707-713,746,764-777,780-788,790-793,795-796,802-811,814-820,842-843,857,894,897-903,905-919,921-948,950,954,963-964,966-1011,1015,1021,1023,1026,1028-1030,1034,1039-1050,1053-1060,1062-1069,1071-1075,1077-1078,1084-1086,1095-1100,1103,1105-1129,1136-1141,1145-1154
+python/sglang/srt/models/hunyuan_v4_vl.py
+  s_181c8454db8f9b::t_6bf49ab5cc01e0 15,17-18,26,37-42,44-49,390-586
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_181c8454db8f9b::t_973e12e824b43c 259-261
+python/sglang/srt/multimodal/processors/hy_v4_vl.py
+  s_181c8454db8f9b::t_7ace25af782bd3 8,14-18,40,142,144-145,317-320
+python/sglang/srt/server_args.py
+  s_181c8454db8f9b::t_ae25ca089bbd36 364
+tests/test_hy4_vl_config.py
+  s_181c8454db8f9b::t_5d1d0ed2b1dcd7 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e2d60815cd31546cfe5ad55d1368e3d0778e7ccb",
+  "prompts": {},
+  "sessions": {
+    "s_181c8454db8f9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255fe-30e3-71d3-826d-f5ba95862784",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  }
+}

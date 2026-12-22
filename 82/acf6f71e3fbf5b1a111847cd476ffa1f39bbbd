@@ -1,0 +1,133 @@
+.github/workflows/_npu-single-node-test-stage.yml
+  s_fd9648b8f9b37f::t_e6c17fe86b9a15 53-56,79,388-389,430-434
+.github/workflows/nightly-pr-test-npu.yml
+  s_fd9648b8f9b37f::t_db5619de96faa0 1-27
+.github/workflows/pr-test-npu.yml
+  s_0dd46b0183cd70::t_b09d8f46cd29de 2-8,103-104,106-115,277-281,283,287-288,299,304,308-309,320,325,329-330,341,348,352-353,362,368,372-373,382,392,401-403,453,539,548-550,595,678,682-683,693-694,700,704-705,716,722,726-727,737,743,747-748,759,768,779-783,785,787,789,791,793,795,797,799,801-807,886-896,911-912,1383,1405
+python/pyproject.toml
+  s_982563a78b5037::t_9eeec566cf9fba 34
+python/pyproject_other.toml
+  s_fd9648b8f9b37f::t_5b914b24ec36a7 185-188,191-192
+python/sglang/kernels/ops/moe/__init__.py
+  s_0dd46b0183cd70::t_22f75d48180b90 22-32,309-316
+python/sglang/srt/arg_groups/serving_hook.py
+  s_0f1608240e131b::t_8db8f8909ed620 226
+python/sglang/srt/disaggregation/common/conn.py
+  s_982563a78b5037::t_2de03b5b814a57 324-325,327,332,347-348,385-388,957,964-989,3181,3445,3536-3543,3574,3660,3752,3755-3770
+python/sglang/srt/hardware_backend/npu/utils.py
+  s_0dd46b0183cd70::t_c8c765424725bd 406-408,432-433
+python/sglang/srt/hf_transformers/processor.py
+  s_fd9648b8f9b37f::t_d14f4c7053d3da 476-487
+python/sglang/srt/layers/attention/deepseek_v4_backend.py
+  s_fd9648b8f9b37f::t_27433f0362318b 3014-3021
+python/sglang/srt/managers/cache_controller.py
+  s_fd9648b8f9b37f::t_dbf6e627c3fb62 41,54,67,818-828,831-832,834,844,846-848,906-908,997-998,1057-1065,1104-1105,1568-1581,1908-1913
+python/sglang/srt/mem_cache/hicache_storage.py
+  s_fd9648b8f9b37f::t_98b9539e9a74fb 57-60,104-105,999,1046
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_0dd46b0183cd70::t_2aff193e418be7 157-159
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_982563a78b5037::t_947b30235df266 72,254,5768-5792,6288,6322,6325,7024-7026,7033-7037,7072-7074
+python/sglang/srt/model_executor/pool_configurator.py
+  s_0f1608240e131b::t_29ef33d8677663 795,807
+python/sglang/srt/model_loader/loader.py
+  s_982563a78b5037::t_370c7db3691e0f 3398-3399,3405-3406
+python/sglang/srt/models/gemma4_causal.py
+  s_fd9648b8f9b37f::t_40fac43dc94d8a 89,93-104,286,296,501,508,825,858
+python/sglang/srt/models/qwen3_5.py
+  s_982563a78b5037::t_39d993931a3fbc 167,169-171,739,751-755,789,1882-1885
+python/sglang/srt/models/qwen4_exp.py
+  s_982563a78b5037::t_830fa23104f1a9 2527-2531
+python/sglang/srt/multimodal/media_io.py
+  s_79aa68980deb8f::t_91a67bf76373bd 51-54,91,142,161-166,170,176,182-189,200,206,213-215,667-684,688-699,702-707,737-743,799,801,1149
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_fd9648b8f9b37f::t_74060e957b6ab5 295
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_fd9648b8f9b37f::t_3b54233c58fad3 1755,1796,1917,1977,2299,2316
+python/sglang/srt/weight_cache/ipc_loader.py
+  s_ceb0b6914ee56e::t_415607c2cda9f5 30,36,580-581,637-644
+test/registered/amd/test_qwen35_gdn_packed_in_proj.py
+  s_982563a78b5037::t_aa6f9f51b150e3 148-149,153,170-178
+test/registered/npu/accuracy/glm5_top64_pruned/test_npu_glm5_top64_pruned_bf16_8p_gsm8k.py
+  s_79aa68980deb8f::t_839d0c4fbe5819 11
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_eplb_min_rebalancing_utilization_threshold.py
+  s_79aa68980deb8f::t_b686961daee685 17
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_expert_distribution_recorder_mode.py
+  s_79aa68980deb8f::t_d5d5d4ae5851c6 22
+test/registered/npu/basic_function/parallel_strategy/expert_parallelism/test_npu_moe_dense_tp_size.py
+  s_79aa68980deb8f::t_c290fd1fecd0ad 16
+test/registered/npu/performance/qwen3_5_397b/test_npu_qwen3_5_397b_w4a8_8p_in3k5_out1k5_50ms.py
+  s_79aa68980deb8f::t_8a2ac59a6f846e 11
+test/registered/unit/disaggregation/test_disaggregation_wire.py
+  s_982563a78b5037::t_bb715a96c0dad8 943,970-1007
+test/registered/unit/disaggregation/test_nixl_backend_basic.py
+  s_0dd46b0183cd70::t_74e1d66ddb3501 1099-1100,1105-1107,1120
+test/registered/unit/disaggregation/test_specv2_kvcache_offloading.py
+  s_fd9648b8f9b37f::t_066c67b4aa7012 329,362
+test/registered/unit/distributed/test_pp_comm_overlap.py
+  s_fd9648b8f9b37f::t_4e3a8824bf2b2f 22,147-148,159,161-162,180,200
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  s_fd9648b8f9b37f::t_6ffdf126f0daab 20,32,98-104,108-110,135-145,174-175,177-184,193,207,209-212,253-280
+test/registered/unit/mem_cache/test_page_interleave_shard.py
+  s_0f1608240e131b::t_0ca6ea6e3a8a4c 44-46,58-59,64,76-77,92-95,120-121,125,325,328,330,1497-1501,1511-1529,1540,1542,1547,1553,1557-1558,1693-1985,1987-2031,2033-2037
+test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_storage.py
+  s_0dd46b0183cd70::t_a0d5bca4d5536e 3073,3535-3553
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_982563a78b5037::t_80a3bcedd592db 8,24,26-28,33,35-36,40,157-349,469-524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "82acf6f71e3fbf5b1a111847cd476ffa1f39bbbd",
+  "prompts": {},
+  "sessions": {
+    "s_0dd46b0183cd70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc5-b261-7431-9ba6-66651128a993",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_0f1608240e131b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b99-d7d9-7891-9d17-51d9226289f1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_79aa68980deb8f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24bc6-fc1d-7af1-ab4c-1fea55fde739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_982563a78b5037": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262d7-abad-70f1-8fd8-28464358cc9e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_ceb0b6914ee56e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25382-2167-72c1-8eda-13456dbe56d5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    },
+    "s_fd9648b8f9b37f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b94-0955-7210-bcf4-97127d266a91",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

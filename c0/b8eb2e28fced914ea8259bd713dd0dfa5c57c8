@@ -1,0 +1,22 @@
+megatron/core/fusions/fp32_intermediates.py
+  h_e94f2b5704cbef 17-25
+megatron/core/fusions/fused_bias_swiglu.py
+  h_e94f2b5704cbef 35-36,78-80
+megatron/core/transformer/mlp.py
+  h_e94f2b5704cbef 517,520-525
+megatron/core/transformer/moe/experts.py
+  h_e94f2b5704cbef 1104,1107-1109
+tests/unit_tests/fusions/test_fp32_intermediates.py
+  h_e94f2b5704cbef 10,13-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c0b8eb2e28fced914ea8259bd713dd0dfa5c57c8",
+  "prompts": {},
+  "humans": {
+    "h_e94f2b5704cbef": {
+      "author": "chaokunyang <shawn.ck.yang@gmail.com>"
+    }
+  }
+}

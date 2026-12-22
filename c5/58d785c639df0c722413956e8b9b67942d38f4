@@ -1,0 +1,40 @@
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_memory_cuda.py
+  s_31159b8a89d7a9::t_f9c468bda86cf8 190
+  s_31159b8a89d7a9::t_23c1c0e61e76bb 37,61,65,69,73-75,80-86,88
+tests/unit_tests/transformer/test_mxfp8_config_validation.py
+  s_31159b8a89d7a9::t_f9c468bda86cf8 125-128
+tests/unit_tests/test_checkpointing.py
+  s_31159b8a89d7a9::t_22b6307590d5a1 193-194,206-215,253-268,270-274,281-289,291-330
+  s_31159b8a89d7a9::t_2ea438140e4468 269,275-280,290
+megatron/training/checkpointing.py
+  s_31159b8a89d7a9::t_ed23b65e25b207 1725-1728,2028-2029,2031-2033
+  s_31159b8a89d7a9::t_df0bed3182d06e 1736-1738
+  s_31159b8a89d7a9::t_b831d87f097578 486-491,494-496,543,1729-1733,2035
+  s_31159b8a89d7a9::t_15c61cc316aee1 1735,1739-1748,1750-1751,1772,1972-1973
+  s_31159b8a89d7a9::t_e96b95023551f6 478-485,2026-2027,2034,2036-2037
+  s_31159b8a89d7a9::t_9685cbd25ac9a8 492-493
+  s_31159b8a89d7a9::t_1fc4a51fd29b17 1734,1974
+megatron/core/transformer/moe/experts.py
+  s_31159b8a89d7a9::t_9f9cb270ea2919 2520-2521
+tests/unit_tests/transformer/moe/test_fused_moe_chunk_grad_cache.py
+  s_31159b8a89d7a9::t_43d718fc9f7c23 311-313,316,321-322,328,330,333-342,352,355-356,387-389,391-392,394,424-425,428,430,432-436,438
+  s_31159b8a89d7a9::t_f9c468bda86cf8 495-496,498,500
+  s_31159b8a89d7a9::t_4d560a613e0ba9 508-533,535-562
+  s_31159b8a89d7a9::t_3e5bd40e8b455d 299-310,364,426-427,429,431,437,534
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c558d785c639df0c722413956e8b9b67942d38f4",
+  "prompts": {},
+  "sessions": {
+    "s_31159b8a89d7a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f375-4edf-75b0-a36a-48361d153e26",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}
