@@ -1,0 +1,27 @@
+megatron/core/ssm/kda_cp_conv_fused.py
+  s_32a3664f43b4a1::t_02aa56594ff887 163-164
+  s_32a3664f43b4a1::t_b541ecb3f1f878 13-14,23,25,30,69,128,187-188,190,204-205,225-227,239-240
+tests/unit_tests/ssm/test_kda_math_equiv_gpu.py
+  s_32a3664f43b4a1::t_b541ecb3f1f878 28,30,32,93-99,103-116,118-129,142,223,263,314
+  s_32a3664f43b4a1::t_02aa56594ff887 102
+megatron/core/ssm/kda.py
+  s_32a3664f43b4a1::t_b541ecb3f1f878 767,1072-1075,1077,1080,1083
+tests/unit_tests/ssm/test_kda_long_seq_opt.py
+  s_32a3664f43b4a1::t_a9abe83cc096ba 553,555,557,560-561,563-565,578-604,680
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "528507cc62ef4c2550bbe8a1752eb70788a98c6b",
+  "prompts": {},
+  "sessions": {
+    "s_32a3664f43b4a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21371-aa65-7f00-9647-0b7463af3551",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tcn <tcn@U-7J9PR7CF-2147.local>"
+    }
+  }
+}

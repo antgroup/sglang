@@ -1,0 +1,45 @@
+megatron/core/models/gpt/gpt_model.py
+  s_7804b9c13351ff::t_76814455157180 1966
+megatron/core/fusions/mla_rope_layout_fusion.py
+  s_7804b9c13351ff::t_e18207130df9e7 17-26,47,183-186,210-229,237,239,272-273,310-312,323-326,345-348,352-354,357-358,363-379,384,388,407-409
+  s_7804b9c13351ff::t_b02289b10bd118 16
+tests/unit_tests/fusions/test_mla_rope_layout_fusion.py
+  s_7804b9c13351ff::t_1de16a083016dc 295-324,328-345,347-351,567-574,576-608,729-738
+  s_7804b9c13351ff::t_b043a6dda77aff 325-327,346,575
+megatron/core/transformer/multi_latent_attention.py
+  s_7804b9c13351ff::t_76814455157180 841-843,845,879,881,886,1229-1234,1282,1285,1288
+megatron/core/transformer/transformer_config.py
+  s_7804b9c13351ff::t_76814455157180 3349
+  s_7804b9c13351ff::t_779dbaf953c1de 867-868
+megatron/training/arguments.py
+  s_7804b9c13351ff::t_f539c911f86b19 4222
+  s_7804b9c13351ff::t_dc2f36b4224a1d 4223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "17a58803778fdda123de25063f328c00806b3f3d",
+  "prompts": {},
+  "sessions": {
+    "s_7804b9c13351ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ae-93c9-7f40-8624-f73030a2ec34",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1de16a083016dc": 1,
+    "t_1e673838ac1a6c": 3,
+    "t_435fe4174036d3": 51,
+    "t_607184cd65c612": 54,
+    "t_76814455157180": 1,
+    "t_779dbaf953c1de": 2,
+    "t_b043a6dda77aff": 1,
+    "t_dc2f36b4224a1d": 50,
+    "t_e18207130df9e7": 1,
+    "t_f539c911f86b19": 52
+  }
+}

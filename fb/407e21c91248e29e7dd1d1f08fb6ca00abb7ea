@@ -1,0 +1,67 @@
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 133,142,258-260,279-295,299-307,1428,1437
+tests/test_dsa_full_attn_checkpoint.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 1,37-44,46-47,54,57-58,62-63,69-70,135-136,148-201
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 200-201,3708,4169,4376,4570-4575,4594-4599,4603-4610,4612-4664
+tests/test_dsa_global_kl_context.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 175-178
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 1,3-4,9-159,172-197,199-218
+tests/unit_tests/transformer/test_dsa_config.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 3-6,8,27,42-340
+megatron/training/arguments.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 2740-2749
+tests/test_dsa_padding_mask.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 5,55,184-248
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 7,12,23,112-351
+tests/test_dsa_global_kl_config.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 61
+megatron/core/transformer/transformer_layer.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 643-653,670-675,806-808,814-818
+megatron/core/transformer/transformer_config.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 7,15-18,25,390-400,1692-1745,2696-2725
+megatron/core/transformer/transformer_block.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 547-551,746-750
+pretrain_gpt.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 149-151,153-154,158
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 101
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 117,203
+tests/test_dsa_checkpoint_aux_loss.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 110-332
+megatron/core/transformer/multi_token_prediction.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 2218-2222
+megatron/training/yaml_arguments.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 430-431
+tests/standalone/test_te_image_attention_plumbing.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 314-321,342
+tests/unit_tests/models/test_dsa_selection_replay.py
+  s_e84087bda455ba::t_f08c0c08fbb5c1 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb407e21c91248e29e7dd1d1f08fb6ca00abb7ea",
+  "prompts": {},
+  "sessions": {
+    "s_b1b263c6d0e9ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e788-95e4-7c80-973f-611af6923966",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    },
+    "s_e84087bda455ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2a5-c444-7840-bff1-5ba2351e2e69",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

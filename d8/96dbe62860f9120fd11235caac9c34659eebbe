@@ -1,0 +1,75 @@
+python/sglang/srt/models/cosmos3_edge.py
+  s_6c00077c54b818::t_e4edce99622485 139,178
+  s_6c00077c54b818::t_f66d4a3e554110 138
+test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py
+  s_6c00077c54b818::t_ef8b50bcc94fad 101-129
+python/sglang/srt/models/cosmos3.py
+  s_6c00077c54b818::t_e6e5a85a705c6c 91
+  s_6c00077c54b818::t_e4edce99622485 33
+python/sglang/srt/models/deepseek_v4.py
+  s_6c00077c54b818::t_e6e5a85a705c6c 5114,5184-5188
+test/registered/unit/managers/test_batch_result_processor_mamba_boundary.py
+  s_6c00077c54b818::t_1c8f1cf260af3c 127-128
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  s_6c00077c54b818::t_1c8f1cf260af3c 56-57
+test/registered/unit/layers/test_engram_host_table_pread.py
+  s_6c00077c54b818::t_ef8b50bcc94fad 189-200,204-206,280,353
+  s_6c00077c54b818::t_0d8020a9f1afcb 201-203
+  s_6c00077c54b818::t_27234c44379aa4 186-188
+  s_6c00077c54b818::t_f90281b788a3a8 207-209,277-279
+  s_6c00077c54b818::t_957a22da38bc05 281-283,350-352
+  s_6c00077c54b818::t_33fcd73289282b 354-356
+python/sglang/srt/entrypoints/http_server.py
+  s_6c00077c54b818::t_a1f9df209504b1 527-528
+  s_6c00077c54b818::t_e4edce99622485 525-526,529
+python/sglang/srt/managers/tokenizer_manager.py
+  s_6c00077c54b818::t_e6e5a85a705c6c 5759-5763
+test/registered/unit/managers/test_batch_result_processor_flush_prefill.py
+  s_6c00077c54b818::t_3122fe00155e35 239-241
+  s_6c00077c54b818::t_1c8f1cf260af3c 131-132,161-165,203-206,226-238,242
+test/registered/unit/managers/test_scheduler_weight_version_tracking.py
+  s_6c00077c54b818::t_1c8f1cf260af3c 54
+python/sglang/srt/entrypoints/engine.py
+  s_6c00077c54b818::t_a1f9df209504b1 402-405
+  s_6c00077c54b818::t_e4edce99622485 406-407,1682-1689
+test/registered/unit/disaggregation/test_deepseek_v41_encoder_mode.py
+  s_6c00077c54b818::t_1c8f1cf260af3c 51,531-539
+  s_6c00077c54b818::t_fabeaacc405cd3 540
+test/registered/unit/model_loader/test_weight_cache_protocol.py
+  s_6c00077c54b818::t_3122fe00155e35 1511-1513
+  s_6c00077c54b818::t_1c8f1cf260af3c 1500-1510,1515,1522-1530,1534-1535
+  s_6c00077c54b818::t_3fdae3d7831336 1514,1516-1521,1531-1533
+python/sglang/srt/layers/engram.py
+  s_6c00077c54b818::t_c22a2d1a614ea4 760-820
+  s_6c00077c54b818::t_3122fe00155e35 821-823,853
+  s_6c00077c54b818::t_abaf5ebdcb6b73 757-759
+  s_6c00077c54b818::t_04d96d1990b3db 824-826,850-852
+  s_6c00077c54b818::t_31bca1d75f198a 854-856
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "d896dbe62860f9120fd11235caac9c34659eebbe",
+  "prompts": {},
+  "sessions": {
+    "s_6c00077c54b818": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2994d-8ff1-7282-b42f-e37f4cef6574",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d8020a9f1afcb": 1,
+    "t_1c8f1cf260af3c": 1,
+    "t_3122fe00155e35": 1,
+    "t_3fdae3d7831336": 1,
+    "t_a1f9df209504b1": 1,
+    "t_c22a2d1a614ea4": 1,
+    "t_e4edce99622485": 1,
+    "t_e6e5a85a705c6c": 1,
+    "t_ef8b50bcc94fad": 1
+  }
+}

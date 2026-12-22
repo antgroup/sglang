@@ -1,0 +1,31 @@
+docker/ant/aci/sglang_auto.aci.yml
+  s_296d3c86bb22a7::t_9c5265c43d5ba0 274-540,548-550
+test/registered/unit/tools/test_ling33_auto_yaml.py
+  s_296d3c86bb22a7::t_97f4a18e1d586e 1-56
+docker/ant/deploy/ling33_flash_h20_non_pd.yaml.in
+  s_296d3c86bb22a7::t_9c5265c43d5ba0 1-264
+docker/ant/generate_fast_auto.py
+  s_296d3c86bb22a7::t_9c5265c43d5ba0 104-119,193-196
+docker/ant/README.md
+  s_296d3c86bb22a7::t_9c5265c43d5ba0 60-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "2d01e4543025b73f982870b7e8eab1d82c3930d8",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_97f4a18e1d586e": 8,
+    "t_9c5265c43d5ba0": 8
+  }
+}

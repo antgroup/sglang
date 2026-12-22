@@ -1,0 +1,47 @@
+tests/unit_tests/models/test_whisper_model_cp.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 38-39,95-96,107-113,126,133-135,154-155,163-165,173-174,480-490,587-589,600-601
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_2508e94ddf2f7c::t_7cde1390db8c4a 425,962
+  s_2508e94ddf2f7c::t_a175fcf49d117d 786-834
+  s_2508e94ddf2f7c::t_7db9e508ac13b2 137,139-141,156,162,213-214,223-228,263-264,269-274
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 52-93,138,142-155,157-161,163-212,215-222,229-262,265-268,275-354,371-378,387,440-441,490,492-494,497-498,509-511,515,517,519,521-523,525,527,531,564,595-599,614-616,705,708,964,1098-1103,1107,1109-1113,1116-1117,1119-1120,1129-1131,1151,1153-1160,1168-1175
+  s_2508e94ddf2f7c::t_8fdad1f893773f 1176-1177
+tests/unit_tests/models/test_whisper_model.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 139,144,337,356
+megatron/core/models/audio/packed_conv.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 1-335
+megatron/core/transformer/moe/router.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 1469,1481
+tests/unit_tests/models/test_packed_audio_linear.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 1-177
+tests/unit_tests/transformer/moe/test_router_aux_loss_token_scale_source.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 104
+megatron/core/models/audio/whisper_model.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 17,138,140-149,153-155,157-158,161-174,179-180,185,188-191,194-195,201,261-288,295,318-319,339-354,433-441,443-453,455-458,461-475,484-502,507,513-531,533-534,536-537,546-547,557-558,563-564,566-576,578-582,610,637,654,685-686,699-703,785,806,848-854,858-864,952,959,963,1006-1007,1045-1046,1060-1061
+tests/unit_tests/fusions/test_whisper_audio_model_copy.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 549-553
+tests/unit_tests/models/test_packed_audio_conv.py
+  s_2508e94ddf2f7c::t_a16e538f70a2b6 1-407
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1bec3a3cb5237604309fe80c68e5e85c6cc3508f",
+  "prompts": {},
+  "sessions": {
+    "s_2508e94ddf2f7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f399-8025-7a41-bda7-d8ca894c1b32",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "siwen <sunchuhan.sch@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7cde1390db8c4a": 42,
+    "t_7db9e508ac13b2": 42,
+    "t_a16e538f70a2b6": 42,
+    "t_a175fcf49d117d": 42
+  }
+}

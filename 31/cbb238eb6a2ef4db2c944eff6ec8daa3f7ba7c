@@ -1,0 +1,40 @@
+python/sglang/srt/speculative/ling_block_verify.py
+  s_f5a50be0fc3a60::t_07f4740dca1783 145,177
+  s_f5a50be0fc3a60::t_7129a398670b2f 1-45,48-107,109-111,113-117,119-144,146-176,178-240
+  s_f5a50be0fc3a60::t_25a7c29b5cad41 46-47,108,112,118
+test/registered/kernels/ops/speculative/test_block_verification.py
+  s_f5a50be0fc3a60::t_677ad00dadd88c 456-548
+  s_f5a50be0fc3a60::t_07f4740dca1783 549-550
+python/sglang/kernels/ops/speculative/block_verify.py
+  s_f5a50be0fc3a60::t_96d10a0759b0db 1-194
+python/sglang/srt/speculative/spec_utils.py
+  s_f5a50be0fc3a60::t_25a7c29b5cad41 309-310,314-316
+  s_f5a50be0fc3a60::t_0b6c10270f9131 296-297,299-308,311-313,317-321
+  s_f5a50be0fc3a60::t_07f4740dca1783 298
+python/sglang/srt/speculative/eagle_worker_common.py
+  s_f5a50be0fc3a60::t_7129a398670b2f 886-892,952-954
+python/sglang/kernels/ops/sampling/eagle_proposal.py
+  s_f5a50be0fc3a60::t_0b6c10270f9131 1-129
+python/sglang/srt/speculative/eagle_worker_v2.py
+  s_f5a50be0fc3a60::t_f9fb35286da3a1 291-296
+  s_f5a50be0fc3a60::t_7129a398670b2f 268,272-275
+  s_f5a50be0fc3a60::t_25a7c29b5cad41 269-271,1034-1037
+test/registered/unit/spec/test_draft_probs_reduced_vocab.py
+  s_f5a50be0fc3a60::t_fa86ae65fdffae 26-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "31cbb238eb6a2ef4db2c944eff6ec8daa3f7ba7c",
+  "prompts": {},
+  "sessions": {
+    "s_f5a50be0fc3a60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c008-aa71-72c1-b6d8-1202bd1579dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "fenghao <fenghao.dh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+test/registered/unit/model_executor/test_spec_aux_hidden_state.py
+  s_21d0214c38b53b::t_d63ad9ae4b6357 156-157
+  s_21d0214c38b53b::t_30150ed8ae6597 93-95
+  s_21d0214c38b53b::t_fa5686e10ef9ea 155,158-161
+python/sglang/srt/layers/attention_residual.py
+  s_21d0214c38b53b::t_30150ed8ae6597 902
+python/sglang/srt/speculative/dspark_components/dspark_config.py
+  s_21d0214c38b53b::t_c9ab9a04981203 69,373-386,396
+python/sglang/srt/model_executor/model_runner.py
+  s_21d0214c38b53b::t_c9ab9a04981203 964
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  s_21d0214c38b53b::t_c9ab9a04981203 24,175-177
+python/sglang/srt/models/bailing_mm_v3.py
+  s_21d0214c38b53b::t_c9ab9a04981203 949-951
+python/sglang/srt/model_executor/model_runner_components/attention_backend_setup.py
+  s_21d0214c38b53b::t_c9ab9a04981203 48,58-65
+python/sglang/srt/models/bailing_moe_v3.py
+  s_21d0214c38b53b::t_c9ab9a04981203 3745,3748,3754,3803-3812,3824,3827-3832,3841,3852,3977-3983,4151,4424,4475-4479,4553-4557,5116,5159-5164,5171-5179,5183-5184
+  s_21d0214c38b53b::t_d63ad9ae4b6357 3846,5180-5182
+  s_21d0214c38b53b::t_5ed63b42454411 5185
+test/registered/spec/dspark/test_bailing_hidden_capture.py
+  s_21d0214c38b53b::t_30150ed8ae6597 178,240,288
+  s_21d0214c38b53b::t_7d4a32a757a2d0 95,101,106,118,139-142,310-327,331-335,339-341,343-362,366,373-378
+  s_21d0214c38b53b::t_97ba289115d752 328-330,336-338,363-365,367-372,379-381
+  s_21d0214c38b53b::t_8dbb1241115ba4 342,382
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "03233659e171a8afa28bbea4ad4e860649583ec5",
+  "prompts": {},
+  "sessions": {
+    "s_21d0214c38b53b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26479-c43a-7930-9ce2-6c8ffadee8fa",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_30150ed8ae6597": 1,
+    "t_7d4a32a757a2d0": 1,
+    "t_97ba289115d752": 1,
+    "t_c9ab9a04981203": 1,
+    "t_d63ad9ae4b6357": 1,
+    "t_dfdd0621c3572b": 1,
+    "t_fa73c682f01550": 1
+  }
+}

@@ -1,0 +1,44 @@
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  s_65269a826f26e8::t_bb1d81983cdea3 4864-4873,4875-4877,4879-4897,4899-4903,4905-4912,4915-4916,4918,4920,4922,4926-4944,4954-4963,4965-4966,4971-4972,4977-4983,5013,5034-5036,5038-5048
+  s_65269a826f26e8::t_bf64b7b5396c26 765-767,770,773-774,789-811
+  s_98d9864c06f4fc::t_32a353c6c13362 812-813
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  s_65269a826f26e8::t_1a52df1659918a 484-498,500,508,510-521,523-528,531,541-575,577-582,585,587-588,592-598,603-607,611-613,618-627,631-634
+  s_65269a826f26e8::t_068f19ee58798c 529-530,599-602,608-610,614-617,628-630
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  s_65269a826f26e8::t_07c32d9dc714c0 874-936,938-955,957-1008
+  s_65269a826f26e8::t_f0dd74828e5fda 956
+  s_65269a826f26e8::t_068f19ee58798c 6,937
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b8918fd990399a583d26c7f363f16996c2cb6152",
+  "prompts": {},
+  "sessions": {
+    "s_65269a826f26e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f35-aace-7a63-abba-b002327344af",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    },
+    "s_98d9864c06f4fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f38-40e4-7d62-b516-2c66f8f0073d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_068f19ee58798c": 1,
+    "t_07c32d9dc714c0": 1,
+    "t_1a52df1659918a": 1,
+    "t_bb1d81983cdea3": 1,
+    "t_bf64b7b5396c26": 1,
+    "t_f0dd74828e5fda": 1
+  }
+}
