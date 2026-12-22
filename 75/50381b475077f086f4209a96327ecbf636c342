@@ -1,0 +1,32 @@
+test/manual/test_dcp94l_bootstrap.py
+  s_15ed10eb4de602::t_ecd0b33d529dff 46-49,51,77-79,177-178,181-187,190
+  s_15ed10eb4de602::t_35610ff18fcb14 68-75,91-123
+  s_15ed10eb4de602::t_76385e4b2987ae 1-45,50,52-67,76,80-90,124-176,179-180,188-189,191-208
+scripts/smoke_dcp94l_bootstrap.py
+  s_15ed10eb4de602::t_35610ff18fcb14 21,69,72,74-75,83-108,141-143,145,178,185-187
+  s_15ed10eb4de602::t_86ea1142e0deb1 71,73,77,132,134-135,149-177,193-198
+  s_15ed10eb4de602::t_5f404fa2c3e05a 1-20,22-68,70,76,78-82,109-131,133,136-140,144,146-148,179-184,188-192,199-220
+DCP94L_PLAN.md
+  s_15ed10eb4de602::t_07fc9834a2fdbd 1278-1457
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7550381b475077f086f4209a96327ecbf636c342",
+  "prompts": {},
+  "sessions": {
+    "s_15ed10eb4de602": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d0d-bdec-7980-b98d-45e5ca7f475b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wanghaochi <wanghaochi@U-NR7TPQNH-1958.local>"
+    }
+  },
+  "trace_turns": {
+    "t_35610ff18fcb14": 3,
+    "t_86ea1142e0deb1": 1,
+    "t_ecd0b33d529dff": 2
+  }
+}
