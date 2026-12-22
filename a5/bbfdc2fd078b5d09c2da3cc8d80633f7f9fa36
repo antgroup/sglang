@@ -1,0 +1,40 @@
+ant_utils/tensors/test_fpx_ramp.py
+  s_5e4a2946421597::t_55692117e06591 1-13,17-19,33-190
+  s_5e4a2946421597::t_77315ce6259265 14,16,20
+  s_5e4a2946421597::t_ba37d27e29b110 15,21-32
+ant_utils/tensors/fpx_quantize_analysis.py
+  s_5e4a2946421597::t_7ca43f7ca3039a 1772-1775,1781
+  s_5e4a2946421597::t_0e8f2f7b7c2e17 2221-2427
+  s_5e4a2946421597::t_b9a3c2668dbe10 1940
+megatron/core/tensor_parallel/layers.py
+  s_5e4a2946421597::t_12f077ecf2ae72 52
+  s_5e4a2946421597::t_1a371cfb6b7cc2 687-692
+  s_5e4a2946421597::t_c6a96524ab0d92 620-627
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a5bbfdc2fd078b5d09c2da3cc8d80633f7f9fa36",
+  "prompts": {},
+  "sessions": {
+    "s_5e4a2946421597": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0cf1512f-1fc8-4e2e-bc6c-c083df223bc1",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "鑫合 <jiangxiaowen.jxw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e8f2f7b7c2e17": 286,
+    "t_12f077ecf2ae72": 286,
+    "t_1a371cfb6b7cc2": 286,
+    "t_55692117e06591": 286,
+    "t_77315ce6259265": 286,
+    "t_7ca43f7ca3039a": 286,
+    "t_b9a3c2668dbe10": 286,
+    "t_ba37d27e29b110": 286,
+    "t_c6a96524ab0d92": 286
+  }
+}

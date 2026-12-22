@@ -1,0 +1,25 @@
+python/sglang/kernels/jit/csrc/sampling/dflash_air_top_p.cuh
+  s_25094e99a4c511::t_a2214bd3bf2494 241,249-250,274,279-280,285,318
+python/sglang/kernels/ops/sampling/dflash_air_top_p.py
+  s_25094e99a4c511::t_4a3020b9a99d50 22,33-37,57-61,71-75,85-86
+python/sglang/srt/speculative/dflash_tree/clock8.py
+  s_25094e99a4c511::t_27f88145f29137 223-232,262,276-282,284
+test/registered/kernels/ops/speculative/test_dflash_selector_air.py
+  s_25094e99a4c511::t_9824d6bdf6813e 35-36,46,55-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "694001577e245afddfd92612e2ce58f727c31260",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

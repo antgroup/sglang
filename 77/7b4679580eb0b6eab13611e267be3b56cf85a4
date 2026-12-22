@@ -1,0 +1,40 @@
+megatron/core/transformer/mxfp8_validation.py
+  s_bff3a807d5000f::t_78e13d74612b55 43-84
+megatron/core/transformer/moe/experts.py
+  s_bff3a807d5000f::t_78e13d74612b55 994-996,998-1003
+tests/unit_tests/transformer/test_expert_weight_precision.py
+  s_bff3a807d5000f::t_6a2b5f7a9e1979 1-69
+megatron/core/transformer/transformer_config.py
+  s_bff3a807d5000f::t_78e13d74612b55 1049-1051,1053-1054,1056-1057,1818,1823
+  s_604a110f237ced::t_fc61e07d21b11e 1052,1055
+  s_604a110f237ced::t_35de36329e0216 1061,1065
+  s_604a110f237ced::t_32bd0331898466 1742
+megatron/training/arguments.py
+  s_604a110f237ced::t_35de36329e0216 1724,1726
+  s_604a110f237ced::t_fc61e07d21b11e 1718,1720
+  s_bff3a807d5000f::t_78e13d74612b55 1716-1717,1719,1721
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "777b4679580eb0b6eab13611e267be3b56cf85a4",
+  "prompts": {},
+  "sessions": {
+    "s_604a110f237ced": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20d3c-e182-7812-a2f3-32223bf9eeb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_bff3a807d5000f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f319-124e-7ee0-99a7-154b20a2b9fb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

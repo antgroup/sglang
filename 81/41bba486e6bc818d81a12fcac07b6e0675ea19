@@ -1,0 +1,35 @@
+megatron/core/transformer/mxfp8_validation.py
+  s_31159b8a89d7a9::t_6e8c6bd0efe7bf 32-33
+  s_31159b8a89d7a9::t_4c60e2e0dc2ffe 3,20-31,34-39
+  s_31159b8a89d7a9::t_da947d3be2c443 40-41
+megatron/training/yaml_arguments.py
+  s_31159b8a89d7a9::t_4c60e2e0dc2ffe 428
+megatron/core/extensions/transformer_engine.py
+  s_31159b8a89d7a9::t_0024b6f2b13068 1463,1632,1635,1650-1657,1664
+tests/unit_tests/transformer/test_mxfp8_config_validation.py
+  s_31159b8a89d7a9::t_6e8c6bd0efe7bf 97,105-107
+  s_31159b8a89d7a9::t_5eda3071e82dcf 3,94-96,98-104,108-144
+  s_31159b8a89d7a9::t_b5c9cb91e7e123 5-7,145-148,150-166
+  s_31159b8a89d7a9::t_fe137943b1d09c 149
+megatron/training/arguments.py
+  s_31159b8a89d7a9::t_0024b6f2b13068 1634-1636
+megatron/core/transformer/transformer_config.py
+  s_31159b8a89d7a9::t_4c60e2e0dc2ffe 1762,1767
+  s_31159b8a89d7a9::t_0024b6f2b13068 1021-1023
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8141bba486e6bc818d81a12fcac07b6e0675ea19",
+  "prompts": {},
+  "sessions": {
+    "s_31159b8a89d7a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f375-4edf-75b0-a36a-48361d153e26",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "阵图 <tanghuikang.thk@antgroup.com>"
+    }
+  }
+}

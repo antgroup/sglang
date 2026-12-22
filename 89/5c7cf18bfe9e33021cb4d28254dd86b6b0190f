@@ -1,0 +1,23 @@
+experiments/20261208_v1.4_357047238_16g_stage2_lingb_r2/model.yaml
+  s_274047d12fd096::t_837e732e21323e 1-554
+experiments/20261208_v1.4_357047238_16g_stage2_lingb_r2/submit.yaml
+  s_274047d12fd096::t_da39b688d415ba 1-226
+scripts/submit/submit_v14_16g_lingb_r2.sh
+  s_274047d12fd096::t_534f70cb523a98 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "895c7cf18bfe9e33021cb4d28254dd86b6b0190f",
+  "prompts": {},
+  "sessions": {
+    "s_274047d12fd096": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2558e-8bdc-7cc3-b6d5-d7dc819d23c0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "宝文 <dengbowen.dbw@antgroup.com>"
+    }
+  }
+}

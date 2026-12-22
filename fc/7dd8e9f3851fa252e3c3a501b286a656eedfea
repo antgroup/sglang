@@ -1,0 +1,32 @@
+megatron/core/comm/__init__.py
+  h_283ce2169356b7 41-50,60,75-76,82,88,92,99,101,103
+megatron/core/comm/window.py
+  h_283ce2169356b7 1-766
+megatron/core/contracts.py
+  h_283ce2169356b7 14-15,75-101,200-202
+megatron/core/memory/__init__.py
+  h_283ce2169356b7 14-27,33-36,38,41-43,46,50-52
+megatron/core/memory/physical.py
+  h_283ce2169356b7 1-1005
+megatron/core/parallel_state.py
+  h_283ce2169356b7 18,2517
+megatron/core/pipeline_parallel/encoder_comm/window.py
+  h_283ce2169356b7 409-423,616-638,653-779,786-789,812-813,830-843,845-926,928,986-989,1022-1023,1025-1080,1082-1091,1093
+megatron/core/pipeline_parallel/symmetric_p2p.py
+  h_283ce2169356b7 22,25-129,195-208,249-262,276-277,468-469
+tests/unit_tests/comm/test_window_service.py
+  h_283ce2169356b7 1-418
+tests/unit_tests/memory/test_physical_slab.py
+  h_283ce2169356b7 1-415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fc7dd8e9f3851fa252e3c3a501b286a656eedfea",
+  "prompts": {},
+  "humans": {
+    "h_283ce2169356b7": {
+      "author": "江远舟 <taochenning.tcn@antgroup.com>"
+    }
+  }
+}

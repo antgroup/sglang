@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/speculative/reject_sampling.py
+  h_d22ec03b273531 184,192,280
+test/registered/spec/dspark/test_dspark_reject_sampling_tail_guard.py
+  h_d22ec03b273531 164-176,465-509,572-609
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e75b8e6a71a999851a7fc39767cb09be32f5aa26",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    },
+    "h_d22ec03b273531": {
+      "author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_548a240e639ff7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25eaf-b7bf-73d2-8685-6cc2a6fe253b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    },
+    "s_6843e049b60e81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21690-9ba2-7423-8787-172d97c3b62d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    }
+  }
+}

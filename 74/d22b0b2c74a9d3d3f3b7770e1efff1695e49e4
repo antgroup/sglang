@@ -1,0 +1,37 @@
+python/sglang/kernels/ops/attention/linear/kda_replayssm_spec_decode.py
+  s_aa375e872f7994::t_26dbbb77dfd3e5 402,411
+test/registered/kernels/test_b300_tree_state.py
+  s_aa375e872f7994::t_196ff90f1aeeca 144-194
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_aa375e872f7994::t_26dbbb77dfd3e5 1304,1366-1374,1381-1387,1392-1395,1402,1409-1412,1435,1438
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_aa375e872f7994::t_26dbbb77dfd3e5 1590,1592-1594,1640
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_aa375e872f7994::t_26dbbb77dfd3e5 435,477-486,561-564,587,815,866-869,885,895
+  s_aa375e872f7994::t_2b82b2bde2b731 456-459,558-559
+  s_aa375e872f7994::t_c8ffb771984a46 507
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_aa375e872f7994::t_26dbbb77dfd3e5 1538
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "74d22b0b2c74a9d3d3f3b7770e1efff1695e49e4",
+  "prompts": {},
+  "sessions": {
+    "s_aa375e872f7994": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29288-9958-7c42-9ce8-ce9b14b54ee9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_196ff90f1aeeca": 6,
+    "t_26dbbb77dfd3e5": 6,
+    "t_2b82b2bde2b731": 6,
+    "t_c8ffb771984a46": 6
+  }
+}

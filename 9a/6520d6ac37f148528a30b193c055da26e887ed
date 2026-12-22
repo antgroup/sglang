@@ -1,0 +1,42 @@
+python/sglang/srt/models/deepseek_v4_boundary.py
+  s_837874f3b2405a::t_a61e63e2d1056f 186-187,202-203
+python/sglang/srt/models/deepseek_v4.py
+  s_837874f3b2405a::t_a61e63e2d1056f 3464
+python/sglang/srt/models/deepseek_v4_mhc.py
+  s_837874f3b2405a::t_a61e63e2d1056f 784,801,893
+  s_837874f3b2405a::t_0584cda73e12ef 798
+python/sglang/srt/models/deepseek_v4_dspark.py
+  s_837874f3b2405a::t_a61e63e2d1056f 720-722
+test/registered/unit/models/test_deepseek_v4_boundary.py
+  s_837874f3b2405a::t_31f963db764035 21-32,36
+  s_837874f3b2405a::t_0584cda73e12ef 33-35,37-40
+python/sglang/srt/environ.py
+  s_837874f3b2405a::t_a61e63e2d1056f 2355
+test/registered/unit/layers/test_dsv41_sm90_mega_mhc.py
+  s_837874f3b2405a::t_0584cda73e12ef 50-52,85-87,104,107-112
+  s_837874f3b2405a::t_834c088e05f67d 58-60,62-66,71,76,92-95,97-101,103,105-106,177-178
+  s_837874f3b2405a::t_31f963db764035 28-30,41,43-49,53-56,68-70,72-75,77-84,88-91,96,102,115,140,152,176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a6520d6ac37f148528a30b193c055da26e887ed",
+  "prompts": {},
+  "sessions": {
+    "s_837874f3b2405a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eeb2-4cac-7272-b132-8d2c72ec8d1f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "SYChen123 <csy512356@ant-intl.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0584cda73e12ef": 1,
+    "t_31f963db764035": 1,
+    "t_834c088e05f67d": 4,
+    "t_a61e63e2d1056f": 1,
+    "t_ebe9e475ad59c8": 1
+  }
+}

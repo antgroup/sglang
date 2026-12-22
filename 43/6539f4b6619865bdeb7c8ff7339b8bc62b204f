@@ -1,0 +1,46 @@
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  s_7a64d91f26e78a::t_df0a31723b3551 659,662,665-667
+python/sglang/srt/layers/logits_processor.py
+  s_7a64d91f26e78a::t_df0a31723b3551 56,158-161,337,414-430
+test/registered/unit/spec/test_dspark_tp_greedy.py
+  s_7a64d91f26e78a::t_f95cb29aa028ba 1-177
+  s_7a64d91f26e78a::t_c543d3321a8e59 178-186
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_9309e9f103f270 514-515
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_7a64d91f26e78a::t_9309e9f103f270 430-440,669-671,673-674
+  s_7a64d91f26e78a::t_1b2fe20b8a0ebc 429
+test/registered/unit/spec/test_dspark_static_epilogue_staging.py
+  s_7a64d91f26e78a::t_391b452c60a5af 56-57,69-78
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_7a64d91f26e78a::t_9309e9f103f270 30,32-33,50,297-313,624-653,686-692,696,882-884,910-912,931-936
+  s_7a64d91f26e78a::t_df0a31723b3551 623,841,847
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_7a64d91f26e78a::t_4948f6ab39bc89 1555-1559
+python/sglang/srt/speculative/dspark_components/dspark_tp_greedy.py
+  s_7a64d91f26e78a::t_40bd592771155b 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "436539f4b6619865bdeb7c8ff7339b8bc62b204f",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0771c5bd659346": 1290,
+    "t_391b452c60a5af": 1290,
+    "t_9309e9f103f270": 1289,
+    "t_df0a31723b3551": 1290,
+    "t_edd629bae5ca29": 1290,
+    "t_f95cb29aa028ba": 1289
+  }
+}

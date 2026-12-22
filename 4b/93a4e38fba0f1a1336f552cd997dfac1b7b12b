@@ -1,0 +1,20 @@
+python/sglang/kernels/jit/csrc/attention/qsa_dcp_fast.cuh
+  h_c57971d5160727 45,65-66,68,75-77,80,349,358-359,363,366,375,377,382,386-387,391
+python/sglang/kernels/ops/attention/dsa/qsa_dcp_fast.py
+  h_c57971d5160727 11,34-47,50,59-60
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  h_c57971d5160727 182,189-193
+python/sglang/srt/layers/dcp/symmetric_gather.py
+  h_c57971d5160727 2,98,103-111,131,136-137,145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4b93a4e38fba0f1a1336f552cd997dfac1b7b12b",
+  "prompts": {},
+  "humans": {
+    "h_c57971d5160727": {
+      "author": "chengheng <xinmin.zxm@antgroup.com>"
+    }
+  }
+}

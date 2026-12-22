@@ -1,0 +1,60 @@
+megatron/core/transformer/transformer_layer.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 643-653,670-675,806-808,814-818
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 133,142,258-260,279-295,299-307,1428,1437
+tests/test_dsa_full_attn_checkpoint.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 1,37-44,46-47,54,57-58,62-63,69-70,135-136,148-201
+tests/test_dsa_padding_mask.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 5,55,184-248
+tests/unit_tests/transformer/test_dsa_config.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 3-6,8,27,42-340
+tests/test_dsa_checkpoint_aux_loss.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 110-332
+tests/test_dsa_global_kl_config.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 61
+megatron/core/extensions/sparse_attention/dsa_global_kl_schedule.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 117,203
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 199-200,4156,4363,4557-4562,4581-4586,4590-4597,4599-4651
+  s_58e12b5718548f::t_d2800efe478dda 3699
+megatron/core/extensions/sparse_attention/dsa_aux_loss.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 1,3-4,9-159,172-197,199-218
+megatron/training/yaml_arguments.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 429-430
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 101
+megatron/core/transformer/transformer_block.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 547-551,746-750
+megatron/core/transformer/transformer_config.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 7,15-18,25,390-400,1667-1720,2656-2685
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 7,12,23,112-351
+tests/test_dsa_global_kl_context.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 175-178
+megatron/training/arguments.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 2737-2746
+megatron/core/transformer/multi_token_prediction.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 2218-2222
+tests/standalone/test_te_image_attention_plumbing.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 314-321,342
+tests/unit_tests/models/test_dsa_selection_replay.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 1-58
+pretrain_gpt.py
+  s_58e12b5718548f::t_5e9e9b9d5f7caf 149-151,153-154,158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4c9b5860274ace0aa0b07e0c7ebaddb98d9023cb",
+  "prompts": {},
+  "sessions": {
+    "s_58e12b5718548f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fda2-3319-73d1-902c-ab7f76c52344",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  }
+}

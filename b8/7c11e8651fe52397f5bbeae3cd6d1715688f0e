@@ -1,0 +1,27 @@
+docker/ant/precompile_gluon_cache.py
+  s_927db6d7f45689::t_2cd655b6b51432 23,99,116,122-123,151-152
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  s_927db6d7f45689::t_eb2a904abe0c6c 85-86,457,472,546,1811,1888,1953,2136,2879,3969,4025,4027,4379,4381,4421-4428,4498,4500,4505
+python/sglang/srt/layers/moe/mega_moe_gluon_config.py
+  s_927db6d7f45689::t_b80b8ee2472781 20,29
+test/registered/unit/layers/moe/test_gluon_cache.py
+  s_927db6d7f45689::t_20607a2c119d4e 398-399
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  s_927db6d7f45689::t_5d75aa20b2d2e3 325-332,579,974-992,1371,1373,1379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b87c11e8651fe52397f5bbeae3cd6d1715688f0e",
+  "prompts": {},
+  "sessions": {
+    "s_927db6d7f45689": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29be2-6d03-7e03-814e-519bb3b55868",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

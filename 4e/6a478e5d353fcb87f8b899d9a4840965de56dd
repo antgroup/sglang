@@ -1,0 +1,62 @@
+python/sglang/srt/layers/moe/mega_moe_gluon_migration.py
+  s_af95f3b09a03e1::t_e8ed6c6a242d3d 53-56,103-108,111-113,119-120,142-146,150-161,170-175,179,184-198,202-210
+  s_af95f3b09a03e1::t_04d74d6b4810ae 1-52,57-102,109-110,114-118,121-141,147-149,162-169,176-178,180-183,199-201
+python/sglang/srt/model_executor/model_runner_components/mega_moe_gluon_setup.py
+  s_af95f3b09a03e1::t_04d74d6b4810ae 114-122,134,199-204,209
+python/sglang/srt/environ.py
+  s_af95f3b09a03e1::t_e962a7dc42c6a3 1762-1763
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  s_af95f3b09a03e1::t_cef62cb5a0687e 497-498,504-506,536-546,553,574-578,588-590,596,602-603,615,619,621-653,699-707
+  s_af95f3b09a03e1::t_9dfd4a76d55d95 591-595,597-601,681-683
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  s_af95f3b09a03e1::t_0818eae1470565 1035-1042,1046-1051,1055-1059,1073,1081-1087,1121-1130,1147-1149,1155-1157,1163-1170,1182-1194,1198-1201,1205-1210,1225-1242,1244,1246-1248,1253-1266,1268-1272,1276-1284,1320-1321,1357-1359
+  s_af95f3b09a03e1::t_c9fde9e125dbcb 1052,1288-1319,1322-1356,1360-1362
+  s_af95f3b09a03e1::t_aaca3cc49e4f49 681-706,714-723,748-750,759,951-952,956,1029-1034,1043-1044,1053-1054,1060,1074-1077,1097,1131-1146,1150-1154,1158-1162,1171-1181,1195-1197,1202-1204,1211-1224,1243,1245,1249-1252,1267,1273-1275,1285
+  s_af95f3b09a03e1::t_91d316ab74cc5f 1286-1287
+python/sglang/srt/layers/moe/mega_moe_gluon.py
+  s_af95f3b09a03e1::t_56598fe7810c79 217,224-229
+  s_af95f3b09a03e1::t_cef62cb5a0687e 201-205,207,216,218-223,230-236
+python/sglang/srt/layers/moe/mega_moe_gluon_config.py
+  s_af95f3b09a03e1::t_e962a7dc42c6a3 74-99,125
+python/sglang/srt/layers/quantization/gluon_mxfp4_moe.py
+  s_af95f3b09a03e1::t_cef62cb5a0687e 156-158,171
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.py
+  s_af95f3b09a03e1::t_a516bd8e2e2cfc 31-40,64-68,70-74,93-107
+  s_af95f3b09a03e1::t_27b79894355842 1-30,41-63,69,75-92,108-134
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  s_af95f3b09a03e1::t_e962a7dc42c6a3 59,71-72,82,5243-5247
+  s_af95f3b09a03e1::t_17b27aa2e07521 287,305,456,470-473,546,617-619,654-667,1645-1646,1674-1675,2320-2343,2368,2405,2438-2458,2460,2469-2474,2497,2507,2511,2517-2522,2545,2556,2560,2766-2817,2841,2850,2914-2954,2970-2979,2981-3013,3015-3016,3018-3019,3021,3023,3027-3038,3040,3120-3138,3145-3151,3153-3270,4338,4352,4458,4622,4647,4696,4721,4733,5135-5136
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.cu
+  s_af95f3b09a03e1::t_17b27aa2e07521 1-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4e6a478e5d353fcb87f8b899d9a4840965de56dd",
+  "prompts": {},
+  "sessions": {
+    "s_af95f3b09a03e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28733-45f5-7fa0-bda4-dcdc7b441ef3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04d74d6b4810ae": 1,
+    "t_0818eae1470565": 1,
+    "t_17b27aa2e07521": 1,
+    "t_27b79894355842": 1,
+    "t_56598fe7810c79": 1,
+    "t_9dfd4a76d55d95": 1,
+    "t_a516bd8e2e2cfc": 1,
+    "t_aaca3cc49e4f49": 1,
+    "t_c9fde9e125dbcb": 1,
+    "t_cef62cb5a0687e": 1,
+    "t_e8ed6c6a242d3d": 1,
+    "t_e962a7dc42c6a3": 1,
+    "t_ebff1f61e714b1": 1
+  }
+}

@@ -1,0 +1,151 @@
+python/sglang/srt/managers/scheduler.py
+  s_8e5f84be7667a2::t_e521028faf3d52 1913,1918,1922,1924,4299,4301-4302
+  s_e4f6b4e83692e9::t_a4b9c538286c59 3597-3599,3613,3645-3646,3666-3667,3671
+  s_e4f6b4e83692e9::t_122e2b82e01fa8 1380,3522,3583
+  s_e4f6b4e83692e9::t_1c0e42e475e38e 3443-3444,3528,4158,4298-4302
+  s_e4f6b4e83692e9::t_89af049d069ba7 1856,1870-1875,1880-1881,1886-1890,1905-1906,1908-1909,1913-1922,1926-1932
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_8e5f84be7667a2::t_a49191de3eda40 768-769
+  s_e4f6b4e83692e9::t_3842cbc5f8c895 109,111-117,120-128,139-141,151-152
+  s_e4f6b4e83692e9::t_6483071568e053 801-804,865-869
+  s_e4f6b4e83692e9::t_de1df51e75144c 107-108,110,118-119,129-138,142-150,225-227,244,455
+  s_e4f6b4e83692e9::t_2dfd4f9aeddad5 1117-1125
+  s_e4f6b4e83692e9::t_122e2b82e01fa8 3,573,576,820-824,1035-1044,1046-1056,1060-1069,1095-1100,1135
+  s_e4f6b4e83692e9::t_aa52eb74ebbb98 746,756,761-772,791,793-797,831-832,880-882,1005,1101-1102
+python/sglang/srt/managers/scheduler_components/dspark_prefill_pipeline.py
+  s_e4f6b4e83692e9::t_a4b9c538286c59 110-112
+test/registered/spec/dspark/test_dspark_pp_prefill_pipeline.py
+  s_e4f6b4e83692e9::t_a4b9c538286c59 69-70
+python/sglang/srt/server_args.py
+  s_e4f6b4e83692e9::t_6df1225c5a42b0 3662-3664
+test/registered/unit/managers/test_dspark_pp_refill.py
+  s_e4f6b4e83692e9::t_1f19b9fee4d61b 264-293
+python/sglang/srt/environ.py
+  s_e4f6b4e83692e9::t_18ab11f92d9ce2 528-529
+  s_e4f6b4e83692e9::t_c2b3b7bc41c608 1725-1726
+  s_e4f6b4e83692e9::t_d1178f937732a0 1610
+  s_e4f6b4e83692e9::t_de1df51e75144c 530-531
+  s_e4f6b4e83692e9::t_10da7496cf5d75 1229-1230
+  s_e4f6b4e83692e9::t_2dfd4f9aeddad5 512-513
+  s_e4f6b4e83692e9::t_ded452704b0bbb 1235-1236
+  s_e4f6b4e83692e9::t_7b20091cac8e5c 525-527
+test/registered/unit/spec/test_dspark_pp_swa_prefix.py
+  s_e4f6b4e83692e9::t_6483071568e053 66-67,76
+test/registered/unit/speculative/test_dspark_dcp_context.py
+  s_e4f6b4e83692e9::t_f20bff6d048b4d 9,28-39,44-47,51,53-54,65
+  s_e4f6b4e83692e9::t_97272527c80ab1 94-120
+  s_e4f6b4e83692e9::t_486a5ae63d14bf 14,18,27,40-43,48-50,52,55-64,66-93
+python/sglang/srt/layers/moe/ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_92276c02c1c006 35-36,42-46
+  s_e4f6b4e83692e9::t_ded452704b0bbb 244-250,252,271-273,276,280-281
+test/registered/jit/test_ling_tp8_decode.py
+  s_e4f6b4e83692e9::t_92276c02c1c006 268-269
+test/registered/unit/layers/moe/test_ling_tp8_moe_rows.py
+  s_e4f6b4e83692e9::t_81ae52353f2332 38
+test/registered/unit/layers/attention/test_ling_csa_prefill_cp.py
+  s_e4f6b4e83692e9::t_2ea1560aaea877 58-62,74-85,105,125-128
+  s_e4f6b4e83692e9::t_8b556efc2795a7 63-73
+python/sglang/srt/models/bailing_moe_v3.py
+  s_e4f6b4e83692e9::t_d0e2cf2b026a7d 2643-2645,2655
+  s_e4f6b4e83692e9::t_c2b3b7bc41c608 2642,2646-2654,2656-2663
+  s_e4f6b4e83692e9::t_869192c2bfab70 3710-3738,3745
+  s_e4f6b4e83692e9::t_4d240d8008d378 8,3588-3590,3769,3771,3773
+  s_e4f6b4e83692e9::t_74e2ef3399fcad 9,3244-3259,3591-3620,3631-3632,3638-3639,3683,3695,3766-3768,3770,3772,3774,3790-3791,3793,3807,3809-3810,3861,3935-3951,4485,4493-4494
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_e4f6b4e83692e9::t_2ea1560aaea877 27-28,30-33,471,606-608
+  s_e4f6b4e83692e9::t_d0e2cf2b026a7d 449-458
+  s_e4f6b4e83692e9::t_8b556efc2795a7 353-361
+  s_e4f6b4e83692e9::t_e9e857e0cd2b74 252,282-283,313
+  s_e4f6b4e83692e9::t_cf614011c8e8c8 248-251,253-256,263,265-267,280-281,289,291,303-312,314-316,323-324,459,469-470
+  s_e4f6b4e83692e9::t_4b5259897345cd 171-172,174-177
+  s_e4f6b4e83692e9::t_9a0096731fffec 164-166,187,200-207,220,247,257-262,264,341
+  s_e4f6b4e83692e9::t_371bcb78f75b39 167-170,173,179-181
+python/sglang/srt/layers/attention_residual.py
+  s_e4f6b4e83692e9::t_d1178f937732a0 10,615,627,743-759
+test/registered/unit/layers/test_attention_residual_bank.py
+  s_e4f6b4e83692e9::t_8a8728d3006b02 9,20,38-79
+  s_e4f6b4e83692e9::t_643669b1e29bc1 80
+test/registered/kernels/test_attention_residual.py
+  s_e4f6b4e83692e9::t_4fbdc4ef3e12d0 93-95
+  s_e4f6b4e83692e9::t_c7c30e81d7c28a 79-92,96
+  s_e4f6b4e83692e9::t_7d0f9a09c6e2ea 78
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_e4f6b4e83692e9::t_de1df51e75144c 104,112,334-337,346-349
+  s_e4f6b4e83692e9::t_2dfd4f9aeddad5 30,68-71,264,266-267,271,294-295,556-560,650-659,661-663,670,675-683,809-822
+  s_e4f6b4e83692e9::t_407b1e780f0df0 54,65-67,296-298,660
+  s_e4f6b4e83692e9::t_122e2b82e01fa8 321,327,345
+test/registered/unit/layers/attention/test_ling_csa_weight_replica.py
+  s_e4f6b4e83692e9::t_4b5259897345cd 56-57
+  s_e4f6b4e83692e9::t_6187332c302a67 13,37-55,58-63
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_e4f6b4e83692e9::t_69e333b00996ac 31,34,328-335,341,375
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_e4f6b4e83692e9::t_10da7496cf5d75 3,155-176,184-185,203-207,209
+test/registered/unit/layers/moe/test_deep_gemm_powlu_padding.py
+  s_e4f6b4e83692e9::t_bc6e819e2ed542 4,57-104,111-113
+  s_e4f6b4e83692e9::t_90b6da4fcd61a8 22-56
+  s_e4f6b4e83692e9::t_c57675f87d16f7 105-110
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_e4f6b4e83692e9::t_07e8a5fa9306be 369,407,598,1071-1072,1150-1160
+  s_e4f6b4e83692e9::t_679e4d03318e6b 5,219-223,600-601
+test/registered/spec/dspark/test_dspark_verify_additive.py
+  s_e4f6b4e83692e9::t_34da8eeafa3fad 1-34,39-77,85-89,97-102
+  s_e4f6b4e83692e9::t_407b1e780f0df0 35-38,78-84,90-96,103-106,127-129
+  s_e4f6b4e83692e9::t_7ef4014cf603e2 107-126,130-142
+python/sglang/kernels/jit/csrc/bailing_v3/tp8_latent_gather.cuh
+  s_e4f6b4e83692e9::t_69aa0c13c58d82 24,45,72-76,86,121-124,134-135,137
+test/registered/kernels/ops/communication/test_ling_latent_up.py
+  s_e4f6b4e83692e9::t_83aa19e53e1288 220-255
+  s_e4f6b4e83692e9::t_d475fc30eb2e4e 219
+python/sglang/srt/layers/attention/hybrid_linear_attn_backend.py
+  s_e4f6b4e83692e9::t_122e2b82e01fa8 1287,1289,1298-1303
+python/sglang/kernels/ops/mamba/mamba_state_scatter_triton.py
+  s_e4f6b4e83692e9::t_122e2b82e01fa8 190-191,360
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_e4f6b4e83692e9::t_122e2b82e01fa8 971
+python/sglang/srt/managers/scheduler_components/dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_7eb78877ebdc39 87-89,165-167,181,196-211,239-242
+  s_e4f6b4e83692e9::t_334d8fd5430a11 1-86,90-99
+  s_e4f6b4e83692e9::t_9ead4a62c85a88 125-164,168-180,182-195
+  s_e4f6b4e83692e9::t_d611e0a0f112f9 259-263,279,295-297,302,304
+  s_e4f6b4e83692e9::t_87677f99f2bdc2 250-258,264-274,276-278,280-290,306-329
+  s_e4f6b4e83692e9::t_0a3a97e9e0aec8 124
+  s_e4f6b4e83692e9::t_1e4bb7a086f624 275,291-294,298-301,303,305
+  s_e4f6b4e83692e9::t_37b5c0f509d5e2 100-123,212-238,243-249
+python/sglang/srt/managers/min_free_slots_delayer.py
+  s_e4f6b4e83692e9::t_4a0f242594046e 57-60
+python/sglang/srt/models/bailing_mm_v3.py
+  s_e4f6b4e83692e9::t_5ff26e7dc98a3e 283,334-342
+test/registered/unit/spec/test_dspark_layer_resume.py
+  s_e4f6b4e83692e9::t_9488b91eee6146 1-42,46-51,59-107,109-132,139-152,156-163
+  s_e4f6b4e83692e9::t_4d240d8008d378 43-45,52-58,108,133-138,153-155
+test/registered/unit/spec/test_dspark_layer_refill.py
+  s_e4f6b4e83692e9::t_9ef7ad0c568ba3 110,299-328
+  s_e4f6b4e83692e9::t_7f6f747cc8e447 1-109,111-168
+  s_e4f6b4e83692e9::t_46d5c9c604feb3 169-175,180-183,185-214,218-272,285-298,329-340
+  s_e4f6b4e83692e9::t_abad630eaf487a 176-179,184,215-217,273-284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9a8923d4bacc7c9ef32f60a0d1b47b77e1e70b6c",
+  "prompts": {},
+  "sessions": {
+    "s_8e5f84be7667a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d7e-800b-72c3-a915-68ea7676e36d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    },
+    "s_e4f6b4e83692e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c63d-d88d-7b10-b64d-9c0335354f7b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+python/sglang/kernels/jit/csrc/attention/kda_fused_decode.cuh
+  s_e5916a8aabdb5a::t_027673c22816be 159-169,435,611-612,638-639,675,695,828-831,833,941,962,974
+  s_e5916a8aabdb5a::t_c6c416d1a8c738 159-169,435,611-612,638-639,675,695,828-831,833,941,962,974
+  s_be1db62cd409ad::t_869d4a542d5c69 434,933-940,961
+  s_be1db62cd409ad::t_b6c2ec8a416687 932,964,967-968,971-972,975-976,979,1074-1076
+python/sglang/kernels/ops/attention/kda_fused_decode.py
+  s_e5916a8aabdb5a::t_a5c9ecffa847eb 131-132,139
+  s_e5916a8aabdb5a::t_9893a1d822b0d9 131-132,139
+  s_be1db62cd409ad::t_4b9593a966cf41 43-44,152
+test/registered/kernels/ops/attention/test_kda_fused_decode.py
+  s_e5916a8aabdb5a::t_3881f0615ace7e 1,90-91,116,222-273,290-292,294-301
+  s_e5916a8aabdb5a::t_913ab63d12450f 1,90-91,116,222-236,250-253,271-273,290-292,294-299
+  s_e5916a8aabdb5a::t_c04d332e675e32 237-249,254-270
+  s_e5916a8aabdb5a::t_65ae74d5226030 300-301
+  s_be1db62cd409ad::t_869d4a542d5c69 216-219
+  s_be1db62cd409ad::t_7a0c06cbea5a25 10,220-221,274-289,293
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_be1db62cd409ad::t_b00188ad3dc773 643
+python/sglang/srt/models/bailing_moe_v3.py
+  s_be1db62cd409ad::t_59e9f02299ce98 2216-2217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "201b79d44d169b59ebb6de8f2de1e1809d6465e7",
+  "prompts": {},
+  "sessions": {
+    "s_be1db62cd409ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aed8-4063-72a1-954c-8426b2ab3e2a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_e5916a8aabdb5a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a58-49b5-7f32-a54d-8064616a743e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_27eb9330b0c783": 228,
+    "t_4b9593a966cf41": 228,
+    "t_59e9f02299ce98": 228,
+    "t_7a0c06cbea5a25": 228,
+    "t_b00188ad3dc773": 228,
+    "t_b6c2ec8a416687": 228
+  }
+}

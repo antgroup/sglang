@@ -1,0 +1,31 @@
+tests/unit_tests/models/test_whisper_audio_seq_packing.py
+  s_0c7cad8c295f7c::t_842da5254b6256 165-208,212-213,216-243,247-248,251,257-264
+  s_0c7cad8c295f7c::t_e667d6f561ba4c 209-211,214-215,244-246,249-250,252-256
+megatron/core/models/audio/whisper_model.py
+  s_0c7cad8c295f7c::t_842da5254b6256 444-445
+  s_0c7cad8c295f7c::t_e667d6f561ba4c 264,326-329
+  s_0c7cad8c295f7c::t_944ad72a9ea99b 243-263,265-270,300,323-325,330-335,417,426-430,432-435,460-479,484,558,660-664,970,985
+tests/unit_tests/models/test_whisper_model_cp.py
+  s_0c7cad8c295f7c::t_fa53cc3d860b16 520-522,533-534
+  s_0c7cad8c295f7c::t_b5585402b28cf5 35-36,94-100,108,115-117,131-132,140-142,413-422
+  s_0c7cad8c295f7c::t_afd843d0be16b3 423
+megatron/core/models/audio/PACKED_AUDIO.md
+  s_0c7cad8c295f7c::t_e667d6f561ba4c 83-99
+  s_0c7cad8c295f7c::t_b5585402b28cf5 18-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cfb1e01bae05409a1566ca1f458788d376ed1307",
+  "prompts": {},
+  "sessions": {
+    "s_0c7cad8c295f7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec87-e387-7240-9e6e-f5c0b4997ec2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "liuxiaojian.lxj <liuxiaojian.lxj@antgroup.com>"
+    }
+  }
+}

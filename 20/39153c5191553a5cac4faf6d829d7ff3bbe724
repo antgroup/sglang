@@ -1,0 +1,56 @@
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_1f940cd96f2dab 111-116,118,141
+python/sglang/kernels/ops/attention/linear/gdn_replayssm_spec_decode.py
+  h_1f940cd96f2dab 723-725,749-751,756-757,759-761
+python/sglang/kernels/ops/layernorm/mhc_head.py
+  h_1f940cd96f2dab 40,51,54-56,66,72,85,136,146-147
+python/sglang/kernels/ops/mamba/triton_ops/mamba_ssm.py
+  h_1f940cd96f2dab 100,239,292,394,515-517
+python/sglang/kernels/ops/mamba/triton_ops/ssd_chunk_scan.py
+  h_1f940cd96f2dab 248-250
+python/sglang/kernels/ops/mamba/triton_ops/ssd_chunk_state.py
+  h_1f940cd96f2dab 508
+python/sglang/srt/disaggregation/common/conn.py
+  h_1f940cd96f2dab 548-552,2424,2430,2435,2451,3655-3660
+python/sglang/srt/disaggregation/encoder/receiver.py
+  h_1f940cd96f2dab 47,761-762,2258-2261,3245-3249,3466
+python/sglang/srt/disaggregation/encoder/runtime.py
+  h_1f940cd96f2dab 233-238,257
+python/sglang/srt/disaggregation/prefill.py
+  h_1f940cd96f2dab 1426
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 877
+python/sglang/srt/hardware_backend/xpu/kernels/fla/chunk_delta_h.py
+  h_1f940cd96f2dab 83-88,90,139
+python/sglang/srt/layers/attention/linear/gdn_backend.py
+  h_1f940cd96f2dab 1708-1709,1711
+python/sglang/srt/layers/attention/linear/utils.py
+  h_1f940cd96f2dab 120-121
+python/sglang/srt/layers/attention/mamba/mamba.py
+  h_1f940cd96f2dab 586-588
+python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py
+  h_1f940cd96f2dab 352-354,2095,2108-2109,2213,2468
+python/sglang/srt/layers/quantization/utils.py
+  h_1f940cd96f2dab 170-173
+python/sglang/srt/managers/mm_schedule.py
+  h_1f940cd96f2dab 31-35
+python/sglang/srt/managers/scheduler.py
+  h_1f940cd96f2dab 213,3221-3233,6193-6195,6347-6349
+python/sglang/srt/models/qwen4_exp.py
+  h_1f940cd96f2dab 1624-1630,2778-2812,2814-2824
+python/sglang/srt/multimodal/processors/qwen_vl.py
+  h_1f940cd96f2dab 1031,1040-1046,1052
+python/sglang/srt/multimodal/vit_cuda_graph_runner.py
+  h_1f940cd96f2dab 434-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2039153c5191553a5cac4faf6d829d7ff3bbe724",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

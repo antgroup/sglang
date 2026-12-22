@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/layernorm/ling_row_norm.py
+  s_964477be81bbf4::t_4d92546eee3f96 1-79
+python/sglang/srt/layers/layernorm.py
+  s_964477be81bbf4::t_65433397498ba3 680-699
+python/sglang/srt/models/bailing_moe_v3.py
+  s_964477be81bbf4::t_974c4f8ca52139 1524-1531
+test/registered/kernels/ops/layernorm/test_ling_row_norm.py
+  s_964477be81bbf4::t_cf6f02447da4e6 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "720d52ff406e6789a4228e4efd8878fd7e672a69",
+  "prompts": {},
+  "sessions": {
+    "s_964477be81bbf4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ad-73ae-7141-b0cb-37d602966db1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fenghao.dh <fenghao.dh@antgroup.com>"
+    }
+  }
+}

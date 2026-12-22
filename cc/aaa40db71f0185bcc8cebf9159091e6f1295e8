@@ -1,0 +1,50 @@
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_0810342c5264fb::t_fc912bb347df53 1481-1484
+python/sglang/srt/disaggregation/utils.py
+  s_0810342c5264fb::t_fc912bb347df53 1125-1127
+python/sglang/srt/layers/attention/ling/csa_row_owner.py
+  s_0810342c5264fb::t_fc912bb347df53 326
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  h_d859b76f6c6cda 688-689
+python/sglang/srt/environ.py
+  s_efb2483301d319::t_9bf57d299990b9 1189,1191
+python/sglang/srt/layers/moe/mega_moe.py
+  s_efb2483301d319::t_a59c07f482b007 117,119,153-156,168
+python/sglang/srt/managers/schedule_batch.py
+  s_efb2483301d319::t_9851890daffdfc 2395
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  s_efb2483301d319::t_3e9a2664dd7503 202-230,237-241
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_efb2483301d319::t_b0286cf73e0628 535,826
+python/sglang/srt/models/bailing_moe_v3.py
+  s_efb2483301d319::t_486bb70558d564 1859,1861
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ccaaa40db71f0185bcc8cebf9159091e6f1295e8",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0810342c5264fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23948-dbfe-7650-a563-cf5571351baa",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    },
+    "s_efb2483301d319": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b43-8045-7cc2-85c2-834fc280b735",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}
