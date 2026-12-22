@@ -1,0 +1,47 @@
+test/registered/unit/layers/attention/test_ling_kv4_latent_distributed.py
+  s_4b27f20836e17c::t_c6ec5b941277e2 82,84,100-105,118,126,196-198
+benchmark/attention/bench_ling_kv4_cache.py
+  s_4b27f20836e17c::t_6addda33982e9d 4,51-52,61-63,71-72,80-83,85-87,113,116,129-130,132-135,151,156-157,164-165,184,214-217,221-225,280-285,295,306-309,313-319,336
+docs/docs/advanced_features/quantized_kv_cache.mdx
+  s_4b27f20836e17c::t_f53a4fb2fa1641 65,67-74
+python/sglang/srt/arg_groups/overrides.py
+  s_4b27f20836e17c::t_65a5b03eee1530 1940-1941
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_4b27f20836e17c::t_d11013d4c5546d 9-12,14-18,23-25,49,142-144,167,179,242,244-246,259-261
+python/sglang/srt/environ.py
+  s_4b27f20836e17c::t_e8eaa23197001e 1614
+python/sglang/srt/layers/attention/ling/kv4_cache.py
+  s_4b27f20836e17c::t_5dc9cde78346ed 3-6,9-13,37-40,47-61,64-67,71,73-85,93,96,98,100-102,104-111,115,152,159-160,163-176,198-200,202,208,216-245,272,299-300,365,400-402,480,483-484,487-492,497,500-501,505,508,510,512-513,547-549,559,573,577,682,703-705
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_4b27f20836e17c::t_65608ea5ef1121 1187,1399,1439,1614,2416-2419,2429,2442,2444
+python/sglang/srt/mem_cache/kv_cache_dtype.py
+  s_4b27f20836e17c::t_b306ca76f80ae9 31,61-64
+python/sglang/srt/mem_cache/memory_pool.py
+  s_4b27f20836e17c::t_0f9c2bdf036597 4199
+python/sglang/srt/model_executor/model_runner.py
+  s_4b27f20836e17c::t_5e64046e3762be 1429-1431,1435
+python/sglang/srt/model_executor/pool_configurator.py
+  s_4b27f20836e17c::t_2ede03dd82516c 269,514
+python/sglang/srt/server_args.py
+  s_4b27f20836e17c::t_dbc080420fbf9b 769-771,5208,5212,5216,5315,5325,7085-7092
+test/registered/unit/attention/test_ling_kv4_cache.py
+  s_4b27f20836e17c::t_2b40235cb39c21 37-48,51,53-58,346-531
+test/registered/unit/layers/quantization/test_fp4_kv_cache_quant_method.py
+  s_4b27f20836e17c::t_20b398bbcb6984 34-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c08edab5dc4632ae898c18b60cc8c8b6b27047bc",
+  "prompts": {},
+  "sessions": {
+    "s_4b27f20836e17c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211af-62c0-7ab0-9538-d5dbb3eaa9d8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  }
+}

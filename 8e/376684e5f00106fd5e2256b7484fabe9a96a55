@@ -1,0 +1,58 @@
+python/sglang/srt/arg_groups/field_order.py
+  h_0eaad948cda463 607-609
+python/sglang/srt/arg_groups/fields/schedule.py
+  h_0eaad948cda463 82-85
+python/sglang/srt/arg_groups/glm53_h20_defaults.py
+  h_0eaad948cda463 12-13,16-17,295-303,306-307
+python/sglang/srt/arg_groups/validation_hook.py
+  h_0eaad948cda463 984-987
+python/sglang/srt/entrypoints/openai/parallel_prompt_encode.py
+  h_0eaad948cda463 409-412,441-447,479-486
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  h_0eaad948cda463 123-127,2267-2281,2288,2308
+python/sglang/srt/environ.py
+  h_0eaad948cda463 1451,1679-1683,2180-2182
+python/sglang/srt/layers/attention/dsa_backend.py
+  h_0eaad948cda463 999-1000,1487-1494,1497-1504
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_0eaad948cda463 681
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_0eaad948cda463 270-273,280-289,293-294,297,320,329
+python/sglang/srt/layers/moe/moe_runner/humming_tuning_override.py
+  h_0eaad948cda463 6,55-57,63-65,68,80-84,88-118,120,152-161,182-183
+python/sglang/srt/managers/mm_utils.py
+  h_0eaad948cda463 885,887-889,892-900
+python/sglang/srt/managers/schedule_batch.py
+  h_0eaad948cda463 1272-1273
+python/sglang/srt/managers/schedule_policy.py
+  h_0eaad948cda463 1025,1111,1124,1161-1170,1349-1352,1360-1389,1437-1441,1519-1520,1991-1996,2184-2205,2468-2469
+python/sglang/srt/managers/scheduler.py
+  h_0eaad948cda463 28,258,596-598,1541-1543,1609-1635,1650,1662-1663,1665-1672,4594,4599-4611,4654-4655,4659,4771-4772,4782-4783,4785-4787,4789,4794-4795,4805,4812,4825,4838-4839,4841-4842,4848-4849,4869-4870,4882-4914,4924-4931,4963,4973-4981,4983,5026,5033-5034,5047-5052,5067,5099-5100,5104,5133-5137,5178,5198,5209,5211-5215,5235,5288,5295,5327-5329,6000,6141
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  h_0eaad948cda463 900-965,1771-1782
+python/sglang/srt/parser/python_chat_template.py
+  h_0eaad948cda463 256-260,278
+test/registered/unit/entrypoints/openai/test_parallel_prompt_encode.py
+  h_0eaad948cda463 751-756,758-759,767,769-770,773-787
+test/registered/unit/entrypoints/openai/test_serving_chat.py
+  h_0eaad948cda463 66-70,418-550
+test/registered/unit/managers/test_scheduler_dynamic_pdi.py
+  h_0eaad948cda463 7,23-29,33-36,55,143-145,151-153,242-740,744,791
+test/registered/unit/model_executor/test_prefill_graph_large_buckets.py
+  h_0eaad948cda463 1-167
+test/registered/unit/test_glm53_h20_defaults.py
+  h_0eaad948cda463 220-227,230,234-336
+test/unit/test_humming_tuning_override.py
+  h_0eaad948cda463 4-5,12-15,161-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8e376684e5f00106fd5e2256b7484fabe9a96a55",
+  "prompts": {},
+  "humans": {
+    "h_0eaad948cda463": {
+      "author": "从阳 <gaohanlin.ghl@antgroup.com>"
+    }
+  }
+}

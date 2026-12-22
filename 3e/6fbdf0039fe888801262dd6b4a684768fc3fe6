@@ -1,0 +1,36 @@
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  s_544dab5ac79060::t_a2de9ded670b0e 537,539-540,558,584-586,621
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.py
+  s_544dab5ac79060::t_a2de9ded670b0e 16,58-62,70,76,92-94,105,118,133
+python/sglang/srt/layers/moe/mega_moe_gluon_migration.py
+  s_544dab5ac79060::t_a2de9ded670b0e 2,4,14,17-54,56-111,119-125,130,134-135,138-139,141,145,149-192,197,199-202,204-218,221,223-226,245,253-254,263-268,275,282,298
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  s_544dab5ac79060::t_a2de9ded670b0e 1005,1053-1055,1090,1133-1138,1326-1354,1369,1376-1382,1386-1388,1390-1397,1400-1401,1409,1438-1444,1446-1448,1455,1458-1499,1501,1503-1508,1510-1521,1523-1571,1574-1579
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.cu
+  s_544dab5ac79060::t_a2de9ded670b0e 1-2,5-10,12-35,38-42,45-49,51-70,73-91,93,96-116,120-137,140-142,144-148,152-154,156,158-162,164,166-170
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  s_544dab5ac79060::t_a2de9ded670b0e 59-65,74-75,101,105,312-315,466,481,483-484,556-557,673,675-677,679,855-856,858,1431-1438,1641,1663,1672-1673,1701-1702,2118,2191,2301,2384,2456,2469-2470,2472,2476,2483,2487-2492,2506,2554,2624,2802-2850,2876-2877,2887,2953,2960-2962,3010-3011,3161-3162,3164-3167,4011,4131,4331,4366,4391,4505-4506,4509,4664,4679,4692,4708,4720,4740,4755,4768,4784,4801,4983,5092-5093,5175,5192,5202-5203,5296,5299,5307-5315,5320,5322,5352
+  s_544dab5ac79060::t_73e5bf8d6e3674 3159-3160,3163
+test/manual/gluon_owner_push.py
+  s_544dab5ac79060::t_a2de9ded670b0e 1-95,97-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3e6fbdf0039fe888801262dd6b4a684768fc3fe6",
+  "prompts": {},
+  "sessions": {
+    "s_544dab5ac79060": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a52-7223-7db1-84b2-12688a59ad3a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_73e5bf8d6e3674": 1,
+    "t_a2de9ded670b0e": 1
+  }
+}
