@@ -1,0 +1,28 @@
+test/registered/unit/layers/test_kpool_planner_cpu_mirror.py
+  s_fb86d92ff89de9::t_690b3cb2616dbe 80-114
+  s_fb86d92ff89de9::t_658f6502b04d71 115-117
+python/sglang/srt/layers/attention/dsa/kpool_plan.py
+  s_fb86d92ff89de9::t_8e3daf4445ac46 181-186,211-212,214
+  s_fb86d92ff89de9::t_47c6cb2d13947c 7,133-138,187-195,205-210,213,215-217,245-253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "de0a1c723dae6a30c3dd3e5df4dfb4b805d67a23",
+  "prompts": {},
+  "sessions": {
+    "s_fb86d92ff89de9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28966-dd26-7aa1-97cc-2b20f0a7b6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_47c6cb2d13947c": 14,
+    "t_690b3cb2616dbe": 14,
+    "t_8e3daf4445ac46": 14
+  }
+}

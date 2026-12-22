@@ -1,0 +1,75 @@
+python/sglang/srt/arg_groups/overrides.py
+  h_f252eadf5e9832 1876-1884
+python/sglang/srt/distributed/parallel_state.py
+  h_f252eadf5e9832 2666-2672,2907-2909,2938-2940
+python/sglang/srt/runtime_context.py
+  s_63bf77d822f6b4::t_704c9dcdae0d66 1354-1356
+  h_f252eadf5e9832 115,124,131-140,162-166,190-191,320-330,1350-1353,1665,1672-1676
+  s_63bf77d822f6b4::t_d28cea6c69d3a4 1357
+test/registered/unit/layers/moe/test_gluon_flash_placement.py
+  h_f252eadf5e9832 94,432-446
+python/sglang/srt/model_executor/model_runner_components/mega_moe_gluon_setup.py
+  h_f252eadf5e9832 30,34,140-165,211-214,257-258,260,263-264
+test/registered/unit/layers/moe/test_gluon_flash_prefill.py
+  s_63bf77d822f6b4::t_1c3ba253e6ae04 695
+  s_63bf77d822f6b4::t_1c58c5e44714ee 658
+  s_63bf77d822f6b4::t_10d801775c8187 659,665-670,694,1683
+  h_f252eadf5e9832 1612-1678
+  s_63bf77d822f6b4::t_4b215d35c04ce8 663-664,1685,1694,1703,1722
+  s_63bf77d822f6b4::t_2fd235da6962d5 1684
+  s_63bf77d822f6b4::t_bdadd4e94c8ce7 1686-1688,1691-1693
+  s_63bf77d822f6b4::t_e1486d4e3cf0e7 1695-1697,1700-1702
+  s_63bf77d822f6b4::t_47168d6a489ce0 1704-1706,1719-1721
+  s_63bf77d822f6b4::t_c51f834f2ef61a 1723-1725
+  h_f252eadf5e9832 1679-1682,1689-1690,1698-1699,1707-1718,1726-1739
+python/sglang/srt/arg_groups/mega_moe_hook.py
+  h_f252eadf5e9832 342-343,348,350,354,374-378,422,425,431,435-437
+python/sglang/srt/layers/moe/mega_moe_gluon.py
+  h_f252eadf5e9832 2,124,129,132,175,182-183,185,189,192,194-196,199,201-203,235,242,255,258,260
+python/sglang/srt/disaggregation/prefill.py
+  h_f252eadf5e9832 853-856
+python/sglang/srt/managers/data_parallel_controller.py
+  h_f252eadf5e9832 427-433,441-442,763-772
+python/sglang/srt/distributed/bootstrap.py
+  h_f252eadf5e9832 332-333
+python/sglang/srt/arg_groups/cp_tp_group_sharing_hook.py
+  h_f252eadf5e9832 171,175-178,187-191
+python/sglang/srt/eplb/flash_gluon_placement.py
+  s_1e91ba4ea30a16::t_0c00995fb00ea7 64-66
+  s_1e91ba4ea30a16::t_dae07b4c1ef7d3 67
+python/sglang/srt/managers/scheduler_components/dp_attn.py
+  h_f252eadf5e9832 659-663
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  h_f252eadf5e9832 10,199,209-248
+python/sglang/srt/models/glm5_next.py
+  h_f252eadf5e9832 1784-1836
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1f5aa8d9598295db2a7e80280f74ee7dfa9c90c1",
+  "prompts": {},
+  "humans": {
+    "h_f252eadf5e9832": {
+      "author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_1e91ba4ea30a16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fc2-9011-7562-8db6-0ee7c6056c05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    },
+    "s_63bf77d822f6b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25bba-db28-7892-847a-47eb7a89a2b7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}
