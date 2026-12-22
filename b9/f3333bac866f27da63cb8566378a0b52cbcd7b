@@ -1,0 +1,45 @@
+test/registered/unit/disaggregation/test_encoder_registry.py
+  s_b27c2a4e13aa1a::t_ee569241c7fa6f 275-277,279-281
+  s_b27c2a4e13aa1a::t_d627e2556218f0 35,268-274,278,282-285
+  s_b27c2a4e13aa1a::t_b07472606682dc 286-288
+test/registered/unit/disaggregation/test_encode_receiver.py
+  s_b27c2a4e13aa1a::t_384e6cbfb6f2eb 472-475
+  s_b27c2a4e13aa1a::t_93746c670bd80d 52
+  s_b27c2a4e13aa1a::t_256771bfffcc0e 505
+  s_b27c2a4e13aa1a::t_d627e2556218f0 480-489
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_b27c2a4e13aa1a::t_d627e2556218f0 3397,3399,3401
+  s_b27c2a4e13aa1a::t_384e6cbfb6f2eb 3398,3400
+python/sglang/srt/arg_groups/fields/disagg.py
+  s_b27c2a4e13aa1a::t_d627e2556218f0 185-188
+python/sglang/srt/managers/tokenizer_manager.py
+  s_b27c2a4e13aa1a::t_d627e2556218f0 6029
+  s_b27c2a4e13aa1a::t_256771bfffcc0e 6093
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b9f3333bac866f27da63cb8566378a0b52cbcd7b",
+  "prompts": {},
+  "sessions": {
+    "s_b27c2a4e13aa1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254a9-bf6e-7c22-b7c4-a32b0e3798aa",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "蓬宇 <guanxiangtian.gxt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_256771bfffcc0e": 137,
+    "t_35f69e136c9830": 136,
+    "t_384e6cbfb6f2eb": 138,
+    "t_93746c670bd80d": 141,
+    "t_989e242318ff36": 136,
+    "t_abf63ed061a397": 137,
+    "t_d627e2556218f0": 138,
+    "t_e3ea5487c49ab1": 136,
+    "t_ee569241c7fa6f": 138
+  }
+}

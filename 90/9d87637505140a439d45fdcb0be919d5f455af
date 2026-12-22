@@ -1,0 +1,72 @@
+python/sglang/srt/multimodal/dsv41/image_prefix.py
+  s_907bf771064a6b::t_73b5554bde7bc4 85-88,136-139,156-159,173-174
+  s_907bf771064a6b::t_6be520209412db 1-84,89-135,140-155,160-172,175-192
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  s_907bf771064a6b::t_7c51ec8dd2b815 33,403
+  s_907bf771064a6b::t_85dc3cda21b83c 281-288,328-335
+rust/sglang-server/src/message/io_struct.rs
+  s_907bf771064a6b::t_bb51ceb902d85b 67,439
+python/sglang/srt/managers/io_struct.py
+  s_907bf771064a6b::t_2b38787cd15b9c 1407-1408,1425-1443
+  s_907bf771064a6b::t_9ac40adc04d703 1444-1445
+python/sglang/srt/managers/schedule_policy.py
+  s_907bf771064a6b::t_74cc681ce306e4 1137,2551-2557,2693-2697
+python/sglang/srt/managers/deferred_image.py
+  s_907bf771064a6b::t_5e9e19016c3676 115-120,126-129
+  s_907bf771064a6b::t_e449c0ebbd8e79 1-51,56-94,98-114,121-122,130-132,139-171,175
+  s_907bf771064a6b::t_73b5554bde7bc4 52-55,95-97,123-125,133-138,172-174
+python/sglang/srt/managers/schedule_batch.py
+  s_907bf771064a6b::t_7daa5f953523ee 657-659
+python/sglang/srt/multimodal/processors/deepseek_v41.py
+  s_907bf771064a6b::t_bd797bd91aa6e1 49-54,56,110-116,119
+  s_907bf771064a6b::t_2026f7d678f303 120-121
+python/sglang/srt/managers/mm_utils.py
+  s_907bf771064a6b::t_8ec9a8ca7a56b5 27
+  s_907bf771064a6b::t_58791a990c1452 1783-1788,1817-1824,1909-1914
+python/sglang/srt/multimodal/media_io.py
+  s_907bf771064a6b::t_78abbb59556fbb 167-175,213
+python/sglang/srt/arg_groups/serving_hook.py
+  s_907bf771064a6b::t_18f8bdd5c98808 725-737,741-750
+  s_907bf771064a6b::t_0542e062406f5d 738-740
+python/sglang/srt/managers/tokenizer_manager.py
+  s_907bf771064a6b::t_8ec9a8ca7a56b5 118,182-183,1702-1704
+  s_907bf771064a6b::t_ddd5de05b2787d 391
+  s_907bf771064a6b::t_1e24fb93d2e2b5 38,286-287
+  s_907bf771064a6b::t_bd273505f7371c 1255-1259,1264,1701,1705-1713
+  s_907bf771064a6b::t_92ceb5fe82df4d 288,1714-1715,2337-2338
+python/sglang/srt/managers/scheduler.py
+  s_907bf771064a6b::t_8ec9a8ca7a56b5 167
+  s_907bf771064a6b::t_0654a66000ba72 2102-2106,2111,3951,5330-5333,5564-5571
+test/registered/unit/multimodal/test_dsv41_image_prefix.py
+  s_907bf771064a6b::t_8d0fec4fd97b16 1-46,49-62,64,68-70,72-85,89-90,92,94-95,106-114,118-120,125-126,128-130,132-136,139-140,144,148-149,151-155,160-162,164,166,180-182,190-191,193,195,199,201,204,210-212,220-224,227,233,239-243,256,266,268-269,282-283,297,302,305-307,316,319-320
+  s_907bf771064a6b::t_73b5554bde7bc4 228-231,264
+  s_907bf771064a6b::t_41c7a718d0d2ed 167-179,270-281
+  s_907bf771064a6b::t_0585f3d3a94e05 47-48,63,65-67,71,86-88,91,93,96-105,115-117,121-124,127,131,137-138,141-143,145-147,150,156-159,163,165,183-189,192,194,196-198,200,202-203,205-209,213-219,225-226,232,234-238,244-255,257-263,265,267,284-296,298-301,303-304,308-315,317-318
+python/sglang/srt/arg_groups/fields/mm.py
+  s_907bf771064a6b::t_80be56c7505c54 139-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "909d87637505140a439d45fdcb0be919d5f455af",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_41c7a718d0d2ed": 464,
+    "t_58791a990c1452": 464,
+    "t_6e8e2c016fd206": 464,
+    "t_73b5554bde7bc4": 464,
+    "t_85dc3cda21b83c": 464,
+    "t_8ec9a8ca7a56b5": 464,
+    "t_ddd5de05b2787d": 464
+  }
+}

@@ -1,0 +1,49 @@
+docker/npu.Dockerfile
+  s_6110f7171d5237::t_b104c24b90558f 60,149-164,168
+python/sglang/srt/weight_cache/coordinator.py
+  s_6110f7171d5237::t_c98dcb27151ca5 6-8,12,19-21,40-43,53-86,90-100
+  s_6110f7171d5237::t_11f68282aa6f84 87-89
+python/sglang/srt/multimodal/processors/glm4v.py
+  s_6110f7171d5237::t_b104c24b90558f 4-5,19,550-552,656-696,742-760,762-773,845-846
+docs/docs/advanced_features/server_arguments.mdx
+  s_6110f7171d5237::t_b104c24b90558f 213,268,280,328,346,438,554,560,578,590,778,820,942,948,966,990,1002,1020,1098,1154,1196,1214,1492,1498,1504,1510,1516,1522,1534,1546,1590,1596,1868,1874,2053-2054,2168,2224,2242,2248,2254,2278,2284,2290,2328,2370,2376,2382,2388,2736,2768,2887,2948,2990,2996,3213,3219,3225,3231,3237,3303,3385,3391,3473,3515,3521,3565,3595,3752,3776,3806,3812
+test/registered/unit/model_executor/model_runner_components/test_deferred_weight_load.py
+  s_6110f7171d5237::t_c98dcb27151ca5 298-300
+  s_6110f7171d5237::t_3b178336b9170f 25,282-297,301-314
+  s_6110f7171d5237::t_dc875ce6034db2 315
+python/sglang/srt/model_executor/model_runner.py
+  s_6110f7171d5237::t_c98dcb27151ca5 230-231,976-982,1762,1826-1837,1901,1903-1904
+python/sglang/srt/model_executor/model_runner_components/load_model_utils.py
+  s_6110f7171d5237::t_11f68282aa6f84 593-597
+  s_6110f7171d5237::t_c98dcb27151ca5 3,8-9,47,52-53,150-185,573-592
+test/registered/unit/model_executor/model_runner_components/test_startup_weight_load.py
+  s_6110f7171d5237::t_3b178336b9170f 772,785,787-788,792
+  s_6110f7171d5237::t_c98dcb27151ca5 617-627
+  s_6110f7171d5237::t_b104c24b90558f 23,27,36-45,47-48,519-616,628-680
+  s_6110f7171d5237::t_61433f258288f1 681-682
+test/registered/unit/multimodal/test_glm4v_mixed_offsets.py
+  s_6110f7171d5237::t_b104c24b90558f 2-3,11-13,16,28-30,179-354
+  s_6110f7171d5237::t_01caa1d90de003 355-356
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2e2a7f85ef8894cfcb0d220ca867471ec56ddc22",
+  "prompts": {},
+  "sessions": {
+    "s_6110f7171d5237": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28722-3590-7d00-8963-06aab7f87ce2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11f68282aa6f84": 5,
+    "t_3b178336b9170f": 5,
+    "t_b104c24b90558f": 5,
+    "t_c98dcb27151ca5": 5
+  }
+}

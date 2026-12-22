@@ -1,0 +1,110 @@
+python/sglang/kernels/jit/csrc/distributed/custom_all_reduce.cuh
+  h_1f940cd96f2dab 3,6-8,35-38,143,152-157,214-322,429,431,441,444-445,452,454-460,462
+python/sglang/kernels/jit/csrc/distributed/glm53_moe_finalize.cuh
+  h_1f940cd96f2dab 1-452
+python/sglang/kernels/jit/csrc/distributed/two_shot_push_unrolled.cuh
+  h_1f940cd96f2dab 1-269
+python/sglang/kernels/jit/csrc/gemm/hopper_fp8_block_gemv.cuh
+  h_1f940cd96f2dab 31,44-45,86,93-130,397-399,458,525,700,705,707-708,714-717,723,737-739,750-755,760,762-763,765,769,771-774,809-811,837-838,974,976-977,979-981,1022-1024,1079-1084,1088,1113
+python/sglang/kernels/jit/csrc/kda_replayssm_fold/kda_replayssm_fold.cuh
+  h_1f940cd96f2dab 1-819
+python/sglang/kernels/jit/csrc/moe/ling_moe_glue.cuh
+  h_1f940cd96f2dab 1-954
+python/sglang/kernels/jit/csrc/moe/ling_sp_fused.cuh
+  h_1f940cd96f2dab 1309-1522
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  h_1f940cd96f2dab 335,359-365
+python/sglang/kernels/ops/attention/fla/chunk_intra.py
+  h_1f940cd96f2dab 923,934,1013-1016,1056,1058
+python/sglang/kernels/ops/attention/fla/fused_kda_conv_recurrent_verify.py
+  h_1f940cd96f2dab 15-30,33-34,43-45,48-73,75-85,134-145,352-398,428-429,457-463,465-469,499,523-558,619-628
+python/sglang/kernels/ops/attention/fla/fused_kda_output_quant.py
+  h_1f940cd96f2dab 1-4,10-17,19-20,26-38,52-53,57,68-70,93-95,103-105,112-118,120-129,132,151-164,178-179,183
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_1f940cd96f2dab 9-10,544,563-580,676-701,744-751,773,810,1234-1235,1240-1242,1256,1269
+python/sglang/kernels/ops/attention/fla/kda_replayssm_fold_jit.py
+  h_1f940cd96f2dab 1-45
+python/sglang/kernels/ops/attention/fla/kda_replayssm_spec_decode.py
+  h_1f940cd96f2dab 34-36,41-328,365-367,389-394,429,437,445,452,493,505-506,521-554,589-591,611,624-625,640-673,708-710,725,754
+python/sglang/kernels/ops/communication/all_reduce.py
+  h_1f940cd96f2dab 23,28,37,210-218
+python/sglang/kernels/ops/communication/glm53_moe_finalize.py
+  h_1f940cd96f2dab 1-901
+python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+  h_1f940cd96f2dab 23-24,26-28,30,63-69,74-85,87-118,137,186-189,203-206,212-216,218-220
+python/sglang/kernels/ops/mamba/causal_conv1d_rowmajor.py
+  h_1f940cd96f2dab 154-209
+python/sglang/kernels/ops/moe/ling_moe_glue.py
+  h_1f940cd96f2dab 1-409
+python/sglang/kernels/ops/moe/ling_sp_fused.py
+  h_1f940cd96f2dab 38,44-48,252-286
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  h_1f940cd96f2dab 20,33-39,202
+python/sglang/kernels/ops/sampling/topk.py
+  h_1f940cd96f2dab 1-45
+python/sglang/kernels/ops/speculative/dspark/blockwise_rejection.py
+  h_1f940cd96f2dab 1-1952
+python/sglang/kernels/ops/speculative/dspark/markov_sample.py
+  h_1f940cd96f2dab 1-669
+python/sglang/srt/distributed/device_communicators/configs/custom_all_reduce_v2.py
+  h_1f940cd96f2dab 9,35,37-39,41,45-46,53,55-60,72-87,89-93,97-111,118,121-124,132,134-138,144,146,271-285,288-297,299-304,306,308,314-316,320-322,326-329,333-335,339-341,345-347,351-354
+python/sglang/srt/distributed/device_communicators/custom_all_reduce_v2.py
+  h_1f940cd96f2dab 15,55,58-59,74-81,116-142,148,159-161,183-187,191-193,206-211,238-240,387-417,430-437
+python/sglang/srt/distributed/device_communicators/vocab_gather.py
+  h_1f940cd96f2dab 1-153
+python/sglang/srt/environ.py
+  h_1f940cd96f2dab 40-62,86-95,122,130-138,143,206,218,547,554-561,612-617
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_1f940cd96f2dab 2-3,42-58,889-909,969-971,994-996,1004,1107-1109,1113,1122,1141-1159,1193-1208,1218,1236-1244,1270-1272,1275-1343
+python/sglang/srt/layers/moe/moe_runner/configs/humming/ling_mxfp4_tp4_h20_018.json
+  h_1f940cd96f2dab 6-24,28-29,32
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  h_1f940cd96f2dab 6,684-712,731-733,750-759,761,763-826,832-845,858,964-981
+python/sglang/srt/layers/moe/moe_runner/ling_moe_align_pair.py
+  h_1f940cd96f2dab 1-178
+python/sglang/srt/layers/quantization/fp8_utils.py
+  h_1f940cd96f2dab 4,7,1025,1030-1104,1107-1111,1113-1114,1117,1123,1135-1138,1144-1150,1155-1163,1166-1168,1173,1177-1215,1239,1282-1299,1315-1317,1374-1377,1380,1383,1390-1412,1473-1483,1512-1516
+python/sglang/srt/managers/scheduler.py
+  h_1f940cd96f2dab 101,1724,1746
+python/sglang/srt/model_executor/cuda_graph_buffer_registry.py
+  h_1f940cd96f2dab 191-193,217-230,465
+python/sglang/srt/models/bailing_moe_v3.py
+  h_1f940cd96f2dab 4,6,15-33,47,72,76-80,111-113,143-148,1036-1070,1391,1398-1434,1477-1687,1701-1712,1819-1820,1824-1827,1830-1858
+python/sglang/srt/models/bailing_sp_prefill.py
+  h_1f940cd96f2dab 1287,1374,1377,1405-1406,1439,1477
+python/sglang/srt/models/dspark.py
+  h_1f940cd96f2dab 3,7,16-19,25,93-143,146,159-218,223-224,227-256,262-264,319,391,393-394,396-399,402,439-451,453-454,456-457,460-464,692-698,726-730,734-735
+python/sglang/srt/models/kimi_linear.py
+  h_1f940cd96f2dab 74-170,708,710,721-731,733,755,757,765,775,785
+python/sglang/srt/models/ling_v3_dspark.py
+  h_1f940cd96f2dab 6,17,121,126-132,218-453,533-537,579-583,587-588,592,768-776,781-782,784,815-816
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_1f940cd96f2dab 5,16,480-487,491-494
+python/sglang/srt/speculative/dflash_info_v2.py
+  h_1f940cd96f2dab 194-196
+python/sglang/srt/speculative/draft_worker_common.py
+  h_1f940cd96f2dab 3,109-120,127-129,131-132,135
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_1f940cd96f2dab 5,11,14,25,37-39,72-92,98-100,154,156-282,293-294,305-333,389,400-405,409-419,470-471,519-520,590-608,684-690
+python/sglang/srt/speculative/dspark_components/dspark_draft_sampler.py
+  h_1f940cd96f2dab 13-14,16-17,29-32,34-38,40,42-48,71,96-102,105-107,110-112,115-119,124,126,129-157,167,169-171,173,177-184,201,203-222,252,280-287,316,348
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_1f940cd96f2dab 1,39,46,48-54,60-71,90-100,111,116-131,136,140,164-191,212,219,243-256,300,304,308,312-327,349-364,367-389
+python/sglang/srt/speculative/dspark_components/dspark_sampling_accept_graph.py
+  h_1f940cd96f2dab 1-1071
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_1f940cd96f2dab 3,9-10,14-19,41,68-97,131,142,157,169-173,183-184,379,381-391,396-398,402,406,408-433,438,456,595-604,659-664,705-724,733-746,941-1019,1048-1063,1073-1217,1228-1229,1241-1331
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_1f940cd96f2dab 11-14,71-75,80-81,269,272-285,308-327,356,469,764,775-779,783-829,862,905
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "391c2066b5f0220c74e392b02fff8bdaf1ce7fe7",
+  "prompts": {},
+  "humans": {
+    "h_1f940cd96f2dab": {
+      "author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}
