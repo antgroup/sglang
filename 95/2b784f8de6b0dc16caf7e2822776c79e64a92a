@@ -1,0 +1,47 @@
+test/registered/unit/model_executor/runner/test_decode_cuda_graph_padding.py
+  s_f45bd51706243e::t_073bf8f980f4e2 18-50,52
+  s_f45bd51706243e::t_32398da31b7dfd 51
+  s_f45bd51706243e::t_193cd3bc5b6b5a 53-54
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_f45bd51706243e::t_9cfb196c7560ef 113-114,116-122,877
+  s_f45bd51706243e::t_0842c776a7d686 878
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_f45bd51706243e::t_9cfb196c7560ef 747-752
+python/sglang/srt/speculative/ragged_verify.py
+  s_f45bd51706243e::t_9cfb196c7560ef 34-42
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  s_f45bd51706243e::t_9cfb196c7560ef 39-42,257,266,884,896-899
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_f45bd51706243e::t_bb595a8fc79a4c 109-112,209-211,220-221,223,421-437,643-645,650,654,788-789,812-813,975-976,1073,1288-1291,1302,1313,1468,1549,1647-1650,1655,1660,1731,1800
+  s_f45bd51706243e::t_32a355d1aa4fac 222,646-649,1303-1304,1397,1675-1685,1801-1803
+  s_f45bd51706243e::t_9d000ccf2a1814 1686
+  s_f45bd51706243e::t_38df9b6f6c1e3a 1804
+python/sglang/srt/environ.py
+  s_f45bd51706243e::t_9cfb196c7560ef 529-530
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_f45bd51706243e::t_9cfb196c7560ef 863,935-937
+test/registered/unit/spec/test_pipeline_dspark_worker.py
+  s_f45bd51706243e::t_073bf8f980f4e2 322-375,1265-1271,1273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "952b784f8de6b0dc16caf7e2822776c79e64a92a",
+  "prompts": {},
+  "sessions": {
+    "s_f45bd51706243e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29783-7dcc-78f0-9e5f-3044dcf533ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_073bf8f980f4e2": 23,
+    "t_32a355d1aa4fac": 23,
+    "t_9cfb196c7560ef": 23,
+    "t_bb595a8fc79a4c": 23
+  }
+}
