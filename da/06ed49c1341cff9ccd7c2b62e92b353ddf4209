@@ -1,0 +1,30 @@
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  s_fb94d82da613d7::t_0b330c846380cb 20-46,48-51,53-58,121-125,128-130,143-167
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_0b330c846380cb 1628-1629
+python/sglang/srt/models/bailing_moe_v3.py
+  s_fb94d82da613d7::t_0b330c846380cb 3214
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_fb94d82da613d7::t_0b330c846380cb 28-31,81-90,97,313-334
+test/manual/attention/test_ling_verify_fences_sm90.py
+  s_fb94d82da613d7::t_0b330c846380cb 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "da06ed49c1341cff9ccd7c2b62e92b353ddf4209",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b330c846380cb": 8
+  }
+}

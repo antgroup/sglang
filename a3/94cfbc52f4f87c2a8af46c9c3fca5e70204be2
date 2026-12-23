@@ -1,0 +1,40 @@
+test/manual/moe/test_ling_w1_verify_sm90.py
+  s_fb94d82da613d7::t_8ced074766c701 73,95-103,131,138-139
+python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py
+  s_fb94d82da613d7::t_8ced074766c701 1001-1008
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_fb94d82da613d7::t_8ced074766c701 464-473,904-910
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_8ced074766c701 1626-1627
+python/sglang/kernels/jit/csrc/moe/ling_w1_verify.cuh
+  s_fb94d82da613d7::t_8ced074766c701 212-214
+python/sglang/kernels/ops/moe/ling_w1_verify.py
+  s_fb94d82da613d7::t_8ced074766c701 29
+python/sglang/kernels/ops/moe/silu_and_mul_block_quant.py
+  s_fb94d82da613d7::t_8ced074766c701 184
+test/manual/moe/test_ling_verify_activation_sm90.py
+  s_fb94d82da613d7::t_8ced074766c701 34
+test/manual/moe/test_ling_w2_verify_sm90.py
+  s_fb94d82da613d7::t_8ced074766c701 14,72-76,172-176,180-182
+python/sglang/kernels/jit/csrc/moe/ling_w2_verify.cuh
+  s_fb94d82da613d7::t_8ced074766c701 183-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a394cfbc52f4f87c2a8af46c9c3fca5e70204be2",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8ced074766c701": 9
+  }
+}

@@ -1,0 +1,28 @@
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe.py
+  s_fb94d82da613d7::t_003cd20c62334f 453,460-477,1140-1144
+test/manual/moe/test_ling_w2_verify_sm90.py
+  s_fb94d82da613d7::t_003cd20c62334f 17,82-93,132,155,162,170-178,187,190-191
+python/sglang/kernels/jit/csrc/moe/ling_w2_verify.cuh
+  s_fb94d82da613d7::t_003cd20c62334f 38-41,47,51-68,91,98-100,115-119,122-128,130-139,148,150-168,175,177,179-182,208-215,220,250-269
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_003cd20c62334f 1628-1629
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "19696b67416ea1ad0dc1a5bcf92b85dee6de95de",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_003cd20c62334f": 10
+  }
+}

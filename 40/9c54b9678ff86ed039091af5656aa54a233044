@@ -1,0 +1,62 @@
+python/sglang/srt/environ.py
+  h_d859b76f6c6cda 534,536-540
+python/sglang/srt/managers/schedule_batch.py
+  h_d859b76f6c6cda 967,1451,1491,1493,1778
+python/sglang/srt/managers/scheduler.py
+  h_d859b76f6c6cda 4465-4475
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  h_d859b76f6c6cda 828-831
+python/sglang/srt/mem_cache/base_prefix_cache.py
+  h_d859b76f6c6cda 432-438,441-443,445-451
+python/sglang/srt/mem_cache/draft_ring_prefix.py
+  h_d859b76f6c6cda 1,3-4,36-98,103-112,116-118,121-136,143,173-174,176-178,180-211,213-216,218-221,223-294,296-318,321-323,325,327-337,339-364
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  h_d859b76f6c6cda 107,109,112-114,152-153,155-159,161-168,170-171,173,1155,1159,1162-1163,1179-1199,1202-1203,1205-1225,1227-1230,1232-1233,1235-1236,1258
+python/sglang/srt/mem_cache/mamba_radix_cache.py
+  h_d859b76f6c6cda 833-835
+python/sglang/srt/mem_cache/memory_pool.py
+  h_d859b76f6c6cda 345-346
+python/sglang/srt/mem_cache/radix_cache.py
+  h_d859b76f6c6cda 588-590
+python/sglang/srt/mem_cache/swa_radix_cache.py
+  h_d859b76f6c6cda 604-606
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  h_d859b76f6c6cda 925-935,1088-1090
+python/sglang/srt/model_executor/model_runner_components/spec_aux_hidden_state.py
+  h_d859b76f6c6cda 321,331-342
+python/sglang/srt/model_executor/pool_configurator.py
+  h_d859b76f6c6cda 510,525-527,529-540,560
+python/sglang/srt/multimodal/processors/bailing_mm.py
+  h_d859b76f6c6cda 187,235-237
+python/sglang/srt/speculative/dspark_components/draft_kv_ring.py
+  h_d859b76f6c6cda 1,52-59
+python/sglang/srt/speculative/dspark_components/dspark_draft.py
+  h_d859b76f6c6cda 25,389,391-393,395,427
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_d859b76f6c6cda 18,218-221,223
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_d859b76f6c6cda 27,52,496,513,515-523,526-544,701-707,710,833-834,836-838
+test/registered/unit/managers/test_batch_result_processor_spec_grammar.py
+  h_d859b76f6c6cda 163-175,186
+test/registered/unit/managers/test_scheduler_hicache_attach.py
+  h_d859b76f6c6cda 11,39,44-57
+test/registered/unit/multimodal/test_bailing_csa_position_identity.py
+  h_d859b76f6c6cda 238-241
+test/registered/unit/spec/test_dspark_pp_swa_prefix.py
+  h_d859b76f6c6cda 20-21,29-86,134,137-156,158-192,195,201-224
+test/registered/unit/spec/test_dspark_ring_prefix_pages.py
+  h_d859b76f6c6cda 2,8-13,15-24,39,42,44-45,47-48,50-57,60-62,64-65,68-76,78,80-84,86-95,97-112,114-124,128,130-136,138,141-256,258-259,261-567
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  h_d859b76f6c6cda 4,60-61,69-70,130-131,138-140,159,164,213,236-288,333-334,336-337,339-371,373-388,391,576-593,599,636-644,649-670,676,760,840,846,871-897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "409c54b9678ff86ed039091af5656aa54a233044",
+  "prompts": {},
+  "humans": {
+    "h_d859b76f6c6cda": {
+      "author": "zibin.zb <zibin.zb@antgroup.com>"
+    }
+  }
+}

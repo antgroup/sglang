@@ -1,0 +1,37 @@
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 4508-4534
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 1696-1702
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 17-236
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 155-158,162,165-177
+  s_fb94d82da613d7::t_3e82d69c446a83 159-161,163-164
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 990,994
+test/registered/kernels/ops/attention/test_ling_ordered_topk.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 1-36,38-54
+  s_fb94d82da613d7::t_3e82d69c446a83 37
+test/registered/unit/layers/attention/test_csa_fast_verify_meta.py
+  s_fb94d82da613d7::t_3c30f5bd49c485 1-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7b07d2fc9bf8b228f46e51dc8bf47b4df369588c",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3c30f5bd49c485": 6,
+    "t_3e82d69c446a83": 14
+  }
+}

@@ -1,0 +1,32 @@
+python/sglang/srt/entrypoints/openai/protocol.py
+  s_fb94d82da613d7::t_7b90e5adf31ef5 2144-2145
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_fb94d82da613d7::t_7b90e5adf31ef5 1137-1140,1258,1481-1490,1505
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_7b90e5adf31ef5 1352
+python/sglang/srt/managers/ling_template_encoding.py
+  s_fb94d82da613d7::t_7b90e5adf31ef5 1-72
+python/sglang/srt/managers/tokenizer_manager.py
+  s_fb94d82da613d7::t_7b90e5adf31ef5 1173-1188
+test/manual/attention/test_ling_text_encoding.py
+  s_fb94d82da613d7::t_7b90e5adf31ef5 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "381e408c2dfa41e0958d0c11ee8f422adc856a3a",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7b90e5adf31ef5": 9
+  }
+}

@@ -1,0 +1,24 @@
+test/registered/unit/utils/test_jit_manifest.py
+  s_fb86d92ff89de9::t_a29ae62a4ba12d 1127-1136
+  s_fb86d92ff89de9::t_7e36cbcbbc96f1 1113-1126,1137-1163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "5ba3ab2fffaa55cb81e08899caad420b27b11db5",
+  "prompts": {},
+  "sessions": {
+    "s_fb86d92ff89de9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28966-dd26-7aa1-97cc-2b20f0a7b6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7e36cbcbbc96f1": 47,
+    "t_a29ae62a4ba12d": 47
+  }
+}

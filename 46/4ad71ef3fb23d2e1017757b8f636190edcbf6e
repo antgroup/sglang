@@ -1,0 +1,26 @@
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_fb94d82da613d7::t_d2e8abfcaf8a19 194-210
+python/sglang/srt/models/bailing_moe_v3.py
+  s_fb94d82da613d7::t_d2e8abfcaf8a19 2873
+test/manual/attention/test_ling_verify_fences_sm90.py
+  s_fb94d82da613d7::t_d2e8abfcaf8a19 175-191,206-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "464ad71ef3fb23d2e1017757b8f636190edcbf6e",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d2e8abfcaf8a19": 11
+  }
+}

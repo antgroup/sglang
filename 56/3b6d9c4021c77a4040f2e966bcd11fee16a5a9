@@ -1,0 +1,46 @@
+python/sglang/kernels/jit/csrc/deepseek_v4/fp4_indexer_rope.cuh
+  h_4b260d30a53a95 18,50,251,294-299,342,439-444,515-516,518-519,577,580,602,608,616-620,627-631
+python/sglang/kernels/ops/attention/dsv4/fp4_indexer_rope.py
+  h_4b260d30a53a95 97-98,104-105,112,115,121
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  h_4b260d30a53a95 21-22,24,76,90,108,122,192,259-269,271-299,309,377,393,453,467,497-507,716-719
+python/sglang/kernels/ops/speculative/dspark/fast_top_pk_renorm.py
+  h_4b260d30a53a95 1-512
+python/sglang/kernels/ops/speculative/dspark/markov_sample.py
+  h_4b260d30a53a95 39-80
+python/sglang/srt/environ.py
+  h_4b260d30a53a95 2574-2590
+python/sglang/srt/layers/attention/dsv4/v41_indexer/scoring.py
+  h_4b260d30a53a95 26-29,178-182,189
+python/sglang/srt/models/deepseek_v4.py
+  h_4b260d30a53a95 149,2212-2225,2462-2470,2476,6329-6341
+python/sglang/srt/models/deepseek_v4_dspark.py
+  h_4b260d30a53a95 21-24,49-55,287,324,328-330,333,341,344,352,460-474,592-614,624-635,778-782
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_4b260d30a53a95 121-124,162-164
+python/sglang/srt/sampling/sampling_params_pool.py
+  h_4b260d30a53a95 61-64,91-93,242,260,277-281
+python/sglang/srt/sampling/sampling_pipeline.py
+  h_4b260d30a53a95 381-382
+python/sglang/srt/speculative/dflash_utils.py
+  h_4b260d30a53a95 145-278,1390,1404-1417,1458-1470,1472-1480,1482-1531
+python/sglang/srt/speculative/dspark_components/dspark_kv_inject.py
+  h_4b260d30a53a95 190,209,226,272,307,320-333
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  h_4b260d30a53a95 391,428,1259
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_4b260d30a53a95 575-579,1264-1265,1267-1317,1319-1328,1330-1337,1339-1351,1353-1382,1384-1389,1391-1411
+test/registered/spec/dspark/test_dsv41_decode_opts.py
+  h_4b260d30a53a95 1-494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "563b6d9c4021c77a4040f2e966bcd11fee16a5a9",
+  "prompts": {},
+  "humans": {
+    "h_4b260d30a53a95": {
+      "author": "zekai <zekai01@antgroup.com>"
+    }
+  }
+}

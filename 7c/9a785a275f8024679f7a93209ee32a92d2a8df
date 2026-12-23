@@ -1,0 +1,54 @@
+python/sglang/multimodal_gen/runtime/entrypoints/openai/video_api.py
+  s_b17114cd400da6::t_b0e18605ddea8b 508-510,707-713
+test/registered/kernels/ops/moe/test_round_robin_ep_balance.py
+  s_b17114cd400da6::t_b0e18605ddea8b 39-40,45-51,213-252
+  s_b17114cd400da6::t_5a0a85570398bf 253-254
+test/registered/kernels/ops/speculative/test_wide_row_softmax.py
+  s_b17114cd400da6::t_b0e18605ddea8b 1-96
+python/sglang/srt/layers/moe/topk.py
+  s_b17114cd400da6::t_b0e18605ddea8b 607-610,639-648
+python/sglang/kernels/ops/speculative/multi_layer_eagle.py
+  s_b17114cd400da6::t_b0e18605ddea8b 326-329
+python/sglang/kernels/jit/csrc/kvcacheio/staged_write_back.cuh
+  s_b17114cd400da6::t_b0e18605ddea8b 12-22,24-25,27-48,50,54-56,63-67,69,197-200,202-203,212-213,253,269
+python/sglang/multimodal_gen/test/unit/test_multiple_task_types.py
+  s_b17114cd400da6::t_b0e18605ddea8b 499-525
+  s_b17114cd400da6::t_793fc04dde932b 498
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_b17114cd400da6::t_b0e18605ddea8b 786-795,797-806,808-816,818-832,834-841
+python/sglang/multimodal_gen/test/unit/test_scheduler_batch_split.py
+  s_b17114cd400da6::t_b0e18605ddea8b 1-41
+docs/index.mdx
+  s_b17114cd400da6::t_b0e18605ddea8b 98,104,126-127,146,153,156,161,183-184,203,210,213,218,240-241,260,267,270,275,297-298,317,324,327,332,354-355,374,381,384,389,411-412,431,438,441
+test/registered/kernels/ops/kvcache/test_hicache_page_first_write_back.py
+  s_b17114cd400da6::t_303e49c8dd3d31 26
+  s_b17114cd400da6::t_b0e18605ddea8b 310-321
+python/sglang/multimodal_gen/runtime/managers/scheduler.py
+  s_b17114cd400da6::t_b0e18605ddea8b 1267-1278
+test/registered/kernels/ops/quantization/test_per_token_group_quant.py
+  s_b17114cd400da6::t_303e49c8dd3d31 39,1331-1332
+  s_b17114cd400da6::t_b0e18605ddea8b 20-21,37-38,1245-1330,1333-1377
+  s_b17114cd400da6::t_760a89fab2d897 1378-1379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7c9a785a275f8024679f7a93209ee32a92d2a8df",
+  "prompts": {},
+  "sessions": {
+    "s_b17114cd400da6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0ef-9eb6-7761-8769-87b212674dc6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_303e49c8dd3d31": 1,
+    "t_337c9c6cda1d62": 1,
+    "t_b0e18605ddea8b": 1,
+    "t_edec93d7536093": 1
+  }
+}

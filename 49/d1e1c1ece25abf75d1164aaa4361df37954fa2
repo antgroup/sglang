@@ -1,0 +1,35 @@
+python/sglang/dflash_config.py
+  s_25094e99a4c511::t_f1fd2383087821 19-22
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_25094e99a4c511::t_6f5f47cb659201 8,431-445
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_25094e99a4c511::t_872c31c2382925 1-144
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_25094e99a4c511::t_446076b33900d3 9,287-289,1713-1732
+python/sglang/srt/speculative/dflash_utils.py
+  s_25094e99a4c511::t_6db872115074e8 12,430-436
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_25094e99a4c511::t_0f7547431da9c7 814
+test/registered/kernels/test_dflash_rope_window.py
+  s_25094e99a4c511::t_5097caa36c8a92 1-42
+test/registered/unit/spec/test_dflash_b300_verify.py
+  s_25094e99a4c511::t_39eb169484d463 25-26,50,80
+test/registered/unit/spec/test_dflash_model_config.py
+  s_25094e99a4c511::t_aeeab02e43c7f1 262-277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "49d1e1c1ece25abf75d1164aaa4361df37954fa2",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

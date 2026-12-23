@@ -1,0 +1,29 @@
+test/registered/kernels/ops/attention/test_ling_kda_verify_chain6.py
+  s_fb94d82da613d7::t_be60096ee90a48 1-135
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_fb94d82da613d7::t_be60096ee90a48 506-513,1251-1283
+  s_fb94d82da613d7::t_c56f2b4eb74e43 1284
+python/sglang/kernels/ops/attention/fla/ling_kda_verify_chain6.py
+  s_fb94d82da613d7::t_be60096ee90a48 1-249
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_be60096ee90a48 1620-1621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "82038e3a0f7cd4b9b8b0589c641c0b62ccb45aa9",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_be60096ee90a48": 6
+  }
+}

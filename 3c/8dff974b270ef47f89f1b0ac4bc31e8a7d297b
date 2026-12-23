@@ -1,0 +1,23 @@
+python/sglang/kernels/ops/layernorm/glm53_expert_projection.py
+  s_25094e99a4c511::t_1ee4b312d1b4a1 109
+python/sglang/srt/models/deepseek_common/glm53_attn_post.py
+  s_25094e99a4c511::t_249fa898aac923 112-115
+test/registered/kernels/ops/communication/test_glm53_trt_finalize_all_reduce.py
+  s_25094e99a4c511::t_a5ec6c1b739957 211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "3c8dff974b270ef47f89f1b0ac4bc31e8a7d297b",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

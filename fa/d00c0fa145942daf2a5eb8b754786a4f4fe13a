@@ -1,0 +1,38 @@
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_aad65b39c9303e::t_2d3d84376be06d 1208-1214,1219
+  s_aad65b39c9303e::t_a36f6a947335a0 1208-1214,1219
+python/sglang/srt/layers/moe/moe_runner/glm53_h20_tuning.py
+  s_aad65b39c9303e::t_cdfec7b4e66f28 447-479
+  s_aad65b39c9303e::t_7101a11150b7df 447-479
+python/sglang/srt/layers/quantization/humming.py
+  s_aad65b39c9303e::t_1032ef55cca00c 1312-1332
+  s_aad65b39c9303e::t_179c024750607f 1312-1332
+python/sglang/srt/model_executor/runner/glm53_prefill_replay.py
+  s_aad65b39c9303e::t_07a5e2c1845a68 1-125
+  s_aad65b39c9303e::t_e9d2d37ea5fe43 1-125
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_aad65b39c9303e::t_b9e267949784b5 484-500,1810-1828
+  s_aad65b39c9303e::t_813ca564986677 484-500,1810-1828
+test/registered/unit/model_executor/test_glm53_h20_dense.py
+  s_aad65b39c9303e::t_6b5cacc90334ae 1-59
+  s_aad65b39c9303e::t_0974b7cc9d1e10 1-59
+test/registered/unit/model_executor/test_glm53_prefill_replay.py
+  s_aad65b39c9303e::t_1fe3ac7ef34027 1-88
+  s_aad65b39c9303e::t_16de4d366bed85 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "fad00c0fa145942daf2a5eb8b754786a4f4fe13a",
+  "prompts": {},
+  "sessions": {
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+python/sglang/kernels/ops/kimi_k3/attn_res.py
+  h_7345ff9665e3ec 32-36,40-42,54-55,57,68,93-101,108-113,185,187-189,191-195,201,207-208,210-215
+test/registered/kernels/test_attention_residual.py
+  h_7345ff9665e3ec 522-631
+python/sglang/kernels/jit/csrc/kimi_k3/attn_res/fused_tma.cuh
+  h_7345ff9665e3ec 18,20,167-227,231,254,257,312,332-334,400,624-994,999,1031,1090,1117-1124,1126-1128,1130-1133,1135-1149,1187-1188,1209-1214,1220,1227,1230,1246,1278-1279,1289-1294,1303,1315,1318,1335,1362-1363,1374-1379,1388-1389,1400,1403,1419
+python/sglang/srt/environ.py
+  h_7345ff9665e3ec 1588-1590
+python/sglang/srt/layers/attention_residual.py
+  h_7345ff9665e3ec 10,14,26-29,251-291,298-332,396-400,403,471-472,1107-1160,1174-1197
+  h_7345ff9665e3ec 292-297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "2831483177e5afddc07798b389d40212b7e3bd13",
+  "prompts": {},
+  "humans": {
+    "h_7345ff9665e3ec": {
+      "author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  }
+}

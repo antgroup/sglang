@@ -1,0 +1,49 @@
+python/sglang/dflash_config.py
+  s_06d9e79fc9317b::t_7842749a866d9d 17
+python/sglang/kernels/ops/gemm/dense_bf16_gemm_warp_splitk.py
+  s_06d9e79fc9317b::t_2b60b94146d142 8-9,12,259-262,272,323-324
+python/sglang/kernels/ops/layernorm/glm53_expert_projection.py
+  s_06d9e79fc9317b::t_c184d73ec768f5 107,109
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_06d9e79fc9317b::t_3a002ab8d15086 8,431-445
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_06d9e79fc9317b::t_40d4229f9a5f1a 1-144
+python/sglang/srt/layers/attention/dsa/tree_mla.py
+  s_06d9e79fc9317b::t_dff7d019cd8068 1-69
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_06d9e79fc9317b::t_3fc167508d6cc6 17,4077-4095,4097-4107,4118-4119,4175-4187,4195-4196
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_06d9e79fc9317b::t_58e7be122821d4 9,287,1711-1730
+python/sglang/srt/models/deepseek_common/glm53_attn_post.py
+  s_06d9e79fc9317b::t_603fc58ef264f1 10,112,114-117,153-155
+python/sglang/srt/models/deepseek_v2.py
+  s_06d9e79fc9317b::t_5642ca42bb284f 1190,2615-2649
+python/sglang/srt/speculative/dflash_utils.py
+  s_06d9e79fc9317b::t_ec26cf8e9fd609 12,430-436
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_06d9e79fc9317b::t_3589b65b5594f4 814,3355-3361,3365,3391
+test/registered/kernels/ops/communication/test_glm53_trt_finalize_all_reduce.py
+  s_06d9e79fc9317b::t_df78109d318ff6 211
+test/registered/kernels/test_dflash_rope_window.py
+  s_06d9e79fc9317b::t_48a7085ae6dfcf 1-42
+test/registered/unit/spec/test_dflash_b300_verify.py
+  s_06d9e79fc9317b::t_e4ad9b73779166 25-26,50,65-67,83,318-347
+test/registered/unit/spec/test_dflash_model_config.py
+  s_06d9e79fc9317b::t_00b185d194d176 11,263-277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "bde2a1ca95753fafe48c0ac7fa86f6310eaac78f",
+  "prompts": {},
+  "sessions": {
+    "s_06d9e79fc9317b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2965c-27b0-7b32-a254-45bc4df9f019",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

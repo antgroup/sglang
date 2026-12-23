@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  s_fb94d82da613d7::t_a70b4e67e9d8d1 29,1571-1584
+  s_fb94d82da613d7::t_3fc7246fd9280f 1585
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_a70b4e67e9d8d1 1628
+python/sglang/kernels/ops/quantization/ling_kda_project.py
+  s_fb94d82da613d7::t_a70b4e67e9d8d1 1-77
+test/manual/attention/test_ling_kda_project_sm90.py
+  s_fb94d82da613d7::t_a70b4e67e9d8d1 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1af0697cb715d28a4cd761dfc00c2739588984fd",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a70b4e67e9d8d1": 8
+  }
+}

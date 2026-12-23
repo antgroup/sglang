@@ -1,0 +1,50 @@
+test/registered/unit/layers/test_ling_csa_backends.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 585,650-694
+  s_7a64d91f26e78a::t_5f730acd4eb2f9 695
+python/sglang/srt/layers/attention/ling/csa_dcp_prefill.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 310-312
+python/sglang/kernels/ops/attention/ling_csa_verify_prepare.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 99-101
+test/registered/unit/layers/attention/test_ling_csa_dcp.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 776-843,846-853,855-858,860,862,3780-3781,4271-4273
+python/sglang/srt/environ.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 1710-1712
+python/sglang/kernels/ops/attention/ling_csa_verify_commit.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 1,27-28,75,84,89,110-111,126-127,133-135,185,225-226,249-250,276
+python/sglang/srt/layers/attention/ling/qsa_indexer_query_shard.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 135-137,157-158,160-166
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 24-30,51,222,225-235,238-242,617,828-850,857-858,873,889-896
+test/registered/kernels/ops/attention/test_ling_csa_verify_prepare.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 112,125,154-179
+python/sglang/kernels/jit/csrc/attention/ling_csa_topk.cuh
+  s_7a64d91f26e78a::t_67ca5df740bfbb 1-604
+test/registered/unit/layers/test_ling_csa_math.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 61-106,234,248-250,311-315
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 173-174,205-211
+test/registered/kernels/ops/attention/test_ling_csa_flashmla_heads.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 45-47,80-106
+  s_7a64d91f26e78a::t_044b3ed6e5f140 107
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 18,43-53,139-155,234,238,242-244,250-266,268,841-845,891,893,900-903,936-938,970-973,982-987,989-994,1010,1014
+test/registered/kernels/ops/attention/test_ling_csa_select_candidates.py
+  s_7a64d91f26e78a::t_67ca5df740bfbb 5,9,99-137,271,315,328-330,362-638
+  s_7a64d91f26e78a::t_ddd8a39ed5e326 639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "8e45cf75de71fd03c13a8592f996ae29b7968285",
+  "prompts": {},
+  "sessions": {
+    "s_7a64d91f26e78a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77d-3fa8-78d3-93fd-b7882982024b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  }
+}

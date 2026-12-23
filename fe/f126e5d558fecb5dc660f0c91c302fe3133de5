@@ -1,0 +1,37 @@
+python/sglang/dflash_config.py
+  s_25094e99a4c511::t_d463875be6d549 17-20
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_25094e99a4c511::t_37d9369cbc020a 431,436,441,443
+python/sglang/srt/layers/attention/dflash_rope_window.py
+  s_25094e99a4c511::t_f209454239c410 7-9,12
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_25094e99a4c511::t_7662555da7061b 4081
+python/sglang/srt/layers/attention/flashattention_backend.py
+  s_25094e99a4c511::t_6f73cd492158a5 287-288,1717,1727
+python/sglang/srt/models/deepseek_common/glm53_attn_post.py
+  s_25094e99a4c511::t_8775ae5c20cdcb 114
+python/sglang/srt/models/deepseek_v2.py
+  s_25094e99a4c511::t_2ad1c2ff7118af 1190,2617
+python/sglang/srt/models/dflash.py
+  s_25094e99a4c511::t_d0e3333ccd213e 748
+python/sglang/srt/speculative/dflash_utils.py
+  s_25094e99a4c511::t_089eb8f77fb1a7 430,434-437
+python/sglang/srt/speculative/dflash_worker_v2.py
+  s_25094e99a4c511::t_5b07088e33016b 814,3358
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "fef126e5d558fecb5dc660f0c91c302fe3133de5",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}
