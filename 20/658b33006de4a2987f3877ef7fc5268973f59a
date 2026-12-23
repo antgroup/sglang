@@ -1,0 +1,70 @@
+megatron/core/extensions/transformer_engine.py
+  s_1dee4f0d5b0cde::t_5c180af5b4fcb6 1104-1107,1118,1121-1123,1150,1180-1181,1259
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_1dee4f0d5b0cde::t_529383c4e49520 813,815-818,821-826
+  s_1dee4f0d5b0cde::t_4f16201695069b 366-367,416,421
+  s_1dee4f0d5b0cde::t_12cc6a19b4b8cb 368,372,379-381,385,390,397-399,404-405,408-415,420,422,424-425
+  s_1dee4f0d5b0cde::t_b05b124f2776dd 738,750,814,819-820
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_1dee4f0d5b0cde::t_5c180af5b4fcb6 190,396
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_1dee4f0d5b0cde::t_5c180af5b4fcb6 4654
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_1dee4f0d5b0cde::t_5c180af5b4fcb6 37,80,321
+  s_92eace4103ace9::t_8f8a5337cd4ad4 328-329,349
+megatron/core/transformer/transformer_config.py
+  s_1dee4f0d5b0cde::t_5d6a12353b0d9a 711,713-716
+megatron/core/transformer/multi_latent_absorb_attention.py
+  s_92eace4103ace9::t_ec12644680ead5 1270-1275,1285
+  s_92eace4103ace9::t_7e38fdb7a9012c 1276,1278-1280,1284
+  s_92eace4103ace9::t_547d3e0a8790da 1281-1283
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_7e38fdb7a9012c 72-74
+  s_92eace4103ace9::t_547d3e0a8790da 75
+  s_92eace4103ace9::t_ec12644680ead5 35-50,53-65,70-71,80-81,88
+  s_92eace4103ace9::t_69cb40bf67584d 51-52
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_57c51dc1b997b9 6617-6620,6627-6628,6631,6635-6647
+  s_92eace4103ace9::t_66e1773fe7559d 6616,6621-6626,6629-6630,6632-6634,6648-6654
+tests/test_dsa_global_kl_integration.py
+  s_92eace4103ace9::t_13c2608f18a185 326
+  s_92eace4103ace9::t_abc139072fb2a8 317,319,329-333,338,341
+  s_92eace4103ace9::t_69cb40bf67584d 172-216
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_92eace4103ace9::t_8b79e837ff6edd 399
+megatron/core/extensions/sparse_attention/dsa_global_kl.py
+  s_92eace4103ace9::t_8b79e837ff6edd 27,68-71,82
+megatron/core/extensions/sparse_attention/dsa_global_kl_loss.py
+  s_92eace4103ace9::t_8b79e837ff6edd 146,163,171,243,257-259,294-297,299,322,337-339,376
+  s_92eace4103ace9::t_f7d64d76ca14cd 15-17,254-255,360-362
+  s_92eace4103ace9::t_ec12644680ead5 359,363
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "20658b33006de4a2987f3877ef7fc5268973f59a",
+  "prompts": {},
+  "sessions": {
+    "s_1dee4f0d5b0cde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e8e-3763-7441-8a92-d127f8e92acd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_529383c4e49520": 14,
+    "t_5c180af5b4fcb6": 14,
+    "t_b05b124f2776dd": 14
+  }
+}

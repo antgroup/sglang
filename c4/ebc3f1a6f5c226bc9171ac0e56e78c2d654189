@@ -1,0 +1,39 @@
+python/sglang/dflash_config.py
+  s_aad65b39c9303e::t_4a3cdffbbc49c5 14-15
+python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py
+  s_aad65b39c9303e::t_a788527960828d 431,482,516-517
+python/sglang/kernels/ops/mamba/causal_conv1d_triton.py
+  s_aad65b39c9303e::t_f3f563446d4ef9 1267,1273-1280,1282-1283,1286,1290,1299,1301,1306,1312,1319,1321,1325,1330,1336-1339,1342-1356,1377
+python/sglang/srt/layers/attention/dsa/kpool_tree_build.py
+  s_aad65b39c9303e::t_f95f5535f8fcf7 36,40-45,51-54,66-69,71-75,79,88,95-96,99,166,170,203
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_aad65b39c9303e::t_b0dd82cde81e2d 33,36-39,43-46,69,72,74,77,80,94,143,146-149,164-177,180,182,192-193,212,228-260,263,266-268,270,275,287,299,323-324,352-353,371,396-398,406
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_aad65b39c9303e::t_9383e960dfd890 1082,1106-1113,1148-1153,1221,1253,1256-1257,1277-1279,1314
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_aad65b39c9303e::t_bdeffad47aefba 207
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_aad65b39c9303e::t_db0e1b5b0c5713 384-386,676-678,1257-1262,1293-1295,1318-1328,1372-1374,1437-1441,1446,1450-1451,1517-1518,1720-1722
+python/sglang/srt/speculative/dflash_info.py
+  s_aad65b39c9303e::t_5d7c5d54021115 19,53
+python/sglang/srt/speculative/dflash_tree/geometry.py
+  s_aad65b39c9303e::t_d7128ff3d56e3d 16,20-58,68-75
+python/sglang/srt/speculative/dflash_tree/packed.py
+  s_aad65b39c9303e::t_d8994b6375becf 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c4ebc3f1a6f5c226bc9171ac0e56e78c2d654189",
+  "prompts": {},
+  "sessions": {
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

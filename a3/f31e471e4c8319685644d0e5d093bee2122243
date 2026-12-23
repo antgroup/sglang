@@ -1,0 +1,36 @@
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_fb94d82da613d7::t_c6e70559c173d4 235-245,254,259
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_fb94d82da613d7::t_c6e70559c173d4 1230,1255
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_c6e70559c173d4 1617-1619
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_fb94d82da613d7::t_c6e70559c173d4 44-76,506-520,866,869-878,880-895,966-967,976-986
+test/manual/attention/test_ling_conv_qk_norm_sm90.py
+  s_fb94d82da613d7::t_c6e70559c173d4 1-96
+python/sglang/kernels/ops/attention/fla/ling_conv_qk_norm.py
+  s_fb94d82da613d7::t_c6e70559c173d4 1-150
+test/manual/attention/test_ling_kda_prefill_tiles_sm90.py
+  s_fb94d82da613d7::t_c6e70559c173d4 1-70
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  s_fb94d82da613d7::t_c6e70559c173d4 22,333,362-393,422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a3f31e471e4c8319685644d0e5d093bee2122243",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c6e70559c173d4": 6
+  }
+}

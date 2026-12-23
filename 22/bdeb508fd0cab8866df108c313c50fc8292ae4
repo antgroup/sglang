@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/moe/ep_moe_kernels.py
+  s_193717a1d35bff::t_9cc59a701fc488 1586-1679
+python/sglang/kernels/ops/moe/powlu.py
+  s_193717a1d35bff::t_fd946ce79de4b8 172-203
+python/sglang/srt/environ.py
+  s_193717a1d35bff::t_941f6d7782ef05 1625-1626
+python/sglang/srt/layers/deep_gemm_wrapper/entrypoint.py
+  s_193717a1d35bff::t_0e805cd3d5d20b 1,54-86,289-292,305-313,320-330,337-343,350-362
+python/sglang/srt/models/bailing_moe_v3.py
+  s_193717a1d35bff::t_2ab2ca000a3934 103-107,4722-4726,4736-4756
+python/sglang/srt/runtime_context.py
+  s_193717a1d35bff::t_f2af9fbded69c9 511-512,532
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "22bdeb508fd0cab8866df108c313c50fc8292ae4",
+  "prompts": {},
+  "sessions": {
+    "s_193717a1d35bff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2820a-9776-7e81-8ca9-e7d889870fc0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

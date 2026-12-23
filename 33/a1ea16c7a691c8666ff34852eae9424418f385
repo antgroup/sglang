@@ -1,0 +1,68 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_8394f868e2a325::t_9502cce7dd830e 203,206
+  h_af66309245b35a 2024-2025
+python/sglang/srt/managers/scheduler.py
+  h_af66309245b35a 4690-4691
+python/sglang/srt/managers/tokenizer_manager.py
+  h_af66309245b35a 1537,1554
+python/sglang/srt/sampling/sampling_batch_info.py
+  h_af66309245b35a 370
+test/registered/unit/managers/test_batch_result_processor_hidden_states.py
+  h_af66309245b35a 101,144-145
+test/registered/unit/layers/test_bailing_qsa_integration.py
+  s_3d09a3e3306d12::t_143bbe5aeb1028 65
+  s_3d09a3e3306d12::t_343b9e6081dc57 35-36
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_3d09a3e3306d12::t_bffb7bd234daed 147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "33a1ea16c7a691c8666ff34852eae9424418f385",
+  "prompts": {},
+  "humans": {
+    "h_1c061c07072f6a": {
+      "author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    },
+    "h_af66309245b35a": {
+      "author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    },
+    "h_d22ec03b273531": {
+      "author": "Yuhong Guo <yuhong.gyh@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_3d09a3e3306d12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207ec-9514-7172-9568-9b9b350661ad",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wanshuo.ws <wanshuo.ws@antgroup.com>"
+    },
+    "s_548a240e639ff7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25eaf-b7bf-73d2-8685-6cc2a6fe253b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    },
+    "s_6843e049b60e81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21690-9ba2-7423-8787-172d97c3b62d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "hx555990 <hx555990@antgroup.com>"
+    },
+    "s_8394f868e2a325": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fad-40c6-75b2-b4f4-321fb70de3b0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "潜雨 <runyuan.zry@antgroup.com>"
+    }
+  }
+}

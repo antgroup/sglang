@@ -1,0 +1,28 @@
+test/manual/attention/test_ling_prefix_window.py
+  s_fb94d82da613d7::t_a5ebb9ed82821e 76-129
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_a5ebb9ed82821e 1353-1354
+python/sglang/srt/managers/scheduler.py
+  s_fb94d82da613d7::t_a5ebb9ed82821e 1344,1346-1353,3460,3465-3468,3480-3482
+python/sglang/srt/managers/ling_prefix_window.py
+  s_fb94d82da613d7::t_a5ebb9ed82821e 8,15-16,20-21,26-44,46,48-58,62-67,73,77-81,84-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ec435ff814cc9899596e6d53b2768700c422f461",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a5ebb9ed82821e": 8
+  }
+}

@@ -1,0 +1,24 @@
+python/sglang/srt/layers/attention_residual.py
+  h_c8fad000d9717b 1013-1015
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  h_c8fad000d9717b 2059-2060
+python/sglang/srt/models/bailing_moe_v3.py
+  h_c8fad000d9717b 4888-4892,4934-4938,4945,5442-5458,5516-5594
+python/sglang/srt/runtime_context.py
+  h_c8fad000d9717b 513,535
+test/registered/kernels/ops/moe/test_bailing_prefill_attnres_moe_fused.py
+  h_c8fad000d9717b 1-6,20,25,28-31,34-61,65-66,113-116,128-142,154,165-168,171-173,176-179,181-198,200-232,304-480
+test/registered/kernels/ops/moe/test_bailing_prefill_moe_ue8m0.py
+  h_c8fad000d9717b 1-427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9e46946a28c9a9071552e8bb8b21fadf65cb9bb0",
+  "prompts": {},
+  "humans": {
+    "h_c8fad000d9717b": {
+      "author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

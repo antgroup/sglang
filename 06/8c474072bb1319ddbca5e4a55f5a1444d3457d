@@ -1,0 +1,47 @@
+test/registered/unit/layers/moe/test_ling_latent_tp.py
+  s_4b27f20836e17c::t_c2540c611740d1 22,120,122,129-131,189-193
+  s_4b27f20836e17c::t_c543154b3e4ba3 59-63,67-74,98-103,110-117,133-138,152-154,167-169
+  s_4b27f20836e17c::t_05bfa0cd0a78ce 1-21,23-58,64-66,75-97,104-109,118-119,121,123-128,132,139-151,155-166,170-188,194-197
+python/sglang/srt/environ.py
+  s_4b27f20836e17c::t_a0d9bf7543ea88 1602-1605
+  s_4b27f20836e17c::t_db772cb273d7f2 1616-1619
+python/sglang/srt/layers/moe/ling_latent_tp.py
+  s_4b27f20836e17c::t_a0d9bf7543ea88 1-46,56-113,119-122
+  s_4b27f20836e17c::t_c2540c611740d1 47-55
+  s_4b27f20836e17c::t_c543154b3e4ba3 114-118
+test/registered/unit/layers/attention/test_ling_prefill_latent_rows.py
+  s_4b27f20836e17c::t_0cfbb8e8e58c2f 150-152
+python/sglang/srt/layers/moe/ling_latent_down.py
+  s_4b27f20836e17c::t_4297deab1e8de8 5-6,8,11,29,34,36-39,41-56,78-116,118-120
+  s_4b27f20836e17c::t_db772cb273d7f2 35,40
+python/sglang/srt/models/bailing_moe_v3.py
+  s_4b27f20836e17c::t_4297deab1e8de8 81-83,85,1756,1762-1768,1787-1792,3543-3546,3550-3553,3563
+  s_4b27f20836e17c::t_db772cb273d7f2 84,86,3464,3547-3549
+  s_4b27f20836e17c::t_a0d9bf7543ea88 1160-1164
+  s_4b27f20836e17c::t_4978e114111f82 1793
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "068c474072bb1319ddbca5e4a55f5a1444d3457d",
+  "prompts": {},
+  "sessions": {
+    "s_4b27f20836e17c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211af-62c0-7ab0-9538-d5dbb3eaa9d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vito.yy <vito.yy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05bfa0cd0a78ce": 232,
+    "t_0cfbb8e8e58c2f": 232,
+    "t_4297deab1e8de8": 232,
+    "t_a0d9bf7543ea88": 232,
+    "t_c2540c611740d1": 232,
+    "t_c543154b3e4ba3": 232,
+    "t_db772cb273d7f2": 232
+  }
+}

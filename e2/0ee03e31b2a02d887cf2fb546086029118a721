@@ -1,0 +1,28 @@
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20-3e,humming_overlay=v0_1_18_h20_selector.json
+  s_907bf771064a6b::t_3389056d4a1cb3 1-43
+test/registered/unit/layers/moe/test_humming_sm90.py
+  s_907bf771064a6b::t_9bdd34f2e02bb5 469-473,477-493
+  s_907bf771064a6b::t_0afa1540d385fb 494
+python/sglang/srt/layers/moe/moe_runner/humming_tuned_configs.py
+  s_907bf771064a6b::t_9bdd34f2e02bb5 120-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "e20ee03e31b2a02d887cf2fb546086029118a721",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3389056d4a1cb3": 563,
+    "t_9bdd34f2e02bb5": 563
+  }
+}

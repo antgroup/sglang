@@ -1,0 +1,27 @@
+python/sglang/srt/layers/moe/moe_runner/glm53_h20_tuning.py
+  s_aad65b39c9303e::t_01e2726edfe529 265-295
+python/sglang/srt/layers/moe/moe_runner/humming.py
+  s_aad65b39c9303e::t_1c2877e5717666 204-205,265,367-372,383,799-804,823-824,943-944,946-951
+python/sglang/srt/model_executor/forward_context.py
+  s_aad65b39c9303e::t_67426bab4926d3 45-46
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_aad65b39c9303e::t_a72d0eefffeaec 1291-1295
+test/registered/unit/layers/test_glm53_h20_moe_tuning.py
+  s_aad65b39c9303e::t_2634937e9aa163 192-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c04f017125b55d2d7c21e4ad952127a7b2f725be",
+  "prompts": {},
+  "sessions": {
+    "s_aad65b39c9303e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287a7-b009-77e2-9583-9910dec856f9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

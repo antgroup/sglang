@@ -1,0 +1,27 @@
+python/sglang/kernels/ops/attention/linear/tree_cluster.py
+  s_25094e99a4c511::t_897c7183ec0ce9 1-3,7-10,12-24,27-43,45-46,49-76,79-82,86-87,90-94
+  s_25094e99a4c511::t_43af7860ef8bc7 95-103,105-106,108-109,115-137
+python/sglang/kernels/jit/csrc/attention/kda_tree_block8.cuh
+  s_25094e99a4c511::t_897c7183ec0ce9 1-350
+test/registered/kernels/test_b300_tree_cluster.py
+  s_25094e99a4c511::t_4b71406f3815d8 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8d003b4199fe8ae85866cdc16823e084e0f4daef",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_897c7183ec0ce9": 49
+  }
+}

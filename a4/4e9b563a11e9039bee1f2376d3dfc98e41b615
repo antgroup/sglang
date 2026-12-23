@@ -1,0 +1,26 @@
+python/sglang/kernels/jit/csrc/attention/ling_csa_mqa_sm90.cuh
+  s_fb94d82da613d7::t_7b8a6e52689a9c 191
+python/sglang/kernels/ops/attention/ling_csa_mqa.py
+  s_fb94d82da613d7::t_7b8a6e52689a9c 271-273,316,337-340,406
+test/manual/attention/test_ling_csa_mqa_sm90.py
+  s_fb94d82da613d7::t_7b8a6e52689a9c 44-49,69-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a44e9b563a11e9039bee1f2376d3dfc98e41b615",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7b8a6e52689a9c": 8
+  }
+}

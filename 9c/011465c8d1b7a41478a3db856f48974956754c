@@ -1,0 +1,96 @@
+megatron/training/yaml_arguments.py
+  s_1dee4f0d5b0cde::t_ae6dc6d35648a0 444
+megatron/training/arguments.py
+  s_1dee4f0d5b0cde::t_ae6dc6d35648a0 3119-3124
+  s_cec61f44157899::t_408497bfa68e05 3118
+  s_92eace4103ace9::t_515fd4a97d0fc3 3054-3056
+tests/unit_tests/extensions/test_dsa_compressed_cp_overlap.py
+  s_1dee4f0d5b0cde::t_20ba03e9356bb8 702-725,755-756,765,771-777,779-798,801-817,847-848
+  s_1dee4f0d5b0cde::t_b8db3ae8ef6ee1 47
+  s_1dee4f0d5b0cde::t_3bf6a45cbcec48 400-403,406-415,757,762,778
+  s_1dee4f0d5b0cde::t_b45a8f62b9d5fc 12,349-399
+  s_1dee4f0d5b0cde::t_0d7fbc32f7c05b 404-405,763-764
+  s_1dee4f0d5b0cde::t_37135c44b57743 998-999,1032-1034,1068
+  s_1dee4f0d5b0cde::t_a346060859c7aa 758-761,766-770,799-800
+megatron/core/extensions/sparse_attention/cudnn_backend.py
+  s_1dee4f0d5b0cde::t_182722ac2f5610 93,370
+tests/unit_tests/extensions/test_dsa_fp32_kv_writeback.py
+  s_1dee4f0d5b0cde::t_e764cae00c9746 1-74
+tests/unit_tests/transformer/test_dsa_zigzag_cp.py
+  s_1dee4f0d5b0cde::t_5d1ff62df8ddb7 37,80,305-324
+  s_1dee4f0d5b0cde::t_eece8373419504 325-326
+  s_92eace4103ace9::t_03f1fc11e9b076 79,103,350,362,366-368,371-372,381-383,390-391,393-399
+  s_92eace4103ace9::t_d4258495d8b811 405-406
+megatron/core/transformer/transformer_config.py
+  s_1dee4f0d5b0cde::t_ae6dc6d35648a0 710-717,2654-2657
+tests/unit_tests/extensions/test_dsa_compressed_integration.py
+  s_1dee4f0d5b0cde::t_34de9a8ecc1407 250
+megatron/core/extensions/sparse_attention/dsa_cudnn_kernels.py
+  s_1dee4f0d5b0cde::t_182722ac2f5610 4653,4670,4750,4779,4911-4914
+  s_1dee4f0d5b0cde::t_f6674c06137497 4138-4141,4144-4153,4171,4180-4182,4236,4239-4247
+  s_1dee4f0d5b0cde::t_0c5df4920faf0c 4142-4143,4248,4260,4292
+  s_92eace4103ace9::t_1cd89c9952ae3c 4802-4806
+megatron/core/extensions/transformer_engine.py
+  s_1dee4f0d5b0cde::t_182722ac2f5610 1086,1176-1191,1415
+megatron/core/extensions/sparse_attention/dsa_cp.py
+  s_1dee4f0d5b0cde::t_ae6dc6d35648a0 125,134,152,258
+  s_1dee4f0d5b0cde::t_182722ac2f5610 133,135,151,153,243-257,259-261
+  s_1dee4f0d5b0cde::t_b8db3ae8ef6ee1 166-167,179-184,191-193
+  s_1dee4f0d5b0cde::t_ef259c67ed5c7d 262-263
+megatron/core/extensions/sparse_attention/dsa_global_kl_loss.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 298
+tests/test_dsa_determinism.py
+  s_92eace4103ace9::t_d8403708e716c4 49-51,55-56,58,60,104,108-109,1584-1585,1587,1598,1646,1648,1758-1763
+  s_92eace4103ace9::t_111836ad9d25df 1764-1765
+megatron/core/extensions/sparse_attention/dsa_key_grad.py
+  s_92eace4103ace9::t_1cd89c9952ae3c 24-26
+megatron/core/extensions/sparse_attention/cudnn_pooling.py
+  s_92eace4103ace9::t_515fd4a97d0fc3 308-309
+tests/test_dsa_global_kl_integration.py
+  s_92eace4103ace9::t_d8403708e716c4 217-247
+tests/unit_tests/extensions/test_dsa_cudnn_backend.py
+  s_92eace4103ace9::t_86d702ddf100bf 6544-6556,6574,6576,6579-6585,6592-6593,6600-6602
+tests/test_dsa_multimodal_rope.py
+  s_92eace4103ace9::t_94003685eda88a 281-282,287-294,302-304,307-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9c011465c8d1b7a41478a3db856f48974956754c",
+  "prompts": {},
+  "sessions": {
+    "s_1dee4f0d5b0cde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e8e-3763-7441-8a92-d127f8e92acd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_92eace4103ace9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2b8-199d-7513-85c4-e26bf8838c46",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    },
+    "s_cec61f44157899": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23f07-846b-7b02-bfd7-26cd982a36be",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "童柯 <shunde.csd@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_182722ac2f5610": 10,
+    "t_34de9a8ecc1407": 10,
+    "t_5d1ff62df8ddb7": 10,
+    "t_a346060859c7aa": 10,
+    "t_ae6dc6d35648a0": 10,
+    "t_b8db3ae8ef6ee1": 10,
+    "t_f6674c06137497": 10
+  }
+}

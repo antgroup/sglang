@@ -1,0 +1,34 @@
+test/registered/unit/models/test_dsv41_h20_verify_inputs.py
+  s_907bf771064a6b::t_db26eae8e2b8e9 66-129
+test/registered/kernels/ops/attention/dsv4/test_h20_verify_folds.py
+  s_907bf771064a6b::t_db26eae8e2b8e9 47-54,74-98
+python/sglang/srt/models/deepseek_v4.py
+  s_907bf771064a6b::t_db26eae8e2b8e9 3080-3111,3494,3510-3523,3596-3601
+  s_907bf771064a6b::t_8583e867e91750 3602
+test/registered/kernels/ops/gemm/test_dsv41_h20_quad_mma.py
+  s_907bf771064a6b::t_db26eae8e2b8e9 1,97-148
+  s_907bf771064a6b::t_7deda01b64dee7 149
+python/sglang/kernels/ops/gemm/fp8_block32_swapab.py
+  s_907bf771064a6b::t_db26eae8e2b8e9 941-949,1024-1032
+python/sglang/kernels/ops/attention/dsv4/h16_paged_attention.py
+  s_907bf771064a6b::t_db26eae8e2b8e9 37,41-43,60-61,70,77-83,192-200,213-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "d662344d6c3f73781469a28ee821aeadbd068cba",
+  "prompts": {},
+  "sessions": {
+    "s_907bf771064a6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08e29-39f3-7dd2-b0db-0ec2c53d6ab9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "克终 <dingningyuan.dny@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_db26eae8e2b8e9": 563
+  }
+}

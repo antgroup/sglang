@@ -1,0 +1,110 @@
+python/sglang/srt/model_executor/forward_batch_info.py
+  s_f45bd51706243e::t_20d62249a89dce 1189-1191
+  s_f45bd51706243e::t_7d903c39992dcf 1163,1165-1173,1175-1181,1183,1194,1196-1204
+  s_f45bd51706243e::t_86b0b4fd970358 1184-1188,1192-1193,1195
+python/sglang/srt/speculative/dspark_components/dspark_planner.py
+  s_f45bd51706243e::t_16548deda2a611 171-174,354,380-382
+  s_f45bd51706243e::t_20d62249a89dce 384-387
+  s_f45bd51706243e::t_5ad60afbdf3ee0 81,125,141,170,175,208-214,349-350,353,355-365,399-400
+  s_f45bd51706243e::t_86b0b4fd970358 366-379,383,388-398
+test/registered/unit/spec/test_pipeline_dspark_worker.py
+  s_f45bd51706243e::t_e66241fdda2c20 227-236
+  s_f45bd51706243e::t_16548deda2a611 237-240,299,645-652
+  s_f45bd51706243e::t_66e105ac760d6c 17,259-294
+  s_f45bd51706243e::t_091358388d5e41 8,10-16,18-20,26,130-131,133-135,142-159,165-187,191-196,205-222,241-258,295-298,300-308,313,317-381,620,625,641-644,653-655
+  s_f45bd51706243e::t_20d62249a89dce 160-164,188-190,197-204,309-312,314-316,628
+  s_f45bd51706243e::t_8d88cc7ef3d12a 223-226
+  s_f45bd51706243e::t_fda74d28d7400c 656
+test/registered/unit/models/test_bailing_moe_v3_dcp.py
+  s_f45bd51706243e::t_091358388d5e41 230,343-345
+python/sglang/srt/layers/attention/dsa/dsa_indexer_metadata.py
+  s_f45bd51706243e::t_a96d00c5980bec 128-135
+test/registered/spec/dspark/test_dspark_kernel_parity.py
+  s_f45bd51706243e::t_250a573444cacd 847-862
+test/registered/unit/spec/test_dspark_csa_commit.py
+  s_f45bd51706243e::t_091358388d5e41 241-246
+test/registered/dcp/test_bailing_qsa_dspark_verify.py
+  s_f45bd51706243e::t_e66241fdda2c20 187,407-415,447-452,461-464,471-475,479-487,538,543,576-577,583,588,708
+  s_f45bd51706243e::t_20d62249a89dce 436,453-460,465-470,476-478,550-553,556-559,591-594,597-600
+python/sglang/kernels/ops/attention/dsa/qsa_verify_commit.py
+  s_f45bd51706243e::t_e4c39528a76783 37-140,147-172,176-186,200-201,230-231,237,246,249-264,282-283,286,292,305-307,330,341-343,407,697-698,724-733,735-741,749-751,757-759,763-766,768-792,799,807-809,818,997-998,1001-1003,1017-1018,1035-1036,1081-1082,1097-1098,1127-1128,1134,1143
+  s_f45bd51706243e::t_20d62249a89dce 141-146,173-175,734,760-762,767
+python/sglang/srt/layers/attention/dsa/qsa_backend.py
+  s_f45bd51706243e::t_e4c39528a76783 264-265
+python/sglang/kernels/ops/speculative/dspark/dspark_verify_window.py
+  s_f45bd51706243e::t_3d4d11a55f87bc 418,428-429,458-467
+test/registered/kernels/ops/attention/test_qsa_verify_commit.py
+  s_f45bd51706243e::t_7d903c39992dcf 9,12,449,453-502,504-530,534,538-618,622,626-661
+  s_f45bd51706243e::t_20d62249a89dce 450-452,531-533,535-537,619-621,623-625
+  s_f45bd51706243e::t_8d88cc7ef3d12a 503
+  s_f45bd51706243e::t_f498e90225dfe2 662
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_f45bd51706243e::t_8d88cc7ef3d12a 126-128
+  s_f45bd51706243e::t_16548deda2a611 611-613,657-661
+  s_f45bd51706243e::t_20d62249a89dce 95-97
+  s_f45bd51706243e::t_6b43f21d1e3052 668,670-672
+  s_f45bd51706243e::t_a19e52e92e2117 30,34-38,90-94,98-125,129-134,597,629,643-646
+python/sglang/srt/arg_groups/speculative_hook.py
+  s_f45bd51706243e::t_86b0b4fd970358 507-511
+  s_f45bd51706243e::t_5ad60afbdf3ee0 491-499,502-506,512-517
+  s_f45bd51706243e::t_20d62249a89dce 500-501
+python/sglang/srt/arg_groups/overrides.py
+  s_f45bd51706243e::t_5ad60afbdf3ee0 1364-1365,1367
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_f45bd51706243e::t_16548deda2a611 1125-1129
+  s_f45bd51706243e::t_6b43f21d1e3052 72,931-941,943-958,995
+  s_f45bd51706243e::t_86b0b4fd970358 1145-1156
+python/sglang/srt/layers/attention/dsa/dcp_backend.py
+  s_f45bd51706243e::t_8d88cc7ef3d12a 381-382
+  s_f45bd51706243e::t_e4c39528a76783 121-124,221,256,288,292,295-318,365-380,424-425
+  s_f45bd51706243e::t_20d62249a89dce 319-321
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_f45bd51706243e::t_a96d00c5980bec 1391-1398
+  s_f45bd51706243e::t_20d62249a89dce 575-577
+python/sglang/srt/speculative/pipeline_dspark_worker.py
+  s_f45bd51706243e::t_6b43f21d1e3052 1,26-29,39,72,266,275-285,890-906,939,998,1003-1004
+  s_f45bd51706243e::t_20d62249a89dce 935-938
+python/sglang/srt/server_args.py
+  s_f45bd51706243e::t_5ad60afbdf3ee0 4858-4859,4863
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_f45bd51706243e::t_a96d00c5980bec 267-269
+python/sglang/srt/layers/attention/dsa/qsa_indexer.py
+  s_f45bd51706243e::t_a96d00c5980bec 253-255,520,576,842,879-888,1900-1905
+python/sglang/srt/environ.py
+  s_f45bd51706243e::t_5ad60afbdf3ee0 525-526
+  s_f45bd51706243e::t_361207d019f152 527
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "7950f4aaf04eaa905570e542eebb796adeec69b0",
+  "prompts": {},
+  "sessions": {
+    "s_f45bd51706243e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29783-7dcc-78f0-9e5f-3044dcf533ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangzechuan.zzc <zhangzechuan.zzc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_091358388d5e41": 1,
+    "t_16548deda2a611": 1,
+    "t_20d62249a89dce": 1,
+    "t_250a573444cacd": 5,
+    "t_2853bde4c96386": 1,
+    "t_3d4d11a55f87bc": 5,
+    "t_5ad60afbdf3ee0": 1,
+    "t_66e105ac760d6c": 1,
+    "t_6b43f21d1e3052": 1,
+    "t_7d903c39992dcf": 1,
+    "t_86b0b4fd970358": 1,
+    "t_8d88cc7ef3d12a": 1,
+    "t_a19e52e92e2117": 1,
+    "t_a96d00c5980bec": 1,
+    "t_e4c39528a76783": 1,
+    "t_e66241fdda2c20": 1
+  }
+}

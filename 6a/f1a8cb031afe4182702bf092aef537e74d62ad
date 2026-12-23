@@ -1,0 +1,68 @@
+docker/ant/aci/sglang_auto.aci.yml
+  h_5082bb08e3615a 27,418,432-446,522-528
+docker/ant/aci/sglang_fast.aci.yml
+  h_5082bb08e3615a 29,41,55-69,145-151
+docker/ant/precompile_gluon_cache.py
+  h_5082bb08e3615a 1-438
+docker/ant/static48.json
+  h_5082bb08e3615a 1
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4.py
+  h_5082bb08e3615a 1-4966
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.cu
+  h_5082bb08e3615a 1-170
+python/sglang/kernels/ops/moe/mega_moe_gluon_mxfp4_plan.py
+  h_5082bb08e3615a 1-149
+python/sglang/srt/arg_groups/pipeline.py
+  h_5082bb08e3615a 421-426
+python/sglang/srt/environ.py
+  h_5082bb08e3615a 1772,2383-2384
+python/sglang/srt/eplb/expert_location.py
+  h_5082bb08e3615a 979-987
+python/sglang/srt/layers/moe/dsv41_q2_prefill.py
+  h_5082bb08e3615a 1-323
+python/sglang/srt/layers/moe/mega_moe_gluon_cache.py
+  h_5082bb08e3615a 1-406
+python/sglang/srt/layers/moe/mega_moe_gluon_config.py
+  h_5082bb08e3615a 1-130
+python/sglang/srt/layers/moe/mega_moe_gluon_migration.py
+  h_5082bb08e3615a 1-321
+python/sglang/srt/layers/moe/mega_moe_gluon_runtime.py
+  h_5082bb08e3615a 1-329
+python/sglang/srt/layers/quantization/mxfp4_humming_moe.py
+  h_5082bb08e3615a 66-70
+python/sglang/srt/model_executor/model_runner.py
+  h_5082bb08e3615a 874-876
+python/sglang/srt/models/deepseek_v2.py
+  h_5082bb08e3615a 889-893,1000-1001
+python/sglang/srt/models/deepseek_v4.py
+  h_5082bb08e3615a 4920-4923,4967-4969
+python/sglang/srt/models/deepseek_v4_boundary.py
+  h_5082bb08e3615a 445,469-474
+python/sglang/srt/models/deepseek_v4_prefill_graph.py
+  h_5082bb08e3615a 645-652,770-788
+python/sglang/srt/models/deepseek_v4_q2_transport.py
+  h_5082bb08e3615a 1-145
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  h_5082bb08e3615a 4,876,878-881
+test/registered/unit/layers/moe/test_dsv41_q2_prefill.py
+  h_5082bb08e3615a 1-451
+test/registered/unit/layers/moe/test_gluon_cache.py
+  h_5082bb08e3615a 1-621
+test/registered/unit/models/test_deepseek_v4_boundary.py
+  h_5082bb08e3615a 163,375-377,426
+test/registered/unit/models/test_dsv41_prefill_graph.py
+  h_5082bb08e3615a 688-731
+test/registered/unit/utils/test_compile_cache_startup_logging.py
+  h_5082bb08e3615a 128-129,134,140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6af1a8cb031afe4182702bf092aef537e74d62ad",
+  "prompts": {},
+  "humans": {
+    "h_5082bb08e3615a": {
+      "author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}

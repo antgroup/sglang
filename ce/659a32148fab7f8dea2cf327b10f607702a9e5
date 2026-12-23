@@ -1,0 +1,31 @@
+python/sglang/kernels/jit/csrc/kimi_k3/comm/ar_attnres.cuh
+  s_50ed70701a5e15::t_3f732d9c2c8e1d 13,800-1174
+python/sglang/kernels/jit/csrc/kimi_k3/comm/bailing_router_quant.cuh
+  s_50ed70701a5e15::t_e71879c3024cca 1173-1616
+python/sglang/kernels/ops/kimi_k3/ar_attnres.py
+  s_50ed70701a5e15::t_cd329216bfb73a 68-100
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_50ed70701a5e15::t_c7f849e2a86713 31-32,480-596
+python/sglang/srt/layers/attention_residual.py
+  s_50ed70701a5e15::t_82d49e2af93e1e 5-6,24,27-72,973-1045
+python/sglang/srt/layers/moe/moe_runner/deep_gemm.py
+  s_50ed70701a5e15::t_1bbdfe45396b78 1365-1396,1513-1518,1520,1556-1565,1855-1891,2255,2258-2262
+python/sglang/srt/models/bailing_moe_v3.py
+  s_50ed70701a5e15::t_3db2b455990d42 2208-2220,2456-2603,2798-2807
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ce659a32148fab7f8dea2cf327b10f607702a9e5",
+  "prompts": {},
+  "sessions": {
+    "s_50ed70701a5e15": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278d1-a1ad-7921-b0e8-0a5f77c86b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shicheng.yc <shicheng.yc@antgroup.com>"
+    }
+  }
+}

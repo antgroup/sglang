@@ -1,0 +1,30 @@
+test/registered/unit/disaggregation/test_epd_embedding_pool.py
+  s_296d3c86bb22a7::t_1c710da3a8f8fd 1-103,109-115
+  s_296d3c86bb22a7::t_3f98859d57ecaf 104-108
+python/sglang/srt/disaggregation/encoder/receiver.py
+  s_296d3c86bb22a7::t_b6e515c1ec9128 13,911,1705-1706
+  s_296d3c86bb22a7::t_7b009518218824 1085,1093,1681-1684,1688-1692,1695-1704,1707-1734,1852
+  s_296d3c86bb22a7::t_1c710da3a8f8fd 1685-1687
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f018f30111cddcbb71583001130e5d3e34b858e2",
+  "prompts": {},
+  "sessions": {
+    "s_296d3c86bb22a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d49-b14f-78a3-908b-7ffb0b4815de",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c710da3a8f8fd": 7,
+    "t_3f98859d57ecaf": 7,
+    "t_7b009518218824": 7,
+    "t_b6e515c1ec9128": 7
+  }
+}

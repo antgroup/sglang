@@ -1,0 +1,28 @@
+python/sglang/srt/mem_cache/page_interleave_pool.py
+  s_fb86d92ff89de9::t_db09749ce9eb5e 587,595,609,611-614
+python/sglang/srt/layers/attention/dsa/kpool_plan.py
+  s_fb86d92ff89de9::t_126dc19c5323c6 319,321-341,374-384,405-417
+test/registered/unit/layers/test_kpool_planner_cpu_mirror.py
+  s_fb86d92ff89de9::t_126dc19c5323c6 121-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9330b008b051c99c23b1fece075653cb5ea711ef",
+  "prompts": {},
+  "sessions": {
+    "s_fb86d92ff89de9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28966-dd26-7aa1-97cc-2b20f0a7b6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_126dc19c5323c6": 9,
+    "t_db09749ce9eb5e": 9,
+    "t_dd703d8ba10b92": 9
+  }
+}

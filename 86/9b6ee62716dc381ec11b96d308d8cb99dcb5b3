@@ -1,0 +1,43 @@
+python/sglang/srt/distributed/bootstrap.py
+  s_394b88e197c6e4::t_c64ce79aad1f97 10,97-113,120-123,134-135,150-156
+python/sglang/srt/entrypoints/engine.py
+  s_394b88e197c6e4::t_0d1edd08feaacb 53-57,278-292,971-972,1161-1172,1185-1186,1218-1219,1249-1252,1261-1262
+python/sglang/srt/layers/deep_gemm_wrapper/compile_utils.py
+  s_394b88e197c6e4::t_daa20b9dffbb1b 12,157-167
+python/sglang/srt/managers/data_parallel_controller.py
+  s_394b88e197c6e4::t_12d3cb3812a6a9 194,742-743,875,878
+python/sglang/srt/managers/scheduler.py
+  s_394b88e197c6e4::t_6328a536099255 30-35,522-523,536-543,549-575,5474-5478,5496-5507,5510-5515,5518
+python/sglang/srt/model_executor/model_runner.py
+  s_394b88e197c6e4::t_141951be94f11f 28,409-410,633-634,643-644,822-825
+python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py
+  s_394b88e197c6e4::t_b7c153f305d232 12,188-193,215-216,220-221
+python/sglang/srt/model_executor/runner/base_runner.py
+  s_394b88e197c6e4::t_a0d1c6a616ad80 26,291-294,301-304,316-317
+python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py
+  s_394b88e197c6e4::t_9cd5802a42e239 39,1218-1221
+python/sglang/srt/model_executor/runner/prefill_cuda_graph_runner.py
+  s_394b88e197c6e4::t_ab4e1d039e4601 50,1448-1449,1452-1453
+python/sglang/srt/startup_gate.py
+  s_394b88e197c6e4::t_4f12022ac18a26 7,52-63
+python/sglang/srt/startup_timing.py
+  s_394b88e197c6e4::t_1730df9ff18ff3 1-155
+test/registered/unit/test_startup_gate.py
+  s_394b88e197c6e4::t_4cf774ce9f85ba 1-3,5,25-41,96-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "869b6ee62716dc381ec11b96d308d8cb99dcb5b3",
+  "prompts": {},
+  "sessions": {
+    "s_394b88e197c6e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c89-d967-7f90-86fb-f8b3d43aea6f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "qiukaida.qkd <qiukaida.qkd@antgroup.com>"
+    }
+  }
+}

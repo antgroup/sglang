@@ -1,0 +1,38 @@
+python/sglang/srt/models/bailing_moe_v3.py
+  s_fb94d82da613d7::t_228074bfa75530 3215
+python/sglang/kernels/ops/gemm/hopper_fp8_block_gemv.py
+  s_fb94d82da613d7::t_228074bfa75530 176-227
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_228074bfa75530 1639-1640,1651-1652
+test/manual/attention/test_ling_prefill_norm_sm90.py
+  s_fb94d82da613d7::t_228074bfa75530 171,184-193,195-196,198,235-238,244,289-321,334
+python/sglang/kernels/ops/quantization/fp8_kernel.py
+  s_fb94d82da613d7::t_228074bfa75530 1571-1582
+test/manual/attention/test_ling_ordered_gemv_sm90.py
+  s_fb94d82da613d7::t_228074bfa75530 1-90
+python/sglang/kernels/jit/csrc/gemm/hopper_fp8_block_gemv.cuh
+  s_fb94d82da613d7::t_228074bfa75530 659,753-756,924,977-982,1025-1031,1040
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_fb94d82da613d7::t_228074bfa75530 91,110,119-123,130-131,133-138
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_fb94d82da613d7::t_228074bfa75530 1162-1169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "d8ba5cdf7579e8dc4c51a99cd9d6476c8bf5d782",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_228074bfa75530": 9
+  }
+}

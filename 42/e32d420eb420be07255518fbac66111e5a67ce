@@ -1,0 +1,29 @@
+python/sglang/kernels/ops/gemm/dense_bf16_gemm_warp_splitk.py
+  s_25094e99a4c511::t_af9ada4c405221 9,260
+python/sglang/kernels/ops/layernorm/glm53_expert_projection.py
+  s_25094e99a4c511::t_d1c8e446c5ca42 109
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_25094e99a4c511::t_c1b2b37eb268a4 4146,4149-4150,4156-4163,4165-4167,4176
+python/sglang/srt/models/deepseek_common/glm53_attn_post.py
+  s_25094e99a4c511::t_e213ddd6fc2e27 111,113
+python/sglang/srt/models/deepseek_v2.py
+  s_25094e99a4c511::t_b454f0efa4b8e9 1190,2615,2620-2621,2639
+test/registered/kernels/ops/communication/test_glm53_trt_finalize_all_reduce.py
+  s_25094e99a4c511::t_a2c8425dd4e7a2 211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "42e32d420eb420be07255518fbac66111e5a67ce",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

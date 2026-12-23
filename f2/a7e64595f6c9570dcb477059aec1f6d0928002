@@ -1,0 +1,51 @@
+python/sglang/srt/layers/attention/dsa/tree_publish.py
+  s_25094e99a4c511::t_2c289f59e9eac1 1-162,172-213,218-276
+  s_25094e99a4c511::t_b7bd6e39b67919 163-171,214-217
+python/sglang/dflash_config.py
+  s_25094e99a4c511::t_8b9f3f451a0328 1-32
+python/sglang/srt/layers/attention/dsa/tree_verify.py
+  s_25094e99a4c511::t_2c289f59e9eac1 25,38,45
+  s_25094e99a4c511::t_616b03a4ee6a40 1-24,26-37,39-44,46-94
+  s_25094e99a4c511::t_dd9f833a937808 95-132
+python/sglang/srt/mem_cache/index_key_cache.py
+  s_25094e99a4c511::t_8b9f3f451a0328 25-35,51-56
+  s_25094e99a4c511::t_7885306b4c2a6a 57
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_25094e99a4c511::t_8b9f3f451a0328 4050-4053,4055
+  s_25094e99a4c511::t_2c289f59e9eac1 4054
+python/sglang/srt/speculative/dflash_info.py
+  s_25094e99a4c511::t_8b9f3f451a0328 21,64-65
+  s_25094e99a4c511::t_c78145c626ac27 66
+test/registered/kernels/test_b300_tree_kpool.py
+  s_25094e99a4c511::t_2c289f59e9eac1 245-248,250-252,254-257,259,288-289
+  s_25094e99a4c511::t_8d35498399c523 158-175,183-190,194,217-219,223-230,232,238-240
+  s_25094e99a4c511::t_eb050990a869ae 176-182,191-193,195-216,220-222,231,233-237,241-244,249,253,258,260-287,290-301
+python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py
+  s_25094e99a4c511::t_8b9f3f451a0328 1725-1733
+python/sglang/srt/mem_cache/memory_pool.py
+  s_25094e99a4c511::t_8b9f3f451a0328 5434
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f2a7e64595f6c9570dcb477059aec1f6d0928002",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c289f59e9eac1": 23,
+    "t_616b03a4ee6a40": 23,
+    "t_8b9f3f451a0328": 23,
+    "t_8d35498399c523": 23,
+    "t_b7bd6e39b67919": 23,
+    "t_eb050990a869ae": 23
+  }
+}

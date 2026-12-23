@@ -1,0 +1,36 @@
+python/sglang/kernels/ops/attention/ling_csa_mqa.py
+  s_fb94d82da613d7::t_542febc1bcd6b8 263-269,276-278,370,390,415
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_fb94d82da613d7::t_542febc1bcd6b8 5,24-39,58-59,61-63,93-102
+test/manual/moe/test_ling_verify_router_sm90.py
+  s_fb94d82da613d7::t_542febc1bcd6b8 11,15,24-26,44-51,98
+python/sglang/kernels/jit/csrc/moe/ling_verify_gate.cuh
+  s_fb94d82da613d7::t_542febc1bcd6b8 1-119
+python/sglang/kernels/jit/csrc/attention/ling_csa_mqa_sm90.cuh
+  s_fb94d82da613d7::t_542febc1bcd6b8 189
+test/manual/attention/test_ling_csa_mqa_sm90.py
+  s_fb94d82da613d7::t_542febc1bcd6b8 38-45,81-84,95,124-126
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_542febc1bcd6b8 1651-1652,1733
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_fb94d82da613d7::t_542febc1bcd6b8 550-555
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1b3cee76732db8d7cfafcc62a272d4ae2a46bc5f",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_542febc1bcd6b8": 9
+  }
+}

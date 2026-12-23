@@ -1,0 +1,50 @@
+test/registered/unit/layers/attention/test_ling_csa_verify_commit.py
+  s_77dab9c77ba0d8::t_72b064d83f187e 308
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_77dab9c77ba0d8::t_fb9f8c4fd2c95f 979,1053
+  s_77dab9c77ba0d8::t_479527525d9385 1020-1025,1027-1029,1059
+test/registered/unit/mem_cache/test_ling_csa_session_radix_cache.py
+  s_77dab9c77ba0d8::t_eeb66051b483e9 261-271
+  s_77dab9c77ba0d8::t_d67b1a922e4b7f 1-2,4-5,8,10-11,14,16,18-23,30,32-33,50-51,53-71,73-78,80-81,191-193,195-202,209-219,224-227,235-241,284-285,287,289-299,301-304,306-311
+  s_77dab9c77ba0d8::t_6dd8b1fb3e797c 24-29,194,220-222,242-260,272-283,286,300
+  s_77dab9c77ba0d8::t_72b064d83f187e 3,6-7,9,12-13,15,17,31,34-49,52,72,79,82-190,203-208,223,228-234,288,305
+python/sglang/srt/mem_cache/kv_cache_configurator.py
+  s_77dab9c77ba0d8::t_479527525d9385 139-144
+  s_77dab9c77ba0d8::t_aae9c2f4a7a323 82
+python/sglang/srt/configs/ling_csa_runtime.py
+  s_77dab9c77ba0d8::t_479527525d9385 61-63
+  s_77dab9c77ba0d8::t_6dd8b1fb3e797c 64-66
+python/sglang/srt/mem_cache/unified_cache/session_ref_tracker.py
+  s_77dab9c77ba0d8::t_6dd8b1fb3e797c 18-21
+  s_77dab9c77ba0d8::t_479527525d9385 57-59,77-80
+test/registered/unit/speculative/test_dspark_draft_kv_ring_dcp.py
+  s_77dab9c77ba0d8::t_6dd8b1fb3e797c 275-277,280-282,284-297
+  s_77dab9c77ba0d8::t_658e4d4f813c21 62,87,253-274,278-279,283
+  s_77dab9c77ba0d8::t_bb970496f7b96c 298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7d0563d0fb3020deefb200a80bfdad9148893d32",
+  "prompts": {},
+  "sessions": {
+    "s_77dab9c77ba0d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287e8-f31e-7ec2-8807-c1ac9fb69f9d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liulu <luchen.ll@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_479527525d9385": 5,
+    "t_658e4d4f813c21": 5,
+    "t_6dd8b1fb3e797c": 5,
+    "t_72b064d83f187e": 5,
+    "t_aae9c2f4a7a323": 5,
+    "t_d67b1a922e4b7f": 5,
+    "t_eeb66051b483e9": 5,
+    "t_fb9f8c4fd2c95f": 5
+  }
+}

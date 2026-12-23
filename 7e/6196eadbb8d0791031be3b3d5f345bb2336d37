@@ -1,0 +1,28 @@
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_d3ca6158cc3c5a 1698
+python/sglang/kernels/jit/csrc/attention/ling_csa_topk.cuh
+  s_fb94d82da613d7::t_d3ca6158cc3c5a 1-604
+test/registered/kernels/ops/attention/test_ling_ordered_topk.py
+  s_fb94d82da613d7::t_d3ca6158cc3c5a 14-17,55,57,60-80
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_fb94d82da613d7::t_d3ca6158cc3c5a 18,43-53,859-861,898-899,940-942,944-945,948-956
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "7e6196eadbb8d0791031be3b3d5f345bb2336d37",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d3ca6158cc3c5a": 6
+  }
+}

@@ -1,0 +1,34 @@
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_fb94d82da613d7::t_f9a9676c58f00f 13-15,33-58,79-81,148
+test/manual/moe/test_ling_verify_router_sm90.py
+  s_fb94d82da613d7::t_f9a9676c58f00f 14,19,30-41,47,67-68,76-89
+test/manual/attention/test_ling_prefill_norm_sm90.py
+  s_fb94d82da613d7::t_f9a9676c58f00f 8,28-30,32-57
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_f9a9676c58f00f 1622-1625
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_fb94d82da613d7::t_f9a9676c58f00f 17-18,20-33,41-42,49,53-60,67-84,106,110-114,118-126,136,152-155,185,195,199
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  s_fb94d82da613d7::t_f9a9676c58f00f 99-100
+python/sglang/srt/models/bailing_moe_v3.py
+  s_fb94d82da613d7::t_f9a9676c58f00f 3004-3006,3105-3112,3114-3120,3124,3126-3129,3134-3146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "2c1d7030f542d8127d0a80df6b3c26999197ca5d",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f9a9676c58f00f": 6
+  }
+}

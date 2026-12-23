@@ -1,0 +1,74 @@
+test/registered/kernels/ops/attention/test_ling_kda_verify_chain6.py
+  s_fb94d82da613d7::t_be60096ee90a48 1-135
+  s_fb94d82da613d7::t_73bbecfa899ddf 1-5,7-82,84-135
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_fb94d82da613d7::t_be60096ee90a48 506-513,1251-1283
+  s_fb94d82da613d7::t_c56f2b4eb74e43 1284
+  s_fb94d82da613d7::t_f18596ed08d41a 44-76,508,510-511,512-514,519-521,874,877-886,888-903,974-975,984-994,1251-1284
+python/sglang/kernels/ops/attention/fla/ling_kda_verify_chain6.py
+  s_fb94d82da613d7::t_be60096ee90a48 1-249
+  s_fb94d82da613d7::t_6c1b6333a8a34c 1-8,9-125,126-235,236-249
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_be60096ee90a48 1620-1621
+python/sglang/kernels/jit/csrc/attention/ling_csa_topk.cuh
+  s_fb94d82da613d7::t_34ca66828e82c2 1-604
+python/sglang/kernels/jit/csrc/moe/ling_w2_verify.cuh
+  s_fb94d82da613d7::t_f2e6f6aabf2ac6 99,106,172-175
+python/sglang/kernels/ops/attention/fla/chunk_delta_h.py
+  s_fb94d82da613d7::t_1ab4ac48f5ca6f 22,333,362-393,422
+python/sglang/kernels/ops/attention/fla/kda.py
+  s_fb94d82da613d7::t_bc1f0cada2f74a 1230,1255
+python/sglang/kernels/ops/attention/fla/ling_conv_qk_norm.py
+  s_fb94d82da613d7::t_2aa3687d9d635f 1-69,73-150
+python/sglang/kernels/ops/attention/ling_csa_select.py
+  s_fb94d82da613d7::t_8cfac4083c2805 18,43-53,983,985-987,989-994
+python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py
+  s_fb94d82da613d7::t_5c71b9f5b44605 1078,1080-1113
+python/sglang/kernels/ops/moe/ling_prefill_down.py
+  s_fb94d82da613d7::t_1a758d807ae6ac 1-127
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_fb94d82da613d7::t_0a03af041e61e7 470,499-502,504-506,2370-2393,3019,3029-3031,3041,3051,4421,4473,4508-4509,4511-4534,4578-4593
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  s_fb94d82da613d7::t_8de835fc7944fb 235-245,254,259
+python/sglang/srt/layers/attention/ling/csa_metadata.py
+  s_fb94d82da613d7::t_06fd336952f887 3,17-236,348-377,412
+python/sglang/srt/layers/attention/ling/csa_scoring.py
+  s_fb94d82da613d7::t_59c2301d6ca632 155-156,162,165-167,176-177,265-275
+python/sglang/srt/speculative/dspark_components/dspark_post_verify_graph.py
+  s_fb94d82da613d7::t_317fb7e62367e2 1-10,12,13,15-16,18-38,41-47,50-53,56-61,63,76-99,109-125,127-129,142-145,147-154,156-164,166-186,188-191,193-194,197-200,202-204,210-211,216,246-247,256-257,260-267,268,276-301,302,308-309,313-319,322-326,329,331,361,397-400,404-405
+python/sglang/srt/speculative/dspark_components/dspark_worker_v2.py
+  s_fb94d82da613d7::t_2bd672a5c1eca9 410,559-560,632-634,636-659,662-668,1104-1107,1111-1112,1116-1124,1126-1137
+test/manual/attention/test_ling_conv_qk_norm_sm90.py
+  s_fb94d82da613d7::t_05fba1f07a9cf7 1-17,19-96
+test/manual/attention/test_ling_kda_prefill_tiles_sm90.py
+  s_fb94d82da613d7::t_7882841dbd2155 1-70
+test/manual/moe/test_ling_prefill_down_sm90.py
+  s_fb94d82da613d7::t_7a9f3b3aa4ccf3 1-8,10-30,34-63,72-85,87,89-112,120-125
+test/registered/kernels/ops/attention/test_ling_csa_verify_owner.py
+  s_fb94d82da613d7::t_2707a2c5094dfa 1-2,3-6,8-157
+test/registered/kernels/ops/attention/test_ling_ordered_topk.py
+  s_fb94d82da613d7::t_1fb90d8943040e 1-2,3-4,6-15,17-37,38-39,41-77,79-80
+test/registered/unit/layers/attention/test_csa_fast_verify_meta.py
+  s_fb94d82da613d7::t_a1298c73430e77 1-6,8-16,32-43,45-47,49-61,63-69,71,73-87,90-136
+test/registered/unit/speculative/test_dspark_post_verify_graph.py
+  s_fb94d82da613d7::t_d96439d9442e20 1-6,8-16,18-34,39-54,57,58-73,75-86,89-90,92,95-102,104,110-111,113-143,146-165,177-178,180-182,186-194,195,202,204-211,212-213,215-217,220-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "3f08bdf1992de1d0537c864da780df91b9837c38",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_be60096ee90a48": 6
+  }
+}

@@ -1,0 +1,43 @@
+test/registered/unit/disaggregation/test_prefill_result_polling.py
+  s_fb86d92ff89de9::t_e74d31b20bf307 1676,1692-1694
+  s_fb86d92ff89de9::t_76ddc4fc06d890 1677-1691,1695,1700-1721
+  s_fb86d92ff89de9::t_9d1ba9fbeca74d 1696-1699
+python/sglang/srt/disaggregation/prefill.py
+  s_fb86d92ff89de9::t_b1ce55d883c620 1173-1186
+  h_f252eadf5e9832 996-998,999,1000-1003,1004,1005-1008,1077-1083
+python/sglang/srt/disaggregation/prefill_layer_poll.py
+  h_f252eadf5e9832 6,9-10,11,12,43-45,46,50-51,52-56,60,66-96,97-99,100-117,118-119,120-121,144,149,150-160,161-162,163-184,185-187,188-207,208,214-216,217,227-232
+python/sglang/srt/environ.py
+  h_f252eadf5e9832 805-806,807-808,809,810
+python/sglang/srt/managers/scheduler_components/request_receiver.py
+  h_f252eadf5e9832 135-153
+test/registered/unit/disaggregation/test_prefill_layer_poll.py
+  h_f252eadf5e9832 85-107,108-221,222-255,256-262,263-350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "3055f716cb4839f3fb658f0ded9922b37c79737c",
+  "prompts": {},
+  "humans": {
+    "h_f252eadf5e9832": {
+      "author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_fb86d92ff89de9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28966-dd26-7aa1-97cc-2b20f0a7b6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_76ddc4fc06d890": 15,
+    "t_9d1ba9fbeca74d": 15,
+    "t_b1ce55d883c620": 15,
+    "t_e74d31b20bf307": 15
+  }
+}

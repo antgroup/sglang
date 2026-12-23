@@ -1,0 +1,25 @@
+python/sglang/kernels/ops/gemm/dense_bf16_gemm_warp_splitk.py
+  s_25094e99a4c511::t_e482a06101be4a 8-9,12,259-262,272,323-324
+python/sglang/srt/layers/attention/dsa_backend.py
+  s_25094e99a4c511::t_2add83319b35b3 4146-4166
+python/sglang/srt/models/deepseek_v2.py
+  s_25094e99a4c511::t_aecaecd3c0851b 1190,2615-2641
+test/registered/unit/spec/test_dflash_b300_verify.py
+  s_25094e99a4c511::t_8ed4448fb34b6e 313-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ddaa4d61d7d8e2b26c816ddb2bb0935de34d2b8d",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+python/sglang/test/server_fixtures/foundry_graph_persistence.py
+  s_c818f598bd5972::t_209ad02c331b18 170-171,178-179
+  s_c818f598bd5972::t_d1d7d031aa9d5f 7,64-74,169,172-177,180-186,237-238,268-270
+test/registered/unit/multimodal/test_host_copy.py
+  s_c818f598bd5972::t_9f100ed5c4acd8 108-119
+  s_c818f598bd5972::t_a245a0749a4418 120-132
+python/sglang/srt/mem_cache/unified_radix_cache.py
+  s_c818f598bd5972::t_9f100ed5c4acd8 8187-8193,8230,8246-8248
+  s_c818f598bd5972::t_aeeaa83e2a1a95 7746,7819-7821,8126,8167
+test/registered/unit/managers/scheduler_components/test_shm_tag_exchange.py
+  s_c818f598bd5972::t_788493000c6771 184-187,190-193,198
+  s_c818f598bd5972::t_0ab7125de140e2 188-189,194-197,263-264
+test/registered/unit/multimodal/test_processor_device_selection.py
+  s_c818f598bd5972::t_9f100ed5c4acd8 10,22
+  s_c818f598bd5972::t_e03a1d8cd9023b 26,1829,1831,1833-1842,1850,1852-1853,1856-1951,2044-2072
+test/registered/unit/multimodal/test_qwen3_vl_video.py
+  s_c818f598bd5972::t_788493000c6771 292-321,384,430,442,490
+  s_c818f598bd5972::t_21946733c0d359 289-291
+  s_c818f598bd5972::t_e126c635695cb6 322-324,381-383
+  s_c818f598bd5972::t_fe2c720469f0e8 385-387,427-429
+  s_c818f598bd5972::t_345c3ca88848bf 431-433,439-441
+  s_c818f598bd5972::t_e6c9154c78ad21 443-445,487-489
+  s_c818f598bd5972::t_2f6ec0c7723a78 491-493
+python/sglang/srt/multimodal/transport/host_copy.py
+  s_c818f598bd5972::t_9f100ed5c4acd8 100
+  s_c818f598bd5972::t_4138b7c4e9372d 24,69-85,90,94,97,99
+python/sglang/srt/multimodal/token_space_mm_process/models/qwen_vl.py
+  s_c818f598bd5972::t_443d78d1fe34db 846-861
+  s_c818f598bd5972::t_3b233f5619c5c3 843-845
+  s_c818f598bd5972::t_17831e83432f8e 862-864
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "46b2626f26726df01613225fad422ab50b48d6ad",
+  "prompts": {},
+  "sessions": {
+    "s_c818f598bd5972": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a14-7cb3-7351-af62-bc8edeff79f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ab7125de140e2": 2,
+    "t_209ad02c331b18": 2,
+    "t_443d78d1fe34db": 2,
+    "t_788493000c6771": 2,
+    "t_9f100ed5c4acd8": 2,
+    "t_d1d7d031aa9d5f": 2
+  }
+}

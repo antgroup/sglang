@@ -1,0 +1,28 @@
+python/sglang/kernels/jit/csrc/moe/ling_verify_gate.cuh
+  s_fb94d82da613d7::t_30460658d748c2 4,120-192
+python/sglang/srt/environ.py
+  s_fb94d82da613d7::t_30460658d748c2 1663-1664
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_fb94d82da613d7::t_30460658d748c2 37-40,65-69,101-118
+test/manual/moe/test_ling_verify_router_sm90.py
+  s_fb94d82da613d7::t_30460658d748c2 15,24-27,30,55-74,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ce1c5c1b5e2903bf88ee41e54f5674d93fdaf65a",
+  "prompts": {},
+  "sessions": {
+    "s_fb94d82da613d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298f7-b291-7d72-828f-1c0e3cd46990",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhoufangquan <zhoufangquan.zfq@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_30460658d748c2": 11
+  }
+}

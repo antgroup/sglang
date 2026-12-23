@@ -1,0 +1,24 @@
+python/sglang/srt/utils/jit_manifests/glm53-sm90-prefill-tp8-cp8.json
+  s_fb86d92ff89de9::t_3054115c6d7d51 39,80
+test/registered/unit/utils/test_jit_manifest.py
+  s_fb86d92ff89de9::t_3054115c6d7d51 1080-1112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "91fad830b19737cebd2dd5c3f02bb924bfe17c1a",
+  "prompts": {},
+  "sessions": {
+    "s_fb86d92ff89de9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28966-dd26-7aa1-97cc-2b20f0a7b6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "xuyongfei.xyf <xuyongfei.xyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3054115c6d7d51": 47
+  }
+}

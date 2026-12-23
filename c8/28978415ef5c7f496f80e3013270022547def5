@@ -1,0 +1,29 @@
+python/sglang/kernels/jit/csrc/attention/kda_tree_block8.cuh
+  s_25094e99a4c511::t_349e083ad275e0 58,70-73,144-172,220,388,425-429
+python/sglang/kernels/ops/attention/linear/tree_cluster.py
+  s_25094e99a4c511::t_210d9595f9d4af 48-60,118,133
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  s_25094e99a4c511::t_313f80b28badaa 1092-1094,1385-1402
+python/sglang/srt/layers/radix_linear_attention.py
+  s_25094e99a4c511::t_e691277eec5f10 45,49-57
+python/sglang/srt/models/glm5_next.py
+  s_25094e99a4c511::t_b7d7f5c44a35c4 345-364,471,641,647-656,685-695,698,709-712,714,716-717,727-728
+test/registered/kernels/test_b300_tree_cluster.py
+  s_25094e99a4c511::t_854f735b8330ae 55-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c828978415ef5c7f496f80e3013270022547def5",
+  "prompts": {},
+  "sessions": {
+    "s_25094e99a4c511": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29182-0c8d-7431-9dfc-b4773bfb9156",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "科科 <keke.zhaokk@antgroup.com>"
+    }
+  }
+}

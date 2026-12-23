@@ -1,0 +1,43 @@
+examples/runtime/bpb_replay/README.md
+  s_181c8454db8f9b::t_d8e90429d11c9d 17,19-21,30-33,39
+examples/runtime/bpb_replay/supervalid/ais_mounts.json
+  s_181c8454db8f9b::t_113bdc48f92273 1-13
+examples/runtime/bpb_replay/supervalid/ais_mounts.py
+  s_181c8454db8f9b::t_b21bae4c46a94b 1-39
+examples/runtime/bpb_replay/supervalid/check_replay.py
+  s_181c8454db8f9b::t_4b4b7b514fb483 80-82,89,104,118-145,199
+examples/runtime/bpb_replay/supervalid/hy4_files.txt
+  s_181c8454db8f9b::t_1eb7cac28ef768 1-21
+examples/runtime/bpb_replay/supervalid/hy4_overlay.py
+  s_181c8454db8f9b::t_1f1dbb17bcb5a2 1-62
+examples/runtime/bpb_replay/supervalid/launch.py
+  s_181c8454db8f9b::t_223d6d11c09d03 19-24,71,81-83,91-96,99,101-107,109,113-117,119,162-169,187-188,225-230,234-235,246-249,284,313
+examples/runtime/bpb_replay/supervalid/profiles.json
+  s_181c8454db8f9b::t_5edefef44ea930 68,323,331,336-404
+examples/runtime/bpb_replay/supervalid/replay_bpb.py
+  s_181c8454db8f9b::t_7326a82fd25fdf 85-106,108-131,751-756,1033,1044-1056,1063-1064,1078,1081,1110-1113,1140,1179-1183,1192,1353-1363
+examples/runtime/bpb_replay/supervalid/test_launch.py
+  s_181c8454db8f9b::t_736c34cde995cd 1-79
+examples/runtime/bpb_replay/supervalid/token_counts.json
+  s_181c8454db8f9b::t_a1531f23997274 71-175
+python/sglang/srt/models/hunyuan_v4.py
+  s_181c8454db8f9b::t_8b1984252d2685 4,12-13,43-47,962-968,970-977,1033-1040
+python/sglang/srt/models/hunyuan_v4_vl.py
+  s_181c8454db8f9b::t_39242dd2ee84c5 429-432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "35deb75d433c3cfc4e43803b861b73e5444c132c",
+  "prompts": {},
+  "sessions": {
+    "s_181c8454db8f9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255fe-30e3-71d3-826d-f5ba95862784",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  }
+}

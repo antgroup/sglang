@@ -1,0 +1,62 @@
+python/sglang/srt/managers/detokenizer_manager.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 39,424,479
+python/sglang/srt/layers/moe/topk.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 1985-1989
+python/sglang/srt/model_executor/model_runner.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 1030-1046,1049-1063,1696-1699,1701-1728,1730-1740
+test/registered/unit/state_capturer/test_routed_experts_pp.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 11,20-23,29,202-203,217,320,389-400,414-418,425-426,428,460-2202
+  s_61be2d2ccf380b::t_fd3cef24a05b53 2203
+python/sglang/srt/managers/scheduler_components/output_sender.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 1,12,31-32
+python/sglang/srt/managers/scheduler_components/output_streamer.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 5,25,29,37,65-68,171,179-183,199-255,378,415,667-673,773
+python/sglang/srt/managers/scheduler_pp_mixin.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 87-91,103-170,173-177,356,701-708,808-815,841-888,1229,2709-2712,2871-2875,2883,2922-2923,2928,2948,3242-3245,3248-3254
+python/sglang/srt/state_capturer/routed_experts.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 1,3-7,12,21,33-228,252-276,285-290,301-304,335-338,349-353,357-358,361-395,397-398,415,417-421,424-514,518-521,524-525,531-644,673-675,677,692-695,703,708,722-733,738-1365
+  s_61be2d2ccf380b::t_46fbf516d25215 1366
+python/sglang/srt/managers/scheduler.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 423-429,2295
+python/sglang/srt/managers/scheduler_components/batch_result_processor.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 47-51,102,123-134,147,152-219,317,362-369,416-419,1197-1201
+python/sglang/kernels/ops/kimi_k3/bailing_router.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 369,374
+  s_61be2d2ccf380b::t_a39edf322cb137 234,244,394,406
+python/sglang/srt/managers/io_struct.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 26,28-29,31-32,1548,1643,2494-2614,2620-2621
+python/sglang/srt/managers/multi_tokenizer_mixin.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 265-267,391-393
+python/sglang/srt/managers/tokenizer_manager.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 57,59-62,178,2037,2039-2045,2047-2051,2053-2065,2067-2080,2082-2083,2085-2087,2089-2092,2094-2120,2123-2165,2668-2669,2764-2777,2782
+python/sglang/srt/state_capturer/_deepep_gather.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 46
+python/sglang/srt/state_capturer/base.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 4-5,12-18,29-106,116-118,120-124,126,130,134-138,143-154,157-170,190-191,193,198,214,233,240-249,255-266,269-270,277-300,410-415,423-428,430-453,456-457,476-502,509-510,514-515,517-567,586,589,599-601,610-611,614-615
+python/sglang/srt/models/bailing_moe_v3.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 128,2329-2335,2385
+  s_61be2d2ccf380b::t_e4a2fdb51bb0c8 2349,2405
+python/sglang/srt/managers/utils.py
+  s_61be2d2ccf380b::t_ff765f96f3db84 130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "cdebeef4e0bcb8b5d910acde4d70b29905963b60",
+  "prompts": {},
+  "sessions": {
+    "s_61be2d2ccf380b": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "e3b22d70-2b84-4d06-a36f-3000a77ec673",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "chenmu.my <chenmu.my@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a39edf322cb137": 70,
+    "t_e4a2fdb51bb0c8": 70,
+    "t_ff765f96f3db84": 70
+  }
+}

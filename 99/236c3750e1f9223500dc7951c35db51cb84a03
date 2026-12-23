@@ -1,0 +1,55 @@
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,decode_split.json
+  s_6f9d67036befc1::t_291d874b4464f1 1-178
+python/sglang/kernels/ops/gemm/configs/block32_swapab,device_name=NVIDIA_H20,mix.json
+  s_6f9d67036befc1::t_f1538bfd302896 1-41
+python/sglang/kernels/ops/gemm/configs/block32_triton_small_m,device_name=NVIDIA_H20.json
+  s_6f9d67036befc1::t_91ecce696b49d7 1-116
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow,draft.json
+  s_6f9d67036befc1::t_0cbeec6245f8c1 1-76
+python/sglang/srt/layers/moe/moe_runner/humming_configs/device_name=NVIDIA_H20,humming_overlay=v0_1_18_narrow.json
+  s_6f9d67036befc1::t_fe0a826836fa0d 1-86
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/E=256,N=256,device_name=NVIDIA_H20,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_e2e431414781ff 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/E=256,N=256,device_name=NVIDIA_H20,dtype=int8_w8a8,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_d0a6772c9114d8 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/E=264,N=256,device_name=NVIDIA_H20,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_cdd7c98982b983 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/E=264,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_dcc527996244ce 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/E=264,N=256,device_name=NVIDIA_H20,dtype=int8_w8a8,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_90d555b2a53c5c 1-146
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_2_0/E=64,N=336,device_name=NVIDIA_H20.json
+  s_6f9d67036befc1::t_1971866eb7647f 1-146
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_3_1/E=160,N=192,device_name=NVIDIA_H20,dtype=fp8_w8a8.json
+  s_6f9d67036befc1::t_cbccfcb123b5c2 1-146
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_3_1/E=160,N=320,device_name=NVIDIA_H20.json
+  s_6f9d67036befc1::t_6e45dd9813bee4 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_3_1/E=384,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_c2047fc2513913 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_4_0/E=256,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_0d65fac4018daf 1-146
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_5_1/E=256,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,per_channel_quant=True.json
+  s_6f9d67036befc1::t_e14bf817e03aad 1-146
+python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_5_1/E=256,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,per_channel_quant=True_down.json
+  s_6f9d67036befc1::t_8ea4818acc3354 1-164
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=257,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_6f9d67036befc1::t_2cca9df0487d56 1-146
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_8_0/E=257,N=256,device_name=NVIDIA_H20,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_6f9d67036befc1::t_a4dcf36b47f945 1-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "99236c3750e1f9223500dc7951c35db51cb84a03",
+  "prompts": {},
+  "sessions": {
+    "s_6f9d67036befc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2967b-17ad-7b01-8bae-522421267645",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  }
+}

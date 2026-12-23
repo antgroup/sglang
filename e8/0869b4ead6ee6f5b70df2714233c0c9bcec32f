@@ -1,0 +1,83 @@
+python/sglang/srt/multimodal/processors/processor_config.py
+  s_b17114cd400da6::t_19a84e67fb92cb 22
+python/sglang/srt/multimodal/processors/base_processor.py
+  s_b17114cd400da6::t_19a84e67fb92cb 352
+test/registered/unit/multimodal/test_media_input_errors.py
+  s_b17114cd400da6::t_eb7bfbd9c7aae2 217,227,244-246
+test/registered/unit/multimodal/test_mm_token_expansion.py
+  s_b17114cd400da6::t_5fc065c613d6f6 311,321
+docs/docs/advanced_features/server_arguments.mdx
+  s_b17114cd400da6::t_19a84e67fb92cb 59,3843
+  s_b17114cd400da6::t_798d227457c7de 3841-3842,3844-3845
+  s_b17114cd400da6::t_4b589b5851a959 3846
+python/sglang/srt/multimodal/token_space_mm_process/serving_processor.py
+  s_b17114cd400da6::t_19a84e67fb92cb 136
+python/sglang/srt/multimodal/inkling2/image_processing.py
+  s_b17114cd400da6::t_19a84e67fb92cb 15-16,57
+python/sglang/srt/multimodal/media_errors.py
+  s_b17114cd400da6::t_eb7bfbd9c7aae2 11-16,52-53
+python/sglang/srt/arg_groups/fields/mm.py
+  s_b17114cd400da6::t_6d962edefc7d5b 125-126,132
+  s_b17114cd400da6::t_12176930ba64a0 44,127,131
+  s_b17114cd400da6::t_b31984a9b9d27e 130
+  s_b17114cd400da6::t_19a84e67fb92cb 128-129
+python/sglang/srt/multimodal/media_io.py
+  s_b17114cd400da6::t_a3bc163e300e4e 1412-1413
+  s_b17114cd400da6::t_19a84e67fb92cb 87,149,184,186,210,455
+  s_b17114cd400da6::t_83005dbb6b7647 223-229
+  s_b17114cd400da6::t_eb7bfbd9c7aae2 439-440,442-443,456
+  s_b17114cd400da6::t_69b427d5fac7a0 441
+python/sglang/srt/arg_groups/serving_hook.py
+  s_b17114cd400da6::t_19a84e67fb92cb 18,221
+python/sglang/srt/arg_groups/field_order.py
+  s_b17114cd400da6::t_6d962edefc7d5b 645
+test/registered/unit/multimodal/test_media_url_security.py
+  s_b17114cd400da6::t_a3bc163e300e4e 25,585
+  s_b17114cd400da6::t_5fc065c613d6f6 3,6,17,503-514,521,525-536,540-546
+  s_b17114cd400da6::t_73934cf08c5e4a 515-520
+  s_b17114cd400da6::t_83005dbb6b7647 522-524,537-539,584,586
+  s_b17114cd400da6::t_1c8ba82180b5b4 547
+test/registered/unit/test_server_args_migration.py
+  s_b17114cd400da6::t_5fc065c613d6f6 21,65-66
+  s_b17114cd400da6::t_57668a9a10a621 46,50,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "e80869b4ead6ee6f5b70df2714233c0c9bcec32f",
+  "prompts": {},
+  "sessions": {
+    "s_b17114cd400da6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0ef-9eb6-7761-8769-87b212674dc6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "羽癫 <yudian.zy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02ced70e7226ae": 3,
+    "t_05d213595dc987": 6,
+    "t_0fad7424960456": 4,
+    "t_12176930ba64a0": 3,
+    "t_19a84e67fb92cb": 6,
+    "t_3c610b709792b1": 3,
+    "t_57668a9a10a621": 3,
+    "t_5fc065c613d6f6": 6,
+    "t_69b427d5fac7a0": 6,
+    "t_6d962edefc7d5b": 3,
+    "t_73934cf08c5e4a": 6,
+    "t_798d227457c7de": 3,
+    "t_83005dbb6b7647": 6,
+    "t_a3bc163e300e4e": 6,
+    "t_a94cc7fe94c16a": 3,
+    "t_ab54cab82c5d1d": 3,
+    "t_abb0ed196cc984": 4,
+    "t_b31984a9b9d27e": 4,
+    "t_b40a2fab3b3bb0": 4,
+    "t_e57b58a9abcb0d": 3,
+    "t_eb7bfbd9c7aae2": 6,
+    "t_fcb1083ff9db1f": 4
+  }
+}
