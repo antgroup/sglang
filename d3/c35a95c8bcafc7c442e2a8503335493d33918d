@@ -1,0 +1,44 @@
+python/sglang/srt/layers/moe/mega_moe_sm90.py
+  s_67a1ba7dfc6e6c::t_568c4fbf735971 22,31-76,102,108,110-112,124,127,143
+  s_67a1ba7dfc6e6c::t_2757a5dd9315d3 103,109
+python/sglang/srt/environ.py
+  s_67a1ba7dfc6e6c::t_568c4fbf735971 1927-1928
+python/sglang/srt/arg_groups/mega_moe_hook.py
+  s_67a1ba7dfc6e6c::t_568c4fbf735971 42-44,48,52-60
+  s_67a1ba7dfc6e6c::t_f3467f494dcbf7 45-47,49-51
+test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py
+  s_67a1ba7dfc6e6c::t_02f0d5bb97f69a 21,69,73-95,99-113,117-123,127-130,134-144,154-158,167-192,197-199,203-218,225-237,240-241,253-255,262-270,273-294,304-320
+  s_67a1ba7dfc6e6c::t_f3467f494dcbf7 96-98,114-116,124-126,131-133,145-153,159-166,193-196,256-261,271-272,295-303
+  s_184c50b8b2f339::t_97233e3aed6cc1 200-202,239,242-246
+  s_67a1ba7dfc6e6c::t_479f31235911b7 219-224,238,247-252
+  s_67a1ba7dfc6e6c::t_0e55c743ac8c9f 321
+python/sglang/srt/layers/moe/mega_moe.py
+  s_67a1ba7dfc6e6c::t_479f31235911b7 472,479-492,495-502
+  s_67a1ba7dfc6e6c::t_e617527c3ee36e 35-36,249-253,265,277-279,282-285,471,504-505,508-514,519-520,738-751,821-824,835-836
+  s_67a1ba7dfc6e6c::t_2757a5dd9315d3 737
+  s_184c50b8b2f339::t_97233e3aed6cc1 506-507,515-518,521-522,526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d3c35a95c8bcafc7c442e2a8503335493d33918d",
+  "prompts": {},
+  "sessions": {
+    "s_184c50b8b2f339": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29dd5-dae8-72f1-9467-f7dbd09ea69f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    },
+    "s_67a1ba7dfc6e6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a299ca-fd82-79a1-8d24-5be66797752c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "昶知 <eric.hc@antgroup.com>"
+    }
+  }
+}
